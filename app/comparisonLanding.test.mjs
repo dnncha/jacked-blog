@@ -38,7 +38,7 @@ for (const [route, page] of Object.entries(comparisonPages)) {
   assert.ok(source.includes('sources={sources}'), `${route} must cite where competitor facts came from`)
   assert.ok(source.includes('checked on 29 September 2026'), `${route} must date its competitor facts`)
   assert.ok(source.includes(page.rival), `${route} must name the compared product`)
-  assert.ok(source.includes('$59.99 a year'), `${route} must state the current annual price`)
+  assert.ok(source.includes('$39.99 a year'), `${route} must state the current annual price`)
 }
 
 for (const [slug, page] of Object.entries(priorityPages)) {

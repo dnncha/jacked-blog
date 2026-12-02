@@ -1,21 +1,21 @@
 import HomeClient from './page.client'
 
 export const metadata = {
-  title: 'Surpass: Progressive Overload Gym Log',
-  description: 'Surpass is an iPhone gym log with live all-time PR alerts and no account. Free logging, routines, and CSV import from Hevy, Strong, and FitNotes. Surpass Pro adds next-set targets beside last time.',
+  title: 'Surpass: Adaptive Hypertrophy Tracker',
+  description: 'Get bigger on purpose. Surpass is an adaptive hypertrophy tracker for iPhone with free unlimited logging, live all-time PR alerts, no account, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp. Surpass Pro adds next-set targets beside last time.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
-    title: 'Surpass: Gym Log with Next-Set Targets',
-    description: 'Beat last week. Every set shows a target beside what you lifted last time. Free on iPhone, no account required.',
+    title: 'Surpass: Adaptive Hypertrophy Tracker',
+    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live all-time PR alerts and no account. Surpass Pro puts today’s load and reps beside what you lifted last time.',
     url: 'https://jacked.coach/',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass gym workout tracker for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Surpass: Gym Log with Next-Set Targets',
-    description: 'Free iPhone gym log with live PR alerts and on-device workout history. Surpass Pro adds next-set targets.',
+    title: 'Surpass: Adaptive Hypertrophy Tracker',
+    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live PR alerts and on-device history. Surpass Pro adds next-set targets.',
     images: ['/og-image.png'],
   },
 }
