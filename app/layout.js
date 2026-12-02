@@ -5,11 +5,11 @@ import WebAnalytics from './components/WebAnalytics'
 export const metadata = {
   metadataBase: new URL('https://jacked.coach'),
   title: {
-    default: 'Surpass: Progressive Overload Gym Log',
+    default: 'Surpass: Adaptive Hypertrophy Tracker',
     template: '%s | Surpass'
   },
-  description: 'Surpass is an iPhone gym log with live all-time PR alerts and no account. Surpass Pro adds next-set targets beside last time. Import workouts from Hevy, Strong, or FitNotes.',
-  keywords: ['progressive overload app', 'gym workout tracker', 'next set targets', 'workout log', 'Hevy alternative', 'Strong alternative', '1RM calculator', 'plate calculator'],
+  description: 'Surpass is the adaptive hypertrophy tracker for iPhone with free unlimited logging, live PR alerts, and no account. Surpass Pro adds next-set load and rep targets beside last time. Import from Hevy, Strong, FitNotes, JEFIT, or Boostcamp.',
+  keywords: ['adaptive hypertrophy tracker', 'hypertrophy tracker', 'progressive overload app', 'gym workout tracker', 'next set targets', 'workout log', 'Hevy alternative', 'Strong alternative', '1RM calculator', 'plate calculator'],
   authors: [{ name: 'Surpass' }],
   creator: 'Surpass',
   publisher: 'Surpass',
@@ -18,8 +18,8 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://jacked.coach',
     siteName: 'Surpass',
-    title: 'Surpass: Gym Log with Next-Set Targets',
-    description: 'Beat last week. Every set shows a target beside what you lifted last time. Free on iPhone, no account required.',
+    title: 'Surpass: Adaptive Hypertrophy Tracker',
+    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live PR alerts and no account. Surpass Pro calculates your exact next-set weight and rep targets.',
     images: [
       {
         url: '/og-image.png',
@@ -31,8 +31,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Surpass: Gym Log with Next-Set Targets',
-    description: 'Beat last week. Every set shows a target beside what you lifted last time. Free on iPhone, no account required.',
+    title: 'Surpass: Adaptive Hypertrophy Tracker',
+    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live PR alerts and no account. Surpass Pro calculates your exact next-set weight and rep targets.',
     images: ['/og-image.png'],
   },
   robots: {

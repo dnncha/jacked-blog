@@ -235,11 +235,11 @@ const faqs = [
   },
   {
     question: 'Is Surpass free?',
-    answer: 'Logging, routines, personal records, and CSV import are free, with no account. Next-set targets are part of Surpass Pro, and your first guided workout shows them free. Surpass Pro is optional: in the US App Store on 5 October 2026 it was $59.99 a year or $12.99 a month, with a 7-day trial. Apple shows the local price in the subscription sheet.',
+    answer: 'Logging, unlimited routines, personal records, and CSV import are free, with no account. Next-set targets are part of Surpass Pro, and your first guided workout shows them free. Surpass Pro is optional: in the US App Store as of 1 December 2026 it is $39.99 a year (with a 7-day free trial) or $7.99 a month, plus a $99.99 lifetime option arriving in Surpass 5.3. Apple shows the local price in the subscription sheet.',
   },
   {
     question: 'Where is my workout data stored?',
-    answer: 'Workout history is stored locally on your iPhone. Surpass does not require a user account to start training. See the privacy policy for the full data-handling summary.',
+    answer: 'Workout history is stored locally on your iPhone, with optional private iCloud backup in Surpass 5.3. Surpass does not require a user account to start training. See the privacy policy for the full data-handling summary.',
   },
 ]
 
@@ -603,7 +603,7 @@ export default function HomeClient() {
       <section className="hero">
         <div className="wrap">
           <div className="hero-copy">
-            <p className="hero-eyebrow">GYM LOG WITH NEXT-SET TARGETS</p>
+            <p className="hero-eyebrow">ADAPTIVE HYPERTROPHY TRACKER</p>
             <h1>
               <span className="hero-wordmark">SURPASS</span>
               <span className="hero-promise">
@@ -611,7 +611,7 @@ export default function HomeClient() {
               </span>
             </h1>
             <p>
-              Beat last week. Surpass Pro puts today’s load and reps beside what you lifted last time. The free log alerts you on an all-time PR and keeps your history on your iPhone, and your first guided workout shows the targets free.
+              Get bigger on purpose. Surpass Pro calculates exact next-set load and rep targets beside what you lifted last time, with a 1-line explanation of why. The free log gives you unlimited routines, live all-time PR alerts, and on-device history with no account, and your first guided workout previews targets free.
             </p>
             <div className="hero-benefits" aria-label="Surpass product benefits">
               <span><Check aria-hidden="true" size={16} strokeWidth={2.4} /> Next-set targets with Pro</span>

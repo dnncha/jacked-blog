@@ -36,7 +36,7 @@ const steps = [
 const comparison = [
   ['Account', 'Hevy and Strong both center on an account. Strong requires one.', 'No account. The log stays on the iPhone.'],
   ['Free routines', 'Strong free: unlimited workouts, 3 custom routines.', 'Routines are free and uncapped. Hevy’s free routine cap was not verified on 5 October 2026.'],
-  ['Pro price, US', 'Hevy Pro $2.99–$3.99/month, $23.99/year, $74.99 lifetime. Strong Pro $4.99/month, $29.99/year, $99.99 lifetime.', 'Surpass Pro $59.99/year or $12.99/month, with a 7-day trial. Logging stays free.'],
+  ['Pro price, US', 'Hevy Pro $2.99–$3.99/month, $23.99/year, $74.99 lifetime. Strong Pro $4.99/month, $29.99/year, $99.99 lifetime.', 'Surpass Pro $39.99/year or $7.99/month, with a 7-day trial. Logging stays free.'],
   ['Apple Watch', 'Both Hevy and Strong have a Watch app.', 'No Apple Watch app.'],
   ['Next set', 'History is in the log.', 'Each set shows a target beside what you lifted last time.'],
 ]
