@@ -25,8 +25,8 @@ export const metadata = {
 const recipients = [
   {
     who: 'Apple',
-    when: 'Always, for App Store purchases. Apple Health and iCloud Backup only if you use them.',
-    what: 'Purchases and subscriptions, the body-weight entries Surpass saves to Apple Health, and your device backup if iCloud Backup is on.',
+    when: 'Always, for App Store purchases. Private iCloud backup and Apple Health only if enabled.',
+    what: 'Purchases and subscriptions; encrypted workout data in your private iCloud database if private iCloud backup is enabled (pinned gym GPS coordinates stay on your iPhone); body-weight and completed-workout entries if you connect Apple Health.',
   },
   {
     who: 'RevenueCat',
@@ -49,16 +49,16 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="Last updated: November 24, 2026"
+      updated="Last updated: December 3, 2026"
       intro="Surpass is an iPhone gym log. You don't need an account, and your training history lives on your phone. This page sets out what the app keeps, what leaves your device, who receives it, and how to remove it."
     >
       <section className="static-note" aria-labelledby="short-version">
         <h2 id="short-version" style={{ marginTop: 0 }}>The short version</h2>
         <ul style={{ marginBottom: 0 }}>
           <li>No account. We never ask for your name, email address or phone number.</li>
-          <li>Your workouts, measurements, progress photos and Frame Check results are stored on your iPhone. We run no server that stores them, and the app does not sync them to iCloud.</li>
-          <li>App analytics is off unless you turn it on. When it is on, it never includes your workouts, weights, notes, photos or health data.</li>
-          <li>Apple Health is optional. Surpass reads and writes body weight only, and that data is never sent to us.</li>
+          <li>Your workouts, plans, measurements, and progress photos are stored on your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, templates, gym profiles, and preferences via Apple&apos;s CloudKit private database (no Surpass account required). Progress photos, body measurements, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup.</li>
+          <li>App analytics is off unless you turn it on. When it is on, it never includes your workouts, weights, notes, photos, location, or health data.</li>
+          <li>Apple Health and location are optional. Surpass reads and writes body weight and optionally saves completed workouts to Apple Health (never sent to us). Location uses &ldquo;While Using the App&rdquo; only if you pin a gym or enable Gym Auto-Detect.</li>
           <li>No ads, no data sales, and no tracking across other companies&apos; apps or websites.</li>
           <li>Settings &gt; Delete all data wipes everything Surpass keeps on your phone.</li>
         </ul>
@@ -76,18 +76,24 @@ export default function PrivacyPage() {
         <li><strong>Your profile and preferences</strong>: experience level, goals, schedule, gym equipment, units and app settings.</li>
         <li><strong>Progress</strong>: personal records, estimated maxes, volume trends, next-set targets and the history behind them.</li>
         <li><strong>Body and recovery entries you add</strong>: body weight, body measurements, protein entries and recovery check-ins.</li>
-        <li><strong>Progress photos and Frame Check captures</strong>: photos you take or import in the app. You can lock them behind Face ID. They are saved to Apple Photos only if you turn that on in Settings.</li>
+        <li><strong>Progress photos</strong>: photos you take or import in the app. You can lock them behind Face ID. They are saved to Apple Photos only if you turn that on in Settings.</li>
         <li><strong>Target accuracy log</strong>: off by default. If you turn it on, the app keeps a record on your phone of how closely your set targets matched what you lifted.</li>
-        <li><strong>Imports</strong>: when you import history from Hevy, Strong, FitNotes or another CSV export, Surpass reads the file you pick and adds it to your log on the phone. The file is not uploaded.</li>
+        <li><strong>Imports</strong>: when you import history from Hevy, Strong, FitNotes, JEFIT, Boostcamp, or another CSV export, Surpass reads the file you pick and adds it to your log on the phone. The file is not uploaded.</li>
       </ul>
       <p>
-        Reminders, rest timers and the workout Live Activity on your Lock Screen are produced on the device. We do not send push notifications.
+        Reminders, rest timers and the interactive workout Live Activity on your Lock Screen and Dynamic Island are produced on the device. We do not send push notifications.
       </p>
 
-      <h2>Frame Check</h2>
+      <h2>Optional on-device location (Gym Auto-Detect)</h2>
       <p>
-        Frame Check uses Apple&apos;s on-device Vision framework to find body position and framing in the photos you take. The analysis runs on your iPhone. Photos, pose points and results are not sent to us or to any other company. If we ever offer optional cloud analysis, we will update this policy before it is available, name the company that processes the photos, say how long they are kept, and ask for your permission in the app first. Cloud analysis is not available in the app today.
+        Surpass does not ask for location permission unless you explicitly pin a gym or enable Gym Auto-Detect for multi-gym equipment profiles. When enabled, location uses Apple&apos;s &ldquo;While Using the App&rdquo; permission only:
       </p>
+      <ul>
+        <li>Coordinates and pinned gym radiuses stay strictly on your iPhone and are never synced to iCloud, uploaded to our servers, or included in Mixpanel analytics.</li>
+        <li>Surpass never enables background (&ldquo;Always&rdquo;) location tracking.</li>
+        <li>Home Gym coordinates and names are never included on shared workout cards.</li>
+        <li>You can unpin any gym or disable Auto-Detect in one tap at any time; the full workout tracker remains usable without location permission.</li>
+      </ul>
 
       <h2>What leaves your iPhone, and who receives it</h2>
       <p>This is the full list. We do not use any other third-party service that receives data from the app.</p>
@@ -125,15 +131,15 @@ export default function PrivacyPage() {
 
       <h2>Apple Health (optional)</h2>
       <p>
-        Apple Health connects only when you choose Connect Apple Health in Settings. Surpass uses one type of Health data: <strong>body mass (body weight)</strong>.
+        Apple Health connects only when you choose Connect Apple Health in Settings. Surpass uses two types of Health data when enabled: <strong>body mass (body weight)</strong> and <strong>workouts</strong>.
       </p>
       <ul>
-        <li><strong>Read</strong>: Surpass reads body-weight entries from Apple Health, including ones saved by other apps or smart scales, to show your weight trend and add your weight to progress-photo comparisons.</li>
-        <li><strong>Write</strong>: when you log a weigh-in in Surpass, it saves that entry to Apple Health.</li>
-        <li><strong>Delete</strong>: Delete all data asks Apple Health to remove the body-weight entries Surpass saved. Entries from other apps are left alone.</li>
+        <li><strong>Body weight (read &amp; write)</strong>: Surpass reads body-weight entries from Apple Health, including entries saved by other apps or smart scales, to show your weight trend and pair weight with photo comparisons, and saves weigh-ins you log in Surpass to Apple Health.</li>
+        <li><strong>Workouts (write)</strong>: when you enable workout sync in Settings, Surpass saves completed strength workouts to Apple Health. Reopened and auto-closed sessions sync idempotently without duplicate entries.</li>
+        <li><strong>Delete</strong>: Delete all data asks Apple Health to remove entries Surpass saved. Entries from other apps are left alone.</li>
       </ul>
       <p>
-        Surpass does not read or write sleep, heart-rate, step, energy, body-fat or workout data in Apple Health. Health data stays on your device. It is not sent to us, not included in analytics, not used for advertising or marketing, and not sold or shared. You can change access at any time in the Health app or in iOS Settings &gt; Privacy &amp; Security &gt; Health &gt; Surpass.
+        Surpass does not read or write sleep, heart-rate, step, energy, or body-fat data in Apple Health. Health data stays on your device. It is not sent to us, not included in analytics, not used for advertising or marketing, and not sold or shared. You can change access at any time in the Health app or in iOS Settings &gt; Privacy &amp; Security &gt; Health &gt; Surpass.
       </p>
 
       <h2>Sharing proof cards and plans</h2>
@@ -168,7 +174,7 @@ export default function PrivacyPage() {
 
       <h2>How long data is kept</h2>
       <ul>
-        <li>Data on your iPhone stays until you delete it, use Delete all data, or remove the app.</li>
+        <li>Data on your iPhone stays until you delete it, use Delete all data, or remove the app (copies of workouts, templates, gym profiles, and preferences synced to your optional private iCloud database remain under your Apple Account controls).</li>
         <li>Web server logs are kept for up to 30 days.</li>
         <li>Analytics events are kept in Mixpanel while we use them to improve Surpass. They are not linked to you, so we cannot pick out a single person&apos;s events.</li>
         <li>RevenueCat keeps subscription records for as long as we need them to provide Pro and to meet tax and accounting rules.</li>
