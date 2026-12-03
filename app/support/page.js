@@ -3,7 +3,7 @@ import LegalPage from '../components/LegalPage'
 const faqs = [
   {
     question: 'How do I start a workout?',
-    answer: 'Open Today and start the planned session, or go to Train to start or resume the current workout. The live workout stays focused on set logging, rest timing, exercise swaps, and the next set.',
+    answer: 'Open Today and start the planned session, or resume an active session from the workout bar. The live workout stays focused on set logging, rest timing, exercise swaps, and the next set.',
   },
   {
     question: 'How do next-set targets work?',
@@ -14,12 +14,20 @@ const faqs = [
     answer: 'Surpass compares each set against your all-time best for that exercise and shows a PR alert the moment you beat it. Your workout summary leads with any PRs you hit.',
   },
   {
-    question: 'Can I import my workouts from Hevy, Strong or FitNotes?',
-    answer: 'Yes. Export your workout history as a CSV file from the other app, then import that file into Surpass to keep your previous sets and personal bests.',
+    question: 'Can I import my workouts from Hevy, Strong, FitNotes, JEFIT, or Boostcamp?',
+    answer: 'Yes. Export your workout history as a CSV file from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, then import that file into Surpass on-device to keep your previous sets and personal bests.',
   },
   {
     question: 'How do I swap an exercise I do not have in my gym?',
     answer: 'In a live workout, use the swap control on the exercise card to replace a machine, cable, dumbbell, or barbell variant without rebuilding the whole session.',
+  },
+  {
+    question: 'Can I log sets from the Lock Screen or Dynamic Island?',
+    answer: 'Yes. During an active workout, tap Done directly in the Live Activity on your Lock Screen or Dynamic Island to log the set and advance the rest timer without unlocking your iPhone. Idle workouts auto-close safely and offer a one-tap Reopen option on Today if you need to resume.',
+  },
+  {
+    question: 'How do multiple gym equipment profiles work?',
+    answer: 'You can create profiles for different gyms—such as a commercial gym and a home setup—so routines and machine swaps match the gear around you. With optional While Using the App location permission, Surpass detects which pinned gym you walked into while keeping your coordinates strictly on-device.',
   },
   {
     question: 'Do I need an account?',
@@ -27,7 +35,7 @@ const faqs = [
   },
   {
     question: 'Where is my data stored?',
-    answer: 'On your iPhone. Surpass has no accounts and no server that stores your workouts or photos, and it does not sync them to iCloud. The privacy policy lists every service that receives any data, and what each one gets.',
+    answer: 'On your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, plans, gym profiles, and preferences (no Surpass account required). Surpass operates no server storing your workouts or photos; photos, body entries, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup. The privacy policy lists every service that receives any data, and what each one gets.',
   },
   {
     question: 'Is Surpass free?',
@@ -47,7 +55,7 @@ const faqs = [
   },
   {
     question: 'How do I delete my data?',
-    answer: 'Open Settings in Surpass and tap Delete all data. It erases your workouts, plans, measurements, photos and settings from the iPhone, turns analytics off and removes the weigh-ins Surpass saved to Apple Health. Export first if you want to keep a copy.',
+    answer: 'Open Settings in Surpass and tap Delete all data to permanently erase local workouts, plans, measurements, photos, settings, and Surpass-saved Apple Health weigh-ins and workouts from your iPhone, and turn off analytics. Delete all data does not delete the copy in your private Apple iCloud database—to remove that cloud backup too, turn off Settings > iCloud backup and delete Surpass data under iOS Settings > [Your Name] > iCloud > Storage > Surpass. Export first if you want to keep a copy.',
   },
 ]
 
@@ -63,13 +71,13 @@ const faqSchema = {
 
 export const metadata = {
   title: 'Support',
-  description: 'Get help with Surpass for iPhone: next-set targets, PRs, importing from Hevy, Strong or FitNotes, subscriptions, privacy and data export.',
+  description: 'Get help with Surpass for iPhone: next-set targets, Lock Screen logging, multi-gym profiles, PRs, importing from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, subscriptions, privacy and data export.',
   alternates: {
     canonical: 'https://jacked.coach/support/',
   },
   openGraph: {
     title: 'Support | Surpass',
-    description: 'Get help with Surpass for iPhone: next-set targets, PRs, importing from Hevy, Strong or FitNotes, subscriptions, privacy and data export.',
+    description: 'Get help with Surpass for iPhone: next-set targets, Lock Screen logging, multi-gym profiles, PRs, importing from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, subscriptions, privacy and data export.',
     url: 'https://jacked.coach/support/',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass support' }],
   },

@@ -124,7 +124,7 @@ const workflow = [
     step: '02',
     icon: 'dumbbell',
     title: 'Log any weight fast',
-    copy: 'A big keypad covers plates, dumbbells, and machines. The rest timer can stay on the Lock Screen.',
+    copy: 'A big keypad covers plates, dumbbells, and machines with a live bar plate calculator inside. Complete sets and control rest right from the Lock Screen or Dynamic Island, with runaway-proof session auto-close.',
     screen: 3,
     imageAlt: 'Surpass screenshot: large weight keypad for plates, dumbbells, and machines',
     caption: 'Fast inside the set',
@@ -157,9 +157,9 @@ const featureCards = [
   },
   {
     icon: 'import',
-    title: 'Import Hevy, Strong, or FitNotes',
-    copy: 'Bring a CSV onto the phone. Surpass reads it on device. No account on either side.',
-    bullets: ['Hevy, Strong, and FitNotes CSV', 'Review before anything is saved', 'Routines stay free and uncapped'],
+    title: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp',
+    copy: 'Bring a CSV onto your iPhone. Surpass reads it on device with a full preview before saving. No account on either side.',
+    bullets: ['Hevy, Strong, FitNotes, JEFIT, and Boostcamp CSV', 'Review before anything is saved', 'Routines stay free and uncapped'],
   },
   {
     icon: 'dumbbell',
@@ -235,11 +235,11 @@ const faqs = [
   },
   {
     question: 'Is Surpass free?',
-    answer: 'Logging, unlimited routines, personal records, and CSV import are free, with no account. Next-set targets are part of Surpass Pro, and your first guided workout shows them free. Surpass Pro is optional: in the US App Store as of 1 December 2026 it is $39.99 a year (with a 7-day free trial) or $7.99 a month, plus a $99.99 lifetime option arriving in Surpass 5.3. Apple shows the local price in the subscription sheet.',
+    answer: 'Logging, unlimited routines, personal records, and CSV import are free, with no account. Next-set targets are part of Surpass Pro, and your first guided workout shows them free. Surpass Pro is optional: in the US App Store as of 1 December 2026 it is $39.99 a year (with a 7-day free trial) or $7.99 a month, plus a $99.99 lifetime option in Surpass 5.3. Apple shows the local price in the subscription sheet.',
   },
   {
     question: 'Where is my workout data stored?',
-    answer: 'Workout history is stored locally on your iPhone, with optional private iCloud backup in Surpass 5.3. Surpass does not require a user account to start training. See the privacy policy for the full data-handling summary.',
+    answer: 'Workout history is stored locally on your iPhone, with optional automatic private iCloud backup in Surpass 5.3+ (no Surpass account required; pinned gym GPS coordinates stay strictly on-device). See the privacy policy for the full data-handling summary.',
   },
 ]
 
