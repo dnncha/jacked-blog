@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     question: 'How do I delete my data?',
-    answer: 'Open Settings in Surpass and tap Delete all data. It erases your workouts, plans, measurements, photos and settings from the iPhone, turns analytics off and removes the weigh-ins Surpass saved to Apple Health. Export first if you want to keep a copy.',
+    answer: 'Open Settings in Surpass and tap Delete all data to permanently erase local workouts, plans, measurements, photos, settings, and Surpass-saved Apple Health weigh-ins and workouts from your iPhone, and turn off analytics. Delete all data does not delete the copy in your private Apple iCloud database—to remove that cloud backup too, turn off Settings > iCloud backup and delete Surpass data under iOS Settings > [Your Name] > iCloud > Storage > Surpass. Export first if you want to keep a copy.',
   },
 ]
 

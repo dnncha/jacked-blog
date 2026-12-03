@@ -25,7 +25,7 @@ export const metadata = {
 const recipients = [
   {
     who: 'Apple',
-    when: 'Always, for App Store purchases. Private iCloud backup and Apple Health only if enabled.',
+    when: 'Always, for App Store purchases. Private iCloud backup when signed into iCloud and iCloud backup is enabled in Surpass Settings (on by default; turn off anytime). Apple Health only if you connect it.',
     what: 'Purchases and subscriptions; encrypted workout data in your private iCloud database if private iCloud backup is enabled (pinned gym GPS coordinates stay on your iPhone); body-weight and completed-workout entries if you connect Apple Health.',
   },
   {
@@ -167,14 +167,15 @@ export default function PrivacyPage() {
 
       <h2>Why we process data (legal bases)</h2>
       <ul>
-        <li><strong>Consent</strong>: app analytics and Apple Health. You can withdraw consent at any time in Settings or the Health app.</li>
-        <li><strong>Contract</strong>: checking and restoring your Surpass Pro subscription through RevenueCat.</li>
+        <li><strong>Consent</strong>: app analytics (Settings &gt; Product analytics), Apple Health (Settings &gt; Connect Apple Health or the Health app), and optional on-device &ldquo;While Using the App&rdquo; location for Gym Auto-Detect (Gyms &amp; Location or iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Surpass). You can withdraw consent at any time.</li>
+        <li><strong>Contract</strong>: checking and restoring your Surpass Pro subscription through RevenueCat, and providing automatic private iCloud workout backup to your own Apple iCloud private database when signed into iCloud with Settings &gt; iCloud backup enabled (you can turn this off anytime in Surpass Settings &gt; iCloud backup or iOS Settings &gt; [Your Name] &gt; iCloud).</li>
         <li><strong>Legitimate interests</strong>: website server logs (security and keeping the site running), aggregate website analytics (understanding which pages help people), and replying to your emails.</li>
       </ul>
 
       <h2>How long data is kept</h2>
       <ul>
-        <li>Data on your iPhone stays until you delete it, use Delete all data, or remove the app (copies of workouts, templates, gym profiles, and preferences synced to your optional private iCloud database remain under your Apple Account controls).</li>
+        <li>Local data on your iPhone stays until you delete it, use Settings &gt; Delete all data, or remove the app.</li>
+        <li>If private iCloud backup is enabled, your encrypted workout snapshot (workouts, templates, gym profiles, and preferences) stays in your personal Apple iCloud private database until you turn off Settings &gt; iCloud backup and remove Surpass&apos;s iCloud data in iOS Settings &gt; [Your Name] &gt; iCloud &gt; Storage &gt; Surpass.</li>
         <li>Web server logs are kept for up to 30 days.</li>
         <li>Analytics events are kept in Mixpanel while we use them to improve Surpass. They are not linked to you, so we cannot pick out a single person&apos;s events.</li>
         <li>RevenueCat keeps subscription records for as long as we need them to provide Pro and to meet tax and accounting rules.</li>
@@ -189,8 +190,8 @@ export default function PrivacyPage() {
       <ul>
         <li><strong>See it</strong>: everything Surpass stores about your training is visible in the app.</li>
         <li><strong>Export it</strong>: Settings &gt; Export data saves your history as JSON or CSV, with or without photos.</li>
-        <li><strong>Delete it</strong>: Settings &gt; Delete all data permanently erases your workouts, plans, measurements, photos, recovery data and settings. It also turns analytics off, resets the install ID, cancels pending reminders, and asks Apple Health to remove the weigh-ins Surpass saved. Photos you saved to Apple Photos stay there. Removing the app also removes its data, apart from any copy in your own iCloud or computer backups.</li>
-        <li><strong>Stop sharing</strong>: turn off Product analytics in Settings and disconnect Apple Health in the Health app at any time.</li>
+        <li><strong>Delete it</strong>: Settings &gt; Delete all data permanently erases local workouts, plans, measurements, photos, recovery data, and settings on your iPhone. It also turns analytics off, resets the install ID, cancels pending reminders, and asks Apple Health to remove the weigh-ins and workouts Surpass saved (photos you saved to Apple Photos stay there). Settings &gt; Delete all data does not erase the backup copy in your personal Apple iCloud private database; to delete that cloud copy too, turn off Settings &gt; iCloud backup (or disable Surpass under iCloud) and delete Surpass&apos;s iCloud data in iOS Settings &gt; [Your Name] &gt; iCloud &gt; Storage &gt; Surpass. Removing the app also removes local data, apart from any copy in your personal iCloud or computer backups.</li>
+        <li><strong>Stop sharing</strong>: turn off Product analytics and iCloud backup in Surpass Settings, unpin gyms or revoke &ldquo;While Using the App&rdquo; location in Gyms &amp; Location or iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Surpass, and disconnect Apple Health in the Health app at any time.</li>
       </ul>
       <p>
         If you are in the EU, UK or another region with similar laws, you have the right to access, correct, delete, restrict or object to processing of your personal data, the right to data portability, and the right to withdraw consent. Most of these you can exercise directly in the app because the data is on your phone. For anything else, email <a href="mailto:support@jacked.coach">support@jacked.coach</a> and we will reply within one month. You can also complain to the Irish Data Protection Commission (dataprotection.ie) or your local data-protection authority.
