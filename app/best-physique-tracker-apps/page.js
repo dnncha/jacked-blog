@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_best_physique_tracker_apps&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Best Physique Tracker Apps 2026: Scores, Scans and Plans Compared | Surpass' },
-  description: 'Physique tracker apps compared: Surpass, HyperBody, GainFrame, Rate My Physique, PhysiqueAI, ZOZOFIT, Hevy and RP Hypertrophy. What each one gives you, where it stops, and how to pick.',
-  keywords: ['best physique tracker app', 'physique tracker', 'physique app', 'rate my physique app', 'body progress photo app', 'muscle growth tracker app'],
+  title: { absolute: 'Best Physique Tracker Apps (2026) | Surpass' },
+  description: 'Physique and hypertrophy tracker apps compared: Surpass, HyperBody, GainFrame, Rate My Physique, PhysiqueAI, ZOZOFIT, Hevy, and RP Hypertrophy.',
   alternates: { canonical: 'https://jacked.coach/best-physique-tracker-apps/' },
   openGraph: {
     title: 'Best physique tracker apps in 2026',
@@ -41,7 +40,7 @@ const comparison = [
   ['PhysiqueAI', 'Estimates body fat, muscle mass and progress from a photo. $12.99 a month or $59.99 a year.', 'Estimates from a photo, not a training plan.'],
   ['ZOZOFIT', 'A 3D body scan with the iPhone camera: measurements at 16 locations, body-fat estimate and posture points.', 'Measures your body; it does not plan your training.'],
   ['Hevy', 'A free workout log with free progress photos, a social feed and a program generator.', 'Photos sit beside your log; nothing ties them to a muscle you are trying to build.'],
-  ['RP Hypertrophy', 'Coach-designed hypertrophy plans; Meso Builder lets you pick muscles to emphasise.', '$299.99 a year, with no free trial.'],
+  ['RP Hypertrophy', 'Coach-designed hypertrophy plans; Meso Builder lets you pick muscles to emphasize.', '$299.99 a year, with no free trial.'],
 ]
 
 const sources = [
@@ -61,7 +60,7 @@ const faqs = [
   { question: 'Are AI physique scores accurate?', answer: 'Most apps do not publish how their scores were validated, and an estimate from one photo can move with light, pump and pose. Apple’s App Review Guidelines (1.4.1) ask apps that make health measurements to show their accuracy. Treat a score as a rough guide, and trust photos you took the same way over time.' },
   { question: 'Which physique tracker is best for building muscle?', answer: 'One that connects the photo to the training. If you want an app to tell you which muscle to grow and plan the weekly sets for it, pick one with a plan. If you only want measurements, a scanner such as ZOZOFIT does that well.' },
   { question: 'Is rating your physique bad for you?', answer: 'Researchers have raised concerns that constant rating can feed body-image worries, especially in young men. If scores make training feel worse, choose an app that does not give them. Surpass compares you only with your own past check-ins.' },
-  { question: 'What does Surpass cost?', answer: 'Logging, history, import and progress photos are free. Surpass Pro is $7.99 a month or $39.99 a year in the US, with a 7-day free trial on the annual plan.' },
+  { question: 'What does Surpass cost?', answer: 'Logging, unlimited routines, history, and 5-app CSV import are free. Surpass Pro is $6.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime.' },
 ]
 
 export default function BestPhysiqueTrackerAppsPage() {
@@ -72,8 +71,8 @@ export default function BestPhysiqueTrackerAppsPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_best_physique_tracker_apps"
     canonicalPath="/best-physique-tracker-apps"
-    heroImage="/marketing/priority/surpass-priority-back.webp"
-    heroImageAlt="The Wider back card from the Surpass first screen, with the upper back lit"
+    heroImage="/marketing/screens/surpass-web-05-480.webp"
+    heroImageAlt="Surpass Estimated 1RM trend and Rep & Load Ladder screen for Barbell Row"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="What to look for in a physique tracker."

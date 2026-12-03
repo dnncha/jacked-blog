@@ -78,8 +78,8 @@ The best recovery protocol in the world matters less than showing up to train.
 
 ## Related reading
 
-- [Photobiomodulation: Does Low-Level Laser Therapy Actually Work for Muscle Building?](/blog/photobiomodulation-low-level-laser-therapy-muscle-science)
-- [Red Light Therapy for Muscle Growth: What Science Actually Says](/blog/red-light-therapy-muscle-growth-science)
+- [Photobiomodulation: Does Low-Level Laser Therapy Actually Work for Muscle Building?](/blog/)
+- [Red Light Therapy for Muscle Growth: What Science Actually Says](/blog/)
 
 ## Limits of the evidence
 

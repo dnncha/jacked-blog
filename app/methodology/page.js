@@ -2,8 +2,8 @@ import Link from 'next/link'
 import { appStoreUrl } from '../tools/toolData.mjs'
 
 const pageUrl = 'https://jacked.coach/methodology/'
-const pageTitle = 'Training Calculator Methodology | How Surpass Makes Set Decisions'
-const pageDescription = 'See how Surpass uses reps, RIR, rep ranges, recent performance, and weekly hard-set targets to produce transparent training guidance, with clear assumptions and privacy limits.'
+const pageTitle = 'Training Calculator Methodology'
+const pageDescription = 'How Surpass turns reps, RIR, rep ranges, recent performance, and weekly hard-set targets into clear next-set guidance with explicit assumptions and privacy limits.'
 
 const principles = [
   {
@@ -80,36 +80,28 @@ export default function MethodologyPage() {
           ],
         },
       },
-      {
-        '@type': 'FAQPage',
-        mainEntity: faqs.map(([question, answer]) => ({
-          '@type': 'Question',
-          name: question,
-          acceptedAnswer: { '@type': 'Answer', text: answer },
-        })),
-      },
     ],
   }
 
   return (
-    <main style={{ background: '#050505', color: '#f5f1e8', minHeight: '100vh' }}>
+    <div style={{ background: '#050507', color: '#F2F4F8', minHeight: '100vh' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '76px 0 46px' }}>
-        <p style={{ margin: '0 0 16px', color: '#f4cb65', fontSize: '0.76rem', fontWeight: 850, letterSpacing: '0.18em' }}>
-          SURPASS / METHOD
+      <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '56px 0 42px' }}>
+        <p style={{ margin: '0 0 12px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>
+          Surpass / Methodology
         </p>
-        <h1 style={{ maxWidth: '920px', margin: 0, fontSize: 'clamp(3rem, 8vw, 6.8rem)', lineHeight: 0.92, letterSpacing: '-0.045em', fontWeight: 950 }}>
+        <h1 style={{ maxWidth: '860px', margin: 0, fontSize: 'clamp(2.4rem, 6vw, 4.6rem)', lineHeight: 0.98, letterSpacing: '-0.025em', fontWeight: 850 }}>
           A clear method for the next useful decision.
         </h1>
-        <p style={{ maxWidth: '760px', margin: '28px 0 0', color: '#bcb6a8', fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', lineHeight: 1.7 }}>
+        <p style={{ maxWidth: '720px', margin: '20px 0 0', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 1.8vw, 1.22rem)', lineHeight: 1.65 }}>
           Surpass turns a recent set into training context: what to try next, how hard to take it, and how the work fits the week. This page explains the logic, the assumptions, and where the method stops.
         </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '30px' }}>
-          <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '12px', background: '#f4cb65', color: '#11100c', textDecoration: 'none', fontWeight: 850 }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '28px' }}>
+          <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
             Try the free tools
           </Link>
-          <a href={appStoreUrl('methodology', 'hero_cta')} target="_blank" rel="noopener noreferrer" data-global-cta="methodology_hero" data-app-store-placement="methodology_hero" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '12px', border: '1px solid rgba(245,241,232,0.24)', color: '#fff8ea', textDecoration: 'none', fontWeight: 800 }}>
+          <a href={appStoreUrl('methodology', 'hero_cta')} target="_blank" rel="noopener noreferrer" data-global-cta="methodology_hero" data-app-store-placement="methodology_hero" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '10px', border: '1px solid #2A2E38', background: '#12141A', color: '#F2F4F8', textDecoration: 'none', fontWeight: 750 }}>
             Start free on iPhone
           </a>
         </div>
@@ -118,23 +110,23 @@ export default function MethodologyPage() {
       <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '12px 0 56px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '14px' }}>
           {principles.map((principle) => (
-            <article key={principle.number} style={{ padding: '24px', minHeight: '190px', border: '1px solid rgba(245,241,232,0.12)', borderRadius: '16px', background: '#10100f' }}>
-              <p style={{ margin: 0, color: '#f4cb65', fontSize: '0.75rem', fontWeight: 900, letterSpacing: '0.14em' }}>{principle.number}</p>
-              <h2 style={{ margin: '28px 0 10px', color: '#fffaf0', fontSize: '1.2rem', lineHeight: 1.2 }}>{principle.title}</h2>
-              <p style={{ margin: 0, color: '#a9a294', lineHeight: 1.65 }}>{principle.copy}</p>
+            <article key={principle.number} style={{ padding: '24px', minHeight: '190px', border: '1px solid #2A2E38', borderRadius: '14px', background: '#12141A' }}>
+              <p style={{ margin: 0, color: '#FFD60A', fontSize: '0.82rem', fontWeight: 750 }}>{principle.number}</p>
+              <h2 style={{ margin: '20px 0 10px', color: '#F2F4F8', fontSize: '1.18rem', lineHeight: 1.22 }}>{principle.title}</h2>
+              <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.65 }}>{principle.copy}</p>
             </article>
           ))}
         </div>
       </section>
 
       <section style={{ width: 'min(920px, calc(100% - 32px))', margin: '0 auto', padding: '10px 0 64px' }}>
-        <p style={{ margin: '0 0 12px', color: '#f4cb65', fontSize: '0.76rem', fontWeight: 850, letterSpacing: '0.16em' }}>THE DECISION LAYERS</p>
-        <h2 style={{ margin: 0, fontSize: 'clamp(2rem, 5vw, 3.5rem)', lineHeight: 1, letterSpacing: '-0.03em' }}>Useful context beats false precision.</h2>
-        <div style={{ marginTop: '28px', borderTop: '1px solid rgba(245,241,232,0.16)' }}>
+        <p style={{ margin: '0 0 10px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>The decision layers</p>
+        <h2 style={{ margin: 0, fontSize: 'clamp(1.85rem, 4.2vw, 3rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Useful context beats false precision.</h2>
+        <div style={{ marginTop: '28px', borderTop: '1px solid #2A2E38' }}>
           {methodNotes.map(([title, copy]) => (
-            <article key={title} style={{ display: 'grid', gridTemplateColumns: 'minmax(150px, 0.38fr) 1fr', gap: '28px', padding: '22px 0', borderBottom: '1px solid rgba(245,241,232,0.1)' }}>
-              <h3 style={{ margin: 0, color: '#fffaf0', fontSize: '1.05rem' }}>{title}</h3>
-              <p style={{ margin: 0, color: '#bcb6a8', lineHeight: 1.7 }}>{copy}</p>
+            <article key={title} style={{ display: 'grid', gridTemplateColumns: 'minmax(150px, 0.38fr) 1fr', gap: '28px', padding: '22px 0', borderBottom: '1px solid #2A2E38' }}>
+              <h3 style={{ margin: 0, color: '#F2F4F8', fontSize: '1.05rem' }}>{title}</h3>
+              <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.68 }}>{copy}</p>
             </article>
           ))}
         </div>
@@ -142,48 +134,48 @@ export default function MethodologyPage() {
 
       <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '0 0 64px' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px' }}>
-          <article style={{ padding: '28px', borderRadius: '16px', background: '#f5f1e8', color: '#11100c' }}>
-            <p style={{ margin: '0 0 10px', fontSize: '0.76rem', fontWeight: 900, letterSpacing: '0.14em' }}>ASSUMPTIONS</p>
-            <h2 style={{ margin: '0 0 16px', fontSize: '2rem', lineHeight: 1.05 }}>The input still matters.</h2>
-            <ul style={{ margin: 0, paddingLeft: '20px', color: '#4b473f', lineHeight: 1.7 }}>
+          <article style={{ padding: '28px', borderRadius: '16px', border: '1px solid #2A2E38', background: '#1A1D24', color: '#F2F4F8' }}>
+            <p style={{ margin: '0 0 10px', color: '#FF8A3D', fontSize: '0.84rem', fontWeight: 750 }}>Assumptions</p>
+            <h2 style={{ margin: '0 0 16px', fontSize: '1.85rem', lineHeight: 1.08 }}>The input still matters.</h2>
+            <ul style={{ margin: 0, paddingLeft: '20px', color: '#A8B3C2', lineHeight: 1.68 }}>
               {limitations.map((limitation) => <li key={limitation} style={{ marginBottom: '9px' }}>{limitation}</li>)}
             </ul>
           </article>
-          <article style={{ padding: '28px', borderRadius: '16px', border: '1px solid rgba(245,241,232,0.14)', background: '#10100f' }}>
-            <p style={{ margin: '0 0 10px', color: '#f4cb65', fontSize: '0.76rem', fontWeight: 900, letterSpacing: '0.14em' }}>PRIVACY</p>
-            <h2 style={{ margin: '0 0 16px', color: '#fffaf0', fontSize: '2rem', lineHeight: 1.05 }}>The web tool stays local.</h2>
-            <p style={{ margin: 0, color: '#bcb6a8', lineHeight: 1.7 }}>
+          <article style={{ padding: '28px', borderRadius: '16px', border: '1px solid #2A2E38', background: '#12141A' }}>
+            <p style={{ margin: '0 0 10px', color: '#00FF87', fontSize: '0.84rem', fontWeight: 750 }}>Privacy</p>
+            <h2 style={{ margin: '0 0 16px', color: '#F2F4F8', fontSize: '1.85rem', lineHeight: 1.08 }}>The web tool stays local.</h2>
+            <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.68 }}>
               Calculator inputs are handled in the browser. The site’s optional analytics records only bounded tool and context metadata. It does not send entered exercise names, weights, reps, RIR, bodyweight, CSV contents, email addresses, or result numbers.
             </p>
-            <p style={{ margin: '16px 0 0', color: '#bcb6a8', lineHeight: 1.7 }}>
-              Read the full <Link href="/privacy" style={{ color: '#f4cb65' }}>Privacy Policy</Link> before using the tools.
+            <p style={{ margin: '16px 0 0', color: '#A8B3C2', lineHeight: 1.68 }}>
+              Read the full <Link href="/privacy" style={{ color: '#FFD60A' }}>Privacy Policy</Link> before using the tools.
             </p>
           </article>
         </div>
       </section>
 
       <section style={{ width: 'min(920px, calc(100% - 32px))', margin: '0 auto', padding: '0 0 64px' }}>
-        <h2 style={{ margin: '0 0 22px', fontSize: 'clamp(2rem, 5vw, 3rem)', lineHeight: 1 }}>Common questions</h2>
+        <h2 style={{ margin: '0 0 22px', fontSize: 'clamp(1.85rem, 4.2vw, 2.75rem)', lineHeight: 1.05 }}>Common questions</h2>
         <div style={{ display: 'grid', gap: '12px' }}>
           {faqs.map(([question, answer]) => (
-            <article key={question} style={{ padding: '20px 22px', border: '1px solid rgba(245,241,232,0.12)', borderRadius: '14px', background: '#10100f' }}>
-              <h3 style={{ margin: '0 0 8px', color: '#fffaf0', fontSize: '1.05rem' }}>{question}</h3>
-              <p style={{ margin: 0, color: '#a9a294', lineHeight: 1.65 }}>{answer}</p>
+            <article key={question} style={{ padding: '20px 22px', border: '1px solid #2A2E38', borderRadius: '14px', background: '#12141A' }}>
+              <h3 style={{ margin: '0 0 8px', color: '#F2F4F8', fontSize: '1.05rem' }}>{question}</h3>
+              <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.65 }}>{answer}</p>
             </article>
           ))}
         </div>
       </section>
 
       <section style={{ width: 'min(920px, calc(100% - 32px))', margin: '0 auto', padding: '0 0 88px' }}>
-        <div style={{ padding: '30px', borderRadius: '18px', background: '#191714', border: '1px solid rgba(244,203,101,0.25)' }}>
-          <p style={{ margin: '0 0 10px', color: '#f4cb65', fontSize: '0.76rem', fontWeight: 900, letterSpacing: '0.14em' }}>PUT IT TO WORK</p>
-          <h2 style={{ margin: '0 0 12px', color: '#fffaf0', fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', lineHeight: 1.05 }}>Check the method. Then build with intent.</h2>
-          <p style={{ maxWidth: '670px', margin: '0 0 22px', color: '#bcb6a8', lineHeight: 1.7 }}>Use a calculator for one decision, or run the complete session in Surpass with targets, rest timing, history, and progress review together.</p>
-          <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '11px', background: '#f4cb65', color: '#11100c', textDecoration: 'none', fontWeight: 850 }}>
+        <div style={{ padding: '30px', borderRadius: '18px', background: '#12141A', border: '1px solid #2A2E38' }}>
+          <p style={{ margin: '0 0 10px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 750 }}>Put it to work</p>
+          <h2 style={{ margin: '0 0 12px', color: '#F2F4F8', fontSize: 'clamp(1.7rem, 3.8vw, 2.5rem)', lineHeight: 1.08 }}>Check the method. Then build with intent.</h2>
+          <p style={{ maxWidth: '670px', margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>Use a calculator for one decision, or run the complete session in Surpass with targets, rest timing, history, and progress review together.</p>
+          <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
             Explore the training tools
           </Link>
         </div>
       </section>
-    </main>
+    </div>
   )
 }

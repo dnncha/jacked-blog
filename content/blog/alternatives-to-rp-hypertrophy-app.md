@@ -649,10 +649,10 @@ For lifters who want the app to run the whole mesocycle, RP or another guided pr
 ## Related Surpass Guides
 
 - [Best hypertrophy app for iOS](/blog/best-hypertrophy-app-ios-review)
-- [Best workout app for hypertrophy](/blog/best-workout-app-hypertrophy-2026)
+- [Best workout app for hypertrophy](/hypertrophy-app/)
 - [Hypertrophy app vs generic workout tracker](/blog/hypertrophy-app-vs-generic-tracker)
 - [How a progressive overload app should work](/blog/progressive-overload-app-works)
-- [Import Hevy to Surpass](/blog/import-hevy-to-surpass)
+- [Import Hevy to Surpass](/import-hevy/)
 
 ## Limits of the evidence
 

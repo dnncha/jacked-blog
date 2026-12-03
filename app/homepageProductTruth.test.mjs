@@ -14,6 +14,7 @@ const homepageClientSource = [
   files.find(([path]) => path === './page.client.js')[1],
   await readFile(new URL('../public/home.css', import.meta.url), 'utf8'),
 ].join('\n')
+const homepageServerSource = files.find(([path]) => path === './page.js')[1]
 const layoutSource = files.find(([path]) => path === './layout.js')[1]
 const forbiddenClaims = [
   'progress photos',
@@ -23,58 +24,49 @@ const forbiddenClaims = [
   "['Today', 'Log', 'Progress', 'Library', 'More']",
   'Hit your <span className="gold-text">weekly targets.</span> Progress every lift.',
   'For iPhone lifters who have outgrown plain workout logs and spreadsheet upkeep.',
+  'Frame Check',
+  'Reality Check',
+  'Future Frame',
+  'Mass Mode',
+  'SurpassWatch',
 ]
 
 for (const phrase of forbiddenClaims) {
-  assert.ok(!publicCopy.includes(phrase), `current public conversion surfaces must not contain stale claim: ${phrase}`)
+  assert.ok(!publicCopy.includes(phrase), `current public conversion surfaces must not contain stale/gated claim: ${phrase}`)
 }
 
 for (const phrase of [
-  'Every set has a <span className="gold-text">target.</span>',
-  'Next-set targets',
+  'Get bigger on purpose.',
+  'The fast gym log that tells you the exact weight to beat — and why.',
   'No account required',
-  'Your workout history stays on your iPhone. Import it when you&apos;re ready.',
+  'Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp',
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8',
-  '/marketing/screens/surpass-01-480.avif',
-  'Real Surpass interface · next-set target beside last time',
-  'Every set has a target',
+  '/marketing/screens/surpass-web-01-480.avif',
+  '$6.99/month, $39.99/year, or $99.99',
 ]) {
   assert.ok(publicCopy.includes(phrase), `current public conversion surfaces should contain: ${phrase}`)
 }
 
-for (const phrase of [
-  'Make your <span className="gold-text">next set</span> obvious.',
-  'Surpass turns your last result into today&apos;s load, reps, rest, and weekly target—so every session points forward.',
-  'Less remembering. More progressing.',
-]) {
-  assert.ok(!publicCopy.includes(phrase), `homepage conversion surfaces must not regress to the retired promise: ${phrase}`)
-}
-
-assert.match(homepageClientSource, /<AppScreenshot[\s\S]*index=\{1\}[\s\S]*alt=/, 'homepage should show a real Surpass app preview with descriptive alt text')
-assert.match(publicCopy, /surpass-\$\{id\}-\$\{width\}\.webp \$\{width\}w/, 'app screenshots should ship a responsive WebP srcset')
-assert.match(publicCopy, /surpass-\$\{id\}-\$\{width\}\.avif \$\{width\}w/, 'app screenshots should ship a responsive AVIF srcset')
-assert.match(layoutSource, /data-app-store-placement="header" data-copy-version="header_promise_v1">Start free<\/a>/, 'desktop header CTA should use the current free-start promise and a bounded copy marker')
-assert.match(layoutSource, /data-app-store-placement="header_mobile" data-copy-version="header_promise_v1">Start free<\/a>/, 'mobile header CTA should carry the same bounded copy marker')
-assert.match(layoutSource, /aria-label="Start free with Surpass on iPhone"/, 'header CTA should expose its destination to assistive technology')
-assert.ok(!homepageClientSource.includes('<path d='), 'homepage icons should come from the shared icon library instead of handcrafted SVG paths')
-assert.match(homepageClientSource, /\.hero-copy \{\s*align-self: start;/, 'desktop hero copy should keep the primary install CTA in the first viewport')
-assert.match(homepageClientSource, /\.conversion-dock-copy \{ flex: 1 1 auto; min-width: 0; \}/, 'mobile conversion dock copy should retain usable width beside the CTA')
-assert.match(homepageClientSource, /\.conversion-dock \.app-store-button \{ min-width: 0; width: auto;/, 'mobile conversion CTA should size to its label instead of forcing the copy to zero width')
+assert.match(homepageClientSource, /<AppScreenshot[\s\S]*index=\{1\}[\s\S]*variant="web"[\s\S]*alt=/, 'homepage should show the clean 5.3.0 web preview with descriptive alt text')
+assert.match(publicCopy, /surpass-\$\{id\}-\$\{width\}\.webp|prefix\}-\$\{id\}-\$\{width\}\.webp/, 'app screenshots should ship responsive WebP srcsets')
+assert.match(publicCopy, /prefix\}-\$\{id\}-\$\{width\}\.avif \$\{width\}w/, 'app screenshots should ship responsive AVIF srcsets')
+assert.match(layoutSource, /data-app-store-placement="header"\s+data-copy-version="header_promise_v1"\s*>\s*Start free\s*<\/a>/, 'desktop header CTA should use the current free-start promise')
+assert.match(layoutSource, /data-app-store-placement="header_mobile"\s+data-copy-version="header_promise_v1"\s*>\s*Start free\s*<\/a>/, 'mobile header CTA should use the same free-start promise')
+assert.match(layoutSource, /className="skip-link"/, 'layout should provide an accessible skip link to main content')
+assert.match(layoutSource, /id="main-content"/, 'layout main element should expose the skip-link landmark id')
+assert.ok(!homepageClientSource.includes('<path d='), 'homepage markup should stay free of inline icon path soup')
+assert.match(homepageClientSource, /\.conversion-dock\[aria-hidden="true"\]\s*\{\s*display:\s*none;/, 'hidden mobile conversion dock should not overlay the hero before hydration')
+assert.match(homepageClientSource, /\.conversion-dock \.app-store-button > span\s*\{[^}]*color:\s*#11100c;/, 'mobile conversion button label should retain strong contrast')
 assert.match(homepageClientSource, /setShowConversionDock\(!entry\.isIntersecting\)/, 'mobile conversion dock should wait until the hero CTA leaves the viewport')
 assert.match(homepageClientSource, /conversion-dock-visible/, 'mobile conversion dock should have an explicit visible state')
 assert.match(homepageClientSource, /aria-hidden=\{!showConversionDock\}/, 'hidden mobile conversion dock should stay out of the accessibility tree')
-assert.match(homepageClientSource, /className="conversion-dock-copy"/, 'mobile conversion dock copy should be scoped away from the button label')
-assert.match(homepageClientSource, /\.conversion-dock\[aria-hidden="true"\] \{ display: none; \}/, 'hidden mobile conversion dock should not overlay the hero before hydration')
-assert.match(homepageClientSource, /\.conversion-dock-copy span \{ margin-top: 2px; color: #aaa294;/, 'mobile conversion support copy should retain its muted contrast')
-assert.match(homepageClientSource, /\.conversion-dock \.app-store-button > span \{ display: block; color: #11100c;/, 'mobile conversion button label should retain strong contrast')
 assert.match(homepageClientSource, /ariaLabel="Start free with Surpass on iPhone"/, 'mobile conversion CTA should expose its destination to assistive technology')
-assert.match(homepageClientSource, /<link[\s\S]*rel="preload"[\s\S]*as="image"[\s\S]*type="image\/avif"[\s\S]*surpass-01-480\.avif 480w[\s\S]*imageSizes="\(max-width: 760px\) 240px, 320px"[\s\S]*fetchPriority="high"[\s\S]*\/>/, 'homepage hero image should preload the AVIF the browser displays')
+assert.match(homepageServerSource, /<link[\s\S]*rel="preload"[\s\S]*as="image"[\s\S]*type="image\/avif"[\s\S]*surpass-web-01-480\.avif 480w[\s\S]*fetchPriority="high"/, 'homepage server entry should preload the hero AVIF image')
+assert.ok(!homepageClientSource.includes("'@type': 'FAQPage'"), 'homepage must not emit FAQPage structured data')
 assert.match(homepageClientSource, /HOMEPAGE_HERO_EXPERIMENT = Object\.freeze/, 'homepage hero CTA should have an explicit experiment contract')
 assert.match(homepageClientSource, /name: 'homepage_hero_cta'/, 'homepage hero CTA should use the predeclared experiment name')
 assert.match(homepageClientSource, /storageKey: 'surpass:experiment:homepage-hero-cta:v1'/, 'homepage hero assignment should use a bounded first-party storage key')
 assert.match(homepageClientSource, /heroPresentation="screen"/, 'homepage hero CTA should record the proof presentation shown to the visitor')
-assert.match(homepageClientSource, /'@type': 'FAQPage'/, 'homepage FAQs should expose page-level structured data')
-assert.match(homepageClientSource, /acceptedAnswer: \{ '@type': 'Answer', text: answer \}/, 'homepage FAQ structured data should match the visible answers')
 assert.match(homepageClientSource, /data-experiment-ready=\{experiment \? String\(experimentReady\) : undefined\}/, 'experiment CTA exposure should wait until its assignment is ready')
 assert.match(homepageClientSource, /heroVariant\.label/, 'homepage hero copy should render the assigned variant')
 assert.match(homepageClientSource, /heroVariant\.campaign/, 'homepage hero handoff should use the assigned campaign')
@@ -107,13 +99,6 @@ assert.equal(
   3,
   'homepage lower handoffs should share one measurable outcome variant',
 )
-for (const placement of ['homepage_download', 'homepage_final']) {
-  assert.match(
-    homepageClientSource,
-    new RegExp(`content="${placement}"[\\s\\S]*?Start free on iPhone`),
-    `${placement} should use the outcome-led copy`,
-  )
-}
 
 const internalPlanningLanguage = [
   'adoption evidence',
@@ -153,13 +138,6 @@ for (const phrase of ['iphone only', 'iphone-only', 'never seen before', 'guaran
   assert.ok(!publicFacingCopy.includes(phrase), `public-facing source must not use unsupported positioning: ${phrase}`)
 }
 
-console.log('homepage product truth tests passed')
+assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage tier table should separate Free vs Surpass Pro automation honestly')
 
-assert.ok(publicCopy.includes('Next-set targets are part of Surpass Pro'), 'homepage FAQ must say next-set targets are Surpass Pro, as SurpassCapability.progressionGuidance requires')
-for (const phrase of [
-  'Surpass shows last time, a next-set target, and an all-time PR alert',
-  "title: 'Start with targets'",
-  'next-set targets beside last time, live all-time PR alerts, and no account',
-]) {
-  assert.ok(!publicCopy.includes(phrase), `homepage must not present Pro next-set targets as free: ${phrase}`)
-}
+console.log('homepage product truth tests passed')

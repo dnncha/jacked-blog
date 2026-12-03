@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_gym_workout_planner&mt=8'
 
 export const metadata = {
-  title: 'Gym Workout Planner for iPhone with Next-Set Targets',
-  description: 'Plan your training split, set rep ranges and weekly muscle targets, log each workout, and use recent performance to guide the next set with Surpass for iPhone.',
-  keywords: ['gym workout planner', 'workout planner iPhone', 'weight lifting planner', 'gym routine planner', 'strength training planner'],
+  title: 'Gym Workout Planner for iPhone',
+  description: 'Plan your training split, set rep ranges and weekly muscle targets, switch Gym Profiles or Time-Crunch mode, and track progressive overload on iPhone.',
   alternates: { canonical: 'https://jacked.coach/gym-workout-planner/' },
   openGraph: {
     title: 'Gym Workout Planner for iPhone with Next-Set Targets',
@@ -54,8 +53,8 @@ export default function GymWorkoutPlannerPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_gym_workout_planner"
     canonicalPath="/gym-workout-planner"
-    heroImage="/marketing/screens/surpass-07-480.webp"
-    heroImageAlt="Surpass screenshot of a weekly plan that fits the training week"
+    heroImage="/marketing/screens/surpass-web-03-480.webp"
+    heroImageAlt="Surpass Plan screen showing Push Pull Legs split and weekly muscle coverage map"
     heroPresentation="screen"
     benefits={benefits}
     steps={steps}

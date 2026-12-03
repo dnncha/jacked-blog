@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import LibraryStyles from '../../library/LibraryStyles'
+import MuscleDiagram from '../../library/MuscleDiagram'
 import {
   SITE,
   alternativesFor,
@@ -38,7 +39,12 @@ export function generateStaticParams() {
 }
 
 function pageTitle(exercise) {
-  return `${exercise.name}: How to Do It, Muscles Worked & Alternatives`
+  const full = `${exercise.name}: Form, Muscles & Swaps`
+  if (full.length <= 55) return full
+  const compact = `${exercise.name}: Form & Muscles`
+  if (compact.length <= 55) return compact
+  const guide = `${exercise.name} Guide`
+  return guide.length <= 55 ? guide : exercise.name
 }
 
 function pageDescription(exercise) {
@@ -99,27 +105,6 @@ export default async function ExercisePage({ params }) {
       ],
     },
   ]
-  if (guide) {
-    graph.push({
-      '@type': 'HowTo',
-      name: `How to do the ${exercise.name.toLowerCase()}`,
-      description: guide.summary,
-      tool: exercise.equipment.map((item) => ({ '@type': 'HowToTool', name: equipmentLabel(item) })),
-      step: [...guide.setup, ...guide.execution].map((text, index) => ({
-        '@type': 'HowToStep',
-        position: index + 1,
-        text,
-      })),
-    })
-    graph.push({
-      '@type': 'FAQPage',
-      mainEntity: guide.faq.map((item) => ({
-        '@type': 'Question',
-        name: item.q,
-        acceptedAnswer: { '@type': 'Answer', text: item.a },
-      })),
-    })
-  }
 
   return (
     <div className="lib-page">
@@ -154,10 +139,15 @@ export default async function ExercisePage({ params }) {
       {guide && (
         <section className="lib-wrap lib-section">
           <h2>Muscles worked</h2>
-          <ul className="lib-chips" style={{ marginBottom: 14 }}>
-            {[...exercise.primary, ...exercise.secondary].map((key) => <li key={key}>{muscleLink(key)}</li>)}
-          </ul>
-          <p>{guide.musclesNote}</p>
+          <div className="lib-two">
+            <div>
+              <ul className="lib-chips" style={{ marginBottom: 14 }}>
+                {[...exercise.primary, ...exercise.secondary].map((key) => <li key={key}>{muscleLink(key)}</li>)}
+              </ul>
+              <p>{guide.musclesNote}</p>
+            </div>
+            <MuscleDiagram primary={exercise.primary} secondary={exercise.secondary} />
+          </div>
         </section>
       )}
 

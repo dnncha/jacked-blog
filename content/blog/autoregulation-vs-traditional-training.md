@@ -61,7 +61,7 @@ Autoregulation is a defensible way to account for daily performance variation. C
 
 ## Related reading
 
-- [Autoprogression: How Training Apps Suggest the Next Load](/blog/autoprogression-science-2026)
+- [Autoprogression: How Training Apps Suggest the Next Load](/blog/auto-progression-feature-muscle-growth/)
 - [RPE Versus RIR: How to Use Autoregulation](/blog/rpe-vs-rir-autoregulation-2025)
 - [Progressive Overload Beyond Adding Weight](/blog/progressive-overload-beyond-adding-weight)
 

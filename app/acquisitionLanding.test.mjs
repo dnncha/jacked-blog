@@ -30,11 +30,13 @@ assert.ok(indexNowScript.includes('url.origin !== `https://${host}`'), 'IndexNow
 assert.ok(indexNowScript.includes('https://api.indexnow.org/indexnow'), 'IndexNow must use the protocol endpoint')
 
 for (const route of ['/workout-tracker', '/gym-workout-planner', '/progressive-overload', '/hypertrophy-app', '/alpha-progression-alternative', '/hevy-alternative', '/strong-alternative', '/fitnotes-alternative', '/import-workout-history']) {
-  assert.ok(sources['./sitemap.xml/route.js'].includes(`staticUrl('${route}', 'weekly', '0.95')`), `${route} must be in the sitemap`)
-  assert.ok(sources['./page.client.js'].includes(route), `${route} must be linked from the homepage`)
+  assert.ok(sources['./sitemap.xml/route.js'].includes(`staticUrl('${route}')`), `${route} must be in the sitemap`)
+}
+for (const curated of ['/hevy-alternative', '/import-workout-history']) {
+  assert.ok(sources['./page.client.js'].includes(curated), `${curated} must be linked from the homepage`)
 }
 
-assert.ok(sources['./sitemap.xml/route.js'].includes("staticUrl('/accessibility', 'monthly', '0.6')"), 'accessibility page must be in the sitemap')
+assert.ok(sources['./sitemap.xml/route.js'].includes("staticUrl('/accessibility')"), 'accessibility page must be in the sitemap')
 
 for (const route of ['/workout-tracker', '/progressive-overload', '/hypertrophy-app', '/hevy-alternative']) {
   assert.ok(sources['./layout.js'].includes(route), `${route} must be linked sitewide`)
@@ -45,8 +47,8 @@ for (const campaign of ['seo_workout_tracker', 'seo_gym_workout_planner', 'seo_p
 }
 
 assert.ok(all.match(/\/og-image\.png/g)?.length >= 4, 'acquisition pages should use the current Surpass social image')
-assert.ok(all.includes('/marketing/screens/surpass-01-480.webp'), 'the acquisition pages should use the verified Surpass app screen')
-assert.ok(sources['./components/AcquisitionLanding.js'].includes("'@type': 'FAQPage'"), 'landing pages should expose page-level FAQ schema')
+assert.ok(all.includes('/marketing/screens/surpass-web-01-480.webp'), 'the acquisition pages should use the clean 5.3.0 web app screen')
+assert.ok(!sources['./components/AcquisitionLanding.js'].includes("'@type': 'FAQPage'"), 'landing pages must not emit spammed FAQ schema')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes("'@type': 'WebPage'"), 'landing pages should expose page-level WebPage schema')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes("'@type': 'BreadcrumbList'"), 'landing pages should expose breadcrumb schema')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('<link rel="preload" as="image" href={heroImage} fetchPriority="high" precedence="default"'), 'landing heroes should preload their primary proof image')
@@ -86,9 +88,9 @@ for (const page of [
   assert.ok(sources[page].includes('Start free on iPhone'), `${page} should use the outcome-led final handoff copy`)
 }
 assert.ok(sources['./workout-tracker/page.js'].includes('heroPresentation="screen"'), 'workout tracker should use product-screen hero proof')
-assert.ok(sources['./workout-tracker/page.js'].includes('/marketing/screens/surpass-06-480.webp'), 'workout tracker should use the verified planning screen')
+assert.ok(sources['./workout-tracker/page.js'].includes('/marketing/screens/surpass-web-04-480.webp'), 'workout tracker should use the 5.3.0 Today screen')
 assert.ok(sources['./progressive-overload/page.js'].includes('heroPresentation="screen"'), 'progressive overload should use product-screen hero proof')
-assert.ok(sources['./progressive-overload/page.js'].includes('/marketing/screens/surpass-01-480.webp'), 'progressive overload should use the verified progress screen')
+assert.ok(sources['./progressive-overload/page.js'].includes('/marketing/screens/surpass-web-01-480.webp'), 'progressive overload should use the 5.3.0 active log screen')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('center calc(100% - 18px) / auto 35% no-repeat'), 'mobile product-screen heroes should keep the proof image below the trust note')
 for (const [path, canonicalPath] of [
   ['./workout-tracker/page.js', '/workout-tracker'],
@@ -106,13 +108,13 @@ for (const [path, canonicalPath] of [
 assert.ok(all.includes('Workout history is stored locally on your iPhone'), 'privacy copy should state local workout-history storage')
 assert.ok(!all.includes('automatically change my program?\', answer: \'Yes'), 'public copy must not imply automatic program control')
 assert.ok(sources['./hevy-alternative/page.js'].includes('Nothing is added until you inspect the file summary and choose to import it.'), 'import page should state the confirmation boundary')
-assert.ok(sources['./hevy-alternative/page.js'].includes('does not request credentials for Hevy, Strong, or FitNotes'), 'import page should state the account-access boundary')
+assert.ok(sources['./hevy-alternative/page.js'].includes('does not request credentials for any external tracker'), 'import page should state the account-access boundary')
 assert.ok(sources['./strong-alternative/page.js'].includes('Settings and choose Export Strong Data'), 'Strong page should use the documented iPhone export path')
 assert.ok(sources['./strong-alternative/page.js'].includes('supports English Strong exports'), 'Strong page should state the supported export language')
 assert.ok(sources['./fitnotes-alternative/page.js'].includes('workout-data CSV export'), 'FitNotes page should distinguish workout CSV from backups')
 assert.ok(sources['./fitnotes-alternative/page.js'].includes('does not connect to FitNotes'), 'FitNotes page should state the account-access boundary')
 assert.ok(sources['./import-workout-history/page.js'].includes('25 MB'), 'central import guide should state the current file-size limit')
-assert.ok(sources['./import-workout-history/page.js'].includes('does not request credentials for Hevy, Strong, or FitNotes'), 'central import guide should state the account-access boundary')
+assert.ok(sources['./import-workout-history/page.js'].includes('does not connect to your accounts on Hevy, Strong, FitNotes, JEFIT, or Boostcamp'), 'central import guide should state the account-access boundary')
 assert.ok(sources['./import-workout-history/page.js'].includes('seo_import_workout_history'), 'central import guide should use a dedicated App Store campaign')
 assert.ok(sources['./alpha-progression-alternative/page.js'].includes('This comparison is intentionally honest.'), 'Alpha comparison page should use balanced switching guidance')
 assert.ok(sources['./alpha-progression-alternative/page.js'].includes('comparisonLeftLabel="Alpha Progression"'), 'Alpha comparison table should name the compared product explicitly')

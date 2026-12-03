@@ -4,17 +4,19 @@ export function screenshotId(index) {
   return String(index).padStart(2, '0')
 }
 
-export function screenshotSrc(index, width = 640, format = 'webp') {
-  return `/marketing/screens/surpass-${screenshotId(index)}-${width}.${format}`
+export function screenshotSrc(index, width = 640, format = 'webp', variant = 'store') {
+  const prefix = variant === 'web' ? 'surpass-web' : 'surpass'
+  return `/marketing/screens/${prefix}-${screenshotId(index)}-${width}.${format}`
 }
 
-export function screenshotSources(index) {
+export function screenshotSources(index, variant = 'store') {
   const id = screenshotId(index)
+  const prefix = variant === 'web' ? 'surpass-web' : 'surpass'
   return {
-    avif: WIDTHS.map((width) => `/marketing/screens/surpass-${id}-${width}.avif ${width}w`).join(', '),
-    webp: WIDTHS.map((width) => `/marketing/screens/surpass-${id}-${width}.webp ${width}w`).join(', '),
-    fallback: `/marketing/screens/surpass-${id}-640.webp`,
-    preload: `/marketing/screens/surpass-${id}-480.webp`,
+    avif: WIDTHS.map((width) => `/marketing/screens/${prefix}-${id}-${width}.avif ${width}w`).join(', '),
+    webp: WIDTHS.map((width) => `/marketing/screens/${prefix}-${id}-${width}.webp ${width}w`).join(', '),
+    fallback: `/marketing/screens/${prefix}-${id}-640.webp`,
+    preload: `/marketing/screens/${prefix}-${id}-480.webp`,
   }
 }
 
@@ -24,8 +26,12 @@ export default function AppScreenshot({
   sizes = '(max-width: 760px) 72vw, 320px',
   priority = false,
   className = '',
+  variant = 'store',
 }) {
-  const sources = screenshotSources(index)
+  const sources = screenshotSources(index, variant)
+  const width = variant === 'web' ? 1080 : 1320
+  const height = variant === 'web' ? 2040 : 2868
+
   return (
     <picture>
       <source type="image/avif" srcSet={sources.avif} sizes={sizes} />
@@ -33,8 +39,8 @@ export default function AppScreenshot({
       <img
         className={className}
         src={sources.fallback}
-        width={1287}
-        height={2796}
+        width={width}
+        height={height}
         alt={alt}
         decoding={priority ? 'sync' : 'async'}
         loading={priority ? 'eager' : 'lazy'}

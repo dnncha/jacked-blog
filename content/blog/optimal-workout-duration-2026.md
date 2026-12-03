@@ -70,7 +70,7 @@ Choose the shortest session that allows the planned work to be performed with co
 ## Related reading
 
 - [Training Volume and Muscle Growth: How to Find a Sustainable Dose](/blog/training-volume-sets-muscle-growth-2026)
-- [Rest Intervals for Hypertrophy: Performance Before the Stopwatch](/blog/rest-intervals-hypertrophy-science)
+- [Rest Intervals for Hypertrophy: Performance Before the Stopwatch](/blog/rest-periods-hypertrophy-science/)
 - [Training Density: How to Use Time Without Chasing Fatigue](/blog/training-density-hypertrophy-optimization)
 
 ## Applying this article

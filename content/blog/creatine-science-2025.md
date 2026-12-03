@@ -91,7 +91,7 @@ If you're not taking creatine and you're training hard, you're leaving gains on 
 ## Related reading
 
 - [Creatine Monohydrate: The Science Behind the Most Researched Supplement](/blog/creatine-monohydrate-science-2026)
-- [Omega-3 Fatty Acids and Muscle Growth: What the Science Says](/blog/omega-3-fatty-acids-muscle-growth-2026)
+- [Omega-3 Fatty Acids and Muscle Growth: What the Science Says](/blog/best-supplements-strength-athletes/)
 
 ## Limits of the evidence
 

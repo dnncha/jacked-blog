@@ -81,7 +81,7 @@ If performance falls across several movements, do not solve the problem by addin
 ---
 
 **Related Articles:**
-- [Auto-Progression Explained](/blog/autoprogression-science-2026)
+- [Auto-Progression Explained](/blog/auto-progression-feature-muscle-growth/)
 - [Autoregulation vs Traditional](/blog/autoregulation-vs-traditional-training)
 - [Anabolic Resistance in Older Adults](/blog/anabolic-resistance-older-adults-2026)
 

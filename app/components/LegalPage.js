@@ -2,10 +2,10 @@ import Link from 'next/link'
 
 export default function LegalPage({ title, intro, updated, children, links = true }) {
   return (
-    <div style={{ background: '#050505', color: '#f5f1e8', minHeight: '100vh' }}>
+    <div style={{ background: '#050507', color: '#F2F4F8', minHeight: '100vh' }}>
       <style>{`
         .static-page a {
-          color: #e2c95f;
+          color: #FFD60A;
           text-decoration: none;
           font-weight: 700;
         }
@@ -17,21 +17,21 @@ export default function LegalPage({ title, intro, updated, children, links = tru
 
         .static-page h2 {
           margin: 2.35rem 0 0.65rem;
-          color: #fffaf0;
+          color: #F2F4F8;
           font-size: 1.25rem;
           line-height: 1.25;
         }
 
         .static-page h3 {
           margin: 0 0 0.45rem;
-          color: #fffaf0;
+          color: #F2F4F8;
           font-size: 1.02rem;
         }
 
         .static-page p,
         .static-page li {
-          color: #bcb6a8;
-          line-height: 1.75;
+          color: #A8B3C2;
+          line-height: 1.7;
         }
 
         .static-page ul {
@@ -40,9 +40,9 @@ export default function LegalPage({ title, intro, updated, children, links = tru
         }
 
         .static-card {
-          border: 1px solid rgba(245,241,232,0.12);
-          border-radius: 8px;
-          background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.022));
+          border: 1px solid #2A2E38;
+          border-radius: 14px;
+          background: #12141A;
           padding: 22px;
         }
 
@@ -56,9 +56,9 @@ export default function LegalPage({ title, intro, updated, children, links = tru
         .static-note {
           margin: 30px 0 0;
           padding: 24px;
-          border: 1px solid rgba(226,201,95,0.38);
-          border-radius: 8px;
-          background: #10100f;
+          border: 1px solid #2A2E38;
+          border-radius: 14px;
+          background: #12141A;
         }
 
         @media (max-width: 720px) {
@@ -67,16 +67,16 @@ export default function LegalPage({ title, intro, updated, children, links = tru
           }
         }
       `}</style>
-      <section className="static-page" style={{ width: 'min(860px, calc(100% - 32px))', margin: '0 auto', padding: '68px 0 82px' }}>
-        <Link href="/" style={{ display: 'inline-flex', marginBottom: '28px', color: '#bcb6a8', fontSize: '0.92rem' }}>
+      <section className="static-page" style={{ width: 'min(860px, calc(100% - 32px))', margin: '0 auto', padding: '56px 0 82px' }}>
+        <Link href="/" style={{ display: 'inline-flex', marginBottom: '24px', color: '#A8B3C2', fontSize: '0.92rem' }}>
           Back to Surpass
         </Link>
-        <h1 style={{ margin: 0, color: '#fffaf0', fontSize: 'clamp(2.65rem, 7vw, 5rem)', lineHeight: 0.95, fontWeight: 950, letterSpacing: 0 }}>
+        <h1 style={{ margin: 0, color: '#F2F4F8', fontSize: 'clamp(2.4rem, 6vw, 4.4rem)', lineHeight: 0.98, fontWeight: 850, letterSpacing: '-0.025em' }}>
           {title}
         </h1>
-        {updated && <p style={{ margin: '14px 0 0', color: '#8f897c', fontSize: '0.92rem', fontWeight: 650 }}>{updated}</p>}
+        {updated && <p style={{ margin: '14px 0 0', color: '#808A99', fontSize: '0.92rem', fontWeight: 650 }}>{updated}</p>}
         {intro && (
-          <p style={{ maxWidth: '720px', margin: '24px 0 0', color: '#bcb6a8', fontSize: '1.12rem', lineHeight: 1.75 }}>
+          <p style={{ maxWidth: '720px', margin: '20px 0 0', color: '#A8B3C2', fontSize: '1.1rem', lineHeight: 1.68 }}>
             {intro}
           </p>
         )}

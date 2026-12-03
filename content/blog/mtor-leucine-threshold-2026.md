@@ -44,7 +44,7 @@ Leucine and resistance exercise are legitimate regulators of mTORC1 signaling an
 
 ## Related reading
 
-- [Protein Optimization for Muscle Growth](/blog/protein-optimization-muscle-growth)
+- [Protein Optimization for Muscle Growth](/blog/protein-muscle-growth-guide/)
 - [The MPS Refractory Period: What the 3–4 Hour Rule Misses](/blog/muscle-protein-synthesis-refractory-period)
 
 ## Limits of the evidence

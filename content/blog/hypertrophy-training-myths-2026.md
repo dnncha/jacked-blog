@@ -57,7 +57,7 @@ Hypertrophy is more robust than internet rules suggest. Loads, tempos, exercise 
 
 ## Related reading
 
-- [The load debate and proximity to failure](/blog/proximity-to-failure-hypertrophy-2026)
+- [The load debate and proximity to failure](/blog/training-to-failure-proximity/)
 - [Protein and muscle growth](/blog/protein-muscle-growth-guide)
 - [Lengthened partials](/blog/stretch-mediated-hypertrophy-lengthened-partials)
 

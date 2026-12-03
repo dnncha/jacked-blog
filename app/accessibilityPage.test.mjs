@@ -10,7 +10,7 @@ assert.ok(page.includes('App Store Connect lists Dark Interface as supported for
 assert.ok(page.includes('does not currently declare support'), 'unverified features must be clearly bounded')
 assert.ok(page.includes('Do not rely on them for every common task'), 'the page must not imply broader support')
 assert.ok(page.includes('ct=accessibility_page&mt=8'), 'the App Store link must use the accessibility campaign')
-assert.ok(sitemap.includes("staticUrl('/accessibility', 'monthly', '0.6')"), 'accessibility page must be in the sitemap')
+assert.ok(sitemap.includes("staticUrl('/accessibility')"), 'accessibility page must be in the sitemap')
 assert.ok(support.includes('href="/accessibility"'), 'support must link to accessibility information')
 
 const forbiddenClaims = [

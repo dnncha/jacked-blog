@@ -48,7 +48,7 @@ Recent research supports a flexible model: volume usually helps but eventually g
 
 ## Related reading
 
-- [Training Volume Per Session](/blog/optimal-set-volume-2025-research)
+- [Training Volume Per Session](/blog/training-volume-sets-muscle-growth-2026/)
 - [Load vs Reps for Progressive Overload](/blog/load-vs-reps-progressive-overload)
 
 ## Limits of the evidence

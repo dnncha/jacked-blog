@@ -4,8 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Progressive Overload App for iPhone',
-  description: 'Use double progression, rep ranges, recent set history, RIR context, and weekly muscle targets to guide your next workout with Surpass for iPhone.',
-  keywords: ['progressive overload app', 'double progression app', 'hypertrophy tracker', 'RIR workout tracker', 'strength progression app'],
+  description: 'Use adaptive targets, 9 progression systems, inline plate math, optional RIR, and weekly muscle coverage to progress every lift on iPhone.',
   alternates: { canonical: 'https://jacked.coach/progressive-overload/' },
   openGraph: {
     title: 'Progressive Overload App for iPhone',
@@ -41,8 +40,8 @@ const comparison = [
 
 const faqs = [
   { question: 'What is double progression?', answer: 'Double progression increases reps within a target range before increasing load. For example, you may build from 6 to 10 reps at one weight, then add load and return to the lower end of the range.' },
-  { question: 'Does Surpass automatically change my program?', answer: 'No. You control the routine, exercises, rep ranges, and targets. Surpass keeps the recent results and progression context visible so you can make the next decision.' },
-  { question: 'Can I track RIR?', answer: 'Yes. Surpass supports RIR context alongside weight, reps, rep ranges, and recent performance.' },
+  { question: 'Does Surpass Pro automate next-set progression?', answer: 'Yes. Surpass Pro unlocks 9 progression systems including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets to put an exact load and rep target beside your last set—while you still choose whether to override or adjust.' },
+  { question: 'Do I have to rate RIR on every set?', answer: 'No. Weight and reps drive progression automatically; optional RIR chips live inside the keypad if you want effort-based auto-regulation.' },
   { question: 'Is progressive overload only about adding weight?', answer: 'No. Adding reps, improving execution within the same target, and managing weekly training volume can all be part of a progression plan.' },
 ]
 
@@ -50,11 +49,11 @@ export default function ProgressiveOverloadPage() {
   return <AcquisitionLanding
     eyebrow="Progressive overload app for iPhone"
     title="Progress every lift without guessing."
-    intro="Surpass keeps your rep range, recent result, effort, and weekly hard-set targets close to the workout so the next progression move is easier to judge."
+    intro="Surpass keeps your rep range, recent result, optional RIR, and weekly hard-set targets right inside the active set so the next weight to beat is obvious."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_progressive_overload"
     canonicalPath="/progressive-overload"
-    heroImage="/marketing/screens/surpass-01-480.webp"
+    heroImage="/marketing/screens/surpass-web-01-480.webp"
     heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}

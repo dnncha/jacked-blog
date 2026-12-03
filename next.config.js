@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const isStaticExport = process.env.JACKED_STATIC_EXPORT === '1'
+const legacyBlogRedirects = require('./data/legacy-blog-redirects.json')
 
 const nextConfig = {
   ...(isStaticExport ? { output: 'export', trailingSlash: true } : {}),
@@ -14,24 +15,10 @@ const nextConfig = {
         destination: 'https://jacked.coach/:path*',
         permanent: true,
       },
-      {
-        source: '/blog/beta-ecdysterone-muscle-growth',
-        destination: '/blog/beta-ecdysterone-muscle-anabolic-research',
-        permanent: true,
-      },
+      ...legacyBlogRedirects,
       {
         source: '/blog/creatine-loading-phase-necessary',
         destination: '/blog/creatine-loading-phase-necessary-research',
-        permanent: true,
-      },
-      {
-        source: '/blog/gut-microbiome-muscle-building-probiotics-2026',
-        destination: '/blog/gut-muscle-axis-microbiome-muscle-building',
-        permanent: true,
-      },
-      {
-        source: '/blog/gut-microbiome-muscle-growth-science',
-        destination: '/blog/gut-muscle-axis-microbiome-muscle-building',
         permanent: true,
       },
       {
@@ -42,21 +29,6 @@ const nextConfig = {
       {
         source: '/blog/muscle-memory-science-gains-faster',
         destination: '/blog/muscle-memory-myonuclei-retention-science',
-        permanent: true,
-      },
-      {
-        source: '/blog/strong-to-jacked-import-guide',
-        destination: '/blog/strong-to-surpass-import-guide',
-        permanent: true,
-      },
-      {
-        source: '/blog/import-hevy-to-jacked',
-        destination: '/blog/import-hevy-to-surpass',
-        permanent: true,
-      },
-      {
-        source: '/blog/jacked-competitor-analysis-2026',
-        destination: '/blog/surpass-competitor-analysis-2026',
         permanent: true,
       },
       {

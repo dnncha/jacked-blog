@@ -130,7 +130,7 @@ If you care about hypertrophy more than general habit tracking, choose the app t
 
 This is a workflow and feature evaluation, not an independent laboratory test, a paid ranking, or a claim that one app produces more muscle. The criteria are whether a product makes live logging, progression decisions, effort context, muscle-level volume, migration, and progress review easier to use. Features and pricing change; verify the current product before switching.
 
-Surpass-specific statements are based on the current first-party product workflow described in [Progressive Overload](/progressive-overload), [Workout Tracker](/workout-tracker), [Gym Workout Planner](/gym-workout-planner), and [Hevy import](/blog/import-hevy-to-surpass). Competitor descriptions should be checked against their current apps and terms.
+Surpass-specific statements are based on the current first-party product workflow described in [Progressive Overload](/progressive-overload), [Workout Tracker](/workout-tracker), [Gym Workout Planner](/gym-workout-planner), and [Hevy import](/import-hevy/). Competitor descriptions should be checked against their current apps and terms.
 
 ## Evidence
 

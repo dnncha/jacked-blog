@@ -42,7 +42,7 @@ Tendons respond to mechanical loading, but adaptation is variable and cannot be 
 ## Related reading
 
 - [Isometric Training: Static Strength, Tendons, and Evidence Limits](/blog/isometric-training-muscle-growth-science)
-- [Collagen Peptides: What Tendon and Muscle Studies Actually Show](/blog/collagen-peptides-muscle-tendon-stiffness-2025)
+- [Collagen Peptides: What Tendon and Muscle Studies Actually Show](/blog/best-supplements-strength-athletes/)
 - [Training Around Pain and Injuries: Keep the Decision Safe](/blog/training-around-injuries-keep-gains-banged-up)
 
 ## Applying this article

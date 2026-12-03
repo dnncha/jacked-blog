@@ -2,7 +2,7 @@ import Link from 'next/link'
 import LibraryStyles from '../library/LibraryStyles'
 import { SITE, programs } from '../library/libraryData.mjs'
 
-const title = 'Free Workout Programs: PPL, Upper/Lower, Full Body & More'
+const title = 'Free Workout Programs: PPL, Upper/Lower & More'
 const description = 'Free gym workout programs with every set, rep range, RIR target, and rest time listed. Push/pull/legs, upper/lower, full body, Arnold split, bro split, and a 12-week physique plan.'
 
 export const metadata = {

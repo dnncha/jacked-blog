@@ -54,7 +54,7 @@ Rest for fever, systemic symptoms, gastrointestinal illness, cardiopulmonary sym
 
 ## Related reading
 
-- [Sleep Loss and Muscle Growth: What the Evidence Actually Shows](/blog/sleep-deprivation-muscle-protein-synthesis)
+- [Sleep Loss and Muscle Growth: What the Evidence Actually Shows](/blog/sleep-recovery-muscle-growth/)
 - [Training Load Management: How to Use Recovery Data](/blog/training-load-management-recovery-metrics)
 
 ## Applying this article

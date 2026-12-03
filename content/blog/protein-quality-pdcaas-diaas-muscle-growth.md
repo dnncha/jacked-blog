@@ -46,7 +46,7 @@ PDCAAS and DIAAS help describe protein composition and digestibility, but they a
 ## Related reading
 
 - [mTOR and Leucine](/blog/mtor-leucine-threshold-2026)
-- [Protein Optimization for Muscle Growth](/blog/protein-optimization-muscle-growth)
+- [Protein Optimization for Muscle Growth](/blog/protein-muscle-growth-guide/)
 
 ## Limits of the evidence
 

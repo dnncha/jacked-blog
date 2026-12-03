@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_hevy&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Surpass vs Hevy (2026): Physique Plan or Workout Log? | Surpass' },
-  description: 'Hevy is a free, social workout log. Surpass starts with the muscle you want people to notice, builds a training block for it, and keeps private photos that show it. An honest comparison, with prices.',
-  keywords: ['Surpass vs Hevy', 'Hevy alternative', 'Hevy vs', 'Hevy comparison', 'physique workout app', 'Hevy progress photos'],
+  title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log | Surpass' },
+  description: 'Hevy is a free, social workout log. Surpass gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account. An honest comparison, with prices.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-hevy/' },
   openGraph: {
     title: 'Surpass vs Hevy: physique plan or workout log?',
@@ -39,7 +38,7 @@ const comparison = [
   ['Each set', 'Your previous weights and reps to beat.', 'A weight and rep target beside your last result.'],
   ['Photos', 'Progress photos, free.', 'Progress photos, free, each lined up with your last one and kept on your phone.'],
   ['Social', 'A feed with followers, likes and comments.', 'No feed. Share a result only when you choose.'],
-  ['Price (US)', 'Free, with Hevy Pro at $23.99 a year or $74.99 lifetime.', 'Free logging and import. Pro is $7.99 a month or $39.99 a year, with a 7-day trial on annual (plus $99.99 lifetime in 5.3).'],
+  ['Price (US)', 'Free, with Hevy Pro at $23.99 a year or $74.99 lifetime.', 'Free logging, unlimited routines, and import. Pro is $6.99 a month, $39.99 a year with a 7-day trial on annual, or $99.99 lifetime.'],
 ]
 
 const sources = [
@@ -65,8 +64,8 @@ export default function SurpassVsHevyPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_surpass_vs_hevy"
     canonicalPath="/surpass-vs-hevy"
-    heroImage="/marketing/priority/surpass-priority-whole-frame.webp"
-    heroImageAlt="The Better whole frame card from the Surpass first screen, showing a lifter in a black T-shirt"
+    heroImage="/marketing/screens/surpass-web-01-480.webp"
+    heroImageAlt="Surpass workout log showing Barbell Bench Press previous set beside today's target"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Priority, block, proof."

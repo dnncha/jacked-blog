@@ -45,7 +45,7 @@ Protein and resistance exercise create repeated opportunities for MPS, but the r
 ## Related reading
 
 - [mTOR and Leucine](/blog/mtor-leucine-threshold-2026)
-- [Protein Optimization for Muscle Growth](/blog/protein-optimization-muscle-growth)
+- [Protein Optimization for Muscle Growth](/blog/protein-muscle-growth-guide/)
 
 ## Limits of the evidence
 

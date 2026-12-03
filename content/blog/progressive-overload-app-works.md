@@ -126,7 +126,7 @@ If an app cannot turn your history into a better next set, it is not really doin
 
 This article evaluates what a progressive-overload app should do; it is not an independent trial of app users and it does not promise that automation produces gains. The criteria are transparent: preserve the history, show the next target, record effort and technique context, expose muscle-level workload, and make the decision reversible when the data are weak.
 
-Surpass-specific workflow statements are based on the current first-party [progressive-overload page](/progressive-overload), [workout tracker](/workout-tracker), [planner](/gym-workout-planner), and [Hevy import guide](/blog/import-hevy-to-surpass). Feature availability can change between releases.
+Surpass-specific workflow statements are based on the current first-party [progressive-overload page](/progressive-overload), [workout tracker](/workout-tracker), [planner](/gym-workout-planner), and [Hevy import guide](/import-hevy/). Feature availability can change between releases.
 
 ## Evidence
 

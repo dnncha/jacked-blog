@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_strong_alternative&mt=8'
 
 export const metadata = {
-  title: 'Strong Alternative for iPhone | Import Strong CSV',
-  description: 'Export Strong workout data as CSV, review it in Surpass before saving, and continue on iPhone with workout history, lift progress, and next-set targets.',
-  keywords: ['Strong alternative iPhone', 'import Strong CSV', 'Strong workout data export', 'switch from Strong app', 'workout tracker CSV import'],
+  title: 'Strong Alternative for iPhone',
+  description: 'Export Strong workout data as CSV, preview it in Surpass before saving, and continue on iPhone with unlimited free routines and next-set targets.',
   alternates: { canonical: 'https://jacked.coach/strong-alternative/' },
   openGraph: {
     title: 'Move Your Strong Workout History to Surpass',
@@ -55,7 +54,7 @@ export default function StrongAlternativePage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_strong_alternative"
     canonicalPath="/strong-alternative"
-    heroImage="/marketing/screens/surpass-01-480.webp"
+    heroImage="/marketing/screens/surpass-web-01-480.webp"
     heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}

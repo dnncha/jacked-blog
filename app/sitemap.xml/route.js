@@ -4,6 +4,8 @@ import { exercises, musclePages, programs } from '../library/libraryData.mjs'
 
 export const dynamic = 'force-static'
 
+const SITE_LASTMOD = '2026-12-03'
+
 function isValidDate(value) {
   return Boolean(value && !Number.isNaN(new Date(value).getTime()))
 }
@@ -15,14 +17,12 @@ function fallbackDateForSlug(slug) {
 
 function getPosts() {
   return canonicalBlogPosts
-    .map(post => {
-      return {
-        slug: post.slug,
-        date: isValidDate(post.date) ? post.date : '',
-        updatedAt: isValidDate(post.updatedAt) ? post.updatedAt : '',
-        sortDate: isValidDate(post.date) ? post.date : fallbackDateForSlug(post.slug),
-      }
-    })
+    .map(post => ({
+      slug: post.slug,
+      date: isValidDate(post.date) ? post.date : '',
+      updatedAt: isValidDate(post.updatedAt) ? post.updatedAt : '',
+      sortDate: isValidDate(post.date) ? post.date : fallbackDateForSlug(post.slug),
+    }))
     .sort((a, b) => {
       const ad = isValidDate(a.sortDate) ? new Date(a.sortDate).getTime() : 0
       const bd = isValidDate(b.sortDate) ? new Date(b.sortDate).getTime() : 0
@@ -30,60 +30,56 @@ function getPosts() {
     })
 }
 
-function staticUrl(loc, changefreq, priority) {
+function staticUrl(loc, lastmod = SITE_LASTMOD) {
   const path = loc === '/' ? '/' : `${String(loc).replace(/\/$/, '')}/`
-  return { loc: `https://jacked.coach${path}`, changefreq, priority }
+  return { loc: `https://jacked.coach${path}`, lastmod }
 }
 
 export async function GET() {
   const posts = getPosts()
+  const indexableTools = tools.filter(tool => !tool.exerciseSpecific)
 
   const urls = [
-    staticUrl('/', 'daily', '1.0'),
-    staticUrl('/blog', 'weekly', '0.9'),
-    staticUrl('/tools', 'weekly', '0.9'),
-    staticUrl('/exercises', 'weekly', '0.9'),
-    staticUrl('/programs', 'weekly', '0.9'),
-    staticUrl('/methodology', 'monthly', '0.8'),
-    staticUrl('/workout-tracker', 'weekly', '0.95'),
-    staticUrl('/gym-workout-planner', 'weekly', '0.95'),
-    staticUrl('/progressive-overload', 'weekly', '0.95'),
-    staticUrl('/hypertrophy-app', 'weekly', '0.95'),
-    staticUrl('/alpha-progression-alternative', 'weekly', '0.95'),
-    staticUrl('/hevy-alternative', 'weekly', '0.95'),
-    staticUrl('/strong-alternative', 'weekly', '0.95'),
-    staticUrl('/fitnotes-alternative', 'weekly', '0.95'),
-    staticUrl('/import-workout-history', 'weekly', '0.95'),
-    staticUrl('/surpass-vs-hevy', 'weekly', '0.95'),
-    staticUrl('/surpass-vs-fitbod', 'weekly', '0.95'),
-    staticUrl('/best-physique-tracker-apps', 'weekly', '0.95'),
-    staticUrl('/bigger-arms', 'weekly', '0.95'),
-    staticUrl('/wider-shoulders', 'weekly', '0.95'),
-    staticUrl('/bigger-chest', 'weekly', '0.95'),
-    staticUrl('/wider-back', 'weekly', '0.95'),
-    staticUrl('/whole-frame', 'weekly', '0.95'),
-    staticUrl('/press', 'monthly', '0.7'),
-    staticUrl('/about', 'monthly', '0.6'),
-    staticUrl('/hevy-vs-strong', 'weekly', '0.95'),
-    staticUrl('/import-hevy', 'weekly', '0.95'),
-    staticUrl('/import-strong', 'weekly', '0.95'),
-    staticUrl('/support', 'monthly', '0.6'),
-    staticUrl('/accessibility', 'monthly', '0.6'),
-    staticUrl('/privacy', 'yearly', '0.4'),
-    staticUrl('/terms', 'yearly', '0.4'),
-    ...programs.map(program => staticUrl(`/programs/${program.slug}`, 'monthly', '0.9')),
-    ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`, 'monthly', '0.85')),
-    ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`, 'monthly', '0.8')),
-    ...tools.map(tool => ({
-      loc: `https://jacked.coach/tools/${tool.slug}/`,
-      changefreq: 'weekly',
-      priority: '0.9',
-    })),
+    staticUrl('/'),
+    staticUrl('/blog'),
+    staticUrl('/tools'),
+    staticUrl('/exercises'),
+    staticUrl('/muscles'),
+    staticUrl('/programs'),
+    staticUrl('/methodology'),
+    staticUrl('/workout-tracker'),
+    staticUrl('/gym-workout-planner'),
+    staticUrl('/progressive-overload'),
+    staticUrl('/hypertrophy-app'),
+    staticUrl('/alpha-progression-alternative'),
+    staticUrl('/hevy-alternative'),
+    staticUrl('/strong-alternative'),
+    staticUrl('/fitnotes-alternative'),
+    staticUrl('/import-workout-history'),
+    staticUrl('/surpass-vs-hevy'),
+    staticUrl('/surpass-vs-fitbod'),
+    staticUrl('/best-physique-tracker-apps'),
+    staticUrl('/bigger-arms'),
+    staticUrl('/wider-shoulders'),
+    staticUrl('/bigger-chest'),
+    staticUrl('/wider-back'),
+    staticUrl('/whole-frame'),
+    staticUrl('/press'),
+    staticUrl('/about'),
+    staticUrl('/hevy-vs-strong'),
+    staticUrl('/import-hevy'),
+    staticUrl('/import-strong'),
+    staticUrl('/support'),
+    staticUrl('/accessibility'),
+    staticUrl('/privacy'),
+    staticUrl('/terms'),
+    ...programs.map(program => staticUrl(`/programs/${program.slug}`)),
+    ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`)),
+    ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`)),
+    ...indexableTools.map(tool => staticUrl(`/tools/${tool.slug}`)),
     ...posts.map(post => ({
       loc: `https://jacked.coach/blog/${post.slug}/`,
-      lastmod: post.updatedAt || post.date,
-      changefreq: post.slug === 'alternatives-to-rp-hypertrophy-app' ? 'weekly' : 'monthly',
-      priority: post.slug === 'alternatives-to-rp-hypertrophy-app' ? '0.95' : '0.8',
+      lastmod: post.updatedAt || post.date || SITE_LASTMOD,
     })),
   ]
 
@@ -91,8 +87,7 @@ export async function GET() {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(url => `  <url>
     <loc>${url.loc}</loc>
-${url.lastmod ? `    <lastmod>${url.lastmod}</lastmod>\n` : ''}    <changefreq>${url.changefreq}</changefreq>
-    <priority>${url.priority}</priority>
+    <lastmod>${url.lastmod}</lastmod>
   </url>`).join('\n')}
 </urlset>`
 

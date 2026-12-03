@@ -29,9 +29,11 @@ const comparisonSources = {}
 for (const [route, page] of Object.entries(comparisonPages)) {
   const source = await read(page.file)
   comparisonSources[route] = source
-  assert.ok(sitemap.includes(`staticUrl('${route}', 'weekly', '0.95')`), `${route} must be in the sitemap`)
-  assert.ok(homepage.includes(`'${route}'`), `${route} must be linked from the homepage`)
-  assert.ok(layout.includes(`href="${route}"`), `${route} must be linked sitewide`)
+  assert.ok(sitemap.includes(`staticUrl('${route}')`), `${route} must be in the sitemap`)
+  if (route === '/surpass-vs-hevy') {
+    assert.ok(homepage.includes(`'${route}'`), `${route} must be linked from the homepage`)
+    assert.ok(layout.includes(`href="${route}"`), `${route} must be linked sitewide`)
+  }
   assert.ok(source.includes(`ct=${page.campaign}&mt=8`), `${route} must use an attributed App Store URL`)
   assert.ok(source.includes(`canonicalPath="${route}"`), `${route} must set its canonical schema path`)
   assert.ok(source.includes(`canonical: 'https://jacked.coach${route}/'`), `${route} must set its canonical URL`)
@@ -47,8 +49,7 @@ for (const [slug, page] of Object.entries(priorityPages)) {
   assert.ok(source.includes(`priorityMetadata('${slug}')`) && source.includes(`slug="${slug}"`), `${route} must render its own priority entry`)
   assert.ok(priorityModule.includes(`'${slug}': {\n    choice: '${page.choice}',`), `${route} must use the onboarding label "${page.choice}"`)
   assert.ok(priorityModule.includes(`campaign: '${page.campaign}'`), `${route} must use its own App Store campaign`)
-  assert.ok(sitemap.includes(`staticUrl('${route}', 'weekly', '0.95')`), `${route} must be in the sitemap`)
-  assert.ok(homepage.includes(`'${route}'`), `${route} must be linked from the homepage`)
+  assert.ok(sitemap.includes(`staticUrl('${route}')`), `${route} must be in the sitemap`)
 }
 assert.ok(priorityModule.includes('eyebrow={page.choice}'), 'muscle pages must lead with the onboarding label')
 assert.ok(priorityModule.includes('`${APP_STORE_BASE}&ct=${page.campaign}&mt=8`'), 'muscle pages must use attributed App Store URLs')

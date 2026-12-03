@@ -66,7 +66,7 @@ That is the part an app can help with. Surpass keeps loads, reps, targets, and t
 
 ## Related reading
 
-- [Mike Mentzer's High Intensity Training: Does It Still Work in 2026?](/blog/mike-mentzer-high-intensity-training-2026)
+- [Mike Mentzer's High Intensity Training: Does It Still Work in 2026?](/blog/mike-mentzer-heavy-duty-training-science-2026/)
 - [Jeff Nippard vs Mike Mentzer: The Training Philosophy Battle Explained](/blog/jeff-nippard-vs-mike-mentzer-training-philosophy)
 
 ## Applying this article

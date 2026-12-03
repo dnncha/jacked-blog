@@ -53,7 +53,7 @@ There is no universal best split. Full-body, upper/lower, push-pull-legs, and bo
 ## Related reading
 
 - [How Often Should You Train Each Muscle Group?](/blog/muscle-group-training-frequency-optimal)
-- [Training Volume Per Session](/blog/optimal-set-volume-2025-research)
+- [Training Volume Per Session](/blog/training-volume-sets-muscle-growth-2026/)
 
 ## Limits of the evidence
 

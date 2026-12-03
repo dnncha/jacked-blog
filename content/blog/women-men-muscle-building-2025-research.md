@@ -45,7 +45,7 @@ Women and men both respond to progressive resistance training. Current evidence 
 
 ## Related reading
 
-- [Menstrual Cycle and Training: What to Individualise](/blog/menstrual-cycle-training-muscle-growth)
+- [Menstrual Cycle and Training: What to Individualise](/blog/women-men-muscle-building-2025-research/)
 - [Training Fundamentals for Muscle Growth](/blog/training-fundamentals-muscle-growth)
 - [Protein and Muscle Growth: A Practical Evidence Guide](/blog/protein-muscle-growth-guide)
 

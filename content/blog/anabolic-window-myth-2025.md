@@ -69,7 +69,7 @@ Protein-timing trials differ in the amount of protein participants already eat, 
 
 ## Related reading
 
-- [Protein Optimization: What the 2024-2025 Research Says About Maximizing Muscle Growth](/blog/protein-optimization-muscle-growth)
+- [Protein Optimization: What the 2024-2025 Research Says About Maximizing Muscle Growth](/blog/protein-muscle-growth-guide/)
 - [Protein Quality: Why Your Body Doesn't Care About the Label](/blog/protein-quality-pdcaas-diaas-muscle-growth)
 
 ## Limits of the evidence

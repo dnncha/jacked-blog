@@ -91,20 +91,20 @@ function AppMotion() {
         <picture>
           <source
             type="image/avif"
-            srcSet="/marketing/screens/surpass-01-320.avif 320w, /marketing/screens/surpass-01-480.avif 480w, /marketing/screens/surpass-01-640.avif 640w, /marketing/screens/surpass-01-960.avif 960w"
+            srcSet="/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w"
             sizes="240px"
           />
           <source
             type="image/webp"
-            srcSet="/marketing/screens/surpass-01-320.webp 320w, /marketing/screens/surpass-01-480.webp 480w, /marketing/screens/surpass-01-640.webp 640w, /marketing/screens/surpass-01-960.webp 960w"
+            srcSet="/marketing/screens/surpass-web-01-320.webp 320w, /marketing/screens/surpass-web-01-480.webp 480w, /marketing/screens/surpass-web-01-640.webp 640w, /marketing/screens/surpass-web-01-960.webp 960w"
             sizes="240px"
           />
           <img
             className={styles.motionVideo}
-            src="/marketing/screens/surpass-01-480.webp"
-            width={1287}
-            height={2796}
-            alt="Surpass workout screen with a next-set target beside what you lifted last time"
+            src="/marketing/screens/surpass-web-01-480.webp"
+            width={1080}
+            height={2040}
+            alt="Surpass workout screen showing next-set target beside what you lifted last time"
           />
         </picture>
       </div>
@@ -197,8 +197,8 @@ export default function TikTokLandingClient() {
             <p className={styles.sectionKicker}>One focused training system</p>
             <h2>Know the work. Log the work. Earn the next target.</h2>
             <p>
-              Bring compatible history from Hevy, Strong, or FitNotes, or start with a quick
-              template. Surpass keeps the target, set log, rest, and progression in one place.
+              Bring compatible CSV history from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, or start
+              with a ready-made split. Surpass keeps targets, plates, rest timing, and progression in one place.
             </p>
             <AppStoreLink placement="final">Try Surpass on your next workout</AppStoreLink>
           </div>

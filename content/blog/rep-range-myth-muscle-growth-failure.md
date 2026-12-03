@@ -48,7 +48,7 @@ Pick a repeatable range for an exercise, record load, repetitions, effort, and s
 ## Related reading
 
 - [Sarcoplasmic vs Myofibrillar Hypertrophy: What the Evidence Shows](/blog/sarcoplasmic-vs-myofibrillar-hypertrophy-science-2026)
-- [Proximity to Failure and Hypertrophy: What the Evidence Supports](/blog/proximity-to-failure-hypertrophy-2026)
+- [Proximity to Failure and Hypertrophy: What the Evidence Supports](/blog/training-to-failure-proximity/)
 
 ## Limits of the evidence
 

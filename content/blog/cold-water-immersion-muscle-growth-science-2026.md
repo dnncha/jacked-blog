@@ -37,7 +37,7 @@ CWI is a context-dependent recovery tool, not a muscle-building method. It may h
 
 ## Related reading
 
-- [Tart Cherry Juice for Training Recovery: What “Precovery” Means](/blog/tart-cherry-juice-precovery-science)
+- [Tart Cherry Juice for Training Recovery: What “Precovery” Means](/blog/)
 - [Recovery Technologies: What Helps and What Is Mostly Hype](/blog/recovery-technologies-muscle-building-science)
 - [Training Load Management: Recovery Signals Without False Precision](/blog/training-load-management-recovery-metrics)
 

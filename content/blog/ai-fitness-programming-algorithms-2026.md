@@ -7,7 +7,7 @@ excerpt: "AI workout systems can turn training history into recommendations, but
 
 AI is becoming a convenient label for software that recommends exercises, loads, reps, or session changes. The useful question is not whether an app says “AI.” It is whether the recommendation is understandable, based on relevant data, and easy to correct when the data are wrong.
 
-For lifters comparing [hypertrophy apps](/blog/best-workout-app-hypertrophy-2026), an adaptive logbook and an automated mesocycle are different products. One may help you record and progress a plan you already understand; the other may choose more of the plan for you. Evaluate the workflow, not the marketing label.
+For lifters comparing [hypertrophy apps](/hypertrophy-app/), an adaptive logbook and an automated mesocycle are different products. One may help you record and progress a plan you already understand; the other may choose more of the plan for you. Evaluate the workflow, not the marketing label.
 
 That distinction also matters when comparing [alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app): a transparent progression log and a full mesocycle system solve different problems, even when both use the word adaptive.
 

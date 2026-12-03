@@ -4,8 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: { absolute: 'Hypertrophy App for iPhone | Surpass' },
-  description: 'Plan hypertrophy training, track hard sets by muscle, keep RIR and recent performance in view, and make a clearer next-set decision with Surpass for iPhone.',
-  keywords: ['hypertrophy app iPhone', 'muscle building app', 'hypertrophy tracker', 'muscle gain workout tracker', 'volume tracking app'],
+  description: 'Track weekly hard sets by muscle, run 9 progression systems, log fast with inline plate math, and build muscle cleanly on iPhone.',
   alternates: { canonical: 'https://jacked.coach/hypertrophy-app/' },
   openGraph: {
     title: 'Hypertrophy App for iPhone | Surpass',
@@ -40,30 +39,30 @@ const comparison = [
 ]
 
 const faqs = [
-  { question: 'What does a hypertrophy app do?', answer: 'A useful hypertrophy app helps you plan and record resistance training while keeping the variables that affect a next decision visible: exercises, sets, rep ranges, effort, recent performance, and weekly muscle coverage.' },
-  { question: 'Does Surpass automatically write my program?', answer: 'No. You control the routine, exercise selection, targets, and training days. Surpass keeps the relevant history and weekly target context beside the workout.' },
-  { question: 'Can I track weekly sets by muscle?', answer: 'Yes. Surpass reports completed hard sets and sets left against the weekly muscle targets recorded in the app.' },
-  { question: 'Can I use Surpass for strength as well as hypertrophy?', answer: 'Yes. Surpass supports strength-training routines with rep ranges, load, effort, rest, personal records, and lift history. The app does not require one training style.' },
-  { question: 'Is Surpass free and does it require an account?', answer: 'Surpass is currently free to download and use on iPhone, and you can start without creating an account. The App Store listing and privacy policy are the current sources for availability and data details.' },
+  { question: 'What does a hypertrophy app do?', answer: 'A useful hypertrophy app plans and tracks resistance training around the variables that drive hypertrophy: weekly hard sets per muscle, next-set weight and rep targets, progression trends, and rest periods.' },
+  { question: 'Does Surpass generate adaptive targets automatically?', answer: 'Yes. Surpass Pro includes 9 progression models—including Adaptive and Double Progression—that set your next load and reps automatically while you always keep full control over exercises, Gym Profiles, and overrides.' },
+  { question: 'Can I track weekly sets by muscle?', answer: 'Yes. Surpass reports completed hard sets and sets left against your weekly muscle coverage targets on a front-and-back muscle map.' },
+  { question: 'Can I use Surpass for strength as well as hypertrophy?', answer: 'Yes. Surpass supports strength and hypertrophy routines with rep ranges, load, optional RIR, rest, personal records, and estimated 1RM history.' },
+  { question: 'What is free vs Surpass Pro?', answer: 'Unlimited workout logging, unlimited routines, live bar math, Lock Screen rest timers, PR alerts, and 5-app CSV import are free with no account required. Surpass Pro ($6.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full Adaptive progression, weekly muscle coverage tools, Gym Profiles, Time-Crunch mode, and advanced analytics.' },
 ]
 
 export default function HypertrophyAppPage() {
   return <AcquisitionLanding
     eyebrow="Hypertrophy app for iPhone"
     title="Build muscle with a clearer next set."
-    intro="Surpass keeps weekly muscle targets, rep ranges, recent performance, and effort context close to the workout so hypertrophy training is easier to run and review."
+    intro="Surpass keeps weekly muscle targets, adaptive load/rep recommendations, inline plate math, and lift history in one fast iPhone logger."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_hypertrophy_app"
     canonicalPath="/hypertrophy-app"
-    heroImage="/marketing/screens/surpass-04-480.webp"
-    heroImageAlt="Surpass workout summary screenshot leading with personal records"
+    heroImage="/marketing/screens/surpass-web-03-480.webp"
+    heroImageAlt="Surpass Plan screen highlighting weekly muscle coverage across front and back body maps"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="More useful context before the next working set."
     benefitsIntro="Muscle-building training is not only a list of exercises. The result, effort, and weekly context should still be available when the next decision arrives."
     steps={steps}
     flowTitle="Plan, log, and review the training signal."
-    flowIntro="Surpass keeps the loop close to the session without promising that an app can replace your judgement or a coach."
+    flowIntro="Surpass keeps the loop close to the session without promising that an app can replace your effort or judgment."
     comparison={comparison}
     comparisonTitle="A hypertrophy tracker should help you interpret the work."
     comparisonIntro="Storing sets is useful. Keeping the context that changes the next set is more useful."

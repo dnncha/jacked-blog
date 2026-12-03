@@ -135,7 +135,7 @@ The best periodization model is the one you'll actually follow consistently. Sta
 
 ## Related reading
 
-- [The Load Debate Revisited: What 2025-2026 Research Really Says About Building Muscle](/blog/proximity-to-failure-hypertrophy-2026)
+- [The Load Debate Revisited: What 2025-2026 Research Really Says About Building Muscle](/blog/training-to-failure-proximity/)
 - [Hypertrophy Training Myths: What Science Actually Says in 2026](/blog/hypertrophy-training-myths-2026)
 
 

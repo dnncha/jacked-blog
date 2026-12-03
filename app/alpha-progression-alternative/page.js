@@ -5,7 +5,6 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 export const metadata = {
   title: { absolute: 'Alpha Progression Alternative for iPhone | Surpass' },
   description: 'Compare Surpass and Alpha Progression by training workflow, progression guidance, exercise reference, and plan control before choosing your iPhone workout app.',
-  keywords: ['Alpha Progression alternative', 'Alpha Progression alternative iPhone', 'gym workout app comparison', 'hypertrophy app alternative', 'workout planner iPhone'],
   alternates: { canonical: 'https://jacked.coach/alpha-progression-alternative/' },
   openGraph: {
     title: 'Alpha Progression Alternative for iPhone | Surpass',
@@ -35,15 +34,15 @@ const steps = [
 
 const comparison = [
   ['Planning', 'A broad custom plan generator built around goals, equipment, schedule, and exercise selection.', 'A focused priority block with a user-selected 4–12 week horizon and a visible reason for the next session.'],
-  ['Progression', 'Precise per-set weight, rep, and intensity recommendations are the centre of the workflow.', 'Next-set targets combine rep range, effort, recent performance, and an explainable saved receipt.'],
-  ['Exercise reference', 'A large exercise catalogue with video demonstrations is a strong fit when video coverage is your priority.', 'Source-backed setup and form guidance are available in the active workout; a dedicated exercise-video library is not yet part of Surpass.'],
-  ['Plan changes', 'Plans can be customised and shared as part of the Alpha workflow.', 'Weekly Review proposes bounded changes for you to apply, and complete built-in plans can be copied with an explicit confirmation.'],
+  ['Progression', 'Precise per-set weight, rep, and intensity recommendations are the center of the workflow.', 'Next-set targets combine rep range, effort, and recent performance across 9 progression systems.'],
+  ['Exercise reference', 'A large exercise catalog with video demonstrations is a strong fit when video coverage is your priority.', 'Surpass includes 250+ exercises with form cues, muscle maps, and progression presets; dedicated video clips are not bundled inside sessions.'],
+  ['Plan changes', 'Plans can be customized and shared as part of the Alpha workflow.', 'Choose your 4–12 week split or block, track weekly muscle coverage, and apply deload or volume adjustments deliberately.'],
 ]
 
 const faqs = [
-  { question: 'Is Surpass the same kind of app as Alpha Progression?', answer: 'Both are iPhone workout apps for structured training and progression. Alpha Progression is a strong fit for lifters who want a broad plan generator and a large exercise-video catalogue. Surpass is designed for lifters who want a focused priority block, visible next decisions, and a local-first workflow.' },
+  { question: 'Is Surpass the same kind of app as Alpha Progression?', answer: 'Both are iPhone workout apps for structured training and progression. Alpha Progression is a strong fit for lifters who want a broad plan generator and a large exercise-video catalog. Surpass is designed for lifters who want adaptive targets, a fast set keypad, weekly muscle coverage, and a local-first workflow.' },
   { question: 'Does Surpass automatically change my program?', answer: 'No. Weekly Review can recommend a bounded volume, exercise, or recovery change, but you choose whether to apply it. That keeps a useful recommendation separate from an invisible plan mutation.' },
-  { question: 'Does Surpass have exercise videos?', answer: 'Not as a dedicated catalogue yet. The active workout can provide source-backed setup and form guidance where it is available. If a large video library is your deciding factor, Alpha Progression may be the better fit today.' },
+  { question: 'Does Surpass have exercise videos?', answer: 'Not as a dedicated catalog inside sessions yet. Exercises include muscle maps, setup cues, and progression defaults. If a large video library is your deciding factor, Alpha Progression may be the better fit today.' },
   { question: 'Can I choose a shorter or longer training block?', answer: 'Yes. Surpass supports bounded 4, 6, 8, 10, and 12-week Build horizons. The Plan, Home, Train, and Weekly Review paths use the same active horizon.' },
   { question: 'Can I try Surpass without giving up control of my data?', answer: 'Yes. Workout history is stored locally on your iPhone, supported imports are reviewable before saving, and shared-plan copies require an explicit confirmation.' },
 ]
@@ -56,7 +55,7 @@ export default function AlphaProgressionAlternativePage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_alpha_progression_alternative"
     canonicalPath="/alpha-progression-alternative"
-    heroImage="/marketing/screens/surpass-08-480.webp"
+    heroImage="/marketing/screens/surpass-web-03-480.webp"
     heroImageAlt="Surpass screenshot of ready-made programs including Full Body, Upper/Lower, and Push/Pull/Legs"
     heroPresentation="screen"
     benefits={benefits}

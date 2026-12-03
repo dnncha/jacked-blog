@@ -44,7 +44,7 @@ Drop sets appear capable of producing similar hypertrophy to traditional sets in
 
 ## Related reading
 
-- [Rest intervals and hypertrophy](/blog/rest-intervals-hypertrophy-science)
+- [Rest intervals and hypertrophy](/blog/rest-periods-hypertrophy-science/)
 - [Cluster sets and rest-paused training](/blog/cluster-sets-hypertrophy-2026)
 - [Training close to failure](/blog/training-to-failure-proximity)
 

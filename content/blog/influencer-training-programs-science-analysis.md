@@ -72,7 +72,7 @@ Write down the actual exercise, volume, effort, progression, and recovery rules 
 ## Related reading
 
 - [Jeff Nippard vs Mike Mentzer: The Training Philosophy Battle Explained](/blog/jeff-nippard-vs-mike-mentzer-training-philosophy)
-- [Effective Training Volume: Quality, Not Quantity](/blog/effective-training-volume-quality-not-quantity)
+- [Effective Training Volume: Quality, Not Quantity](/blog/training-volume-sets-muscle-growth-2026/)
 
 ## Limits of the evidence
 

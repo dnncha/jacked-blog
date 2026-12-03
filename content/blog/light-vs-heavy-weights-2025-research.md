@@ -52,7 +52,7 @@ Light and heavy loads can both support muscle growth when the sets and programme
 
 ## Related reading
 
-- [The load debate and proximity to failure](/blog/proximity-to-failure-hypertrophy-2026)
+- [The load debate and proximity to failure](/blog/training-to-failure-proximity/)
 - [Rep ranges and hypertrophy](/blog/rep-range-myth-muscle-growth-failure)
 - [Training volume](/blog/training-volume-sets-muscle-growth-2026)
 

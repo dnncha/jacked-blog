@@ -58,7 +58,7 @@ Weekly volume is one of the important training variables, and more work can help
 
 - [Minimum Effective Dose for Muscle Growth: How to Find Your Starting Point](/blog/minimum-effective-dose-muscle-growth-2026)
 - [How Often Should You Train Each Muscle Group?](/blog/muscle-group-training-frequency-optimal)
-- [Rest Intervals for Hypertrophy: How Long to Recover Between Sets](/blog/rest-intervals-hypertrophy-science)
+- [Rest Intervals for Hypertrophy: How Long to Recover Between Sets](/blog/rest-periods-hypertrophy-science/)
 
 ## Limits of the evidence
 

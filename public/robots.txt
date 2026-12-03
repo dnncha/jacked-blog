@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /proof/
+Disallow: /api/
 
 Sitemap: https://jacked.coach/sitemap.xml
-Host: https://jacked.coach

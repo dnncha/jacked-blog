@@ -101,7 +101,7 @@ Train them directly. Progressively overload. Don't neglect the extensors. Your p
 
 ## Related reading
 
-- [Blood Glucose Monitoring for Lifters: A Science-Based Guide](/blog/blood-glucose-monitoring-lifters-cgm-muscle-building)
+- [Blood Glucose Monitoring for Lifters: A Science-Based Guide](/blog/)
 - [Compound vs Isolation Exercises for Hypertrophy: What the Science Actually Says](/blog/compound-vs-isolation-hypertrophy-science)
 
 ## Limits of the evidence

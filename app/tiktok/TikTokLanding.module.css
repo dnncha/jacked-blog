@@ -7,7 +7,7 @@
 
 :global(body:has(#jacked-tiktok-landing)),
 :global(body:has(#jacked-tiktok-app-store)) {
-  background: #030303;
+  background: #050507;
 }
 
 .page,
@@ -16,15 +16,15 @@
 }
 
 .page {
-  --gold: #f5bf3b;
-  --gold-bright: #ffdc74;
-  --paper: #fff8e9;
-  --muted: #c6bdad;
-  --line: rgba(255, 248, 233, 0.16);
+  --gold: #FFD60A;
+  --gold-bright: #ffe047;
+  --paper: #F2F4F8;
+  --muted: #A8B3C2;
+  --line: #2A2E38;
   min-height: 100vh;
   overflow: hidden;
   color: var(--paper);
-  background: #030303;
+  background: #050507;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
 }
 

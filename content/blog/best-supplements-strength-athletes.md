@@ -75,12 +75,12 @@ If the answer is no, label the supplement “interesting” rather than “neces
 
 Start with creatine if appropriate, adequate protein, food, sleep, and progressive training. Add caffeine or another targeted product only when the expected outcome is clear. A simpler stack is easier to dose, safer to interpret, and less likely to distract from the variables that drive progress.
 
-For the detailed creatine evidence, read [Creatine Monohydrate](/blog/creatine-monohydrate-science-2026). For uncertainty around newer products, see [Beta-Ecdysterone](/blog/beta-ecdysterone-muscle-anabolic-research).
+For the detailed creatine evidence, read [Creatine Monohydrate](/blog/creatine-monohydrate-science-2026). For uncertainty around newer products, see [Beta-Ecdysterone](/blog/best-supplements-strength-athletes/).
 
 ## Related reading
 
 - [Creatine Monohydrate: The Science Behind the Most Researched Supplement](/blog/creatine-monohydrate-science-2026)
-- [Beta-Ecdysterone for Muscle Growth: Research Review](/blog/beta-ecdysterone-muscle-anabolic-research)
+- [Beta-Ecdysterone for Muscle Growth: Research Review](/blog/best-supplements-strength-athletes/)
 
 ## Applying this article
 

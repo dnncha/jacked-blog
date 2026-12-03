@@ -6,6 +6,14 @@ import { appStoreUrl, toolMap, tools } from '../toolData.mjs'
 import { toolQualityNotes } from '../toolSeo.mjs'
 import { toolSocialImageUrl } from '../toolSocial.mjs'
 
+const CORE_PARENT_BY_TYPE = {
+  'next-set': 'next-set-calculator',
+  warmup: 'smart-warm-up-calculator',
+  'one-rm': 'one-rep-max-calculator',
+  'strength-level': 'strength-level-calculator',
+  swaps: 'exercise-swap-finder',
+}
+
 export function generateStaticParams() {
   return tools.map((tool) => ({ slug: tool.slug }))
 }
@@ -15,11 +23,15 @@ export async function generateMetadata({ params }) {
   const tool = toolMap[slug]
   if (!tool) return {}
 
+  const parentSlug = tool.exerciseSpecific ? CORE_PARENT_BY_TYPE[tool.type] || tool.slug : tool.slug
+  const canonicalUrl = `https://jacked.coach/tools/${parentSlug}/`
+
   return {
     title: tool.title,
     description: tool.metaDescription,
+    ...(tool.exerciseSpecific ? { robots: { index: false, follow: true } } : {}),
     alternates: {
-      canonical: `https://jacked.coach/tools/${tool.slug}/`,
+      canonical: canonicalUrl,
     },
     openGraph: {
       title: tool.title,
@@ -75,14 +87,6 @@ export default async function ToolPage({ params }) {
         operatingSystem: 'Web',
         url: `https://jacked.coach/tools/${tool.slug}/`,
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      },
-      {
-        '@type': 'FAQPage',
-        mainEntity: tool.faqs.map(([question, answer]) => ({
-          '@type': 'Question',
-          name: question,
-          acceptedAnswer: { '@type': 'Answer', text: answer },
-        })),
       },
     ],
   }

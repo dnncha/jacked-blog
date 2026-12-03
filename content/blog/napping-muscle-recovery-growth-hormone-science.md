@@ -42,7 +42,7 @@ Napping is a reasonable recovery and performance tool when it adds sleep or redu
 ## Related reading
 
 - [Sleep and Muscle Growth](/blog/sleep-recovery-muscle-growth)
-- [Training While Sleep-Deprived](/blog/training-while-sleep-deprived-lifting-science)
+- [Training While Sleep-Deprived](/blog/sleep-recovery-muscle-growth/)
 
 ## Limits of the evidence
 
