@@ -106,11 +106,6 @@ export function relatedToolsForArticle({ title = '', excerpt = '', category = ''
     if (tool && !selected.some((existing) => existing.slug === tool.slug)) selected.push(tool)
   }
 
-  for (const fallbackSlug of ['next-set-calculator', 'rir-calculator', 'weekly-volume-checker', 'smart-warm-up-calculator']) {
-    const tool = toolMap[fallbackSlug]
-    if (tool && selected.length < limit && !selected.some((existing) => existing.slug === tool.slug)) selected.push(tool)
-  }
-
   return selected.slice(0, limit)
 }
 

@@ -79,8 +79,8 @@ Use breathing to support a stable, repeatable lift, not to chase a breath-hold r
 ## Related reading
 
 - [Bracing and Intra-Abdominal Pressure for Strength Training](/blog/bracing-intra-abdominal-pressure-strength-science)
-- [CO2 Tolerance and Strength Training](/blog/co2-tolerance-training-strength-lifts)
-- [Blood Pressure and Resistance Training](/blog/blood-pressure-resistance-training-lifting)
+- [CO2 Tolerance and Strength Training](/blog/breathing-techniques-strength-training-science/)
+- [Blood Pressure and Resistance Training](/blog/blood-flow-restriction-training-science/)
 
 ## Applying this article
 

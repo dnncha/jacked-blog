@@ -89,7 +89,7 @@ Recomposition is real but not equally available to every lifter. It is most cred
 
 ## Related reading
 
-- [Protein for Muscle Growth: Amount, Meals, and Timing](/blog/protein-optimization-muscle-growth)
+- [Protein for Muscle Growth: Amount, Meals, and Timing](/blog/protein-muscle-growth-guide/)
 - [Training Volume: How Many Sets Build Muscle?](/blog/training-volume-sets-muscle-growth-2026)
 - [Muscle Memory and Detraining](/blog/muscle-memory-detraining-science-2026)
 

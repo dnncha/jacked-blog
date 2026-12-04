@@ -38,9 +38,9 @@ Chronotype can change how a session feels and may affect acute performance. Long
 
 ## Related reading
 
-- [Training at Night Versus Morning: Circadian Rhythm and Muscle Growth](/blog/circadian-training-timing-muscle-growth)
+- [Training at Night Versus Morning: Circadian Rhythm and Muscle Growth](/blog/chronotype-training-optimization/)
 - [Sleep and Resistance Training Performance](/blog/sleep-recovery-muscle-growth)
-- [Training While Sleep-Deprived](/blog/training-while-sleep-deprived-lifting-science)
+- [Training While Sleep-Deprived](/blog/sleep-recovery-muscle-growth/)
 
 ## Applying this article
 

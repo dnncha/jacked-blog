@@ -19,7 +19,7 @@ assert.match(page, /Start free on iPhone/)
 assert.match(page, /data-app-store-placement="press_kit_hero"/)
 assert.match(page, /data-copy-version="press_promise_v1"/)
 assert.match(sitemap, /staticUrl\('\/press'/)
-assert.match(apiSitemap, /<loc>https:\/\/jacked\.coach\/press\/<\/loc>/)
+assert.match(apiSitemap, /\.\.\/\.\.\/sitemap\.xml\/route/)
 
 const requiredAssets = [
   'marketing/screens/surpass-01-960.webp',

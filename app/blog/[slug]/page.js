@@ -27,18 +27,29 @@ function metaDescription(value) {
 }
 
 function seoTitle(value) {
+  const MAX_CORE = 49
   const text = String(value || '').replace(/\s+/g, ' ').trim()
-  if (text.length <= 70) return text
+  if (text.length <= MAX_CORE) return text
   const shortened = text
-    .replace(/^The definitive guide to\s+/i, 'Guide to ')
-    .replace(/^The complete guide to\s+/i, 'Guide to ')
+    .replace(/^The definitive guide to\s+/i, '')
+    .replace(/^The complete guide to\s+/i, '')
     .replace(/^Everything you need to know about\s+/i, '')
+    .replace(/\s*\(20\d{2}\)\s*/g, ' ')
     .replace(/\s+in 20\d{2}$/i, '')
     .replace(/:\s+the complete guide$/i, '')
-  if (shortened.length <= 70) return shortened
+    .replace(/\s+/g, ' ')
+    .trim()
+  if (shortened.length <= MAX_CORE) return shortened
   const colon = shortened.indexOf(': ')
-  if (colon >= 35 && colon <= 70) return shortened.slice(0, colon)
-  return shortened.slice(0, 67).replace(/\s+\S*$/, '').trim()
+  if (colon >= 20 && colon <= MAX_CORE) return shortened.slice(0, colon).trim()
+  const dash = shortened.indexOf(' - ')
+  if (dash >= 20 && dash <= MAX_CORE) return shortened.slice(0, dash).trim()
+  const words = shortened.slice(0, MAX_CORE + 1).replace(/\s+\S*$/, '').trim().split(/\s+/)
+  const trailingStopWords = new Set(['a', 'an', 'and', 'for', 'from', 'how', 'in', 'of', 'on', 'or', 'the', 'to', 'vs', 'vs.', 'why', 'with'])
+  while (words.length > 3 && trailingStopWords.has(words[words.length - 1].toLowerCase().replace(/[^a-z.]/g, ''))) {
+    words.pop()
+  }
+  return words.join(' ').replace(/[:,\-–]+$/, '').trim()
 }
 
 function metaKeywords(value) {
@@ -366,8 +377,8 @@ export default async function BlogPost({ params }) {
         articleSection: post.category,
         about: ['hypertrophy training', 'progressive overload', 'workout tracking', post.category].filter(Boolean),
         author: {
-          '@type': 'Organization',
-          name: 'Surpass',
+          '@type': 'Person',
+          name: "Donncha O'Toole",
           url: 'https://jacked.coach/about/',
         },
         publisher: {
@@ -375,7 +386,7 @@ export default async function BlogPost({ params }) {
           name: 'Surpass',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://jacked.coach/og-image.png',
+            url: 'https://jacked.coach/icon-512.png',
           },
         },
         image: 'https://jacked.coach/og-image.png',
@@ -406,27 +417,15 @@ export default async function BlogPost({ params }) {
         numberOfItems: rankedAlternatives.length,
         itemListElement: rankedAlternatives,
       } : null,
-      faqs.length > 0 ? {
-        '@type': 'FAQPage',
-        '@id': `${shareUrl}#faq`,
-        mainEntity: faqs.map(faq => ({
-          '@type': 'Question',
-          name: faq.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: faq.answer,
-          },
-        })),
-      } : null,
     ].filter(Boolean),
   }))
 
   return (
-    <div style={{ maxWidth: '760px', margin: '0 auto', padding: '2rem 1rem', background: '#000000', minHeight: '100vh', color: '#e5e5e5' }}>
+    <div style={{ maxWidth: '760px', margin: '0 auto', padding: '2rem 1rem', background: '#050507', minHeight: '100vh', color: '#F2F4F8' }}>
       {slug !== canonicalSlug ? (
         <>
           <meta httpEquiv="refresh" content={`0;url=/blog/${canonicalSlug}/`} />
-          <p style={{ margin: '0 0 1.5rem', padding: '0.85rem 1rem', border: '1px solid #665a2b', borderRadius: '10px', color: '#f0d875', background: '#15130b' }}>
+          <p style={{ margin: '0 0 1.5rem', padding: '0.85rem 1rem', border: '1px solid #2A2E38', borderRadius: '10px', color: '#FFD60A', background: '#12141A' }}>
             This article has moved to its current Surpass address. <a href={`/blog/${canonicalSlug}/`}>Continue to the updated guide</a>.
           </p>
         </>
@@ -436,23 +435,23 @@ export default async function BlogPost({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <style>{`
-        body { background: #000000 !important; }
+        body { background: #050507 !important; }
         .diagram {
           margin: 2rem 0;
           padding: 1.2rem 1.35rem;
-          background: #10100f;
+          background: #12141A;
           border-radius: 12px;
-          border: 1px solid #333;
+          border: 1px solid #2A2E38;
         }
         .diagram h4 {
           margin: 0 0 0.5rem 0;
           font-size: 1.05rem;
-          color: #d9c26c;
+          color: #FFD60A;
           font-weight: 700;
         }
         .diagram p {
           margin: 0;
-          color: #c8c1b6;
+          color: #A8B3C2;
           line-height: 1.65;
         }
         .mermaid-diagram {
@@ -463,55 +462,56 @@ export default async function BlogPost({ params }) {
           border-radius: 8px;
         }
         article h2 {
-          color: #f2eee4;
-          font-weight: 720;
+          color: #F2F4F8;
+          font-weight: 750;
           margin-top: 2.75rem;
-          border-left: 3px solid #d9c26c;
+          border-left: 3px solid #FFD60A;
           padding-left: 1rem;
           line-height: 1.25;
         }
         article h3 {
-          color: #e5e5e5;
+          color: #F2F4F8;
           font-weight: 700;
           margin-top: 2rem;
         }
         article p {
-          color: #ccc !important;
+          color: #A8B3C2 !important;
           line-height: 1.82;
         }
         article a {
-          color: #d9c26c;
+          color: #FFD60A;
           text-decoration: underline;
           text-underline-offset: 3px;
         }
         article strong {
-          color: #fff;
+          color: #F2F4F8;
         }
         article ul, article ol {
-          color: #ccc;
+          color: #A8B3C2;
           padding-left: 1.5rem;
           margin: 1.1rem 0;
         }
         article li {
-          color: #ccc;
+          color: #A8B3C2;
           margin-bottom: 0.55rem;
           line-height: 1.65;
         }
         article blockquote {
-          border-left: 3px solid #d9c26c;
+          border-left: 3px solid #FFD60A;
           padding-left: 1rem;
           margin-left: 0;
-          color: #aaa;
+          color: #A8B3C2;
           font-style: italic;
         }
         article code {
-          background: #222;
+          background: #1A1D24;
           padding: 0.2rem 0.4rem;
           border-radius: 4px;
           font-size: 0.9em;
         }
         article pre {
-          background: #111;
+          background: #12141A;
+          border: 1px solid #2A2E38;
           padding: 1rem;
           border-radius: 8px;
           overflow-x: auto;
@@ -522,13 +522,13 @@ export default async function BlogPost({ params }) {
           margin: 1.5rem 0;
         }
         article th, article td {
-          border: 1px solid #333;
+          border: 1px solid #2A2E38;
           padding: 0.75rem;
           text-align: left;
         }
         article th {
-          background: #1a1a1a;
-          font-weight: 600;
+          background: #1A1D24;
+          font-weight: 650;
         }
         article img {
           max-width: 100%;
@@ -542,29 +542,30 @@ export default async function BlogPost({ params }) {
           margin-top: 1rem;
         }
         .article-meta span {
-          border: 1px solid #333;
+          border: 1px solid #2A2E38;
           border-radius: 999px;
-          color: #aaa;
-          padding: 0.28rem 0.65rem;
-          font-size: 0.78rem;
+          color: #A8B3C2;
+          background: #12141A;
+          padding: 0.28rem 0.7rem;
+          font-size: 0.8rem;
           font-weight: 650;
         }
         .article-tools {
           margin: 0 0 2rem;
-          padding: 1rem;
-          border: 1px solid #333;
+          padding: 1.1rem;
+          border: 1px solid #2A2E38;
           border-radius: 12px;
-          background: #10100f;
+          background: #12141A;
         }
         .article-tools h2 {
           margin: 0 0 0.35rem;
-          color: #f7f2e8;
+          color: #F2F4F8;
           font-size: 1rem;
           font-weight: 720;
         }
         .article-tools p {
           margin: 0 0 0.85rem;
-          color: #9f988c;
+          color: #A8B3C2;
           font-size: 0.9rem;
           line-height: 1.5;
         }
@@ -574,39 +575,38 @@ export default async function BlogPost({ params }) {
           flex-wrap: wrap;
         }
         .article-tool-links a {
-          color: #111;
-          background: #e2c95f;
+          color: #050507;
+          background: #FFD60A;
           border-radius: 8px;
-          padding: 0.48rem 0.7rem;
-          font-size: 0.82rem;
-          font-weight: 720;
+          padding: 0.48rem 0.75rem;
+          font-size: 0.84rem;
+          font-weight: 750;
           text-decoration: none;
         }
         .article-inline-cta {
           margin: 2.25rem 0;
           padding: 1.35rem 1.45rem 1.5rem;
-          border: 1px solid rgba(226, 201, 95, 0.42);
+          border: 1px solid #2A2E38;
           border-radius: 14px;
-          background: linear-gradient(135deg, rgba(226, 201, 95, 0.14), rgba(16, 16, 15, 0.96) 58%);
+          background: #12141A;
         }
         .article-inline-cta-eyebrow {
           margin: 0 0 0.45rem !important;
-          color: #d9c26c !important;
-          font-size: 0.72rem;
-          font-weight: 800;
-          letter-spacing: 0.13em;
+          color: #FFD60A !important;
+          font-size: 0.8rem;
+          font-weight: 750;
         }
         article .article-inline-cta h2 {
           margin: 0 0 0.55rem;
           padding-left: 0;
           border-left: 0;
-          color: #f7f2e8;
+          color: #F2F4F8;
           font-size: clamp(1.25rem, 3vw, 1.65rem);
         }
         .article-inline-cta p:not(.article-inline-cta-eyebrow) {
           max-width: 39rem;
           margin: 0 0 1rem !important;
-          color: #c8c1b6 !important;
+          color: #A8B3C2 !important;
           line-height: 1.6;
         }
         .article-inline-cta a {
@@ -615,26 +615,26 @@ export default async function BlogPost({ params }) {
           min-height: 44px;
           padding: 0.65rem 0.95rem;
           border-radius: 9px;
-          background: #e2c95f;
-          color: #111;
+          background: #FFD60A;
+          color: #050507;
           font-weight: 800;
           text-decoration: none;
         }
       `}</style>
 
-      <nav aria-label="Breadcrumb" style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', color: '#8f897c', fontSize: '0.86rem', fontWeight: 650 }}>
-        <Link href="/" style={{ color: '#d9c26c', textDecoration: 'none' }}>Home</Link>
+      <nav aria-label="Breadcrumb" style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', color: '#808A99', fontSize: '0.86rem', fontWeight: 650 }}>
+        <Link href="/" style={{ color: '#FFD60A', textDecoration: 'none' }}>Home</Link>
         <span>/</span>
-        <Link href="/blog" style={{ color: '#d9c26c', textDecoration: 'none' }}>Training Library</Link>
+        <Link href="/blog" style={{ color: '#FFD60A', textDecoration: 'none' }}>Training Library</Link>
         <span>/</span>
         <span aria-current="page">{post.category}</span>
       </nav>
 
       <header style={{ marginTop: '1.5rem', marginBottom: '2rem' }}>
-        <h1 style={{ fontSize: 'clamp(2rem, 5.8vw, 3rem)', fontWeight: '760', marginBottom: '0.75rem', lineHeight: '1.12', color: '#f7f2e8', letterSpacing: 0 }}>
+        <h1 style={{ fontSize: 'clamp(2rem, 5.4vw, 2.9rem)', fontWeight: '800', marginBottom: '0.75rem', lineHeight: '1.1', color: '#F2F4F8', letterSpacing: '-0.025em' }}>
           {post.title}
         </h1>
-        <p style={{ margin: '0 0 1rem', color: '#bcb6a8', fontSize: '1.05rem', lineHeight: 1.65 }}>
+        <p style={{ margin: '0 0 1rem', color: '#A8B3C2', fontSize: '1.06rem', lineHeight: 1.65 }}>
           {post.excerpt}
         </p>
         <div className="article-meta">
@@ -642,7 +642,7 @@ export default async function BlogPost({ params }) {
           {displayDate && <span>Published {displayDate}</span>}
           {displayUpdatedDate && <span>Updated {displayUpdatedDate}</span>}
           <span>{minutesToRead} min read</span>
-          <span>Surpass training guide</span>
+          <span>By <Link href="/about" style={{ color: '#FFD60A', textDecoration: 'none' }}>Donncha O&apos;Toole</Link></span>
         </div>
         <a
           href={appStoreUrl}
@@ -650,14 +650,14 @@ export default async function BlogPost({ params }) {
           rel="noopener noreferrer"
           data-global-cta={`${acquisition.campaign}_header`}
           data-copy-version={ARTICLE_COPY_VERSION}
-          style={{ display: 'inline-block', marginTop: '1rem', padding: '0.65rem 0.95rem', borderRadius: '8px', textDecoration: 'none', fontWeight: '720', background: '#e2c95f', color: '#111' }}
+          style={{ display: 'inline-block', marginTop: '1rem', padding: '0.68rem 1rem', borderRadius: '10px', textDecoration: 'none', fontWeight: '800', background: '#FFD60A', color: '#050507' }}
         >
           {acquisition.label}
         </a>
       </header>
 
-      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '2px solid #333' }}>
-        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.5rem 0.9rem', background: '#000000', color: '#d9c26c', borderRadius: '8px', textDecoration: 'none', fontSize: '0.84rem', fontWeight: '650', border: '1px solid #333' }}>Share on X</a>
+      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '1px solid #2A2E38' }}>
+        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.5rem 0.9rem', background: '#12141A', color: '#FFD60A', borderRadius: '8px', textDecoration: 'none', fontSize: '0.84rem', fontWeight: '650', border: '1px solid #2A2E38' }}>Share on X</a>
       </div>
 
       {articleTools.length > 0 && (
@@ -673,12 +673,12 @@ export default async function BlogPost({ params }) {
       )}
 
       {headings.length > 2 && (
-        <nav aria-label="Table of contents" style={{ margin: '0 0 2rem', padding: '1rem', border: '1px solid #333', borderRadius: '12px', background: '#10100f' }}>
-          <h2 style={{ margin: '0 0 0.75rem', color: '#f7f2e8', fontSize: '1rem', fontWeight: 760 }}>Contents</h2>
-          <ol style={{ margin: 0, paddingLeft: '1.25rem', color: '#c8c1b6' }}>
+        <nav aria-label="Table of contents" style={{ margin: '0 0 2rem', padding: '1rem 1.15rem', border: '1px solid #2A2E38', borderRadius: '12px', background: '#12141A' }}>
+          <h2 style={{ margin: '0 0 0.75rem', color: '#F2F4F8', fontSize: '1rem', fontWeight: 760 }}>Contents</h2>
+          <ol style={{ margin: 0, paddingLeft: '1.25rem', color: '#A8B3C2' }}>
             {headings.map(heading => (
-              <li key={heading.id} style={{ margin: '0.3rem 0 0.3rem', paddingLeft: heading.depth === 3 ? '0.7rem' : 0 }}>
-                <a href={`#${heading.id}`} style={{ color: heading.depth === 3 ? '#a9a294' : '#d9c26c', textDecoration: 'none', fontSize: heading.depth === 3 ? '0.9rem' : '0.95rem', fontWeight: heading.depth === 3 ? 600 : 720 }}>
+              <li key={heading.id} style={{ margin: '0.3rem 0', paddingLeft: heading.depth === 3 ? '0.7rem' : 0 }}>
+                <a href={`#${heading.id}`} style={{ color: heading.depth === 3 ? '#A8B3C2' : '#FFD60A', textDecoration: 'none', fontSize: heading.depth === 3 ? '0.9rem' : '0.95rem', fontWeight: heading.depth === 3 ? 600 : 720 }}>
                   {heading.text}
                 </a>
               </li>
@@ -687,28 +687,28 @@ export default async function BlogPost({ params }) {
         </nav>
       )}
 
-      <article style={{ lineHeight: '1.9', fontSize: '1.08rem', color: '#ccc' }}>
+      <article style={{ lineHeight: '1.82', fontSize: '1.06rem', color: '#A8B3C2' }}>
         <div dangerouslySetInnerHTML={{ __html: content }} />
       </article>
 
       {allPosts.length > 0 && (
-        <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '2px solid #333' }}>
-          <h2 style={{ fontSize: '1.4rem', marginBottom: '1rem', fontWeight: '750', color: '#ffffff' }}>Related Articles</h2>
+        <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid #2A2E38' }}>
+          <h2 style={{ fontSize: '1.4rem', marginBottom: '1rem', fontWeight: '750', color: '#F2F4F8' }}>Related Articles</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
             {allPosts.map(related => (
-              <Link key={related.slug} href={`/blog/${related.slug}`} style={{ display: 'block', padding: '1rem', background: '#1a1a1a', borderRadius: '10px', textDecoration: 'none', color: 'inherit', border: '1px solid #333' }}>
-                <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: '650', color: '#d9c26c' }}>{related.title}</h3>
-                {related.excerpt && <p style={{ margin: '0.35rem 0 0', color: '#aaa', fontSize: '0.88rem', lineHeight: 1.5 }}>{related.excerpt}</p>}
+              <Link key={related.slug} href={`/blog/${related.slug}`} style={{ display: 'block', padding: '1rem', background: '#12141A', borderRadius: '12px', textDecoration: 'none', color: 'inherit', border: '1px solid #2A2E38' }}>
+                <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: '700', color: '#FFD60A' }}>{related.title}</h3>
+                {related.excerpt && <p style={{ margin: '0.35rem 0 0', color: '#A8B3C2', fontSize: '0.9rem', lineHeight: 1.5 }}>{related.excerpt}</p>}
               </Link>
             ))}
           </div>
         </section>
       )}
 
-      <section style={{ marginTop: '3rem', padding: '1.6rem', background: '#f2eee4', borderRadius: '10px', color: '#111', textAlign: 'center' }}>
-        <h2 style={{ marginTop: 0, fontSize: '1.28rem', fontWeight: '760', letterSpacing: 0 }}>{acquisition.headline}</h2>
-        <p style={{ marginBottom: '1.5rem', fontSize: '1rem', color: '#4b473f' }}>{acquisition.copy}</p>
-        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-block', padding: '0.8rem 1.25rem', background: '#111', color: '#f7f2e8', borderRadius: '8px', textDecoration: 'none', fontWeight: '720' }}>
+      <section style={{ marginTop: '3rem', padding: '1.75rem', background: '#12141A', border: '1px solid #2A2E38', borderRadius: '16px', color: '#F2F4F8', textAlign: 'center' }}>
+        <h2 style={{ marginTop: 0, fontSize: '1.35rem', fontWeight: '800', letterSpacing: '-0.02em', color: '#F2F4F8' }}>{acquisition.headline}</h2>
+        <p style={{ marginBottom: '1.35rem', fontSize: '1rem', color: '#A8B3C2' }}>{acquisition.copy}</p>
+        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-block', padding: '0.8rem 1.35rem', background: '#FFD60A', color: '#050507', borderRadius: '10px', textDecoration: 'none', fontWeight: '800' }}>
           Start free on iPhone
         </a>
       </section>

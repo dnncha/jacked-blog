@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_hevy_alternative&mt=8'
 
 export const metadata = {
-  title: 'Hevy Alternative for iPhone | Import Workout History',
-  description: 'Import supported Hevy, Strong, or FitNotes workout history into Surpass, review the preview before saving, and continue training with next-lift and weekly muscle targets.',
-  keywords: ['Hevy alternative iPhone', 'Strong alternative iPhone', 'import workout history', 'workout tracker CSV import', 'switch gym tracker'],
+  title: 'Hevy Alternative for iPhone',
+  description: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Surpass on iPhone. Free unlimited routines, zero account wall, and clear next-set targets.',
   alternates: { canonical: 'https://jacked.coach/hevy-alternative/' },
   openGraph: {
     title: 'Bring Your Workout History to Surpass',
@@ -24,11 +23,11 @@ export const metadata = {
 const benefits = [
   { title: 'Check the file before anything is saved', copy: 'Surpass validates the CSV and shows a preview first. You choose whether to continue with the import.' },
   { title: 'Keep useful training context', copy: 'Bring sessions, exercises, sets, notes, and history that Surpass can use for lift stats, PRs, and weekly volume.' },
-  { title: 'Continue without creating an account', copy: 'The import uses a file you select on your iPhone. Surpass does not need access to your Hevy, Strong, or FitNotes account.' },
+  { title: 'Continue without creating an account', copy: 'The import uses a CSV file you select on your iPhone. Surpass never asks for your Hevy, Strong, FitNotes, JEFIT, or Boostcamp password.' },
 ]
 
 const steps = [
-  { title: 'Export your workout CSV', copy: 'Choose Hevy, Strong, or FitNotes in Surpass and follow the source-specific export instruction shown on screen.' },
+  { title: 'Export your workout CSV', copy: 'Choose Hevy, Strong, FitNotes, JEFIT, or Boostcamp in Surpass and follow the source-specific export instruction shown on screen.' },
   { title: 'Review and map the history', copy: 'Check the date range and workout counts, then review exercise matches. Unmatched exercises can remain custom.' },
   { title: 'Confirm the import', copy: 'Surpass adds the selected history only after confirmation. Imported data can be removed separately later.' },
 ]
@@ -41,8 +40,8 @@ const comparison = [
 
 const faqs = [
   { question: 'Can Surpass import Hevy workout history?', answer: 'Yes. In Hevy, export the workout CSV from Settings, then select Hevy on the Surpass import screen. Surpass checks the file and shows a preview before saving anything.' },
-  { question: 'Can Surpass import Strong or FitNotes?', answer: 'Yes. Surpass accepts supported Strong exports in English and FitNotes training-history CSV exports. Source-specific instructions appear before you select the file.' },
-  { question: 'Does Surpass connect to my existing account?', answer: 'No. The import uses a CSV file you select on your iPhone. Surpass does not request credentials for Hevy, Strong, or FitNotes.' },
+  { question: 'Can Surpass import Strong, FitNotes, JEFIT, or Boostcamp too?', answer: 'Yes. Surpass supports CSV imports from Hevy, Strong, FitNotes, JEFIT, and Boostcamp directly on device with a full preview before anything is saved.' },
+  { question: 'Does Surpass connect to my existing account?', answer: 'No. The import uses a CSV file you select on your iPhone. Surpass does not request credentials for any external tracker.' },
   { question: 'What happens to exercises Surpass does not recognize?', answer: 'You can review exercise matches before importing. Unmatched exercises can be imported as custom movements and mapped later.' },
   { question: 'Can I remove imported data?', answer: 'Yes. Surpass can remove imported sessions, templates, strength points, weekly volume, and imported measurements while leaving manually logged workouts untouched.' },
 ]
@@ -51,11 +50,11 @@ export default function HevyAlternativePage() {
   return <AcquisitionLanding
     eyebrow="Switch workout trackers without starting over"
     title="Bring your training history with you."
-    intro="Surpass imports supported Hevy, Strong, and FitNotes workout CSVs on iPhone. Review the preview, confirm what is saved, then use that history for your next lift and weekly muscle targets."
+    intro="Surpass imports supported Hevy, Strong, FitNotes, JEFIT, and Boostcamp workout CSVs on iPhone. Review the preview, confirm what is saved, then train with unlimited free routines and clear next-set targets."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_hevy_alternative"
     canonicalPath="/hevy-alternative"
-    heroImage="/marketing/screens/surpass-01-480.webp"
+    heroImage="/marketing/screens/surpass-web-01-480.webp"
     heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}
@@ -73,7 +72,7 @@ export default function HevyAlternativePage() {
     related={[
       ['/surpass-vs-hevy', 'Surpass vs Hevy compared'],
       ['/import-workout-history', 'Import workout history guide'],
-      ['/blog/import-hevy-to-surpass', 'Import Hevy to Surpass guide'],
+      ['/import-hevy', 'Import Hevy CSV guide'],
       ['/strong-alternative', 'Strong alternative'],
       ['/fitnotes-alternative', 'FitNotes alternative'],
       ['/workout-tracker', 'Workout tracker for iPhone'],

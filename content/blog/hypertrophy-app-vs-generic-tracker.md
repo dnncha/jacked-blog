@@ -106,7 +106,7 @@ For serious muscle-building training, that distinction matters more than the vis
 
 The comparison is about workflow, not branding or a claim that one app builds more muscle. It asks whether the product records the training inputs a lifter actually uses (sets, reps, load, effort, exercise context, weekly dose, and history) and whether those records lead to a clearer next decision. It is an editorial framework, not an independent benchmark of every app or a substitute for checking current features.
 
-Surpass-specific workflow statements are linked to its current first-party [workout tracker](/workout-tracker), [progressive-overload page](/progressive-overload), [planner](/gym-workout-planner), and [Hevy import guide](/blog/import-hevy-to-surpass). Competitor descriptions should be verified in the current products.
+Surpass-specific workflow statements are linked to its current first-party [workout tracker](/workout-tracker), [progressive-overload page](/progressive-overload), [planner](/gym-workout-planner), and [Hevy import guide](/import-hevy/). Competitor descriptions should be verified in the current products.
 
 ## Evidence
 

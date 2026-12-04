@@ -47,7 +47,7 @@ Mental fatigue may reduce the amount of resistance exercise you can complete, pa
 
 ## Related reading
 
-- [Training while sleep-deprived](/blog/training-while-sleep-deprived-lifting-science)
+- [Training while sleep-deprived](/blog/sleep-recovery-muscle-growth/)
 - [Autoregulation and traditional training](/blog/autoregulation-vs-traditional-training)
 - [Sleep and muscle recovery](/blog/sleep-recovery-muscle-growth)
 

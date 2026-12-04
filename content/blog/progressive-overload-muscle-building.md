@@ -71,7 +71,7 @@ The question is: are you tracking it properly, or just hoping you'll remember wh
 ## Related reading
 
 - [How to Progress in the Gym: A Science-Based Framework](/blog/how-to-progress-gym-framework)
-- [Why Your Workout App Isn't Building Muscle: The Progressive Overload Problem](/blog/workout-app-not-building-muscle)
+- [Why Your Workout App Isn't Building Muscle: The Progressive Overload Problem](/workout-tracker/)
 
 ## Limits of the evidence
 

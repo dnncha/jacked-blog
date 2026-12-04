@@ -81,7 +81,7 @@ Use sleep wearables as trend trackers. Prioritize sleep opportunity, regularity,
 
 - [Heart Rate Variability and Training Autoregulation](/blog/hrv-training-optimization-science-2026)
 - [Daily Readiness Training: Using Wearable Data Carefully](/blog/daily-readiness-training-wearable-data)
-- [Sleep and Resistance Training: What Recovery Research Supports](/blog/sleep-growth-hormone-brain-circuits-2026)
+- [Sleep and Resistance Training: What Recovery Research Supports](/blog/sleep-recovery-muscle-growth/)
 
 ## Limits of the evidence
 

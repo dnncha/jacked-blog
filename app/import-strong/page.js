@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_import_strong&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Import Strong Workouts into Surpass' },
-  description: 'On iPhone, open Strong Settings and choose Export Strong Data. Review the English CSV in Surpass before saving.',
-  keywords: ['import Strong CSV', 'Export Strong Data', 'Strong alternative', 'Strong to Surpass'],
+  title: { absolute: 'Import Strong Workouts on iPhone | Surpass' },
+  description: 'On iPhone, open Strong Settings and choose Export Strong Data. Review the English CSV in Surpass before saving—free unlimited routines included.',
   alternates: { canonical: 'https://jacked.coach/import-strong/' },
   openGraph: {
     title: 'Import Strong workouts into Surpass',
@@ -24,7 +23,7 @@ export const metadata = {
 const benefits = [
   { title: 'Use Strong’s standard export', copy: 'In Strong on iPhone, open Settings and choose Export Strong Data. Keep the original English CSV unchanged.' },
   { title: 'English exports are the supported path', copy: 'Surpass supports English Strong exports. Other languages are not described as supported here.' },
-  { title: 'No Strong login', copy: 'Surpass reads the file you select. It does not request credentials for Hevy, Strong, or FitNotes.' },
+  { title: 'No Strong login', copy: 'Surpass reads the CSV you select locally on iPhone. It never asks for credentials for Strong, Hevy, FitNotes, JEFIT, or Boostcamp.' },
 ]
 
 const steps = [
@@ -42,7 +41,7 @@ const comparison = [
 const faqs = [
   { question: 'How do I export workouts from Strong on iPhone?', answer: 'Open Strong, go to Settings, and select Export Strong Data. Save the spreadsheet-friendly CSV to Files, then choose Strong on the Surpass import screen.' },
   { question: 'Does Surpass support every Strong export language?', answer: 'Surpass currently supports English Strong exports. Keep the original export unchanged so its headers and dates can be checked correctly.' },
-  { question: 'Does Surpass need my Strong login?', answer: 'No. Surpass imports the CSV file you select on your iPhone and does not request credentials for Hevy, Strong, or FitNotes.' },
+  { question: 'Does Surpass need my Strong login?', answer: 'No. Surpass imports the CSV file you select locally on your iPhone and does not request credentials for Strong or any other app.' },
   { question: 'What is the file-size limit?', answer: 'The Surpass import path documents a 25 MB limit. Keep the original English CSV under that size.' },
 ]
 
@@ -54,8 +53,8 @@ export default function ImportStrongPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_import_strong"
     canonicalPath="/import-strong/"
-    heroImage="/marketing/screens/surpass-01-480.webp"
-    heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
+    heroImage="/marketing/screens/surpass-web-06-480.webp"
+    heroImageAlt="Surpass CSV import screen supporting Strong, Hevy, FitNotes, JEFIT, and Boostcamp"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Use the export Strong already provides."

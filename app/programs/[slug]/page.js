@@ -85,14 +85,6 @@ export default async function ProgramPage({ params }) {
         activityFrequency: `${program.daysPerWeek} days per week`,
         ...(program.weeks ? { activityDuration: `P${program.weeks}W` } : {}),
       },
-      {
-        '@type': 'FAQPage',
-        mainEntity: program.faqs.map(([question, answer]) => ({
-          '@type': 'Question',
-          name: question,
-          acceptedAnswer: { '@type': 'Answer', text: answer },
-        })),
-      },
     ],
   }
 

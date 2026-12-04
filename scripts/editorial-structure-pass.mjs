@@ -16,11 +16,11 @@ const stopWords = new Set([
 ])
 
 const fallbackByTopic = {
-  health: ['blood-pressure-resistance-training-lifting', 'testosterone-muscle-building-science-2026'],
+  health: ['sleep-recovery-muscle-growth', 'deload-weeks-muscle-science'],
   supplement: ['best-supplements-strength-athletes', 'protein-muscle-growth-guide'],
   nutrition: ['protein-muscle-growth-guide', 'carbohydrates-muscle-growth-science'],
-  programming: ['training-fundamentals-muscle-growth', 'rest-periods-hypertrophy-science'],
-  product: ['best-workout-app-hypertrophy-2026', 'auto-progression-feature-muscle-growth'],
+  programming: ['training-volume-sets-muscle-growth-2026', 'rest-periods-hypertrophy-science'],
+  product: ['best-hypertrophy-app-ios-review', 'auto-progression-feature-muscle-growth'],
   general: ['complete-guide-muscle-building-2026', 'training-fundamentals-muscle-growth'],
 }
 

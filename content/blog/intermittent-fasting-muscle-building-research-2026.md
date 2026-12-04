@@ -51,7 +51,7 @@ Intermittent fasting is an optional eating schedule, not a muscle-building mecha
 
 ## Related reading
 
-- [Fasted vs Fed Training: What Recent Reviews Can and Cannot Show](/blog/fasted-vs-fed-training-2025-research)
+- [Fasted vs Fed Training: What Recent Reviews Can and Cannot Show](/blog/fasted-vs-fed-training-muscle-growth-2026/)
 - [Pre-Workout Meal Science: Fueling Training Without Food Rules](/blog/pre-workout-meal-science-fueling-training)
 - [Protein and Muscle Growth: A Practical Evidence Guide](/blog/protein-muscle-growth-guide)
 

@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_fitnotes_alternative&mt=8'
 
 export const metadata = {
-  title: 'FitNotes Alternative for iPhone | Import Workout CSV',
-  description: 'Export FitNotes workout history as CSV, review it in Surpass before saving, and continue training on iPhone with your historical lifts and weekly muscle targets.',
-  keywords: ['FitNotes alternative iPhone', 'import FitNotes CSV', 'FitNotes workout export', 'switch from FitNotes', 'workout history iPhone'],
+  title: 'FitNotes Alternative for iPhone',
+  description: 'Export FitNotes workout history as CSV, review it in Surpass before saving, and train on iPhone with adaptive next-set targets and 5-app CSV import.',
   alternates: { canonical: 'https://jacked.coach/fitnotes-alternative/' },
   openGraph: {
     title: 'Bring FitNotes Workout History to Surpass',
@@ -55,7 +54,7 @@ export default function FitNotesAlternativePage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_fitnotes_alternative"
     canonicalPath="/fitnotes-alternative"
-    heroImage="/marketing/screens/surpass-01-480.webp"
+    heroImage="/marketing/screens/surpass-web-01-480.webp"
     heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}

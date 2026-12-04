@@ -64,7 +64,7 @@ So next time you're tempted to skip the gym because your partner can't make it, 
 ## Related reading
 
 - [Unilateral Training: The Single-Limb Strategy for Faster Gains](/blog/unilateral-training-single-limb-gains)
-- [Beetroot Juice Nitrates: The Science Behind Muscle Performance](/blog/beetroot-juice-nitrates-muscle-performance)
+- [Beetroot Juice Nitrates: The Science Behind Muscle Performance](/blog/best-supplements-strength-athletes/)
 
 ## Limits of the evidence
 

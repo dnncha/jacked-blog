@@ -2,7 +2,7 @@ import AcquisitionLanding from './AcquisitionLanding'
 
 const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
 
-const PRICE_ANSWER = 'Logging, history, import and progress photos are free. Surpass Pro is $7.99 a month or $39.99 a year in the US, with a 7-day free trial on the annual plan. Apple shows your local price before you buy.'
+const PRICE_ANSWER = 'Logging, history, and CSV import are free. Surpass Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
 const NO_SCORE_ANSWER = 'No. Progress photos stay on your phone, with your last photo shown faintly as a guide so each one lines up. There is no score and no comparison with anyone else, only with your own past photos.'
 const VOLUME_SOURCE = 'Schoenfeld, Ogborn and Krieger, 2017'
 
@@ -11,8 +11,8 @@ export const PRIORITY_LANDINGS = {
     choice: 'Bigger arms',
     goal: 'bigger arms',
     campaign: 'seo_priority_bigger_arms',
-    image: '/marketing/priority/surpass-priority-arms.webp',
-    imageAlt: 'The Bigger arms card from the Surpass first screen, with the upper arms lit',
+    image: '/marketing/screens/surpass-web-03-480.webp',
+    imageAlt: 'Surpass Plan screen showing weekly muscle coverage targets and exercises',
     seoTitle: 'Bigger Arms Workout Plan for iPhone | Surpass',
     seoDescription: 'Pick Bigger arms in Surpass and get a training block that gives your biceps and triceps their own weekly set target, a weight and rep target for every set, and private photos that show the change.',
     keywords: ['bigger arms workout', 'how to get bigger arms', 'arm workout plan', 'biceps and triceps workout app', 'arm hypertrophy program'],
@@ -38,8 +38,8 @@ export const PRIORITY_LANDINGS = {
     choice: 'Wider shoulders',
     goal: 'wider shoulders',
     campaign: 'seo_priority_wider_shoulders',
-    image: '/marketing/priority/surpass-priority-shoulders.webp',
-    imageAlt: 'The Wider shoulders card from the Surpass first screen, with the shoulders lit',
+    image: '/marketing/screens/surpass-web-03-480.webp',
+    imageAlt: 'Surpass Plan screen highlighting Side Delts in the weekly muscle coverage map',
     seoTitle: 'Wider Shoulders Workout Plan for iPhone | Surpass',
     seoDescription: 'Pick Wider shoulders in Surpass and get a training block led by side-delt work, a weight and rep target for every set, and private photos that show your frame getting wider.',
     keywords: ['wider shoulders workout', 'how to get wider shoulders', 'side delt workout', 'shoulder workout plan', 'boulder shoulders program'],
@@ -65,8 +65,8 @@ export const PRIORITY_LANDINGS = {
     choice: 'More chest',
     goal: 'a bigger chest',
     campaign: 'seo_priority_more_chest',
-    image: '/marketing/priority/surpass-priority-chest.webp',
-    imageAlt: 'The More chest card from the Surpass first screen, with the chest lit',
+    image: '/marketing/screens/surpass-web-04-480.webp',
+    imageAlt: 'Surpass Today screen with Push A chest exercises and weekly chest set target',
     seoTitle: 'Bigger Chest Workout Plan for iPhone | Surpass',
     seoDescription: 'Pick More chest in Surpass and get a training block that gives your chest its own weekly set target, a weight and rep target for every set, and private photos that show the change.',
     keywords: ['bigger chest workout', 'how to build a bigger chest', 'chest workout plan', 'upper chest workout', 'chest hypertrophy program'],
@@ -92,8 +92,8 @@ export const PRIORITY_LANDINGS = {
     choice: 'Wider back',
     goal: 'a wider back',
     campaign: 'seo_priority_wider_back',
-    image: '/marketing/priority/surpass-priority-back.webp',
-    imageAlt: 'The Wider back card from the Surpass first screen, with the upper back lit',
+    image: '/marketing/screens/surpass-web-05-480.webp',
+    imageAlt: 'Surpass Barbell Row progression chart and weekly Rep & Load Ladder',
     seoTitle: 'Wider Back and V-Taper Workout Plan for iPhone | Surpass',
     seoDescription: 'Pick Wider back in Surpass and get a training block that gives your lats their own weekly set target, a weight and rep target for every set, and private photos that show your V-taper.',
     keywords: ['wider back workout', 'v taper workout', 'lat workout plan', 'how to get a wider back', 'back width exercises'],
@@ -119,8 +119,8 @@ export const PRIORITY_LANDINGS = {
     choice: 'Better whole frame',
     goal: 'a bigger upper body',
     campaign: 'seo_priority_whole_frame',
-    image: '/marketing/priority/surpass-priority-whole-frame.webp',
-    imageAlt: 'The Better whole frame card from the Surpass first screen, showing a lifter in a black T-shirt',
+    image: '/marketing/screens/surpass-web-04-480.webp',
+    imageAlt: 'Surpass Today screen showing Push A upper-body exercises and weekly set bars',
     seoTitle: 'Aesthetic Physique Workout Plan for iPhone | Surpass',
     seoDescription: 'Pick Better whole frame in Surpass and get a training block that builds chest, back and shoulders together, with a weight and rep target for every set and private photos that show the change.',
     keywords: ['aesthetic physique workout plan', 'upper body hypertrophy program', 'v taper workout plan', 'physique workout app', 'build a bigger upper body'],
@@ -152,7 +152,6 @@ export function priorityMetadata(slug) {
   return {
     title: { absolute: page.seoTitle },
     description: page.seoDescription,
-    keywords: page.keywords,
     alternates: { canonical: url },
     openGraph: {
       title: page.seoTitle,
@@ -177,7 +176,7 @@ export function PriorityLandingPage({ slug }) {
     { title: 'Check it showing', copy: `Take ${page.poses} progress photos lined up with your last ones and compare them side by side. Your photos stay on your phone.` },
   ]
   const faqs = [
-    { question: `How many sets a week does it take to build ${page.goal}?`, answer: `Research on weekly volume favours roughly 10 or more hard sets per muscle a week for growth (${VOLUME_SOURCE}). Surpass starter plans give each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and Today shows how many are left.` },
+    { question: `How many sets a week does it take to build ${page.goal}?`, answer: `Research on weekly volume favors roughly 10 or more hard sets per muscle a week for growth (${VOLUME_SOURCE}). Surpass starter plans give each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and Today shows how many are left.` },
     { question: 'Which exercises should I use?', answer: page.exercises },
     page.extraFaq,
     { question: 'Does Surpass rate my physique from a photo?', answer: NO_SCORE_ANSWER },
@@ -207,7 +206,7 @@ export function PriorityLandingPage({ slug }) {
     flowIntro="The choice you make on the first screen decides where your extra sets go all block."
     comparison={page.comparison}
     comparisonTitle="A generic split, and a block built for one change."
-    comparisonIntro={`Most programmes spread sets evenly. A ${page.choice} block puts them where you want the change to show.`}
+    comparisonIntro={`Most programs spread sets evenly. A ${page.choice} block puts them where you want the change to show.`}
     comparisonLabel={`Generic split and Surpass ${page.choice} block comparison`}
     comparisonMomentLabel="Moment"
     comparisonLeftLabel="Generic split"

@@ -1,6 +1,10 @@
 # Atlas origin for the Surpass static site (jacked.coach).
 # Releases: /opt/jacked/releases/<stamp>-<sha>; live = /opt/jacked/current symlink.
 # Do not add blocks for Tankful, Bronora, StatementCSV, or Super Time.
+http://www.jacked.coach {
+	redir https://jacked.coach{uri} 301
+}
+
 www.jacked.coach {
 	redir https://jacked.coach{uri} 301
 }
@@ -26,38 +30,226 @@ jacked.coach {
 		-Server
 	}
 
-	@immutable path /_next/static/*
+	@immutable path /_next/static/* /marketing/screens/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
+	@static_assets path /home.css /marketing/* /og-image.png /icon-*.png /favicon* /apple-touch-icon.png
+	header @static_assets Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
 	@html path / *.html */
 	header @html Cache-Control "public, max-age=300, must-revalidate"
 
-	# Legacy slug redirects (ported from .do/app.yaml)
-	@legacy0 path /blog/beta-ecdysterone-muscle-growth /blog/beta-ecdysterone-muscle-growth/
-	redir @legacy0 /blog/beta-ecdysterone-muscle-anabolic-research/ 301
-	@legacy1 path /blog/creatine-loading-phase-necessary /blog/creatine-loading-phase-necessary/
-	redir @legacy1 /blog/creatine-loading-phase-necessary-research/ 301
-	@legacy2 path /blog/gut-microbiome-muscle-building-probiotics-2026 /blog/gut-microbiome-muscle-building-probiotics-2026/
-	redir @legacy2 /blog/gut-muscle-axis-microbiome-muscle-building/ 301
-	@legacy3 path /blog/gut-microbiome-muscle-growth-science /blog/gut-microbiome-muscle-growth-science/
-	redir @legacy3 /blog/gut-muscle-axis-microbiome-muscle-building/ 301
-	@legacy4 path /blog/muscle-memory-hypertrophy-detraining-science /blog/muscle-memory-hypertrophy-detraining-science/
-	redir @legacy4 /blog/muscle-memory-myonuclei-retention-science/ 301
-	@legacy5 path /blog/muscle-memory-science-gains-faster /blog/muscle-memory-science-gains-faster/
-	redir @legacy5 /blog/muscle-memory-myonuclei-retention-science/ 301
-	@legacy6 path /blog/strong-to-jacked-import-guide /blog/strong-to-jacked-import-guide/
-	redir @legacy6 /blog/strong-to-surpass-import-guide/ 301
-	@legacy7 path /blog/import-hevy-to-jacked /blog/import-hevy-to-jacked/
-	redir @legacy7 /blog/import-hevy-to-surpass/ 301
-	@legacy8 path /blog/jacked-competitor-analysis-2026 /blog/jacked-competitor-analysis-2026/
-	redir @legacy8 /blog/surpass-competitor-analysis-2026/ 301
-	@legacy9 path /blog/exercise-selection-architecture-hypertrophy /blog/exercise-selection-architecture-hypertrophy/
-	redir @legacy9 /blog/muscle-architecture-hypertrophy-science/ 301
-	@legacy10 path /blog/concurrent-training-interference-effect-muscle-growth /blog/concurrent-training-interference-effect-muscle-growth/
-	redir @legacy10 /blog/concurrent-training-interference-effect-2026/ 301
-	@legacy11 path /blog/recovery-technologies-muscle-growth-2026 /blog/recovery-technologies-muscle-growth-2026/
-	redir @legacy11 /blog/recovery-technologies-muscle-building-science/ 301
-	@legacy12 path /api/feed /api/feed/
-	redir @legacy12 /feed.xml 301
+	# Legacy slug redirects (1-hop 301s)
+	@legacy0 path /blog/creatine-loading-phase-necessary /blog/creatine-loading-phase-necessary/
+	redir @legacy0 /blog/creatine-loading-phase-necessary-research/ 301
+	@legacy1 path /blog/muscle-memory-hypertrophy-detraining-science /blog/muscle-memory-hypertrophy-detraining-science/
+	redir @legacy1 /blog/muscle-memory-myonuclei-retention-science/ 301
+	@legacy2 path /blog/muscle-memory-science-gains-faster /blog/muscle-memory-science-gains-faster/
+	redir @legacy2 /blog/muscle-memory-myonuclei-retention-science/ 301
+	@legacy3 path /blog/exercise-selection-architecture-hypertrophy /blog/exercise-selection-architecture-hypertrophy/
+	redir @legacy3 /blog/muscle-architecture-hypertrophy-science/ 301
+	@legacy4 path /blog/concurrent-training-interference-effect-muscle-growth /blog/concurrent-training-interference-effect-muscle-growth/
+	redir @legacy4 /blog/concurrent-training-interference-effect-2026/ 301
+	@legacy5 path /blog/recovery-technologies-muscle-growth-2026 /blog/recovery-technologies-muscle-growth-2026/
+	redir @legacy5 /blog/recovery-technologies-muscle-building-science/ 301
+	@pruned6 path /blog/air-pollution-muscle-building-outdoor-training /blog/air-pollution-muscle-building-outdoor-training/
+	redir @pruned6 /blog/ 301
+	@pruned7 path /blog/alcohol-muscle-growth-mtor-pathway-science /blog/alcohol-muscle-growth-mtor-pathway-science/
+	redir @pruned7 /blog/ 301
+	@pruned8 path /blog/alpha-lipoic-acid-lifters-insulin /blog/alpha-lipoic-acid-lifters-insulin/
+	redir @pruned8 /blog/best-supplements-strength-athletes/ 301
+	@pruned9 path /blog/ashwagandha-strength-training-supplement-science-2026 /blog/ashwagandha-strength-training-supplement-science-2026/
+	redir @pruned9 /blog/best-supplements-strength-athletes/ 301
+	@pruned10 path /blog/astaxanthin-supplementation-athletes /blog/astaxanthin-supplementation-athletes/
+	redir @pruned10 /blog/best-supplements-strength-athletes/ 301
+	@pruned11 path /blog/autoprogression-science-2026 /blog/autoprogression-science-2026/
+	redir @pruned11 /blog/auto-progression-feature-muscle-growth/ 301
+	@pruned12 path /blog/beetroot-juice-nitrates-muscle-performance /blog/beetroot-juice-nitrates-muscle-performance/
+	redir @pruned12 /blog/best-supplements-strength-athletes/ 301
+	@pruned13 path /blog/best-workout-app-hypertrophy-2026 /blog/best-workout-app-hypertrophy-2026/
+	redir @pruned13 /hypertrophy-app/ 301
+	@pruned14 path /blog/beta-alanine-strength-training-science-2026 /blog/beta-alanine-strength-training-science-2026/
+	redir @pruned14 /blog/best-supplements-strength-athletes/ 301
+	@pruned15 path /blog/beta-ecdysterone-muscle-anabolic-research /blog/beta-ecdysterone-muscle-anabolic-research/
+	redir @pruned15 /blog/best-supplements-strength-athletes/ 301
+	@pruned16 path /blog/beta-ecdysterone-muscle-growth /blog/beta-ecdysterone-muscle-growth/
+	redir @pruned16 /blog/best-supplements-strength-athletes/ 301
+	@pruned17 path /blog/betaine-supplementation-strength-power-science /blog/betaine-supplementation-strength-power-science/
+	redir @pruned17 /blog/best-supplements-strength-athletes/ 301
+	@pruned18 path /blog/blood-biomarkers-lifters-guide-2026 /blog/blood-biomarkers-lifters-guide-2026/
+	redir @pruned18 /blog/ 301
+	@pruned19 path /blog/blood-glucose-monitoring-lifters-cgm-muscle-building /blog/blood-glucose-monitoring-lifters-cgm-muscle-building/
+	redir @pruned19 /blog/ 301
+	@pruned20 path /blog/blood-pressure-resistance-training-lifting /blog/blood-pressure-resistance-training-lifting/
+	redir @pruned20 /blog/blood-flow-restriction-training-science/ 301
+	@pruned21 path /blog/bone-density-resistance-training-science /blog/bone-density-resistance-training-science/
+	redir @pruned21 /blog/ 301
+	@pruned22 path /blog/bpc-157-peptide-science-recovery-evidence /blog/bpc-157-peptide-science-recovery-evidence/
+	redir @pruned22 /blog/ 301
+	@pruned23 path /blog/circadian-training-timing-muscle-growth /blog/circadian-training-timing-muscle-growth/
+	redir @pruned23 /blog/chronotype-training-optimization/ 301
+	@pruned24 path /blog/citrulline-malate-pre-workout-science-2026 /blog/citrulline-malate-pre-workout-science-2026/
+	redir @pruned24 /blog/best-supplements-strength-athletes/ 301
+	@pruned25 path /blog/citrulline-supplementation-strength-training /blog/citrulline-supplementation-strength-training/
+	redir @pruned25 /blog/best-supplements-strength-athletes/ 301
+	@pruned26 path /blog/co2-tolerance-training-strength-lifts /blog/co2-tolerance-training-strength-lifts/
+	redir @pruned26 /blog/breathing-techniques-strength-training-science/ 301
+	@pruned27 path /blog/collagen-peptides-muscle-tendon-stiffness-2025 /blog/collagen-peptides-muscle-tendon-stiffness-2025/
+	redir @pruned27 /blog/best-supplements-strength-athletes/ 301
+	@pruned28 path /blog/coq10-strength-athletes-mitochondria /blog/coq10-strength-athletes-mitochondria/
+	redir @pruned28 /blog/best-supplements-strength-athletes/ 301
+	@pruned29 path /blog/cortisol-muscle-growth-stress-hormone /blog/cortisol-muscle-growth-stress-hormone/
+	redir @pruned29 /blog/ 301
+	@pruned30 path /blog/dileucine-supplement-muscle-protein-synthesis-research /blog/dileucine-supplement-muscle-protein-synthesis-research/
+	redir @pruned30 /blog/best-supplements-strength-athletes/ 301
+	@pruned31 path /blog/effective-training-volume-quality-not-quantity /blog/effective-training-volume-quality-not-quantity/
+	redir @pruned31 /blog/training-volume-sets-muscle-growth-2026/ 301
+	@pruned32 path /blog/electrical-muscle-stimulation-ems-training-hypertrophy /blog/electrical-muscle-stimulation-ems-training-hypertrophy/
+	redir @pruned32 /blog/ 301
+	@pruned33 path /blog/epicatechin-cocoa-flavanol-muscle-growth /blog/epicatechin-cocoa-flavanol-muscle-growth/
+	redir @pruned33 /blog/best-supplements-strength-athletes/ 301
+	@pruned34 path /blog/estrogen-muscle-building-hormone-science /blog/estrogen-muscle-building-hormone-science/
+	redir @pruned34 /blog/ 301
+	@pruned35 path /blog/exercise-order-pre-exhaustion-science /blog/exercise-order-pre-exhaustion-science/
+	redir @pruned35 /blog/exercise-order-hypertrophy-programming/ 301
+	@pruned36 path /blog/exerkines-muscle-signaling-molecules-2026 /blog/exerkines-muscle-signaling-molecules-2026/
+	redir @pruned36 /blog/ 301
+	@pruned37 path /blog/fasted-vs-fed-training-2025-research /blog/fasted-vs-fed-training-2025-research/
+	redir @pruned37 /blog/fasted-vs-fed-training-muscle-growth-2026/ 301
+	@pruned38 path /blog/glp-1-muscle-preservation-science-2026 /blog/glp-1-muscle-preservation-science-2026/
+	redir @pruned38 /blog/ 301
+	@pruned39 path /blog/glycine-supplementation-lifters-science /blog/glycine-supplementation-lifters-science/
+	redir @pruned39 /blog/best-supplements-strength-athletes/ 301
+	@pruned40 path /blog/gut-microbiome-muscle-building-probiotics-2026 /blog/gut-microbiome-muscle-building-probiotics-2026/
+	redir @pruned40 /blog/ 301
+	@pruned41 path /blog/gut-microbiome-muscle-growth-science /blog/gut-microbiome-muscle-growth-science/
+	redir @pruned41 /blog/ 301
+	@pruned42 path /blog/gut-muscle-axis-microbiome-muscle-building /blog/gut-muscle-axis-microbiome-muscle-building/
+	redir @pruned42 /blog/ 301
+	@pruned43 path /blog/heat-shock-proteins-muscle-growth-2026 /blog/heat-shock-proteins-muscle-growth-2026/
+	redir @pruned43 /blog/heat-training-muscle-growth-science-2026/ 301
+	@pruned44 path /blog/hevy-import-guide /blog/hevy-import-guide/
+	redir @pruned44 /import-hevy/ 301
+	@pruned45 path /blog/hgh-boosters-natural-compounds-lifters /blog/hgh-boosters-natural-compounds-lifters/
+	redir @pruned45 /blog/ 301
+	@pruned46 path /blog/hmb-supplementation-muscle-building-2026 /blog/hmb-supplementation-muscle-building-2026/
+	redir @pruned46 /blog/best-supplements-strength-athletes/ 301
+	@pruned47 path /blog/hmb-supplementation-strength-athletes /blog/hmb-supplementation-strength-athletes/
+	redir @pruned47 /blog/best-supplements-strength-athletes/ 301
+	@pruned48 path /blog/immune-cell-muscle-repair-discovery-2026 /blog/immune-cell-muscle-repair-discovery-2026/
+	redir @pruned48 /blog/ 301
+	@pruned49 path /blog/import-hevy-to-jacked /blog/import-hevy-to-jacked/
+	redir @pruned49 /import-hevy/ 301
+	@pruned50 path /blog/import-hevy-to-surpass /blog/import-hevy-to-surpass/
+	redir @pruned50 /import-hevy/ 301
+	@pruned51 path /blog/insulin-muscle-building-science /blog/insulin-muscle-building-science/
+	redir @pruned51 /blog/ 301
+	@pruned52 path /blog/ischemic-preconditioning-strength-lifts-blood-flow /blog/ischemic-preconditioning-strength-lifts-blood-flow/
+	redir @pruned52 /blog/ 301
+	@pruned53 path /blog/isometric-training-tendon-strength-muscle /blog/isometric-training-tendon-strength-muscle/
+	redir @pruned53 /blog/tendon-training-science-weak-link-gains/ 301
+	@pruned54 path /blog/jacked-competitor-analysis-2026 /blog/jacked-competitor-analysis-2026/
+	redir @pruned54 /surpass-vs-hevy/ 301
+	@pruned55 path /blog/l-carnitine-supplementation-strength-hypertrophy /blog/l-carnitine-supplementation-strength-hypertrophy/
+	redir @pruned55 /blog/best-supplements-strength-athletes/ 301
+	@pruned56 path /blog/lean-pork-muscle-protein-synthesis-2025 /blog/lean-pork-muscle-protein-synthesis-2025/
+	redir @pruned56 /blog/protein-muscle-growth-guide/ 301
+	@pruned57 path /blog/lean-vs-fatty-meat-2025-research /blog/lean-vs-fatty-meat-2025-research/
+	redir @pruned57 /blog/protein-muscle-growth-guide/ 301
+	@pruned58 path /blog/lifting-joint-pain-arthritis-science /blog/lifting-joint-pain-arthritis-science/
+	redir @pruned58 /blog/ 301
+	@pruned59 path /blog/liver-muscle-axis-gains /blog/liver-muscle-axis-gains/
+	redir @pruned59 /blog/ 301
+	@pruned60 path /blog/magnesium-strength-training-mineral-gains /blog/magnesium-strength-training-mineral-gains/
+	redir @pruned60 /blog/best-supplements-strength-athletes/ 301
+	@pruned61 path /blog/magnesium-supplementation-strength-athletes /blog/magnesium-supplementation-strength-athletes/
+	redir @pruned61 /blog/best-supplements-strength-athletes/ 301
+	@pruned62 path /blog/melatonin-muscle-recovery-lifters-science /blog/melatonin-muscle-recovery-lifters-science/
+	redir @pruned62 /blog/best-supplements-strength-athletes/ 301
+	@pruned63 path /blog/menstrual-cycle-training-muscle-growth /blog/menstrual-cycle-training-muscle-growth/
+	redir @pruned63 /blog/women-men-muscle-building-2025-research/ 301
+	@pruned64 path /blog/mike-mentzer-high-intensity-training-2026 /blog/mike-mentzer-high-intensity-training-2026/
+	redir @pruned64 /blog/mike-mentzer-heavy-duty-training-science-2026/ 301
+	@pruned65 path /blog/mind-muscle-connection-science-hypertrophy /blog/mind-muscle-connection-science-hypertrophy/
+	redir @pruned65 /blog/mind-muscle-connection-science/ 301
+	@pruned66 path /blog/muscle-quality-echogenicity-ultrasound-gains /blog/muscle-quality-echogenicity-ultrasound-gains/
+	redir @pruned66 /blog/ 301
+	@pruned67 path /blog/myokines-muscle-endocrine-organ /blog/myokines-muscle-endocrine-organ/
+	redir @pruned67 /blog/ 301
+	@pruned68 path /blog/nac-supplementation-exercise-performance /blog/nac-supplementation-exercise-performance/
+	redir @pruned68 /blog/best-supplements-strength-athletes/ 301
+	@pruned69 path /blog/nicotinamide-riboside-nad-muscle-health /blog/nicotinamide-riboside-nad-muscle-health/
+	redir @pruned69 /blog/best-supplements-strength-athletes/ 301
+	@pruned70 path /blog/omega-3-fatty-acids-muscle-growth-2026 /blog/omega-3-fatty-acids-muscle-growth-2026/
+	redir @pruned70 /blog/best-supplements-strength-athletes/ 301
+	@pruned71 path /blog/optimal-set-volume-2025-research /blog/optimal-set-volume-2025-research/
+	redir @pruned71 /blog/training-volume-sets-muscle-growth-2026/ 301
+	@pruned72 path /blog/photobiomodulation-low-level-laser-therapy-muscle-science /blog/photobiomodulation-low-level-laser-therapy-muscle-science/
+	redir @pruned72 /blog/ 301
+	@pruned73 path /blog/pqq-supplementation-mitochondrial-muscle-health /blog/pqq-supplementation-mitochondrial-muscle-health/
+	redir @pruned73 /blog/best-supplements-strength-athletes/ 301
+	@pruned74 path /blog/protein-optimization-muscle-growth /blog/protein-optimization-muscle-growth/
+	redir @pruned74 /blog/protein-muscle-growth-guide/ 301
+	@pruned75 path /blog/proximity-to-failure-hypertrophy-2026 /blog/proximity-to-failure-hypertrophy-2026/
+	redir @pruned75 /blog/training-to-failure-proximity/ 301
+	@pruned76 path /blog/red-light-therapy-muscle-growth-science /blog/red-light-therapy-muscle-growth-science/
+	redir @pruned76 /blog/ 301
+	@pruned77 path /blog/resistance-training-hypoxia-altitude-muscle-growth /blog/resistance-training-hypoxia-altitude-muscle-growth/
+	redir @pruned77 /blog/ 301
+	@pruned78 path /blog/resistance-training-mental-health-brain-aging-2026 /blog/resistance-training-mental-health-brain-aging-2026/
+	redir @pruned78 /blog/ 301
+	@pruned79 path /blog/rest-intervals-hypertrophy-science /blog/rest-intervals-hypertrophy-science/
+	redir @pruned79 /blog/rest-periods-hypertrophy-science/ 301
+	@pruned80 path /blog/sleep-deprivation-muscle-protein-synthesis /blog/sleep-deprivation-muscle-protein-synthesis/
+	redir @pruned80 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned81 path /blog/sleep-growth-hormone-brain-circuits-2026 /blog/sleep-growth-hormone-brain-circuits-2026/
+	redir @pruned81 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned82 path /blog/sleep-growth-hormone-circuit-2025 /blog/sleep-growth-hormone-circuit-2025/
+	redir @pruned82 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned83 path /blog/sleep-growth-hormone-circuit-muscle-building-2025 /blog/sleep-growth-hormone-circuit-muscle-building-2025/
+	redir @pruned83 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned84 path /blog/sleep-hormones-muscle-growth /blog/sleep-hormones-muscle-growth/
+	redir @pruned84 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned85 path /blog/sodium-bicarbonate-ergogenic-aid-performance /blog/sodium-bicarbonate-ergogenic-aid-performance/
+	redir @pruned85 /blog/best-supplements-strength-athletes/ 301
+	@pruned86 path /blog/spermidine-supplementation-muscle-autophagy /blog/spermidine-supplementation-muscle-autophagy/
+	redir @pruned86 /blog/best-supplements-strength-athletes/ 301
+	@pruned87 path /blog/stanford-cartilage-regeneration-lifters-joints-2026 /blog/stanford-cartilage-regeneration-lifters-joints-2026/
+	redir @pruned87 /blog/ 301
+	@pruned88 path /blog/strong-to-jacked-import-guide /blog/strong-to-jacked-import-guide/
+	redir @pruned88 /import-strong/ 301
+	@pruned89 path /blog/strong-to-surpass-import-guide /blog/strong-to-surpass-import-guide/
+	redir @pruned89 /import-strong/ 301
+	@pruned90 path /blog/surpass-competitor-analysis-2026 /blog/surpass-competitor-analysis-2026/
+	redir @pruned90 /surpass-vs-hevy/ 301
+	@pruned91 path /blog/tart-cherry-juice-precovery-science /blog/tart-cherry-juice-precovery-science/
+	redir @pruned91 /blog/ 301
+	@pruned92 path /blog/taurine-supplementation-fitness-performance-2026 /blog/taurine-supplementation-fitness-performance-2026/
+	redir @pruned92 /blog/best-supplements-strength-athletes/ 301
+	@pruned93 path /blog/testosterone-muscle-building-science-2026 /blog/testosterone-muscle-building-science-2026/
+	redir @pruned93 /blog/ 301
+	@pruned94 path /blog/thyroid-hormones-muscle-building-metabolism /blog/thyroid-hormones-muscle-building-metabolism/
+	redir @pruned94 /blog/ 301
+	@pruned95 path /blog/tongkat-ali-testosterone-supplementation-lifters /blog/tongkat-ali-testosterone-supplementation-lifters/
+	redir @pruned95 /blog/best-supplements-strength-athletes/ 301
+	@pruned96 path /blog/training-while-sleep-deprived-lifting-science /blog/training-while-sleep-deprived-lifting-science/
+	redir @pruned96 /blog/sleep-recovery-muscle-growth/ 301
+	@pruned97 path /blog/urolithin-a-mitophagy-muscle-health /blog/urolithin-a-mitophagy-muscle-health/
+	redir @pruned97 /blog/best-supplements-strength-athletes/ 301
+	@pruned98 path /blog/vagal-tone-training-recovery /blog/vagal-tone-training-recovery/
+	redir @pruned98 /blog/ 301
+	@pruned99 path /blog/vitamin-d-muscle-building-strength-science /blog/vitamin-d-muscle-building-strength-science/
+	redir @pruned99 /blog/best-supplements-strength-athletes/ 301
+	@pruned100 path /blog/vitamin-d-supplementation-strength-athletes /blog/vitamin-d-supplementation-strength-athletes/
+	redir @pruned100 /blog/best-supplements-strength-athletes/ 301
+	@pruned101 path /blog/vitamin-k2-strength-athletes-bone-health /blog/vitamin-k2-strength-athletes-bone-health/
+	redir @pruned101 /blog/best-supplements-strength-athletes/ 301
+	@pruned102 path /blog/what-women-want-muscular-men-science /blog/what-women-want-muscular-men-science/
+	redir @pruned102 /blog/ 301
+	@pruned103 path /blog/workout-app-not-building-muscle /blog/workout-app-not-building-muscle/
+	redir @pruned103 /workout-tracker/ 301
+	@pruned104 path /blog/zinc-muscle-building-testosterone-science /blog/zinc-muscle-building-testosterone-science/
+	redir @pruned104 /blog/best-supplements-strength-athletes/ 301
+	@legacy_feed path /api/feed /api/feed/
+	redir @legacy_feed /feed.xml 301
 
 	# Static export serves HTML at trailing-slash directories. Leave files and Next assets alone.
 	@noslash {

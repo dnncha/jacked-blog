@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import LibraryStyles from '../../library/LibraryStyles'
+import MuscleDiagram from '../../library/MuscleDiagram'
 import {
   SITE,
   equipmentLabel,
@@ -18,7 +19,7 @@ export function generateStaticParams() {
 }
 
 function titleFor(page) {
-  return `${page.primary.length} Best ${page.name} Exercises (With Form Tips)`
+  return `${page.primary.length} Best ${page.name} Exercises`
 }
 
 function descriptionFor(page) {
@@ -63,7 +64,7 @@ export default async function MusclePage({ params }) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-          { '@type': 'ListItem', position: 2, name: 'Exercises', item: `${SITE}/exercises/` },
+          { '@type': 'ListItem', position: 2, name: 'Muscles', item: `${SITE}/muscles/` },
           { '@type': 'ListItem', position: 3, name: `${page.name} exercises`, item: url },
         ],
       },
@@ -86,6 +87,8 @@ export default async function MusclePage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className="lib-wrap lib-crumbs" aria-label="Breadcrumb">
+        <Link href="/muscles">Muscles</Link>
+        <span aria-hidden="true">/</span>
         <Link href="/exercises">Exercises</Link>
       </nav>
 
@@ -97,6 +100,9 @@ export default async function MusclePage({ params }) {
             {primary.length} exercises that train the {page.name.toLowerCase()} directly, compound lifts first. Pick one or two that
             suit your gym and train them hard and consistently. Steady progress on a few lifts beats rotating through all of them.
           </p>
+          <div style={{ marginTop: 18, maxWidth: 300 }}>
+            <MuscleDiagram primary={[page.key]} secondary={[]} />
+          </div>
         </div>
         <div className="lib-cta">
           <strong>Program it, then beat it</strong>
@@ -150,7 +156,7 @@ export default async function MusclePage({ params }) {
           <div className="lib-bars">
             {programVolume.map(({ program, sets }) => (
               <div className="lib-bar" key={program.slug}>
-                <Link href={`/programs/${program.slug}`} style={{ color: '#d9d2c4' }}>{program.h1.replace(/ \(.*\)$/, '')}</Link>
+                <Link href={`/programs/${program.slug}`} style={{ color: '#F2F4F8' }}>{program.h1.replace(/ \(.*\)$/, '')}</Link>
                 <div className="lib-bar-track"><div className="lib-bar-fill" style={{ width: `${Math.min(100, (sets / programVolume[0].sets) * 100)}%` }} /></div>
                 <span>{sets}</span>
               </div>

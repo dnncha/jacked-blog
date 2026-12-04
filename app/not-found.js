@@ -19,28 +19,28 @@ export default function NotFound() {
         minHeight: '62vh',
         margin: '0 auto',
         padding: 'clamp(72px, 13vw, 150px) 0 90px',
-        color: '#f5f1e8',
+        color: '#F2F4F8',
       }}
     >
-      <p style={{ margin: 0, color: '#e2c95f', fontSize: '0.75rem', fontWeight: 850, letterSpacing: '0.16em' }}>
-        SURPASS / 404
+      <p style={{ margin: 0, color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>
+        Surpass / 404
       </p>
-      <h1 style={{ maxWidth: '700px', margin: '18px 0 18px', fontSize: 'clamp(3rem, 8vw, 6.8rem)', lineHeight: 0.92, letterSpacing: '-0.055em' }}>
+      <h1 style={{ maxWidth: '700px', margin: '14px 0 18px', fontSize: 'clamp(2.5rem, 6vw, 4.8rem)', lineHeight: 0.96, letterSpacing: '-0.025em' }}>
         That page missed the set.
       </h1>
-      <p style={{ maxWidth: '600px', margin: 0, color: '#bcb6a8', fontSize: '1.16rem', lineHeight: 1.7 }}>
+      <p style={{ maxWidth: '600px', margin: 0, color: '#A8B3C2', fontSize: '1.12rem', lineHeight: 1.65 }}>
         The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Surpass on iPhone.
       </p>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 30 }}>
         <Link
           href="/"
-          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 18px', borderRadius: 10, background: '#e2c95f', color: '#17150f', fontWeight: 850, textDecoration: 'none' }}
+          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 20px', borderRadius: 10, background: '#FFD60A', color: '#050507', fontWeight: 800, textDecoration: 'none' }}
         >
           Back to Surpass
         </Link>
         <Link
           href="/tools"
-          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 18px', border: '1px solid rgba(245,241,232,0.2)', borderRadius: 10, color: '#f5f1e8', fontWeight: 750, textDecoration: 'none' }}
+          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 20px', border: '1px solid #2A2E38', background: '#12141A', borderRadius: 10, color: '#F2F4F8', fontWeight: 700, textDecoration: 'none' }}
         >
           Browse training tools
         </Link>
@@ -50,7 +50,7 @@ export default function NotFound() {
           rel="noopener noreferrer"
           data-global-cta="404_store"
           data-app-store-placement="not_found"
-          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 18px', border: '1px solid rgba(226,201,95,0.48)', borderRadius: 10, color: '#e2c95f', fontWeight: 800, textDecoration: 'none' }}
+          style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 20px', border: '1px solid #2A2E38', background: '#12141A', borderRadius: 10, color: '#FFD60A', fontWeight: 750, textDecoration: 'none' }}
         >
           Get the iPhone app
         </a>

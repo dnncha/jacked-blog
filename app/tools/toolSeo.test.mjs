@@ -42,6 +42,14 @@ const fitNotesTools = relatedToolsForArticle({
 
 assert.equal(fitNotesTools[0].slug, 'fitnotes-csv-import-checker')
 
+const offTopicTools = relatedToolsForArticle({
+  title: 'Gym Etiquette and Re-Racking Dumbbells',
+  excerpt: 'Put weights back in order so the next person can find the right pair cleanly.',
+  category: 'Culture',
+  slug: 'gym-etiquette-re-racking',
+})
+assert.deepEqual(offTopicTools, [], 'unrelated articles must not force fallback calculator links')
+
 const notes = toolQualityNotes({ type: 'hevy', name: 'Hevy Import Checker' })
 assert.match(notes.method, /browser/i)
 assert.match(notes.privacy, /Nothing is uploaded/i)

@@ -70,7 +70,7 @@ Bracing raises trunk muscle activity and can increase IAP in laboratory tasks. T
 ## Related reading
 
 - [Breathing Techniques for Heavy Lifts](/blog/breathing-techniques-strength-training-science)
-- [CO2 Tolerance and Strength Training](/blog/co2-tolerance-training-strength-lifts)
+- [CO2 Tolerance and Strength Training](/blog/breathing-techniques-strength-training-science/)
 - [Training Around Injuries](/blog/training-around-injuries-keep-gains-banged-up)
 
 ## Applying this article

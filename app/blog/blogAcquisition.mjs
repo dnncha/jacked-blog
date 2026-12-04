@@ -6,7 +6,7 @@ const intents = [
     key: 'workout_apps',
     pattern: /\b(apps?|tracker|tracking|workout log|logging|hevy|fitnotes|strong app|boostcamp|rp hypertrophy|import|alternative)\b/i,
     headline: 'Bring your workout history with you.',
-    copy: 'Surpass imports compatible Hevy, Strong, and FitNotes history, then keeps the previous result and next target inside the workout.',
+    copy: 'Surpass imports compatible CSV history from Hevy, Strong, FitNotes, JEFIT, and Boostcamp on device, then keeps your previous set and next target in view.',
     label: 'Import and train with Surpass',
   },
   {

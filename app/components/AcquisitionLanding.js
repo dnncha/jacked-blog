@@ -99,15 +99,6 @@ export default function AcquisitionLanding({
     return () => observer.disconnect()
   }, [])
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(({ question, answer }) => ({
-      '@type': 'Question',
-      name: question,
-      acceptedAnswer: { '@type': 'Answer', text: answer },
-    })),
-  }
   const pageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -135,12 +126,14 @@ export default function AcquisitionLanding({
     <div className="acquisition-page">
       <style>{`
         :root {
-          --acq-gold: #f5b935;
-          --acq-gold-bright: #ffd46a;
-          --acq-text: #fff8ea;
-          --acq-muted: #b8b0a2;
-          --acq-line: rgba(255, 248, 234, 0.14);
-          --acq-panel: #11110f;
+          --acq-gold: #FFD60A;
+          --acq-gold-bright: #ffe047;
+          --acq-text: #F2F4F8;
+          --acq-muted: #A8B3C2;
+          --acq-tertiary: #808A99;
+          --acq-line: #2A2E38;
+          --acq-panel: #12141A;
+          --acq-carbon: #1A1D24;
         }
 
         .acquisition-page,
@@ -148,7 +141,7 @@ export default function AcquisitionLanding({
 
         .acquisition-page {
           color: var(--acq-text);
-          background: #050505;
+          background: #050507;
         }
 
         .acquisition-wrap {
@@ -157,92 +150,89 @@ export default function AcquisitionLanding({
         }
 
         .acquisition-hero {
-          min-height: 690px;
+          min-height: 620px;
           display: grid;
           align-items: center;
           border-bottom: 1px solid var(--acq-line);
           background:
-            linear-gradient(90deg, rgba(3,3,3,0.98) 0%, rgba(3,3,3,0.82) 44%, rgba(3,3,3,0.28) 78%, rgba(3,3,3,0.18) 100%),
-            linear-gradient(180deg, transparent 52%, #050505 100%),
+            linear-gradient(90deg, rgba(5,5,7,0.98) 0%, rgba(5,5,7,0.88) 46%, rgba(5,5,7,0.34) 80%, rgba(5,5,7,0.18) 100%),
+            linear-gradient(180deg, transparent 52%, #050507 100%),
             var(--acq-hero-image) 68% center / cover no-repeat;
         }
 
         .acquisition-hero.screen {
           background:
-            linear-gradient(90deg, rgba(3,3,3,1) 0%, rgba(3,3,3,0.9) 46%, rgba(3,3,3,0.22) 72%, rgba(3,3,3,0.04) 100%),
-            linear-gradient(180deg, transparent 64%, #050505 100%),
+            linear-gradient(90deg, rgba(5,5,7,1) 0%, rgba(5,5,7,0.94) 48%, rgba(5,5,7,0.24) 74%, rgba(5,5,7,0.06) 100%),
+            linear-gradient(180deg, transparent 64%, #050507 100%),
             var(--acq-hero-image) calc(100% - 8vw) center / auto 82% no-repeat,
-            #050505;
+            #050507;
         }
 
-        .acquisition-hero-copy { max-width: 690px; padding: 76px 0 88px; }
+        .acquisition-hero-copy { max-width: 680px; padding: 64px 0 76px; }
 
         .acquisition-eyebrow {
-          margin: 0 0 16px;
+          margin: 0 0 12px;
           color: var(--acq-gold);
-          font-size: 0.8rem;
-          font-weight: 850;
-          letter-spacing: 0.13em;
-          text-transform: uppercase;
+          font-size: 0.85rem;
+          font-weight: 700;
         }
 
         .acquisition-hero h1 {
-          max-width: 780px;
+          max-width: 760px;
           margin: 0;
-          font-size: clamp(3rem, 7vw, 6rem);
-          line-height: 0.96;
-          letter-spacing: -0.055em;
-          font-weight: 950;
+          font-size: clamp(2.6rem, 6vw, 4.8rem);
+          line-height: 0.98;
+          letter-spacing: -0.028em;
+          font-weight: 850;
         }
 
         .acquisition-hero-copy > p:not(.acquisition-eyebrow) {
-          max-width: 650px;
-          margin: 24px 0 0;
+          max-width: 640px;
+          margin: 20px 0 0;
           color: var(--acq-muted);
-          font-size: clamp(1.05rem, 2vw, 1.22rem);
-          line-height: 1.65;
+          font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+          line-height: 1.62;
         }
 
-        .acquisition-actions { margin-top: 30px; }
+        .acquisition-actions { margin-top: 28px; }
 
         .acquisition-store-link {
           display: inline-flex;
           align-items: center;
           gap: 13px;
-          min-height: 62px;
+          min-height: 58px;
           padding: 0 22px;
-          border: 1px solid rgba(255,255,255,0.24);
-          border-radius: 10px;
+          border: 1px solid var(--acq-gold);
+          border-radius: 12px;
           color: #11100c;
-          background: linear-gradient(180deg, var(--acq-gold-bright), var(--acq-gold));
-          box-shadow: 0 16px 38px rgba(245,185,53,0.2);
+          background: var(--acq-gold);
           text-decoration: none;
-          font-size: 1.04rem;
-          font-weight: 850;
+          font-size: 1.02rem;
+          font-weight: 800;
         }
 
         .acquisition-store-link > svg { flex: 0 0 auto; }
-        .acquisition-store-link > span:last-child { display: grid; line-height: 1.12; }
-        .acquisition-store-link small { font-size: 0.68rem; font-weight: 730; }
+        .acquisition-store-link > span:last-child { display: grid; line-height: 1.15; }
+        .acquisition-store-link small { font-size: 0.74rem; font-weight: 700; color: #272419; }
 
         .acquisition-store-note {
-          margin: 13px 0 0;
-          color: #9d9689;
-          font-size: 0.84rem;
-          font-weight: 650;
+          margin: 12px 0 0;
+          color: var(--acq-tertiary);
+          font-size: 0.88rem;
+          font-weight: 600;
         }
 
-        .acquisition-section { padding: 88px 0; border-bottom: 1px solid var(--acq-line); }
-        .acquisition-section.soft { background: #0a0a09; }
+        .acquisition-section { padding: 72px 0; border-bottom: 1px solid var(--acq-line); }
+        .acquisition-section.soft { background: #0A0C10; }
 
-        .acquisition-heading { max-width: 740px; margin-bottom: 38px; }
+        .acquisition-heading { max-width: 740px; margin-bottom: 32px; }
         .acquisition-heading h2 {
           margin: 0;
-          font-size: clamp(2rem, 4vw, 3.4rem);
-          line-height: 1.06;
-          letter-spacing: -0.04em;
+          font-size: clamp(1.9rem, 3.6vw, 3rem);
+          line-height: 1.08;
+          letter-spacing: -0.025em;
         }
-        .acquisition-heading p { margin: 15px 0 0; color: var(--acq-muted); font-size: 1.04rem; }
+        .acquisition-heading p { margin: 14px 0 0; color: var(--acq-muted); font-size: 1.02rem; }
 
         .acquisition-benefits {
           display: grid;
@@ -251,73 +241,72 @@ export default function AcquisitionLanding({
         }
 
         .acquisition-card {
-          padding: 27px;
+          padding: 24px;
           border: 1px solid var(--acq-line);
-          border-radius: 12px;
-          background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.022));
+          border-radius: 14px;
+          background: var(--acq-panel);
         }
         .acquisition-card span {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          width: 38px;
-          height: 38px;
-          margin-bottom: 18px;
+          width: 36px;
+          height: 36px;
+          margin-bottom: 16px;
           border-radius: 8px;
-          color: #111;
+          color: #050507;
           background: var(--acq-gold);
-          font-weight: 900;
+          font-weight: 850;
         }
-        .acquisition-card h3 { margin: 0; font-size: 1.2rem; line-height: 1.25; }
-        .acquisition-card p { margin: 11px 0 0; color: var(--acq-muted); line-height: 1.65; }
+        .acquisition-card h3 { margin: 0; font-size: 1.16rem; line-height: 1.25; }
+        .acquisition-card p { margin: 10px 0 0; color: var(--acq-muted); line-height: 1.62; }
 
-        .acquisition-flow { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 56px; align-items: center; }
+        .acquisition-flow { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 48px; align-items: center; }
         .acquisition-photo {
           width: 100%;
-          min-height: 520px;
+          min-height: 500px;
           object-fit: cover;
           border: 1px solid var(--acq-line);
-          border-radius: 14px;
-          filter: saturate(0.8) contrast(1.05);
+          border-radius: 18px;
         }
         .acquisition-photo.screen {
-          max-height: 680px;
-          padding: 20px;
+          max-height: 660px;
+          padding: 16px;
           object-fit: contain;
-          background: #090a0c;
+          background: #0A0C10;
         }
-        .acquisition-steps { display: grid; gap: 12px; }
-        .acquisition-step { display: grid; grid-template-columns: 46px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--acq-line); }
-        .acquisition-step > strong { color: var(--acq-gold); font-size: 1.15rem; }
-        .acquisition-step h3 { margin: 0; font-size: 1.12rem; }
+        .acquisition-steps { display: grid; gap: 10px; }
+        .acquisition-step { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--acq-line); }
+        .acquisition-step > strong { color: var(--acq-gold); font-size: 1.12rem; }
+        .acquisition-step h3 { margin: 0; font-size: 1.1rem; }
         .acquisition-step p { margin: 6px 0 0; color: var(--acq-muted); }
 
-        .acquisition-comparison { overflow: hidden; border: 1px solid var(--acq-line); border-radius: 12px; }
+        .acquisition-comparison { overflow: hidden; border: 1px solid var(--acq-line); border-radius: 14px; background: var(--acq-panel); }
         .acquisition-comparison-row { display: grid; grid-template-columns: 0.72fr 1fr 1fr; }
         .acquisition-comparison-row + .acquisition-comparison-row { border-top: 1px solid var(--acq-line); }
-        .acquisition-comparison-row > * { padding: 19px 22px; }
+        .acquisition-comparison-row > * { padding: 18px 20px; }
         .acquisition-comparison-row > * + * { border-left: 1px solid var(--acq-line); }
-        .acquisition-comparison-row strong { color: #f7f0df; }
+        .acquisition-comparison-row strong { color: var(--acq-text); }
         .acquisition-comparison-row span { color: var(--acq-muted); }
-        .acquisition-comparison-head { background: #171512; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 850; }
+        .acquisition-comparison-head { background: var(--acq-carbon); font-size: 0.84rem; font-weight: 750; }
         .acquisition-comparison-head > *:last-child { color: var(--acq-gold); }
 
-        .acquisition-sources { margin-top: 22px; color: var(--acq-muted); font-size: 0.86rem; }
+        .acquisition-sources { margin-top: 22px; color: var(--acq-tertiary); font-size: 0.88rem; }
         .acquisition-sources p { margin: 0 0 8px; }
         .acquisition-sources ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; }
         .acquisition-sources a { color: var(--acq-muted); text-decoration: underline; text-underline-offset: 3px; }
 
         .acquisition-faq { display: grid; gap: 10px; }
-        .acquisition-faq details { padding: 21px 23px; border: 1px solid var(--acq-line); border-radius: 10px; background: var(--acq-panel); }
-        .acquisition-faq summary { cursor: pointer; font-weight: 800; }
+        .acquisition-faq details { padding: 18px 22px; border: 1px solid var(--acq-line); border-radius: 12px; background: var(--acq-panel); }
+        .acquisition-faq summary { cursor: pointer; font-weight: 750; color: var(--acq-text); }
         .acquisition-faq p { margin: 12px 0 0; color: var(--acq-muted); }
 
-        .acquisition-related { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
-        .acquisition-related a { padding: 9px 13px; border: 1px solid var(--acq-line); border-radius: 999px; color: #e8d67b; text-decoration: none; font-size: 0.88rem; font-weight: 720; }
+        .acquisition-related { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
+        .acquisition-related a { padding: 9px 14px; border: 1px solid var(--acq-line); background: var(--acq-panel); border-radius: 999px; color: var(--acq-gold); text-decoration: none; font-size: 0.88rem; font-weight: 700; }
 
-        .acquisition-final { padding: 96px 0; text-align: center; background: radial-gradient(circle at 50% 20%, rgba(245,185,53,0.13), transparent 28rem), #050505; }
-        .acquisition-final h2 { max-width: 760px; margin: 0 auto; font-size: clamp(2.2rem, 5vw, 4.3rem); line-height: 1; letter-spacing: -0.045em; }
-        .acquisition-final p { max-width: 620px; margin: 20px auto 28px; color: var(--acq-muted); font-size: 1.08rem; }
+        .acquisition-final { padding: 84px 0; text-align: center; background: #050507; }
+        .acquisition-final h2 { max-width: 760px; margin: 0 auto; font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1.04; letter-spacing: -0.025em; }
+        .acquisition-final p { max-width: 620px; margin: 18px auto 26px; color: var(--acq-muted); font-size: 1.06rem; }
 
         .acquisition-mobile-dock {
           display: none;
@@ -333,28 +322,28 @@ export default function AcquisitionLanding({
         @media (max-width: 820px) {
           .acquisition-page { padding-bottom: 78px; }
           .acquisition-hero {
-            min-height: 620px;
+            min-height: 580px;
             background:
-              linear-gradient(180deg, rgba(3,3,3,0.9) 0%, rgba(3,3,3,0.84) 70%, #050505 100%),
+              linear-gradient(180deg, rgba(5,5,7,0.92) 0%, rgba(5,5,7,0.86) 70%, #050507 100%),
               var(--acq-hero-image) 61% center / cover no-repeat;
           }
-          .acquisition-hero-copy { padding: 70px 0; }
+          .acquisition-hero-copy { padding: 56px 0; }
           .acquisition-benefits { grid-template-columns: 1fr; }
-          .acquisition-flow { grid-template-columns: 1fr; gap: 34px; }
-          .acquisition-photo { min-height: 390px; }
+          .acquisition-flow { grid-template-columns: 1fr; gap: 30px; }
+          .acquisition-photo { min-height: 380px; }
           .acquisition-comparison-row { grid-template-columns: 1fr; }
           .acquisition-comparison-row > * + * { border-left: 0; border-top: 1px solid var(--acq-line); }
           .acquisition-comparison-head { display: none; }
-          .acquisition-comparison-row span[data-label]::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--acq-gold); font-size: 0.72rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+          .acquisition-comparison-row span[data-label]::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--acq-gold); font-size: 0.78rem; font-weight: 750; }
           .acquisition-hero.screen {
-            min-height: 1040px;
+            min-height: 980px;
             align-items: start;
             background:
-              linear-gradient(180deg, rgba(3,3,3,1) 0%, rgba(3,3,3,0.96) 42%, rgba(3,3,3,0.18) 60%, rgba(3,3,3,0.04) 82%, #050505 100%),
+              linear-gradient(180deg, rgba(5,5,7,1) 0%, rgba(5,5,7,0.96) 42%, rgba(5,5,7,0.2) 60%, rgba(5,5,7,0.06) 82%, #050507 100%),
               var(--acq-hero-image) center calc(100% - 18px) / auto 35% no-repeat,
-              #050505;
+              #050507;
           }
-          .acquisition-hero.screen .acquisition-hero-copy { padding: 56px 0 430px; }
+          .acquisition-hero.screen .acquisition-hero-copy { padding: 48px 0 410px; }
           .acquisition-mobile-dock {
             position: fixed;
             right: 0;
@@ -365,11 +354,8 @@ export default function AcquisitionLanding({
             align-items: center;
             gap: 12px;
             padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-            border-top: 1px solid rgba(255, 248, 234, 0.16);
-            background: rgba(5, 5, 5, 0.95);
-            box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.34);
-            backdrop-filter: blur(18px) saturate(130%);
-            -webkit-backdrop-filter: blur(18px) saturate(130%);
+            border-top: 1px solid var(--acq-line);
+            background: #1A1D24;
           }
           .acquisition-mobile-dock.acquisition-mobile-dock-visible {
             opacity: 1;
@@ -391,14 +377,13 @@ export default function AcquisitionLanding({
             text-overflow: ellipsis;
             white-space: nowrap;
           }
-          .acquisition-mobile-dock-copy strong { color: #fff8ea; font-size: 0.84rem; }
-          .acquisition-mobile-dock-copy span { margin-top: 2px; color: #aaa294; font-size: 0.72rem; }
+          .acquisition-mobile-dock-copy strong { color: #F2F4F8; font-size: 0.88rem; }
+          .acquisition-mobile-dock-copy span { margin-top: 2px; color: #A8B3C2; font-size: 0.76rem; }
           .acquisition-mobile-dock-link {
             flex: 0 0 auto;
             min-height: 48px;
-            padding: 0 13px;
-            border-radius: 9px;
-            box-shadow: 0 8px 22px rgba(245,185,53,0.18);
+            padding: 0 14px;
+            border-radius: 10px;
             font-size: 0.88rem;
           }
           .acquisition-mobile-dock-link > span:first-child { display: none; }
@@ -410,7 +395,6 @@ export default function AcquisitionLanding({
       <link rel="preload" as="image" href={heroImage} fetchPriority="high" precedence="default" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <section className={`acquisition-hero ${heroPresentation}`} style={{ '--acq-hero-image': `url('${heroImage}')` }}>
         <div className="acquisition-wrap">
@@ -453,9 +437,12 @@ export default function AcquisitionLanding({
 
       <section className="acquisition-section soft">
         <div className="acquisition-wrap acquisition-flow">
-          {/\/marketing\/screens\/surpass-(\d{2})-/.test(heroImage)
-            ? <AppScreenshot className={`acquisition-photo ${heroPresentation}`} index={Number(heroImage.match(/surpass-(\d{2})-/)[1])} alt={heroImageAlt} sizes="(max-width: 760px) 70vw, 280px" />
-            : <img className={`acquisition-photo ${heroPresentation}`} src={heroImage} alt={heroImageAlt} width={1287} height={2796} loading="lazy" decoding="async" />}
+          {(() => {
+            const screenMatch = heroImage.match(/surpass-(web-)?(\d{2})-/)
+            return screenMatch
+              ? <AppScreenshot className={`acquisition-photo ${heroPresentation}`} index={Number(screenMatch[2])} variant={screenMatch[1] ? 'web' : 'store'} alt={heroImageAlt} sizes="(max-width: 760px) 70vw, 280px" />
+              : <img className={`acquisition-photo ${heroPresentation}`} src={heroImage} alt={heroImageAlt} width={1287} height={2796} loading="lazy" decoding="async" />
+          })()}
           <div>
             <div className="acquisition-heading">
               <h2>{flowTitle}</h2>

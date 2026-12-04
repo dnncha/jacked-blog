@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_import_hevy&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Import Hevy Workouts into Surpass' },
-  description: 'Export a Hevy workout CSV from Settings, then review and import it into Surpass on iPhone. No Hevy login is required.',
-  keywords: ['import Hevy CSV', 'Hevy export workouts', 'switch from Hevy', 'Hevy to Surpass'],
+  title: { absolute: 'Import Hevy Workouts on iPhone | Surpass' },
+  description: 'Export a Hevy workout CSV from Settings, then review and import it into Surpass on iPhone. Free unlimited routines and zero Hevy login required.',
   alternates: { canonical: 'https://jacked.coach/import-hevy/' },
   openGraph: {
     title: 'Import Hevy workouts into Surpass',
@@ -24,7 +23,7 @@ export const metadata = {
 const benefits = [
   { title: 'Use the CSV Hevy already exports', copy: 'In Hevy, open Settings and export the workout CSV. Keep that file unchanged so the headers stay readable.' },
   { title: 'Review before anything is saved', copy: 'Nothing is added until you inspect the file summary and choose to import it.' },
-  { title: 'No Hevy password', copy: 'Surpass reads the file you select. It does not request credentials for Hevy, Strong, or FitNotes.' },
+  { title: 'No Hevy password', copy: 'Surpass reads the CSV you select locally on iPhone. It never asks for credentials for Hevy, Strong, FitNotes, JEFIT, or Boostcamp.' },
 ]
 
 const steps = [
@@ -41,7 +40,7 @@ const comparison = [
 
 const faqs = [
   { question: 'Where is the Hevy export?', answer: 'Open Hevy and use the workout CSV export in Settings, then save the file to Files. On 5 October 2026, Hevy’s public help center did not return an article body (HTTP 403), so this guide does not link a help URL.' },
-  { question: 'Does Surpass need my Hevy account?', answer: 'No. Surpass imports the CSV file you select on your iPhone and does not request credentials for Hevy, Strong, or FitNotes.' },
+  { question: 'Does Surpass need my Hevy account?', answer: 'No. Surpass imports the CSV file you select locally on your iPhone and does not request credentials for Hevy or any other tracker.' },
   { question: 'What gets checked before saving?', answer: 'Nothing is added until you inspect the file summary and choose to import it. You can review dates, workout counts, and exercise matches first.' },
   { question: 'Can I remove a Hevy import later?', answer: 'Yes. Imported sessions can be removed separately without deleting workouts you logged manually in Surpass.' },
 ]
@@ -54,8 +53,8 @@ export default function ImportHevyPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_import_hevy"
     canonicalPath="/import-hevy/"
-    heroImage="/marketing/screens/surpass-01-480.webp"
-    heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
+    heroImage="/marketing/screens/surpass-web-06-480.webp"
+    heroImageAlt="Surpass CSV import screen supporting Hevy, Strong, FitNotes, JEFIT, and Boostcamp"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="The transfer stays a file on your iPhone."

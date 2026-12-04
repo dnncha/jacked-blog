@@ -74,8 +74,8 @@ Start free on iPhone. See what actual programming looks like.
 
 ## Related reading
 
-- [Strong to Surpass Import Guide: Check Your CSV Before Switching Apps](/blog/strong-to-surpass-import-guide)
-- [Best Workout App for Hypertrophy: Features That Actually Matter](/blog/best-workout-app-hypertrophy-2026)
+- [Strong to Surpass Import Guide: Check Your CSV Before Switching Apps](/import-strong/)
+- [Best Workout App for Hypertrophy: Features That Actually Matter](/hypertrophy-app/)
 
 ## Applying this article
 

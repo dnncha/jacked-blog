@@ -82,7 +82,7 @@ export const programContent = {
   },
   arnoldSplit: {
     slug: 'arnold-split',
-    title: 'Arnold Split Workout Plan (6 Days: Chest/Back, Shoulders/Arms, Legs)',
+    title: 'Arnold Split Workout Plan (6-Day Bodybuilding)',
     metaDescription: 'A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise.',
     h1: 'Arnold Split (6 Days)',
     intro: 'Chest and back together, shoulders and arms together, then legs, run twice a week. The split was popularized by golden-era bodybuilding and pairs opposing muscles so one recovers while the other works.',

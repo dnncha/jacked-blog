@@ -2,11 +2,11 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Press and Creator Kit',
-  description: 'Surpass product facts, iPhone app footage, images, and short vertical clips for editorial and creator coverage.',
+  description: 'Surpass product facts, 5.3.0 screenshots, pricing, and CSV import details for editorial and creator coverage.',
   alternates: { canonical: 'https://jacked.coach/press/' },
   openGraph: {
     title: 'Surpass Press and Creator Kit',
-    description: 'Product facts and downloadable iPhone app footage for Surpass, a focused workout tracker for iPhone.',
+    description: 'Product facts and downloadable iPhone app screenshots for Surpass, an adaptive hypertrophy tracker for iPhone.',
     url: 'https://jacked.coach/press/',
     images: [{
       url: '/og-image.png',
@@ -18,38 +18,56 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Surpass Press and Creator Kit',
-    description: 'Product facts and downloadable iPhone app footage for Surpass, a focused workout tracker for iPhone.',
+    description: 'Product facts and downloadable iPhone app screenshots for Surpass, an adaptive hypertrophy tracker for iPhone.',
     images: ['/og-image.png'],
   },
 }
 
 const facts = [
-  ['Platform', 'Native iPhone app'],
-  ['Availability', 'Currently free; see the App Store for current availability'],
-  ['Account', 'No account required'],
-  ['Data', 'Workout history is stored locally on the iPhone'],
-  ['Focus', 'Fast set logging, next-set targets, RIR, rest timing, and weekly hard-set targets'],
-  ['Imports', 'Compatible CSV imports from Hevy, Strong, and FitNotes'],
+  ['Platform', 'Native iPhone and iPad app (iOS 17+)'],
+  ['Pricing', 'Free unlimited logging & routines; Surpass Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
+  ['Account & privacy', 'No account required; workout history is stored locally on the iPhone with private iCloud sync'],
+  ['Progression', '9 progression models including Adaptive, Double Progression, RIR-Based, and Wave Loading'],
+  ['Workout flow', 'Inline plate math, optional RIR, Lock Screen timer (music-safe), Gym Profiles, and Time-Crunch'],
+  ['Imports', 'On-device CSV import with preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp'],
 ]
 
-const clips = [
+const screens = [
   {
-    title: 'Every set has a target',
-    copy: 'Last time and today’s target sit on the set.',
+    title: 'Exact weight to beat',
+    copy: 'Previous set and today’s adaptive target sit side-by-side with plain-English rationale.',
     image: '/marketing/screens/surpass-01-960.webp',
-    imageAlt: 'Surpass App Store screenshot with a next-set target beside last time',
+    imageAlt: 'Surpass App Store screenshot showing next-set targets beside last time',
   },
   {
-    title: 'Never miss a PR',
-    copy: 'The live alert compares the set with your all-time best.',
+    title: 'Built for gym speed',
+    copy: 'Custom keypad with inline per-side bar plates, +5/-5 bumps, and kg/lb switching.',
     image: '/marketing/screens/surpass-02-960.webp',
-    imageAlt: 'Surpass App Store screenshot of a live personal-record alert',
+    imageAlt: 'Surpass App Store screenshot showing the fast set keypad with live plate calculator',
   },
   {
-    title: 'Finish with your wins',
-    copy: 'The summary leads with personal records from the session.',
+    title: 'Weekly muscle coverage',
+    copy: 'Front and back weekly muscle map with priority hard-set tracking and one-tap deloads.',
+    image: '/marketing/screens/surpass-03-960.webp',
+    imageAlt: 'Surpass App Store screenshot showing the weekly muscle coverage map',
+  },
+  {
+    title: 'Today & Gym Profiles',
+    copy: 'Walk into the gym with Today organized by equipment profile and available time.',
     image: '/marketing/screens/surpass-04-960.webp',
-    imageAlt: 'Surpass App Store screenshot of a workout summary led by personal records',
+    imageAlt: 'Surpass App Store screenshot of the Today screen with Gym Profile and Push A split',
+  },
+  {
+    title: 'Strength progression',
+    copy: 'Estimated 1RM trends and Rep & Load Ladders over multi-week training blocks.',
+    image: '/marketing/screens/surpass-05-960.webp',
+    imageAlt: 'Surpass App Store screenshot showing Estimated 1RM chart and Rep & Load Ladder',
+  },
+  {
+    title: 'Switch in 60 seconds',
+    copy: 'Local CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+    image: '/marketing/screens/surpass-06-960.webp',
+    imageAlt: 'Surpass App Store screenshot of 5-app CSV import',
   },
 ]
 
@@ -66,18 +84,18 @@ const buttonStyle = {
 
 export default function PressPage() {
   return (
-    <div style={{ background: '#050505', color: '#f5f1e8', minHeight: '100vh' }}>
-      <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '68px 0 84px' }}>
-        <p style={{ margin: '0 0 18px', color: '#e2c95f', fontSize: '0.82rem', fontWeight: 850, letterSpacing: '0.14em', textTransform: 'uppercase' }}>
+    <div style={{ background: '#050507', color: '#F2F4F8', minHeight: '100vh' }}>
+      <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '56px 0 84px' }}>
+        <p style={{ margin: '0 0 14px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>
           Press and creator kit
         </p>
-        <h1 style={{ maxWidth: '920px', margin: '0 0 24px', fontSize: 'clamp(3rem, 8vw, 6.4rem)', fontWeight: 950, letterSpacing: '-0.055em', lineHeight: 0.92 }}>
-          Build the body people notice.
+        <h1 style={{ maxWidth: '880px', margin: '0 0 20px', fontSize: 'clamp(2.5rem, 6vw, 4.8rem)', fontWeight: 850, letterSpacing: '-0.025em', lineHeight: 0.98 }}>
+          Get bigger on purpose.
         </h1>
-        <p style={{ maxWidth: '760px', margin: '0 0 30px', color: '#bcb6a8', fontSize: 'clamp(1.06rem, 2.3vw, 1.28rem)', lineHeight: 1.7 }}>
-          Surpass is a focused iPhone training system. It combines fast set logging with previous results, next-set targets, RIR, rest timing, and weekly muscle-set targets, without requiring an account.
+        <p style={{ maxWidth: '720px', margin: '0 0 28px', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 2vw, 1.24rem)', lineHeight: 1.65 }}>
+          Surpass is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built by Donncha O&apos;Toole with local-first iCloud sync and zero mandatory accounts.
         </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '64px' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '56px' }}>
           <a
             href={APP_STORE_URL}
             target="_blank"
@@ -86,83 +104,83 @@ export default function PressPage() {
             data-app-store-placement="press_kit_hero"
             data-copy-version="press_promise_v1"
             aria-label="Start free with Surpass on iPhone"
-            style={{ ...buttonStyle, color: '#111', background: '#e2c95f' }}
+            style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}
           >
             Start free on iPhone
           </a>
-          <a href="#clips" style={{ ...buttonStyle, color: '#f5f1e8', border: '1px solid rgba(245,241,232,0.22)' }}>
+          <a href="#clips" style={{ ...buttonStyle, color: '#F2F4F8', background: '#12141A', border: '1px solid #2A2E38' }}>
             See product screens
           </a>
         </div>
 
-        <section aria-labelledby="product-footage" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: 'clamp(28px, 5vw, 72px)', alignItems: 'center', marginBottom: '80px' }}>
+        <section aria-labelledby="product-footage" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: 'clamp(28px, 5vw, 64px)', alignItems: 'center', marginBottom: '72px' }}>
           <div>
-            <p style={{ color: '#8f897c', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', fontSize: '0.76rem', margin: '0 0 10px' }}>Current product screens</p>
-            <h2 id="product-footage" style={{ margin: '0 0 16px', fontSize: 'clamp(2rem, 4vw, 3.3rem)', lineHeight: 1.02, letterSpacing: '-0.04em' }}>Real Surpass screens, ready to share.</h2>
-            <p style={{ margin: '0 0 24px', color: '#aaa396', lineHeight: 1.7 }}>
-              These captures are the App Store screenshots, shown with prepared demo data: a next-set target, a live PR alert, and a summary that leads with wins.
+            <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Hero product screen</p>
+            <h2 id="product-footage" style={{ margin: '0 0 14px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>High-resolution captures, ready to share.</h2>
+            <p style={{ margin: '0 0 24px', color: '#A8B3C2', lineHeight: 1.68 }}>
+              These captures come directly from the Surpass 5.3.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and 5-app CSV import.
             </p>
             <a
-              href="/marketing/surpass-build-home.png"
+              href="/marketing/screens/surpass-01-960.webp"
               download
-              style={{ ...buttonStyle, color: '#111', background: '#f5f1e8' }}
+              style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}
             >
-              Download product screen
+              Download hero screen
             </a>
           </div>
           <img
-            src="/marketing/surpass-build-home.png"
-            alt="Surpass iPhone Build screen showing a planned session and weekly muscle context"
-            style={{ display: 'block', width: 'min(100%, 390px)', maxHeight: '720px', objectFit: 'cover', margin: '0 auto', borderRadius: '26px', border: '1px solid rgba(245,241,232,0.14)', background: '#111', boxShadow: '0 28px 70px rgba(0,0,0,0.45)' }}
+            src="/marketing/screens/surpass-web-01-640.webp"
+            alt="Surpass iPhone workout log showing adaptive target and previous set"
+            style={{ display: 'block', width: 'min(100%, 350px)', margin: '0 auto', borderRadius: '26px', border: '1px solid #2A2E38', background: '#0A0C10' }}
           />
         </section>
 
-        <section aria-labelledby="product-facts" style={{ marginBottom: '80px' }}>
-          <p style={{ color: '#8f897c', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', fontSize: '0.76rem', margin: '0 0 10px' }}>Product facts</p>
-          <h2 id="product-facts" style={{ margin: '0 0 26px', fontSize: 'clamp(2rem, 4vw, 3.3rem)', lineHeight: 1.02, letterSpacing: '-0.04em' }}>The short version.</h2>
+        <section aria-labelledby="product-facts" style={{ marginBottom: '72px' }}>
+          <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Product facts</p>
+          <h2 id="product-facts" style={{ margin: '0 0 22px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>The short version.</h2>
           <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '12px', margin: 0 }}>
             {facts.map(([label, value]) => (
-              <div key={label} style={{ padding: '22px', borderRadius: '14px', border: '1px solid rgba(245,241,232,0.1)', background: '#10100f' }}>
-                <dt style={{ color: '#e2c95f', fontSize: '0.75rem', fontWeight: 850, letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '7px' }}>{label}</dt>
-                <dd style={{ margin: 0, color: '#f5f1e8', lineHeight: 1.55, fontWeight: 650 }}>{value}</dd>
+              <div key={label} style={{ padding: '20px', borderRadius: '14px', border: '1px solid #2A2E38', background: '#12141A' }}>
+                <dt style={{ color: '#FFD60A', fontSize: '0.82rem', fontWeight: 750, marginBottom: '6px' }}>{label}</dt>
+                <dd style={{ margin: 0, color: '#F2F4F8', lineHeight: 1.55, fontWeight: 600 }}>{value}</dd>
               </div>
             ))}
           </dl>
         </section>
 
-        <section id="clips" aria-labelledby="short-clips" style={{ marginBottom: '80px', scrollMarginTop: '90px' }}>
-          <p style={{ color: '#8f897c', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', fontSize: '0.76rem', margin: '0 0 10px' }}>Share-ready screens</p>
-          <h2 id="short-clips" style={{ margin: '0 0 14px', fontSize: 'clamp(2rem, 4vw, 3.3rem)', lineHeight: 1.02, letterSpacing: '-0.04em' }}>Three clean product moments.</h2>
-          <p style={{ maxWidth: '700px', margin: '0 0 28px', color: '#aaa396', lineHeight: 1.7 }}>
-            Each product screen is a current Surpass capture, ready for editorial or creator use.
+        <section id="clips" aria-labelledby="short-clips" style={{ marginBottom: '72px', scrollMarginTop: '90px' }}>
+          <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Share-ready screens</p>
+          <h2 id="short-clips" style={{ margin: '0 0 12px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Six 5.3.0 App Store screens.</h2>
+          <p style={{ maxWidth: '68ch', margin: '0 0 26px', color: '#A8B3C2', lineHeight: 1.68 }}>
+            Every product screen is a 5.3.0 capture ready for editorial or creator review.
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '18px' }}>
-            {clips.map(clip => (
-              <article key={clip.image} style={{ padding: '14px', borderRadius: '20px', border: '1px solid rgba(245,241,232,0.1)', background: '#10100f' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '16px' }}>
+            {screens.map((screen) => (
+              <article key={screen.image} style={{ padding: '16px', borderRadius: '18px', border: '1px solid #2A2E38', background: '#12141A' }}>
                 <img
-                  src={clip.image}
-                  alt={clip.imageAlt}
+                  src={screen.image}
+                  alt={screen.imageAlt}
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '100%', display: 'block', aspectRatio: '9 / 16', objectFit: 'cover', borderRadius: '13px', background: '#050505' }}
+                  style={{ width: '100%', display: 'block', borderRadius: '12px', background: '#0A0C10' }}
                 />
-                <div style={{ padding: '16px 6px 6px' }}>
-                  <h3 style={{ margin: '0 0 8px', fontSize: '1.18rem', lineHeight: 1.2 }}>{clip.title}</h3>
-                  <p style={{ margin: '0 0 16px', color: '#aaa396', lineHeight: 1.55 }}>{clip.copy}</p>
-                  <a href={clip.image} download style={{ color: '#e2c95f', fontWeight: 800, textDecoration: 'none' }}>Download PNG</a>
+                <div style={{ padding: '16px 4px 4px' }}>
+                  <h3 style={{ margin: '0 0 6px', fontSize: '1.12rem', lineHeight: 1.25 }}>{screen.title}</h3>
+                  <p style={{ margin: '0 0 14px', color: '#A8B3C2', lineHeight: 1.55, fontSize: '0.94rem' }}>{screen.copy}</p>
+                  <a href={screen.image} download style={{ color: '#FFD60A', fontWeight: 750, textDecoration: 'none' }}>Download WebP</a>
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        <section aria-labelledby="usage-notes" style={{ padding: 'clamp(24px, 5vw, 42px)', background: '#f5f1e8', color: '#111', borderRadius: '20px' }}>
-          <h2 id="usage-notes" style={{ margin: '0 0 14px', fontSize: 'clamp(1.8rem, 4vw, 2.7rem)', lineHeight: 1.08 }}>Editorial notes</h2>
-          <p style={{ margin: '0 0 12px', color: '#4b473f', lineHeight: 1.7 }}>
-            The screens use prepared demo data and may be cropped or captioned for editorial coverage. Surpass records user-entered training data; it does not provide form coaching from video or guarantee strength or muscle gain.
+        <section aria-labelledby="usage-notes" style={{ padding: 'clamp(24px, 5vw, 38px)', background: '#12141A', border: '1px solid #2A2E38', color: '#F2F4F8', borderRadius: '18px' }}>
+          <h2 id="usage-notes" style={{ margin: '0 0 12px', fontSize: 'clamp(1.6rem, 3.2vw, 2.3rem)', lineHeight: 1.1 }}>Editorial notes</h2>
+          <p style={{ margin: '0 0 12px', color: '#A8B3C2', lineHeight: 1.68 }}>
+            The screenshots use prepared demo data and may be cropped or captioned for editorial coverage. Surpass records user-entered training data; it does not provide form coaching from video or guarantee strength or muscle gain.
           </p>
-          <p style={{ margin: 0, color: '#4b473f', lineHeight: 1.7 }}>
-            For interviews, additional formats, or written responses, reply to the message that sent you this kit.
+          <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.68 }}>
+            For interviews, reviewer access, or written responses, reach out via <a href="mailto:support@jacked.coach" style={{ color: '#FFD60A' }}>support@jacked.coach</a>.
           </p>
         </section>
       </section>

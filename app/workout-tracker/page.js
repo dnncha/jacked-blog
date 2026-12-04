@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_workout_tracker&mt=8'
 
 export const metadata = {
-  title: 'Workout Tracker for iPhone That Guides Your Next Set',
-  description: 'Log sets fast, see your previous result and next target, run rest timers, track weekly hard sets, and import compatible Hevy history with Surpass for iPhone.',
-  keywords: ['workout tracker iPhone', 'weight lifting tracker', 'gym workout log', 'workout log app', 'strength training tracker'],
+  title: 'Workout Tracker for iPhone',
+  description: 'Log sets fast on iPhone with live plate math, rest timers that never stop music, weekly hard-set tracking, and 5-app CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
   alternates: { canonical: 'https://jacked.coach/workout-tracker/' },
   openGraph: {
     title: 'Workout Tracker for iPhone That Guides Your Next Set',
@@ -37,25 +36,26 @@ const comparison = [
   ['Before the set', 'Search workout history for the last result.', 'See the previous result, target load, and rep range together.'],
   ['Between sets', 'Track rest separately or estimate it.', 'Keep the rest timer inside the active workout.'],
   ['After the workout', 'Review a list of sets without muscle-level context.', 'See lift history, PRs, and weekly hard sets by muscle.'],
+  ['Weight math & timer', 'Count barbell plates in your head between sets.', 'Inline plates per side inside the keypad plus Lock Screen rest timing.'],
 ]
 
 const faqs = [
-  { question: 'Is Surpass a free workout tracker?', answer: 'Yes. Surpass is currently free to download and use on iPhone. The App Store listing is the source for current availability.' },
+  { question: 'Is Surpass free to use as a workout tracker?', answer: 'Yes. Unlimited workout logging, unlimited custom routines, live plate math, Lock Screen rest timers, all-time PR alerts, iCloud sync, and 5-app CSV import are free with no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive auto-progression and weekly muscle coverage planning.' },
   { question: 'Can I use my own workout routine?', answer: 'Yes. You keep control of your routine, exercise selection, set targets, and rep ranges. Surpass helps you run and record the session.' },
-  { question: 'Can I import workouts from Hevy?', answer: 'Surpass includes a compatible Hevy import path for workouts, routines, exercise notes, and set history.' },
-  { question: 'Where is my workout data stored?', answer: 'Workout history is stored locally on your iPhone. You do not need to create an account to start training.' },
+  { question: 'Can I import workouts from Hevy, Strong, FitNotes, JEFIT, or Boostcamp?', answer: 'Yes. Surpass imports workout CSV exports directly on your iPhone with a full preview before saving.' },
+  { question: 'Where is my workout data stored?', answer: 'Workout history is stored locally on your iPhone with private iCloud sync. You do not need to create an account to start training.' },
 ]
 
 export default function WorkoutTrackerPage() {
   return <AcquisitionLanding
     eyebrow="Workout tracker for iPhone"
     title="Log the set. Know what comes next."
-    intro="Surpass is a focused weight-lifting tracker for lifters who want fast logging, visible training history, rest timing, and a clear next target inside the workout."
+    intro="Surpass is a focused weight-lifting tracker for lifters who want fast logging, visible training history, inline bar math, rest timing, and clear next-set targets."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_workout_tracker"
     canonicalPath="/workout-tracker"
-    heroImage="/marketing/screens/surpass-06-480.webp"
-    heroImageAlt="Surpass screenshot of the next workout, with targets set from the session you just finished"
+    heroImage="/marketing/screens/surpass-web-04-480.webp"
+    heroImageAlt="Surpass Today screen with gym profile, active split, and weekly set targets"
     heroPresentation="screen"
     benefits={benefits}
     steps={steps}
@@ -64,7 +64,7 @@ export default function WorkoutTrackerPage() {
     related={[
       ['/progressive-overload', 'Progressive overload app'],
       ['/tools/next-set-calculator', 'Next-set calculator'],
-      ['/blog/import-hevy-to-surpass', 'Import Hevy to Surpass'],
+      ['/import-hevy', 'Import Hevy CSV'],
     ]}
     finalTitle="Make the workout log useful before your next set."
     finalCopy="Start free on iPhone and run your next session with history, targets, rest, and weekly muscle totals in one place."

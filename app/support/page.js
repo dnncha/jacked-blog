@@ -59,16 +59,6 @@ const faqs = [
   },
 ]
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faqs.map(({ question, answer }) => ({
-    '@type': 'Question',
-    name: question,
-    acceptedAnswer: { '@type': 'Answer', text: answer },
-  })),
-}
-
 export const metadata = {
   title: 'Support',
   description: 'Get help with Surpass for iPhone: next-set targets, Lock Screen logging, multi-gym profiles, PRs, importing from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, subscriptions, privacy and data export.',
@@ -95,7 +85,6 @@ export default function SupportPage() {
       title="Support"
       intro="Help for Surpass on iPhone: logging workouts, next-set targets, personal records, importing from other apps, subscriptions, privacy, and data export."
     >
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <section className="static-note" aria-labelledby="contact">
         <h2 id="contact" style={{ marginTop: 0 }}>Contact</h2>
         <p>For bugs, feature requests, subscription questions, or feedback, email:</p>

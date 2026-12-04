@@ -2,8 +2,8 @@ export default function ToolStyles() {
   return (
     <style>{`
       .tools-page {
-        background: #050505;
-        color: #f2eee4;
+        background: #050507;
+        color: #F2F4F8;
         min-height: 100vh;
       }
       .tools-wrap {
@@ -11,34 +11,34 @@ export default function ToolStyles() {
         margin: 0 auto;
       }
       .tools-hero {
-        padding: 54px 0 30px;
+        padding: 52px 0 30px;
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
         gap: 32px;
         align-items: end;
       }
       .tools-hero h1 {
-        margin: 0 0 16px;
-        color: #f7f2e8;
-        font-size: clamp(2.25rem, 5.6vw, 4.4rem);
-        line-height: 0.98;
-        letter-spacing: 0;
-        font-weight: 780;
+        margin: 0 0 14px;
+        color: #F2F4F8;
+        font-size: clamp(2.2rem, 5vw, 3.8rem);
+        line-height: 1;
+        letter-spacing: -0.025em;
+        font-weight: 800;
       }
       .tools-hero p {
         margin: 0;
-        color: #b7b0a3;
+        color: #A8B3C2;
         font-size: 1.02rem;
         line-height: 1.62;
         max-width: 720px;
       }
       .tools-signal {
-        border: 1px solid rgba(242, 238, 228, 0.12);
-        background: #0d0d0c;
-        border-radius: 8px;
-        padding: 16px;
-        color: #d9c26c;
-        font-weight: 680;
+        border: 1px solid #2A2E38;
+        background: #12141A;
+        border-radius: 14px;
+        padding: 16px 18px;
+        color: #FFD60A;
+        font-weight: 650;
         line-height: 1.55;
       }
       .tools-grid {
@@ -52,38 +52,43 @@ export default function ToolStyles() {
         flex-direction: column;
         justify-content: space-between;
         padding: 18px;
-        border-radius: 8px;
-        background: #0e0e0d;
-        border: 1px solid rgba(242,238,228,0.1);
+        border-radius: 14px;
+        background: #12141A;
+        border: 1px solid #2A2E38;
         color: inherit;
         text-decoration: none;
+        transition: border-color 140ms ease;
+      }
+      .tool-link-card:hover,
+      .tool-link-card:focus-visible {
+        border-color: #FFD60A;
       }
       .tool-link-card strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 1.04rem;
         font-weight: 720;
       }
       .tool-link-card p {
-        color: #a7a094;
+        color: #A8B3C2;
         margin: 10px 0 18px;
         line-height: 1.55;
         font-size: 0.94rem;
       }
       .tool-link-card span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .tool-section {
         padding: 38px 0;
-        border-top: 1px solid rgba(255,255,255,0.08);
+        border-top: 1px solid #2A2E38;
       }
       .tool-section h2 {
         margin: 0 0 18px;
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: clamp(1.42rem, 3.2vw, 2.2rem);
         line-height: 1.12;
-        letter-spacing: 0;
-        font-weight: 720;
+        letter-spacing: -0.02em;
+        font-weight: 750;
       }
       .tool-workspace {
         display: grid;
@@ -94,16 +99,15 @@ export default function ToolStyles() {
       }
       .tool-card,
       .tool-result-card {
-        border-radius: 8px;
-        border: 1px solid rgba(242,238,228,0.11);
-        background: #0e0e0d;
-        box-shadow: 0 18px 44px rgba(0,0,0,0.28);
+        border-radius: 16px;
+        border: 1px solid #2A2E38;
+        background: #12141A;
       }
       .tool-card {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
-        padding: 18px;
+        padding: 20px;
       }
       .tool-card-head,
       .tool-field-wide {
@@ -118,25 +122,23 @@ export default function ToolStyles() {
       }
       .tool-card-head h2 {
         margin: 0;
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 1rem;
         font-weight: 720;
       }
       .tool-card-head span,
       .tool-kicker {
-        color: #817b70;
-        font-size: 0.72rem;
-        font-weight: 720;
-        text-transform: uppercase;
-        letter-spacing: 0.04em;
+        color: #808A99;
+        font-size: 0.78rem;
+        font-weight: 700;
       }
       .tool-field {
         display: grid;
         gap: 6px;
       }
       .tool-field span {
-        color: #b7b0a3;
-        font-size: 0.82rem;
+        color: #A8B3C2;
+        font-size: 0.84rem;
         font-weight: 650;
       }
       .tool-field input,
@@ -145,10 +147,10 @@ export default function ToolStyles() {
         min-height: 44px;
         width: 100%;
         box-sizing: border-box;
-        border-radius: 8px;
-        border: 1px solid rgba(245,241,232,0.16);
-        background: #070707;
-        color: #f7f2e8;
+        border-radius: 10px;
+        border: 1px solid #2A2E38;
+        background: #0A0C10;
+        color: #F2F4F8;
         padding: 0 12px;
         font-size: 0.96rem;
       }
@@ -162,36 +164,39 @@ export default function ToolStyles() {
       .tool-field input:focus,
       .tool-field textarea:focus,
       .tool-field select:focus {
-        border-color: #d9c26c;
+        border-color: #FFD60A;
       }
       .tool-primary,
       .tool-secondary {
         min-height: 46px;
-        border-radius: 8px;
+        border-radius: 10px;
         padding: 0 18px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-weight: 760;
+        font-weight: 780;
         cursor: pointer;
         text-decoration: none;
         font-size: 0.94rem;
       }
       .tool-primary {
-        border: 1px solid rgba(255,255,255,0.12);
-        background: #e2c95f;
-        color: #101010;
+        border: 1px solid #FFD60A;
+        background: #FFD60A;
+        color: #050507;
         grid-column: 1 / -1;
       }
+      .tool-primary:hover {
+        background: #ffe047;
+      }
       .tool-secondary {
-        border: 1px solid rgba(245,241,232,0.16);
-        background: rgba(255,255,255,0.03);
-        color: #f2eee4;
+        border: 1px solid #2A2E38;
+        background: #1A1D24;
+        color: #F2F4F8;
       }
       .tool-result-card {
         position: sticky;
         top: 88px;
-        padding: 20px;
+        padding: 22px;
       }
       .tool-result-head {
         display: flex;
@@ -209,23 +214,23 @@ export default function ToolStyles() {
       }
       .tool-result-handoff {
         margin: 0 0 12px;
-        color: #f7f2e8 !important;
+        color: #F2F4F8 !important;
         font-weight: 700;
       }
       .tool-result-card h2 {
         margin: 8px 0 12px;
-        color: #e2c95f;
+        color: #FFD60A;
         font-size: clamp(1.55rem, 3.8vw, 2.55rem);
         line-height: 1.06;
-        letter-spacing: 0;
-        font-weight: 760;
+        letter-spacing: -0.02em;
+        font-weight: 800;
       }
       .tool-result-card p {
-        color: #c8c1b6;
+        color: #A8B3C2;
         line-height: 1.62;
       }
       .tool-muted {
-        color: #8f897c !important;
+        color: #808A99 !important;
         font-size: 0.92rem;
       }
       .tool-result-line {
@@ -233,13 +238,13 @@ export default function ToolStyles() {
         justify-content: space-between;
         gap: 14px;
         padding: 12px 0;
-        border-top: 1px solid rgba(255,255,255,0.08);
+        border-top: 1px solid #2A2E38;
       }
       .tool-result-line span {
-        color: #8f897c;
+        color: #808A99;
       }
       .tool-result-line strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         text-align: right;
       }
       .tool-result-actions {
@@ -250,8 +255,8 @@ export default function ToolStyles() {
       }
       .rir-table {
         overflow-x: auto;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
       }
       .rir-table table {
         border-collapse: collapse;
@@ -261,15 +266,15 @@ export default function ToolStyles() {
       .rir-table th,
       .rir-table td {
         padding: 8px;
-        border-bottom: 1px solid rgba(255,255,255,0.06);
+        border-bottom: 1px solid #2A2E38;
         text-align: right;
         font-size: 0.86rem;
       }
       .rir-table th {
-        color: #d9c26c;
+        color: #FFD60A;
       }
       .rir-table td {
-        color: #f2eee4;
+        color: #F2F4F8;
       }
       .mini-grid {
         display: grid;
@@ -283,16 +288,16 @@ export default function ToolStyles() {
       .warmup-list div {
         display: flex;
         justify-content: space-between;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 12px;
-        background: #080808;
+        background: #0A0C10;
       }
       .warmup-list strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
       }
       .warmup-list span {
-        color: #8f897c;
+        color: #808A99;
       }
       .split-day-list {
         display: grid;
@@ -300,9 +305,9 @@ export default function ToolStyles() {
         margin-top: 14px;
       }
       .split-day-card {
-        border: 1px solid rgba(255,255,255,0.09);
-        border-radius: 8px;
-        background: #080808;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
+        background: #0A0C10;
         overflow: hidden;
       }
       .split-day-card header {
@@ -311,25 +316,25 @@ export default function ToolStyles() {
         gap: 14px;
         align-items: flex-start;
         padding: 12px;
-        border-bottom: 1px solid rgba(255,255,255,0.07);
+        border-bottom: 1px solid #2A2E38;
       }
       .split-day-card header div {
         display: grid;
         gap: 3px;
       }
       .split-day-card header strong {
-        color: #f7f2e8;
-        font-weight: 760;
+        color: #F2F4F8;
+        font-weight: 750;
       }
       .split-day-card header span,
       .split-day-card header em {
-        color: #9f988c;
+        color: #A8B3C2;
         font-size: 0.86rem;
         font-style: normal;
       }
       .split-day-card header em {
         flex: 0 0 auto;
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .split-exercise-list {
@@ -343,20 +348,20 @@ export default function ToolStyles() {
         padding: 9px 12px;
       }
       .split-exercise-row + .split-exercise-row {
-        border-top: 1px solid rgba(255,255,255,0.055);
+        border-top: 1px solid #2A2E38;
       }
       .split-exercise-row strong {
-        color: #f2eee4;
+        color: #F2F4F8;
         font-size: 0.92rem;
       }
       .split-exercise-row span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-size: 0.86rem;
         font-weight: 720;
         white-space: nowrap;
       }
       .split-exercise-row em {
-        color: #8f897c;
+        color: #808A99;
         font-size: 0.84rem;
         font-style: normal;
         white-space: nowrap;
@@ -370,22 +375,22 @@ export default function ToolStyles() {
       .split-volume-grid div {
         display: grid;
         gap: 2px;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 10px;
-        background: rgba(226, 201, 95, 0.06);
+        background: #1A1D24;
       }
       .split-volume-grid strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 0.88rem;
       }
       .split-volume-grid span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-size: 0.9rem;
         font-weight: 720;
       }
       .split-volume-grid em {
-        color: #8f897c;
+        color: #808A99;
         font-size: 0.82rem;
         font-style: normal;
       }
@@ -397,7 +402,7 @@ export default function ToolStyles() {
       .split-rules p {
         margin: 0;
         padding-left: 12px;
-        border-left: 2px solid rgba(226, 201, 95, 0.55);
+        border-left: 2px solid #FFD60A;
       }
       .volume-list,
       .swap-list,
@@ -412,10 +417,10 @@ export default function ToolStyles() {
         display: grid;
         grid-template-columns: 1fr auto;
         gap: 4px 12px;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 12px;
-        background: #080808;
+        background: #0A0C10;
       }
       .swap-list div {
         grid-template-columns: 1fr;
@@ -425,24 +430,24 @@ export default function ToolStyles() {
         align-items: baseline;
       }
       .standards-list div.is-current {
-        border-color: rgba(226, 201, 95, 0.48);
-        background: rgba(226, 201, 95, 0.08);
+        border-color: #FFD60A;
+        background: #1A1D24;
       }
       .volume-list strong,
       .swap-list strong,
       .standards-list strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
       }
       .volume-list span,
       .standards-list span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .volume-list em,
       .swap-list span,
       .standards-list em {
         grid-column: 1 / -1;
-        color: #9f988c;
+        color: #A8B3C2;
         font-style: normal;
         font-size: 0.9rem;
       }
@@ -456,12 +461,12 @@ export default function ToolStyles() {
       }
       .copy-blocks h2,
       .copy-blocks h3 {
-        color: #f7f2e8;
+        color: #F2F4F8;
         margin: 0 0 10px;
       }
       .copy-blocks p,
       .copy-blocks li {
-        color: #a9a294;
+        color: #A8B3C2;
         line-height: 1.7;
       }
       .copy-list {
@@ -470,7 +475,7 @@ export default function ToolStyles() {
       }
       .copy-list article {
         padding-bottom: 16px;
-        border-bottom: 1px solid rgba(255,255,255,0.08);
+        border-bottom: 1px solid #2A2E38;
       }
       .related-tools {
         display: flex;
@@ -478,22 +483,23 @@ export default function ToolStyles() {
         flex-wrap: wrap;
       }
       .related-tools a {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
         text-decoration: none;
-        border-bottom: 1px solid rgba(243,199,77,0.42);
+        border-bottom: 1px solid #FFD60A;
       }
       .tool-cta-band {
-        background: #f5f1e8;
-        color: #111;
-        padding: 42px 0;
+        background: #12141A;
+        border-top: 1px solid #2A2E38;
+        color: #F2F4F8;
+        padding: 44px 0;
       }
       .tool-cta-band h2 {
         margin: 0 0 10px;
-        color: #111;
+        color: #F2F4F8;
       }
       .tool-cta-band p {
-        color: #4b473f;
+        color: #A8B3C2;
         max-width: 760px;
         line-height: 1.65;
       }

@@ -39,7 +39,7 @@ Exercise snacking is a useful adherence and access strategy, not a proven hypert
 ## Related reading
 
 - [Training Frequency for Muscle Growth](/blog/training-frequency-muscle-growth-2025)
-- [Training Volume Per Session](/blog/optimal-set-volume-2025-research)
+- [Training Volume Per Session](/blog/training-volume-sets-muscle-growth-2026/)
 
 ## Limits of the evidence
 

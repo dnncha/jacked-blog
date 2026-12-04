@@ -48,7 +48,7 @@ Heat is a real physiological stressor and a legitimate area of research. Current
 
 ## Related reading
 
-- [Heat Shock Proteins and Muscle Growth](/blog/heat-shock-proteins-muscle-growth-2026)
+- [Heat Shock Proteins and Muscle Growth](/blog/heat-training-muscle-growth-science-2026/)
 - [Cold Water Immersion and Muscle Growth](/blog/cold-water-immersion-muscle-growth-science-2026)
 
 ## Limits of the evidence

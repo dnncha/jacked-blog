@@ -47,7 +47,7 @@ Distributing enough protein across several meals is a reasonable, flexible habit
 ## Related reading
 
 - [The MPS Refractory Period: Why the 3–4 Hour Rule Is Not a Law](/blog/muscle-protein-synthesis-refractory-period)
-- [Protein Optimization for Muscle Growth](/blog/protein-optimization-muscle-growth)
+- [Protein Optimization for Muscle Growth](/blog/protein-muscle-growth-guide/)
 
 ## Limits of the evidence
 

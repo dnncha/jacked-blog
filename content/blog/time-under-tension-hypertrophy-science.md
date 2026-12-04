@@ -53,7 +53,7 @@ Time under tension is a useful way to describe and adjust a set, but it is not a
 
 - [Load vs Reps: How to Progress Resistance Training](/blog/load-vs-reps-progressive-overload)
 - [Tempo Training: Practical Uses Without the Magic Number](/blog/tempo-training-hypertrophy-science-2026)
-- [Proximity to Failure: How Close Is Close Enough?](/blog/proximity-to-failure-hypertrophy-2026)
+- [Proximity to Failure: How Close Is Close Enough?](/blog/training-to-failure-proximity/)
 
 ## Limits of the evidence
 

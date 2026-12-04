@@ -43,7 +43,7 @@ You do not need to reach momentary failure on every set to build muscle or stren
 
 ## Related reading
 
-- [Load and proximity to failure](/blog/proximity-to-failure-hypertrophy-2026)
+- [Load and proximity to failure](/blog/training-to-failure-proximity/)
 - [RPE versus RIR](/blog/rpe-vs-rir-autoregulation-2025)
 - [Rest-pause and Myo-reps](/blog/myo-reps-rest-pause-training-efficiency)
 

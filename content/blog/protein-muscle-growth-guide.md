@@ -58,7 +58,7 @@ When calories are restricted, preserving resistance training and keeping protein
 
 - [Complete Guide to Muscle Building](/blog/complete-guide-muscle-building-2026)
 - [Best Supplements for Strength Athletes](/blog/best-supplements-strength-athletes)
-- [Sleep and Muscle Growth](/blog/sleep-hormones-muscle-growth)
+- [Sleep and Muscle Growth](/blog/sleep-recovery-muscle-growth/)
 
 ## Applying this article
 

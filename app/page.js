@@ -1,29 +1,150 @@
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
 import HomeClient from './page.client'
 
+// Content hash so a cached old stylesheet is never paired with new homepage markup.
+const HOME_CSS_VERSION = createHash('sha256')
+  .update(readFileSync(path.join(process.cwd(), 'public', 'home.css')))
+  .digest('hex')
+  .slice(0, 10)
+
 export const metadata = {
-  title: 'Surpass: Adaptive Hypertrophy Tracker',
-  description: 'Get bigger on purpose. Surpass is an adaptive hypertrophy tracker for iPhone with free unlimited logging, live all-time PR alerts, no account, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp. Surpass Pro adds next-set targets beside last time.',
+  title: {
+    absolute: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+  },
+  description:
+    'The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
-    title: 'Surpass: Adaptive Hypertrophy Tracker',
-    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live all-time PR alerts and no account. Surpass Pro puts today’s load and reps beside what you lifted last time.',
+    title: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+    description:
+      'Get bigger on purpose. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import.',
     url: 'https://jacked.coach/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass gym workout tracker for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass adaptive hypertrophy tracker for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Surpass: Adaptive Hypertrophy Tracker',
-    description: 'Get bigger on purpose. Free unlimited iPhone gym logging with live PR alerts and on-device history. Surpass Pro adds next-set targets.',
+    title: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+    description:
+      'Get bigger on purpose. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import.',
     images: ['/og-image.png'],
   },
+}
+
+const siteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Surpass',
+  url: 'https://jacked.coach/',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://jacked.coach/blog/?search={search_term_string}',
+    'query-input': 'required name=search_term_string',
+  },
+}
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Surpass',
+  url: 'https://jacked.coach/',
+  logo: 'https://jacked.coach/icon-512.png',
+  founder: {
+    '@type': 'Person',
+    name: "Donncha O'Toole",
+    url: 'https://jacked.coach/about/',
+  },
+  sameAs: ['https://apps.apple.com/app/id6757132605'],
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer support',
+    url: 'https://jacked.coach/support/',
+  },
+}
+
+const appSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: 'Surpass: Adaptive Hypertrophy Tracker',
+  alternateName: ['Surpass', 'Surpass: Progressive Overload'],
+  operatingSystem: 'iOS 17 or later',
+  applicationCategory: 'HealthApplication',
+  description:
+    'The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging with 9 progression systems, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+  url: 'https://jacked.coach/',
+  image: 'https://jacked.coach/icon-512.png',
+  downloadUrl: 'https://apps.apple.com/app/id6757132605',
+  installUrl: 'https://apps.apple.com/app/id6757132605',
+  screenshot: [
+    'https://jacked.coach/marketing/screens/surpass-web-01-640.webp',
+    'https://jacked.coach/marketing/screens/surpass-web-02-640.webp',
+    'https://jacked.coach/marketing/screens/surpass-web-03-640.webp',
+    'https://jacked.coach/marketing/screens/surpass-web-04-640.webp',
+    'https://jacked.coach/marketing/screens/surpass-web-05-640.webp',
+    'https://jacked.coach/marketing/screens/surpass-web-06-640.webp',
+  ],
+  offers: [
+    {
+      '@type': 'Offer',
+      name: 'Surpass Free',
+      price: '0',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Surpass Pro Monthly',
+      price: '7.99',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Surpass Pro Annual',
+      price: '39.99',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Surpass Pro Lifetime',
+      price: '99.99',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+    },
+  ],
+  featureList: [
+    'Adaptive next-set load and rep targets with plain-English rationale',
+    '9 progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets',
+    'Custom keypad with live per-side bar plate calculator and kg/lb switching',
+    'Weekly muscle coverage map with priority targets and one-tap deloads',
+    'Gym Profiles and Time-Crunch workout adjustments',
+    'Unlimited free routines and workout history stored locally with iCloud sync',
+    'CSV import with full preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp',
+    'Lock Screen and Dynamic Island rest timer that never interrupts music',
+  ],
 }
 
 export default function Home() {
   return (
     <>
-      <link rel="stylesheet" href="/home.css" precedence="default" />
+      <link rel="stylesheet" href={`/home.css?v=${HOME_CSS_VERSION}`} precedence="default" />
+      <link
+        rel="preload"
+        as="image"
+        type="image/avif"
+        href="/marketing/screens/surpass-web-01-480.avif"
+        imageSrcSet="/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w"
+        imageSizes="(max-width: 760px) 72vw, 370px"
+        fetchPriority="high"
+        precedence="default"
+      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
       <HomeClient />
     </>
   )

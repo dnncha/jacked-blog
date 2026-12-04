@@ -49,7 +49,7 @@ Frequency is a way to organize training. When weekly work is similar, several sc
 
 ## Related reading
 
-- [Training Volume Per Session](/blog/optimal-set-volume-2025-research)
+- [Training Volume Per Session](/blog/training-volume-sets-muscle-growth-2026/)
 - [Training Splits and Hypertrophy](/blog/training-split-science-hypertrophy)
 
 ## Applying this article

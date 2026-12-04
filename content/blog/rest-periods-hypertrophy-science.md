@@ -78,7 +78,7 @@ Rest-interval studies often compare short blocks of training, use different load
 ## Related reading
 
 - [Myo Reps & Rest-Pause Training: The Science of Efficient Hypertrophy](/blog/myo-reps-rest-pause-training-efficiency)
-- [The Science of Rest Intervals: What the 2025 Research Actually Shows](/blog/rest-intervals-hypertrophy-science)
+- [The Science of Rest Intervals: What the 2025 Research Actually Shows](/blog/rest-periods-hypertrophy-science/)
 
 
 ### Sources

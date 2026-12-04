@@ -46,7 +46,7 @@ BFR can produce meaningful adaptations with light loads, particularly when heavy
 
 ## Related reading
 
-- [Blood pressure and resistance training](/blog/blood-pressure-resistance-training-lifting)
+- [Blood pressure and resistance training](/blog/blood-flow-restriction-training-science/)
 - [Training around pain and injury](/blog/training-around-injuries-keep-gains-banged-up)
 - [Training volume and muscle growth](/blog/training-volume-sets-muscle-growth-2026)
 

@@ -3,9 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_fitbod&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Surpass vs Fitbod (2026): You Pick the Muscle, or the Algorithm Does | Surpass' },
-  description: 'Fitbod’s algorithm picks each workout from your history and recovery. Surpass lets you pick the muscle you want people to notice, plans the week around it, and keeps private photos that show it. An honest comparison, with prices.',
-  keywords: ['Surpass vs Fitbod', 'Fitbod alternative', 'Fitbod vs', 'Fitbod comparison', 'cheaper Fitbod alternative', 'physique workout app'],
+  title: { absolute: 'Surpass vs Fitbod (2026): Structured Blocks | Surpass' },
+  description: 'Fitbod’s algorithm picks each workout from recovery estimates. Surpass keeps structured hypertrophy blocks, adaptive next-set targets, and weekly muscle coverage on iPhone.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-fitbod/' },
   openGraph: {
     title: 'Surpass vs Fitbod: you pick the muscle, or the algorithm does',
@@ -37,7 +36,7 @@ const comparison = [
   ['Who decides the workout', 'An algorithm recommends muscles and exercises each session from your training history and recovery.', 'You choose the muscle you want people to notice; the block gives it extra weekly sets.'],
   ['Week to week', 'Workouts update as the algorithm learns, so sessions can change often.', 'A block of weeks with the same anchor lifts, so loads can progress.'],
   ['Seeing progress', 'Your logged workouts and lift history.', 'A body map of this week’s sets, plus progress photos compared only with your own past.'],
-  ['Price (US)', '$15.99 a month or $95.99 a year, with a 7-day free trial. Duo and Family plans are also offered.', 'Free logging and import. Pro is $7.99 a month or $39.99 a year, with a 7-day trial on annual.'],
+  ['Price (US)', '$15.99 a month or $95.99 a year, with a 7-day free trial. Duo and Family plans are also offered.', 'Free logging, unlimited routines, and import. Pro is $7.99 a month, $39.99 a year with a 7-day trial on annual, or $99.99 lifetime.'],
 ]
 
 const sources = [
@@ -49,9 +48,9 @@ const sources = [
 
 const faqs = [
   { question: 'Is Surpass better than Fitbod?', answer: 'It depends on what you want to hand over. Fitbod is a strong choice if you want an algorithm to plan every session for you. Surpass is for lifters who already know which muscle they want to grow and want a plan, and proof, aimed at it.' },
-  { question: 'Is Surpass cheaper than Fitbod?', answer: 'Yes, in the US. Surpass Pro is $7.99 a month or $39.99 a year, against Fitbod’s $15.99 a month or $95.99 a year. Surpass’s 7-day trial is on the annual plan; Fitbod also offers a 7-day trial. Surpass logging, history and import are free without a subscription.' },
-  { question: 'Does Surpass explain why I am doing each set?', answer: 'The plan is built around your priority, so the reason is visible: Today shows how many sets each priority muscle still needs this week on a body map, and each set shows its weight and rep target beside your last result.' },
-  { question: 'Can I move my Fitbod history to Surpass?', answer: 'Not yet. Surpass imports Hevy, Strong and FitNotes CSV files today. You can start fresh in Surpass and your first block will set targets from the weights you log.' },
+  { question: 'Is Surpass cheaper than Fitbod?', answer: 'Yes, in the US. Surpass Pro is $7.99 a month, $39.99 a year, or $99.99 lifetime, against Fitbod’s $15.99 a month or $95.99 a year. Surpass’s 7-day trial is on the annual plan; Fitbod also offers a 7-day trial. Surpass logging, routines, history, and import stay free without a subscription.' },
+  { question: 'Does Surpass explain why I am doing each set?', answer: 'Yes. Today shows how many hard sets each priority muscle still needs this week on a muscle map, and each set shows its weight and rep target beside your last result with plain-English progression rationale.' },
+  { question: 'Can I move my existing history to Surpass?', answer: 'Surpass imports CSV files from Hevy, Strong, FitNotes, JEFIT, and Boostcamp locally on your iPhone. If you are coming from Fitbod, start fresh in Surpass and your first block will set targets from the weights you log.' },
   { question: 'Does Surpass rate my physique from photos?', answer: 'No. Progress photos stay on your phone, with your last photo shown faintly as a guide so each one lines up. There is no score and no comparison with anyone else, only with your own past photos.' },
 ]
 
@@ -63,8 +62,8 @@ export default function SurpassVsFitbodPage() {
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_surpass_vs_fitbod"
     canonicalPath="/surpass-vs-fitbod"
-    heroImage="/marketing/priority/surpass-priority-shoulders.webp"
-    heroImageAlt="The Wider shoulders card from the Surpass first screen, with the shoulders lit"
+    heroImage="/marketing/screens/surpass-web-03-480.webp"
+    heroImageAlt="Surpass Plan screen highlighting Side Delts on the weekly muscle coverage map"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Priority, block, proof."

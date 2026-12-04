@@ -50,7 +50,7 @@ Density is how you fit training into time, not a universal route to more muscle.
 ## Related reading
 
 - [How Long Should a Workout Last for Muscle Growth?](/blog/optimal-workout-duration-2026)
-- [Rest Intervals for Hypertrophy: Performance Before the Stopwatch](/blog/rest-intervals-hypertrophy-science)
+- [Rest Intervals for Hypertrophy: Performance Before the Stopwatch](/blog/rest-periods-hypertrophy-science/)
 - [Training Volume and Muscle Growth: How to Find a Sustainable Dose](/blog/training-volume-sets-muscle-growth-2026)
 
 ## Applying this article

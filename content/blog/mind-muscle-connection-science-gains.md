@@ -102,7 +102,7 @@ Your muscles are listening. You just have to talk to them.
 
 ## Related reading
 
-- [Beetroot Juice Nitrates: The Science Behind Muscle Performance](/blog/beetroot-juice-nitrates-muscle-performance)
+- [Beetroot Juice Nitrates: The Science Behind Muscle Performance](/blog/best-supplements-strength-athletes/)
 - [Blood Flow Restriction Training: The Science Behind Growing Muscle with Light Weights](/blog/blood-flow-restriction-training-science)
 
 ## Applying this article
