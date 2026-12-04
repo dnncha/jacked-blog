@@ -1,4 +1,13 @@
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import path from 'node:path'
 import HomeClient from './page.client'
+
+// Content hash so a cached old stylesheet is never paired with new homepage markup.
+const HOME_CSS_VERSION = createHash('sha256')
+  .update(readFileSync(path.join(process.cwd(), 'public', 'home.css')))
+  .digest('hex')
+  .slice(0, 10)
 
 export const metadata = {
   title: {
@@ -122,7 +131,7 @@ const appSchema = {
 export default function Home() {
   return (
     <>
-      <link rel="stylesheet" href="/home.css" precedence="default" />
+      <link rel="stylesheet" href={`/home.css?v=${HOME_CSS_VERSION}`} precedence="default" />
       <link
         rel="preload"
         as="image"
