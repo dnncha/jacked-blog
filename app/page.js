@@ -88,7 +88,7 @@ const appSchema = {
     {
       '@type': 'Offer',
       name: 'Surpass Pro Monthly',
-      price: '6.99',
+      price: '7.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },

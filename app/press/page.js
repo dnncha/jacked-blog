@@ -25,7 +25,7 @@ export const metadata = {
 
 const facts = [
   ['Platform', 'Native iPhone and iPad app (iOS 17+)'],
-  ['Pricing', 'Free unlimited logging & routines; Surpass Pro $6.99/mo, $39.99/yr, or $99.99 lifetime'],
+  ['Pricing', 'Free unlimited logging & routines; Surpass Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
   ['Account & privacy', 'No account required; workout history is stored locally on the iPhone with private iCloud sync'],
   ['Progression', '9 progression models including Adaptive, Double Progression, RIR-Based, and Wave Loading'],
   ['Workout flow', 'Inline plate math, optional RIR, Lock Screen timer (music-safe), Gym Profiles, and Time-Crunch'],

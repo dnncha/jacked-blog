@@ -6,7 +6,7 @@
 - **Category:** Hypertrophy & progressive overload workout tracker (iOS / iPadOS)
 - **App Store:** https://apps.apple.com/app/id6757132605
 - **Creator:** Donncha O'Toole (https://jacked.coach/about/)
-- **Pricing:** Free unlimited logging, unlimited custom routines, live plate calculator, Lock Screen rest timer, all-time PR alerts, iCloud sync, and 5-app CSV import (no account required). Surpass Pro ($6.99/mo, $39.99/yr, or $99.99 one-time lifetime) unlocks full Adaptive & 9-system auto-progression, Weekly Muscle Coverage map, one-tap deloads, Gym Profiles, Time-Crunch sessions, and extended analytics.
+- **Pricing:** Free unlimited logging, unlimited custom routines, live plate calculator, Lock Screen rest timer, all-time PR alerts, iCloud sync, and 5-app CSV import (no account required). Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 one-time lifetime) unlocks full Adaptive & 9-system auto-progression, Weekly Muscle Coverage map, one-tap deloads, Gym Profiles, Time-Crunch sessions, and extended analytics.
 - **CSV Imports Supported:** Hevy, Strong, FitNotes, JEFIT, Boostcamp (parsed locally on device with full preview before saving).
 
 ## Core Pages

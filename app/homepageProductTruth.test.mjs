@@ -42,7 +42,7 @@ for (const phrase of [
   'Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp',
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8',
   '/marketing/screens/surpass-web-01-480.avif',
-  '$6.99/month, $39.99/year, or $99.99',
+  '$7.99/month, $39.99/year, or $99.99',
 ]) {
   assert.ok(publicCopy.includes(phrase), `current public conversion surfaces should contain: ${phrase}`)
 }

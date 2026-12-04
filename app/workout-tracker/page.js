@@ -40,7 +40,7 @@ const comparison = [
 ]
 
 const faqs = [
-  { question: 'Is Surpass free to use as a workout tracker?', answer: 'Yes. Unlimited workout logging, unlimited custom routines, live plate math, Lock Screen rest timers, all-time PR alerts, iCloud sync, and 5-app CSV import are free with no account required. Surpass Pro ($6.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive auto-progression and weekly muscle coverage planning.' },
+  { question: 'Is Surpass free to use as a workout tracker?', answer: 'Yes. Unlimited workout logging, unlimited custom routines, live plate math, Lock Screen rest timers, all-time PR alerts, iCloud sync, and 5-app CSV import are free with no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive auto-progression and weekly muscle coverage planning.' },
   { question: 'Can I use my own workout routine?', answer: 'Yes. You keep control of your routine, exercise selection, set targets, and rep ranges. Surpass helps you run and record the session.' },
   { question: 'Can I import workouts from Hevy, Strong, FitNotes, JEFIT, or Boostcamp?', answer: 'Yes. Surpass imports workout CSV exports directly on your iPhone with a full preview before saving.' },
   { question: 'Where is my workout data stored?', answer: 'Workout history is stored locally on your iPhone with private iCloud sync. You do not need to create an account to start training.' },

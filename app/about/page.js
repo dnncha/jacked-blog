@@ -116,7 +116,7 @@ export default function About() {
         <section style={{ padding: '32px', background: '#1A1D24', border: '1px solid #2A2E38', color: '#F2F4F8', borderRadius: '18px' }}>
           <h2 style={{ margin: '0 0 10px', fontSize: '1.85rem', lineHeight: 1.1 }}>Try Surpass on iPhone</h2>
           <p style={{ margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>
-            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import—no account required. Surpass Pro ($6.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive progression and weekly muscle coverage planning.
+            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import—no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive progression and weekly muscle coverage planning.
           </p>
           <a
             href={appStoreUrl}

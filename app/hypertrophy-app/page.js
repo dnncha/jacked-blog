@@ -43,7 +43,7 @@ const faqs = [
   { question: 'Does Surpass generate adaptive targets automatically?', answer: 'Yes. Surpass Pro includes 9 progression models—including Adaptive and Double Progression—that set your next load and reps automatically while you always keep full control over exercises, Gym Profiles, and overrides.' },
   { question: 'Can I track weekly sets by muscle?', answer: 'Yes. Surpass reports completed hard sets and sets left against your weekly muscle coverage targets on a front-and-back muscle map.' },
   { question: 'Can I use Surpass for strength as well as hypertrophy?', answer: 'Yes. Surpass supports strength and hypertrophy routines with rep ranges, load, optional RIR, rest, personal records, and estimated 1RM history.' },
-  { question: 'What is free vs Surpass Pro?', answer: 'Unlimited workout logging, unlimited routines, live bar math, Lock Screen rest timers, PR alerts, and 5-app CSV import are free with no account required. Surpass Pro ($6.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full Adaptive progression, weekly muscle coverage tools, Gym Profiles, Time-Crunch mode, and advanced analytics.' },
+  { question: 'What is free vs Surpass Pro?', answer: 'Unlimited workout logging, unlimited routines, live bar math, Lock Screen rest timers, PR alerts, and 5-app CSV import are free with no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full Adaptive progression, weekly muscle coverage tools, Gym Profiles, Time-Crunch mode, and advanced analytics.' },
 ]
 
 export default function HypertrophyAppPage() {

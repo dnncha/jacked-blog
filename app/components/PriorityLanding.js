@@ -2,7 +2,7 @@ import AcquisitionLanding from './AcquisitionLanding'
 
 const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
 
-const PRICE_ANSWER = 'Logging, history, and CSV import are free. Surpass Pro is $6.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
+const PRICE_ANSWER = 'Logging, history, and CSV import are free. Surpass Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
 const NO_SCORE_ANSWER = 'No. Progress photos stay on your phone, with your last photo shown faintly as a guide so each one lines up. There is no score and no comparison with anyone else, only with your own past photos.'
 const VOLUME_SOURCE = 'Schoenfeld, Ogborn and Krieger, 2017'
 

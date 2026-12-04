@@ -38,7 +38,7 @@ const comparison = [
   ['Each set', 'Your previous weights and reps to beat.', 'A weight and rep target beside your last result.'],
   ['Photos', 'Progress photos, free.', 'Progress photos, free, each lined up with your last one and kept on your phone.'],
   ['Social', 'A feed with followers, likes and comments.', 'No feed. Share a result only when you choose.'],
-  ['Price (US)', 'Free, with Hevy Pro at $23.99 a year or $74.99 lifetime.', 'Free logging, unlimited routines, and import. Pro is $6.99 a month, $39.99 a year with a 7-day trial on annual, or $99.99 lifetime.'],
+  ['Price (US)', 'Free, with Hevy Pro at $23.99 a year or $74.99 lifetime.', 'Free logging, unlimited routines, and import. Pro is $7.99 a month, $39.99 a year with a 7-day trial on annual, or $99.99 lifetime.'],
 ]
 
 const sources = [

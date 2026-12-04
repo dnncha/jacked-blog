@@ -376,7 +376,7 @@ export default function HomeClient() {
           </div>
           <div className="pricing-strip">
             <p>
-              <strong>Surpass Pro:</strong> $6.99/month, $39.99/year, or $99.99 lifetime. Save unlimited routines free.
+              <strong>Surpass Pro:</strong> $7.99/month, $39.99/year, or $99.99 lifetime. Save unlimited routines free.
             </p>
             <AppStoreButton
               href={appStoreUrl('download')}
