@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:T3343,
+2:T328c,
       .tools-page {
-        background: #050505;
-        color: #f2eee4;
+        background: #050507;
+        color: #F2F4F8;
         min-height: 100vh;
       }
       .tools-wrap {
@@ -10,34 +10,34 @@
         margin: 0 auto;
       }
       .tools-hero {
-        padding: 54px 0 30px;
+        padding: 52px 0 30px;
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
         gap: 32px;
         align-items: end;
       }
       .tools-hero h1 {
-        margin: 0 0 16px;
-        color: #f7f2e8;
-        font-size: clamp(2.25rem, 5.6vw, 4.4rem);
-        line-height: 0.98;
-        letter-spacing: 0;
-        font-weight: 780;
+        margin: 0 0 14px;
+        color: #F2F4F8;
+        font-size: clamp(2.2rem, 5vw, 3.8rem);
+        line-height: 1;
+        letter-spacing: -0.025em;
+        font-weight: 800;
       }
       .tools-hero p {
         margin: 0;
-        color: #b7b0a3;
+        color: #A8B3C2;
         font-size: 1.02rem;
         line-height: 1.62;
         max-width: 720px;
       }
       .tools-signal {
-        border: 1px solid rgba(242, 238, 228, 0.12);
-        background: #0d0d0c;
-        border-radius: 8px;
-        padding: 16px;
-        color: #d9c26c;
-        font-weight: 680;
+        border: 1px solid #2A2E38;
+        background: #12141A;
+        border-radius: 14px;
+        padding: 16px 18px;
+        color: #FFD60A;
+        font-weight: 650;
         line-height: 1.55;
       }
       .tools-grid {
@@ -51,38 +51,43 @@
         flex-direction: column;
         justify-content: space-between;
         padding: 18px;
-        border-radius: 8px;
-        background: #0e0e0d;
-        border: 1px solid rgba(242,238,228,0.1);
+        border-radius: 14px;
+        background: #12141A;
+        border: 1px solid #2A2E38;
         color: inherit;
         text-decoration: none;
+        transition: border-color 140ms ease;
+      }
+      .tool-link-card:hover,
+      .tool-link-card:focus-visible {
+        border-color: #FFD60A;
       }
       .tool-link-card strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 1.04rem;
         font-weight: 720;
       }
       .tool-link-card p {
-        color: #a7a094;
+        color: #A8B3C2;
         margin: 10px 0 18px;
         line-height: 1.55;
         font-size: 0.94rem;
       }
       .tool-link-card span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .tool-section {
         padding: 38px 0;
-        border-top: 1px solid rgba(255,255,255,0.08);
+        border-top: 1px solid #2A2E38;
       }
       .tool-section h2 {
         margin: 0 0 18px;
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: clamp(1.42rem, 3.2vw, 2.2rem);
         line-height: 1.12;
-        letter-spacing: 0;
-        font-weight: 720;
+        letter-spacing: -0.02em;
+        font-weight: 750;
       }
       .tool-workspace {
         display: grid;
@@ -93,16 +98,15 @@
       }
       .tool-card,
       .tool-result-card {
-        border-radius: 8px;
-        border: 1px solid rgba(242,238,228,0.11);
-        background: #0e0e0d;
-        box-shadow: 0 18px 44px rgba(0,0,0,0.28);
+        border-radius: 16px;
+        border: 1px solid #2A2E38;
+        background: #12141A;
       }
       .tool-card {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
-        padding: 18px;
+        padding: 20px;
       }
       .tool-card-head,
       .tool-field-wide {
@@ -117,25 +121,23 @@
       }
       .tool-card-head h2 {
         margin: 0;
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 1rem;
         font-weight: 720;
       }
       .tool-card-head span,
       .tool-kicker {
-        color: #817b70;
-        font-size: 0.72rem;
-        font-weight: 720;
-        text-transform: uppercase;
-        letter-spacing: 0.04em;
+        color: #808A99;
+        font-size: 0.78rem;
+        font-weight: 700;
       }
       .tool-field {
         display: grid;
         gap: 6px;
       }
       .tool-field span {
-        color: #b7b0a3;
-        font-size: 0.82rem;
+        color: #A8B3C2;
+        font-size: 0.84rem;
         font-weight: 650;
       }
       .tool-field input,
@@ -144,10 +146,10 @@
         min-height: 44px;
         width: 100%;
         box-sizing: border-box;
-        border-radius: 8px;
-        border: 1px solid rgba(245,241,232,0.16);
-        background: #070707;
-        color: #f7f2e8;
+        border-radius: 10px;
+        border: 1px solid #2A2E38;
+        background: #0A0C10;
+        color: #F2F4F8;
         padding: 0 12px;
         font-size: 0.96rem;
       }
@@ -161,36 +163,39 @@
       .tool-field input:focus,
       .tool-field textarea:focus,
       .tool-field select:focus {
-        border-color: #d9c26c;
+        border-color: #FFD60A;
       }
       .tool-primary,
       .tool-secondary {
         min-height: 46px;
-        border-radius: 8px;
+        border-radius: 10px;
         padding: 0 18px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-weight: 760;
+        font-weight: 780;
         cursor: pointer;
         text-decoration: none;
         font-size: 0.94rem;
       }
       .tool-primary {
-        border: 1px solid rgba(255,255,255,0.12);
-        background: #e2c95f;
-        color: #101010;
+        border: 1px solid #FFD60A;
+        background: #FFD60A;
+        color: #050507;
         grid-column: 1 / -1;
       }
+      .tool-primary:hover {
+        background: #ffe047;
+      }
       .tool-secondary {
-        border: 1px solid rgba(245,241,232,0.16);
-        background: rgba(255,255,255,0.03);
-        color: #f2eee4;
+        border: 1px solid #2A2E38;
+        background: #1A1D24;
+        color: #F2F4F8;
       }
       .tool-result-card {
         position: sticky;
         top: 88px;
-        padding: 20px;
+        padding: 22px;
       }
       .tool-result-head {
         display: flex;
@@ -208,23 +213,23 @@
       }
       .tool-result-handoff {
         margin: 0 0 12px;
-        color: #f7f2e8 !important;
+        color: #F2F4F8 !important;
         font-weight: 700;
       }
       .tool-result-card h2 {
         margin: 8px 0 12px;
-        color: #e2c95f;
+        color: #FFD60A;
         font-size: clamp(1.55rem, 3.8vw, 2.55rem);
         line-height: 1.06;
-        letter-spacing: 0;
-        font-weight: 760;
+        letter-spacing: -0.02em;
+        font-weight: 800;
       }
       .tool-result-card p {
-        color: #c8c1b6;
+        color: #A8B3C2;
         line-height: 1.62;
       }
       .tool-muted {
-        color: #8f897c !important;
+        color: #808A99 !important;
         font-size: 0.92rem;
       }
       .tool-result-line {
@@ -232,13 +237,13 @@
         justify-content: space-between;
         gap: 14px;
         padding: 12px 0;
-        border-top: 1px solid rgba(255,255,255,0.08);
+        border-top: 1px solid #2A2E38;
       }
       .tool-result-line span {
-        color: #8f897c;
+        color: #808A99;
       }
       .tool-result-line strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         text-align: right;
       }
       .tool-result-actions {
@@ -249,8 +254,8 @@
       }
       .rir-table {
         overflow-x: auto;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
       }
       .rir-table table {
         border-collapse: collapse;
@@ -260,15 +265,15 @@
       .rir-table th,
       .rir-table td {
         padding: 8px;
-        border-bottom: 1px solid rgba(255,255,255,0.06);
+        border-bottom: 1px solid #2A2E38;
         text-align: right;
         font-size: 0.86rem;
       }
       .rir-table th {
-        color: #d9c26c;
+        color: #FFD60A;
       }
       .rir-table td {
-        color: #f2eee4;
+        color: #F2F4F8;
       }
       .mini-grid {
         display: grid;
@@ -282,16 +287,16 @@
       .warmup-list div {
         display: flex;
         justify-content: space-between;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 12px;
-        background: #080808;
+        background: #0A0C10;
       }
       .warmup-list strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
       }
       .warmup-list span {
-        color: #8f897c;
+        color: #808A99;
       }
       .split-day-list {
         display: grid;
@@ -299,9 +304,9 @@
         margin-top: 14px;
       }
       .split-day-card {
-        border: 1px solid rgba(255,255,255,0.09);
-        border-radius: 8px;
-        background: #080808;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
+        background: #0A0C10;
         overflow: hidden;
       }
       .split-day-card header {
@@ -310,25 +315,25 @@
         gap: 14px;
         align-items: flex-start;
         padding: 12px;
-        border-bottom: 1px solid rgba(255,255,255,0.07);
+        border-bottom: 1px solid #2A2E38;
       }
       .split-day-card header div {
         display: grid;
         gap: 3px;
       }
       .split-day-card header strong {
-        color: #f7f2e8;
-        font-weight: 760;
+        color: #F2F4F8;
+        font-weight: 750;
       }
       .split-day-card header span,
       .split-day-card header em {
-        color: #9f988c;
+        color: #A8B3C2;
         font-size: 0.86rem;
         font-style: normal;
       }
       .split-day-card header em {
         flex: 0 0 auto;
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .split-exercise-list {
@@ -342,20 +347,20 @@
         padding: 9px 12px;
       }
       .split-exercise-row + .split-exercise-row {
-        border-top: 1px solid rgba(255,255,255,0.055);
+        border-top: 1px solid #2A2E38;
       }
       .split-exercise-row strong {
-        color: #f2eee4;
+        color: #F2F4F8;
         font-size: 0.92rem;
       }
       .split-exercise-row span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-size: 0.86rem;
         font-weight: 720;
         white-space: nowrap;
       }
       .split-exercise-row em {
-        color: #8f897c;
+        color: #808A99;
         font-size: 0.84rem;
         font-style: normal;
         white-space: nowrap;
@@ -369,22 +374,22 @@
       .split-volume-grid div {
         display: grid;
         gap: 2px;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 10px;
-        background: rgba(226, 201, 95, 0.06);
+        background: #1A1D24;
       }
       .split-volume-grid strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
         font-size: 0.88rem;
       }
       .split-volume-grid span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-size: 0.9rem;
         font-weight: 720;
       }
       .split-volume-grid em {
-        color: #8f897c;
+        color: #808A99;
         font-size: 0.82rem;
         font-style: normal;
       }
@@ -396,7 +401,7 @@
       .split-rules p {
         margin: 0;
         padding-left: 12px;
-        border-left: 2px solid rgba(226, 201, 95, 0.55);
+        border-left: 2px solid #FFD60A;
       }
       .volume-list,
       .swap-list,
@@ -411,10 +416,10 @@
         display: grid;
         grid-template-columns: 1fr auto;
         gap: 4px 12px;
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 8px;
+        border: 1px solid #2A2E38;
+        border-radius: 10px;
         padding: 12px;
-        background: #080808;
+        background: #0A0C10;
       }
       .swap-list div {
         grid-template-columns: 1fr;
@@ -424,24 +429,24 @@
         align-items: baseline;
       }
       .standards-list div.is-current {
-        border-color: rgba(226, 201, 95, 0.48);
-        background: rgba(226, 201, 95, 0.08);
+        border-color: #FFD60A;
+        background: #1A1D24;
       }
       .volume-list strong,
       .swap-list strong,
       .standards-list strong {
-        color: #f7f2e8;
+        color: #F2F4F8;
       }
       .volume-list span,
       .standards-list span {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
       }
       .volume-list em,
       .swap-list span,
       .standards-list em {
         grid-column: 1 / -1;
-        color: #9f988c;
+        color: #A8B3C2;
         font-style: normal;
         font-size: 0.9rem;
       }
@@ -455,12 +460,12 @@
       }
       .copy-blocks h2,
       .copy-blocks h3 {
-        color: #f7f2e8;
+        color: #F2F4F8;
         margin: 0 0 10px;
       }
       .copy-blocks p,
       .copy-blocks li {
-        color: #a9a294;
+        color: #A8B3C2;
         line-height: 1.7;
       }
       .copy-list {
@@ -469,7 +474,7 @@
       }
       .copy-list article {
         padding-bottom: 16px;
-        border-bottom: 1px solid rgba(255,255,255,0.08);
+        border-bottom: 1px solid #2A2E38;
       }
       .related-tools {
         display: flex;
@@ -477,22 +482,23 @@
         flex-wrap: wrap;
       }
       .related-tools a {
-        color: #d9c26c;
+        color: #FFD60A;
         font-weight: 720;
         text-decoration: none;
-        border-bottom: 1px solid rgba(243,199,77,0.42);
+        border-bottom: 1px solid #FFD60A;
       }
       .tool-cta-band {
-        background: #f5f1e8;
-        color: #111;
-        padding: 42px 0;
+        background: #12141A;
+        border-top: 1px solid #2A2E38;
+        color: #F2F4F8;
+        padding: 44px 0;
       }
       .tool-cta-band h2 {
         margin: 0 0 10px;
-        color: #111;
+        color: #F2F4F8;
       }
       .tool-cta-band p {
-        color: #4b473f;
+        color: #A8B3C2;
         max-width: 760px;
         line-height: 1.65;
       }
@@ -531,7 +537,7 @@
     c:X
 11:X
 11:C
-0:{"buildId":"BVIX79qkFZwcVmwcJU06Y","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"tools-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8",false,"$L9"]}],null,"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+0:{"buildId":"pcMPr_flf3CZyEMIHKzsY","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"tools-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8",false,"$L9"]}],null,"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
 15:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
 24:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
 25:"$Sreact.suspense"
@@ -547,7 +553,7 @@
 8:["$","section",null,{"className":"tools-wrap tool-section","children":[["$","div","Most useful between sets",{"style":{"marginBottom":"28px"},"children":[["$","h2",null,{"children":"Most useful between sets"}],["$","div",null,{"className":"related-tools","children":[["$","$L15","next-set-calculator",{"href":"/tools/next-set-calculator","children":"Next Set Calculator"}],["$","$L15","rest-time-calculator",{"href":"/tools/rest-time-calculator","children":"Rest Time Calculator"}],["$","$L15","backoff-set-calculator",{"href":"/tools/backoff-set-calculator","children":"Backoff Set Calculator"}],["$","$L15","plate-calculator",{"href":"/tools/plate-calculator","children":"Plate Calculator"}],["$","$L15","rir-calculator",{"href":"/tools/rir-calculator","children":"RIR Calculator"}]]}]]}],["$","div","Most useful before a workout",{"style":{"marginBottom":"28px"},"children":[["$","h2",null,{"children":"Most useful before a workout"}],["$","div",null,{"className":"related-tools","children":[["$","$L15","smart-warm-up-calculator",{"href":"/tools/smart-warm-up-calculator","children":"Smart Warm-Up Calculator"}],["$","$L15","workout-split-builder",{"href":"/tools/workout-split-builder","children":"Workout Split Builder"}],["$","$L15","deload-calculator",{"href":"/tools/deload-calculator","children":"Deload Calculator"}]]}]]}],["$","div","Most useful for planning",{"style":{"marginBottom":"28px"},"children":[["$","h2",null,{"children":"Most useful for planning"}],["$","div",null,{"className":"related-tools","children":[["$","$L15","progressive-overload-planner",{"href":"/tools/progressive-overload-planner","children":"Progressive Overload Planner"}],["$","$L15","strength-level-calculator",{"href":"/tools/strength-level-calculator","children":"Strength Level Calculator"}],["$","$L15","weekly-volume-checker",{"href":"/tools/weekly-volume-checker","children":"Weekly Volume Checker"}],["$","$L15","one-rep-max-calculator",{"href":"/tools/one-rep-max-calculator","children":"1RM Calculator"}],["$","$L15","exercise-swap-finder",{"href":"/tools/exercise-swap-finder","children":"Exercise Swap Finder"}],["$","$L15","hevy-import-checker",{"href":"/tools/hevy-import-checker","children":"Hevy Import Checker"}],["$","$L15","strong-csv-import-checker",{"href":"/tools/strong-csv-import-checker","children":"Strong CSV Import Checker"}],["$","$L15","fitnotes-csv-import-checker",{"href":"/tools/fitnotes-csv-import-checker","children":"FitNotes CSV Import Checker"}],["$","$L15","workout-csv-validator",{"href":"/tools/workout-csv-validator","children":"Workout CSV Validator"}]]}]]}]]}]
 9:["$","section",null,{"className":"tool-cta-band","children":["$","div",null,{"className":"tools-wrap","children":[["$","h2",null,{"children":"Want this inside the workout?"}],["$","p",null,{"children":"Surpass turns these tools into a live training runtime: next-set targets, RIR tracking, rest timing, PRs, warm-ups, and adaptive explanations. Open the app. Know your next set. Log the work."}],["$","a",null,{"className":"tool-primary","href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=tools_hub&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"tools_hub_final","data-app-store-placement":"tools_hub_final","children":"Start free on iPhone"}]]}]}]
 a:["$","$L24",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
-d:["$","$1","h",{"children":[null,["$","$L27",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L28",null,{"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Free Strength and Hypertrophy Training Tools | Surpass"}],["$","meta","1",{"name":"description","content":"Free lifting calculators for strength levels, next-set targets, RIR, 1RM, plates, warm-ups, weekly volume, deloads, and workout splits."}],["$","meta","2",{"name":"author","content":"Surpass"}],["$","meta","3",{"name":"keywords","content":"adaptive hypertrophy tracker,hypertrophy tracker,progressive overload app,gym workout tracker,next set targets,workout log,Hevy alternative,Strong alternative,1RM calculator,plate calculator"}],["$","meta","4",{"name":"creator","content":"Surpass"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/tools/"}],["$","meta","8",{"property":"og:title","content":"Free Strength and Hypertrophy Training Tools"}],["$","meta","9",{"property":"og:description","content":"Compare strength levels, calculate your next set, estimate 1RM, plan warm-ups, load plates, and run the session inside Surpass."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/tools/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass free strength and hypertrophy tools"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Free Strength and Hypertrophy Training Tools"}],["$","meta","17",{"name":"twitter:description","content":"Compare strength levels, calculate your next set, estimate 1RM, plan warm-ups, load plates, and run the session inside Surpass."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],null]}]
+d:["$","$1","h",{"children":[null,["$","$L27",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L28",null,{"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Free Strength and Hypertrophy Training Tools | Surpass"}],["$","meta","1",{"name":"description","content":"Free lifting calculators for strength levels, next-set targets, RIR, 1RM, plates, warm-ups, weekly volume, deloads, and workout splits."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/tools/"}],["$","meta","8",{"property":"og:title","content":"Free Strength and Hypertrophy Training Tools"}],["$","meta","9",{"property":"og:description","content":"Compare strength levels, calculate your next set, estimate 1RM, plan warm-ups, load plates, and run the session inside Surpass."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/tools/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass free strength and hypertrophy tools"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Free Strength and Hypertrophy Training Tools"}],["$","meta","17",{"name":"twitter:description","content":"Compare strength levels, calculate your next set, estimate 1RM, plan warm-ups, load plates, and run the session inside Surpass."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],null]}]
 f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
 13:true
 16:["$","div",null,{"children":[["$","strong",null,{"children":"Hevy Import Checker"}],["$","p",null,{"children":"Preview your Hevy export locally before switching."}]]}]

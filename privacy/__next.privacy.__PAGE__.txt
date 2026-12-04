@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
-2:T5c9,
+2:T56b,
         .static-page a {
-          color: #e2c95f;
+          color: #FFD60A;
           text-decoration: none;
           font-weight: 700;
         }
@@ -14,21 +14,21 @@
 
         .static-page h2 {
           margin: 2.35rem 0 0.65rem;
-          color: #fffaf0;
+          color: #F2F4F8;
           font-size: 1.25rem;
           line-height: 1.25;
         }
 
         .static-page h3 {
           margin: 0 0 0.45rem;
-          color: #fffaf0;
+          color: #F2F4F8;
           font-size: 1.02rem;
         }
 
         .static-page p,
         .static-page li {
-          color: #bcb6a8;
-          line-height: 1.75;
+          color: #A8B3C2;
+          line-height: 1.7;
         }
 
         .static-page ul {
@@ -37,9 +37,9 @@
         }
 
         .static-card {
-          border: 1px solid rgba(245,241,232,0.12);
-          border-radius: 8px;
-          background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.022));
+          border: 1px solid #2A2E38;
+          border-radius: 14px;
+          background: #12141A;
           padding: 22px;
         }
 
@@ -53,9 +53,9 @@
         .static-note {
           margin: 30px 0 0;
           padding: 24px;
-          border: 1px solid rgba(226,201,95,0.38);
-          border-radius: 8px;
-          background: #10100f;
+          border: 1px solid #2A2E38;
+          border-radius: 14px;
+          background: #12141A;
         }
 
         @media (max-width: 720px) {
@@ -66,7 +66,7 @@
       36:X
 3b:X
 3b:C
-0:{"buildId":"BVIX79qkFZwcVmwcJU06Y","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"style":{"background":"#050505","color":"#f5f1e8","minHeight":"100vh"},"children":[["$","style",null,{"children":"$2"}],["$","section",null,{"className":"static-page","style":{"width":"min(860px, calc(100% - 32px))","margin":"0 auto","padding":"68px 0 82px"},"children":[["$","$L3",null,{"href":"/","style":{"display":"inline-flex","marginBottom":"28px","color":"#bcb6a8","fontSize":"0.92rem"},"children":"Back to Surpass"}],["$","h1",null,{"style":{"margin":0,"color":"#fffaf0","fontSize":"clamp(2.65rem, 7vw, 5rem)","lineHeight":0.95,"fontWeight":950,"letterSpacing":0},"children":"Privacy Policy"}],["$","p",null,{"style":{"margin":"14px 0 0","color":"#8f897c","fontSize":"0.92rem","fontWeight":650},"children":"Last updated: December 3, 2026"}],["$","p",null,{"style":{"maxWidth":"720px","margin":"24px 0 0","color":"#bcb6a8","fontSize":"1.12rem","lineHeight":1.75},"children":"Surpass is an iPhone gym log. You don't need an account, and your training history lives on your phone. This page sets out what the app keeps, what leaves your device, who receives it, and how to remove it."}],["$","div",null,{"style":{"marginTop":"34px"},"children":[["$","section",null,{"className":"static-note","aria-labelledby":"short-version","children":[["$","h2",null,{"id":"short-version","style":{"marginTop":0},"children":"The short version"}],["$","ul",null,{"style":{"marginBottom":0},"children":[["$","li",null,{"children":"No account. We never ask for your name, email address or phone number."}],["$","li",null,{"children":"Your workouts, plans, measurements, and progress photos are stored on your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, templates, gym profiles, and preferences via Apple's CloudKit private database (no Surpass account required). Progress photos, body measurements, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup."}],["$","li",null,{"children":"App analytics is off unless you turn it on. When it is on, it never includes your workouts, weights, notes, photos, location, or health data."}],["$","li",null,{"children":"Apple Health and location are optional. Surpass reads and writes body weight and optionally saves completed workouts to Apple Health (never sent to us). Location uses “While Using the App” only if you pin a gym or enable Gym Auto-Detect."}],"$L4","$L5"]}]]}],"$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}],"$L33"]}]]}],null,"$L34"]}],"isPartial":"$@35","staleTime":"$36","varyParams":null},{"rsc":"$L37","isPartial":"$@38","staleTime":"$36","varyParams":null},{"rsc":"$L39","isPartial":"$@3a","staleTime":"$36","varyParams":"$3b"}],"isUpgradeableISRFallback":false,"a":"$@3c","rootVaryParams":null,"needsRuntimeRequest":"$@3d"}
+0:{"buildId":"pcMPr_flf3CZyEMIHKzsY","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"style":{"background":"#050507","color":"#F2F4F8","minHeight":"100vh"},"children":[["$","style",null,{"children":"$2"}],["$","section",null,{"className":"static-page","style":{"width":"min(860px, calc(100% - 32px))","margin":"0 auto","padding":"56px 0 82px"},"children":[["$","$L3",null,{"href":"/","style":{"display":"inline-flex","marginBottom":"24px","color":"#A8B3C2","fontSize":"0.92rem"},"children":"Back to Surpass"}],["$","h1",null,{"style":{"margin":0,"color":"#F2F4F8","fontSize":"clamp(2.4rem, 6vw, 4.4rem)","lineHeight":0.98,"fontWeight":850,"letterSpacing":"-0.025em"},"children":"Privacy Policy"}],["$","p",null,{"style":{"margin":"14px 0 0","color":"#808A99","fontSize":"0.92rem","fontWeight":650},"children":"Last updated: December 3, 2026"}],["$","p",null,{"style":{"maxWidth":"720px","margin":"20px 0 0","color":"#A8B3C2","fontSize":"1.1rem","lineHeight":1.68},"children":"Surpass is an iPhone gym log. You don't need an account, and your training history lives on your phone. This page sets out what the app keeps, what leaves your device, who receives it, and how to remove it."}],["$","div",null,{"style":{"marginTop":"34px"},"children":[["$","section",null,{"className":"static-note","aria-labelledby":"short-version","children":[["$","h2",null,{"id":"short-version","style":{"marginTop":0},"children":"The short version"}],["$","ul",null,{"style":{"marginBottom":0},"children":[["$","li",null,{"children":"No account. We never ask for your name, email address or phone number."}],["$","li",null,{"children":"Your workouts, plans, measurements, and progress photos are stored on your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, templates, gym profiles, and preferences via Apple's CloudKit private database (no Surpass account required). Progress photos, body measurements, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup."}],["$","li",null,{"children":"App analytics is off unless you turn it on. When it is on, it never includes your workouts, weights, notes, photos, location, or health data."}],["$","li",null,{"children":"Apple Health and location are optional. Surpass reads and writes body weight and optionally saves completed workouts to Apple Health (never sent to us). Location uses “While Using the App” only if you pin a gym or enable Gym Auto-Detect."}],"$L4","$L5"]}]]}],"$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}],"$L33"]}]]}],null,"$L34"]}],"isPartial":"$@35","staleTime":"$36","varyParams":null},{"rsc":"$L37","isPartial":"$@38","staleTime":"$36","varyParams":null},{"rsc":"$L39","isPartial":"$@3a","staleTime":"$36","varyParams":"$3b"}],"isUpgradeableISRFallback":false,"a":"$@3c","rootVaryParams":null,"needsRuntimeRequest":"$@3d"}
 3e:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
 3f:"$Sreact.suspense"
 41:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"ViewportBoundary"]
@@ -122,7 +122,7 @@ f:["$","h2",null,{"children":"What leaves your iPhone, and who receives it"}]
 32:["$","p",null,{"children":["Privacy questions and requests: ",["$","a",null,{"href":"mailto:support@jacked.coach","children":"support@jacked.coach"}],"."]}]
 33:["$","div",null,{"className":"static-note","children":[["$","h2",null,{"style":{"marginTop":0},"children":"Need something else?"}],["$","p",null,{"style":{"marginBottom":0},"children":["Go to ",["$","$L3",null,{"href":"/support","children":"Support"}],", read the ",["$","$L3",null,{"href":"/privacy","children":"Privacy Policy"}],", or review the ",["$","$L3",null,{"href":"/terms","children":"Terms of Service"}],"."]}]]}]
 34:["$","$L3e",null,{"children":["$","$3f",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
-37:["$","$1","h",{"children":[null,["$","$L41",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L42",null,{"children":["$","$3f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy Policy | Surpass"}],["$","meta","1",{"name":"description","content":"How Surpass handles your data: no account, workouts and photos stay on your iPhone, analytics is off unless you turn it on, and no ads or tracking. Every service that receives data is named."}],["$","meta","2",{"name":"author","content":"Surpass"}],["$","meta","3",{"name":"keywords","content":"adaptive hypertrophy tracker,hypertrophy tracker,progressive overload app,gym workout tracker,next set targets,workout log,Hevy alternative,Strong alternative,1RM calculator,plate calculator"}],["$","meta","4",{"name":"creator","content":"Surpass"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/privacy/"}],["$","meta","8",{"property":"og:title","content":"Privacy Policy | Surpass"}],["$","meta","9",{"property":"og:description","content":"How Surpass handles your data: no account, workouts and photos stay on your iPhone, analytics is off unless you turn it on, and no ads or tracking. Every service that receives data is named."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/privacy/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass privacy policy"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Privacy Policy | Surpass"}],["$","meta","17",{"name":"twitter:description","content":"Workouts and photos stay on your iPhone. Analytics is off unless you turn it on. No ads or tracking."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],null]}]
+37:["$","$1","h",{"children":[null,["$","$L41",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L42",null,{"children":["$","$3f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy Policy | Surpass"}],["$","meta","1",{"name":"description","content":"How Surpass handles your data: no account, workouts and photos stay on your iPhone, analytics is off unless you turn it on, and no ads or tracking. Every service that receives data is named."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/privacy/"}],["$","meta","8",{"property":"og:title","content":"Privacy Policy | Surpass"}],["$","meta","9",{"property":"og:description","content":"How Surpass handles your data: no account, workouts and photos stay on your iPhone, analytics is off unless you turn it on, and no ads or tracking. Every service that receives data is named."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/privacy/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass privacy policy"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Privacy Policy | Surpass"}],["$","meta","17",{"name":"twitter:description","content":"Workouts and photos stay on your iPhone. Analytics is off unless you turn it on. No ads or tracking."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],null]}]
 39:["$","$1","c",{"children":[null,["$","$L43",null,{"parallelRouterKey":"children","template":["$","$L44",null,{}]}]]}]
 3d:true
 40:null

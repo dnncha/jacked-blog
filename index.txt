@@ -1,16 +1,39 @@
 1:"$Sreact.fragment"
-9:I[68027,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default",1]
-2:T12f2,
+6:I[68027,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default",1]
+2:T140c,
+          .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+          }
+          .skip-link:focus-visible {
+            position: fixed;
+            left: 14px;
+            top: 14px;
+            z-index: 200;
+            width: auto;
+            height: auto;
+            padding: 10px 16px;
+            border-radius: 10px;
+            background: #FFD60A;
+            color: #050507;
+            font-weight: 800;
+            text-decoration: none;
+            outline: 2px solid #F2F4F8;
+          }
           .site-header {
             position: sticky;
             top: 0;
             z-index: 100;
             padding: 10px 18px;
-            background: #0b0b0a;
-            border-bottom: 1px solid rgba(242, 238, 228, 0.1);
+            background: #0A0C10;
+            border-bottom: 1px solid #2A2E38;
           }
           .site-header-nav {
-            width: min(1240px, 100%);
+            width: min(1160px, 100%);
             min-height: 52px;
             margin: 0 auto;
             display: flex;
@@ -19,7 +42,7 @@
             gap: 18px;
           }
           .site-header-logo {
-            color: #f4cb65;
+            color: #FFD60A;
             text-decoration: none;
             font-size: 1.02rem;
             font-weight: 900;
@@ -40,21 +63,21 @@
           }
           .site-header-link {
             padding: 9px 10px;
-            color: #b7b0a3;
+            color: #A8B3C2;
             text-decoration: none;
-            font-size: 0.82rem;
-            font-weight: 720;
+            font-size: 0.85rem;
+            font-weight: 650;
             border-radius: 9px;
-            transition: color 160ms ease, background 160ms ease;
+            transition: color 140ms ease, background 140ms ease;
           }
           :focus-visible {
-            outline: 2px solid #f4cb65;
+            outline: 2px solid #FFD60A;
             outline-offset: 2px;
           }
           .site-header-link:hover,
           .site-header-link:focus-visible {
-            color: #fff8ea;
-            background: rgba(255, 248, 234, 0.07);
+            color: #F2F4F8;
+            background: #1A1D24;
           }
           .site-header-cta {
             display: inline-flex;
@@ -63,25 +86,23 @@
             min-height: 40px;
             padding: 0 15px;
             margin-left: 6px;
-            color: #111;
-            background: #f4cb65;
-            border: 1px solid rgba(255, 245, 193, 0.55);
-            border-radius: 11px;
-            box-shadow: 0 8px 28px rgba(226, 201, 95, 0.13);
+            color: #050507;
+            background: #FFD60A;
+            border: 1px solid #FFD60A;
+            border-radius: 10px;
             text-decoration: none;
-            font-size: 0.78rem;
-            font-weight: 850;
+            font-size: 0.84rem;
+            font-weight: 800;
             white-space: nowrap;
-            transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+            transition: background 140ms ease, transform 140ms ease;
           }
           .site-header-cta:hover,
           .site-header-cta:focus-visible {
-            background: #ffda78;
-            box-shadow: 0 12px 34px rgba(226, 201, 95, 0.22);
+            background: #ffe047;
             transform: translateY(-1px);
           }
           .site-header-cta:focus-visible {
-            outline: 2px solid #fff8ea;
+            outline: 2px solid #F2F4F8;
           }
           .site-header-cta-mobile { display: none; }
           .site-header-menu { position: relative; }
@@ -93,16 +114,16 @@
             justify-content: center;
             min-height: 38px;
             padding: 0 12px;
-            border: 1px solid rgba(242, 238, 228, 0.16);
+            border: 1px solid #2A2E38;
             border-radius: 10px;
-            color: #f7f0df;
-            background: rgba(255, 255, 255, 0.04);
+            color: #F2F4F8;
+            background: #12141A;
             cursor: pointer;
-            font-size: 0.74rem;
-            font-weight: 820;
+            font-size: 0.82rem;
+            font-weight: 700;
           }
           .site-header-menu-toggle:focus-visible {
-            outline: 2px solid #f4cb65;
+            outline: 2px solid #FFD60A;
             outline-offset: 2px;
           }
           .site-header-menu-panel {
@@ -113,50 +134,51 @@
             display: grid;
             min-width: 210px;
             padding: 8px;
-            border: 1px solid rgba(242, 238, 228, 0.16);
+            border: 1px solid #2A2E38;
             border-radius: 12px;
-            background: rgba(15, 15, 14, 0.98);
-            box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+            background: #12141A;
           }
           .site-header-menu-panel .site-header-link {
             display: block;
             padding: 11px 12px;
-            color: #f7f0df;
-            font-size: 0.86rem;
+            color: #F2F4F8;
+            font-size: 0.9rem;
           }
           .site-header-menu-panel .site-header-link:hover,
           .site-header-menu-panel .site-header-link:focus-visible {
-            background: rgba(255, 248, 234, 0.08);
+            background: #1A1D24;
           }
           @media (max-width: 760px) {
-            .site-header { padding: 8px 10px; }
+            .site-header { padding: 8px 12px; }
             .site-header-nav { min-height: 48px; gap: 8px; }
             .site-header-desktop-links { display: none; }
             .site-header-mobile-actions { display: flex; }
-            .site-header-cta-mobile { display: inline-flex; min-height: 44px; padding: 0 12px; margin-left: 0; font-size: 0.72rem; }
+            .site-header-cta-mobile { display: inline-flex; min-height: 44px; padding: 0 12px; margin-left: 0; font-size: 0.8rem; }
             .site-header-menu-toggle { min-height: 44px; }
-            .site-header-menu-panel .site-header-link { padding: 13px 12px; }
+            .site-header-menu-panel .site-header-link { padding: 12px; }
           }
-        0:{"P":null,"c":["",""],"q":"","i":false,"f":[[["",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0tf7m5w3n1x9v.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Surpass training library RSS feed","href":"/feed.xml"}],["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5"]}],"$L6"]}]]}],{"children":["$L7",{},null,false,null]},null,false,null],"$L8",false]],"m":"$undefined","G":["$9",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"BVIX79qkFZwcVmwcJU06Y"}
-b:I[30101,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
-c:I[79520,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
-d:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
-e:I[39756,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
-f:I[37457,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
-12:I[28627,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js","/_next/static/chunks/11vofjw-rvpqu.js"],"default"]
-13:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
-14:"$Sreact.suspense"
-16:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"ViewportBoundary"]
-18:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"MetadataBoundary"]
-:HL["/home.css","style"]
-a:T449,{"@context":"https://schema.org","@type":"MobileApplication","name":"Surpass: Gym Workout Tracker","alternateName":["Surpass","Surpass: Progressive Overload"],"operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"iPhone gym log with live all-time PR alerts and on-device workout history. Surpass Pro adds per-set next-set targets beside last time. No account required.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"url":"https://jacked.coach/","downloadUrl":"https://apps.apple.com/app/id6757132605","installUrl":"https://apps.apple.com/app/id6757132605","featureList":["Surpass Pro next-set targets beside last time","Live all-time personal record alerts","One-tap PR sharing","Big weight keypad","Workout summary that leads with PRs","This-week strip and streak","CSV import from Hevy, Strong, and FitNotes","Free uncapped routines","Ready-made programs including Full Body, Upper/Lower, and Push/Pull/Legs","Lock Screen rest timer","Optional HealthKit","Optional Surpass Pro auto-progression"]}3:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$a"}}]
-4:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Surpass\",\"url\":\"https://jacked.coach\",\"logo\":\"https://jacked.coach/og-image.png\",\"sameAs\":[\"https://apps.apple.com/app/id6757132605\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"url\":\"https://jacked.coach/support/\"}}"}}]
-5:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Surpass\",\"url\":\"https://jacked.coach\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://jacked.coach/blog/?search={search_term_string}\",\"query-input\":\"required name=search_term_string\"}}"}}]
-6:["$","body",null,{"style":{"margin":0,"fontFamily":"-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Inter\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif","lineHeight":1.6,"color":"#e5e5e5","backgroundColor":"#000000"},"children":[["$","$Lb",null,{}],["$","$Lc",null,{"src":"/surpass-analytics.js","strategy":"lazyOnload"}],["$","header",null,{"className":"site-header","children":["$","nav",null,{"className":"site-header-nav","aria-label":"Primary navigation","children":[["$","$Ld",null,{"href":"/","className":"site-header-logo","children":"SURPASS"}],["$","div",null,{"className":"site-header-links site-header-desktop-links","children":[["$","$Ld",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$Ld",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$Ld",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$Ld",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$Ld",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Training Library"}],["$","$Ld",null,{"href":"/about","className":"site-header-link site-header-optional","data-nav-section":"about","children":"About"}],["$","$Ld",null,{"href":"/support","className":"site-header-link site-header-optional","data-nav-section":"support","children":"Support"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Start free with Surpass on iPhone","className":"site-header-cta site-header-cta-desktop","data-global-cta":"header","data-app-store-placement":"header","data-copy-version":"header_promise_v1","children":"Start free"}]]}],["$","div",null,{"className":"site-header-mobile-actions","children":[["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Start free with Surpass on iPhone","className":"site-header-cta site-header-cta-mobile","data-global-cta":"header_mobile","data-app-store-placement":"header_mobile","data-copy-version":"header_promise_v1","children":"Start free"}],["$","details",null,{"className":"site-header-menu","children":[["$","summary",null,{"className":"site-header-menu-toggle","aria-label":"Open navigation","children":"Menu"}],["$","div",null,{"className":"site-header-menu-panel","children":[["$","$Ld",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$Ld",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$Ld",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$Ld",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$Ld",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Training Library"}],["$","$Ld",null,{"href":"/about","className":"site-header-link","data-nav-section":"about","children":"About"}],["$","$Ld",null,{"href":"/support","className":"site-header-link","data-nav-section":"support","children":"Support"}]]}]]}]]}]]}]}],["$","main",null,{"style":{"margin":"0 auto","padding":0,"minHeight":"calc(100vh - 200px)","backgroundColor":"#000000"},"children":["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"style":{"width":"min(920px, calc(100% - 32px))","minHeight":"62vh","margin":"0 auto","padding":"clamp(72px, 13vw, 150px) 0 90px","color":"#f5f1e8"},"children":[["$","p",null,{"style":{"margin":0,"color":"#e2c95f","fontSize":"0.75rem","fontWeight":850,"letterSpacing":"0.16em"},"children":"SURPASS / 404"}],["$","h1",null,{"style":{"maxWidth":"700px","margin":"18px 0 18px","fontSize":"clamp(3rem, 8vw, 6.8rem)","lineHeight":0.92,"letterSpacing":"-0.055em"},"children":"That page missed the set."}],["$","p",null,{"style":{"maxWidth":"600px","margin":0,"color":"#bcb6a8","fontSize":"1.16rem","lineHeight":1.7},"children":"The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Surpass on iPhone."}],"$L10"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L11"]}]
-7:["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"/home.css","precedence":"default"}],["$","$L12",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/11vofjw-rvpqu.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
-8:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
-10:["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":12,"marginTop":30},"children":[["$","$Ld",null,{"href":"/","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 18px","borderRadius":10,"background":"#e2c95f","color":"#17150f","fontWeight":850,"textDecoration":"none"},"children":"Back to Surpass"}],["$","$Ld",null,{"href":"/tools","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 18px","border":"1px solid rgba(245,241,232,0.2)","borderRadius":10,"color":"#f5f1e8","fontWeight":750,"textDecoration":"none"},"children":"Browse training tools"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_404&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"404_store","data-app-store-placement":"not_found","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 18px","border":"1px solid rgba(226,201,95,0.48)","borderRadius":10,"color":"#e2c95f","fontWeight":800,"textDecoration":"none"},"children":"Get the iPhone app"}]]}]
-11:["$","footer",null,{"style":{"backgroundColor":"#0a0a0a","borderTop":"1px solid #222","color":"#8f897c","padding":"2rem","textAlign":"center"},"children":[["$","div",null,{"style":{"display":"flex","justifyContent":"center","gap":"1rem","flexWrap":"wrap","marginBottom":"0.9rem"},"children":[["$","$Ld",null,{"href":"/workout-tracker","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Workout tracker"}],["$","$Ld",null,{"href":"/progressive-overload","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Progressive overload"}],["$","$Ld",null,{"href":"/hypertrophy-app","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Hypertrophy app"}],["$","$Ld",null,{"href":"/import-workout-history","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Import workout history"}],["$","$Ld",null,{"href":"/hevy-alternative","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Hevy alternative"}],["$","$Ld",null,{"href":"/strong-alternative","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Strong alternative"}],["$","$Ld",null,{"href":"/hevy-vs-strong","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Hevy vs Strong"}],["$","$Ld",null,{"href":"/import-hevy","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Import Hevy"}],["$","$Ld",null,{"href":"/import-strong","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Import Strong"}],["$","$Ld",null,{"href":"/tools/progressive-overload-planner","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Overload planner"}],["$","$Ld",null,{"href":"/alpha-progression-alternative","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Alpha Progression comparison"}],["$","$Ld",null,{"href":"/surpass-vs-hevy","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Surpass vs Hevy"}],["$","$Ld",null,{"href":"/surpass-vs-fitbod","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Surpass vs Fitbod"}],["$","$Ld",null,{"href":"/best-physique-tracker-apps","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Physique tracker apps"}],["$","$Ld",null,{"href":"/programs","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Free workout programs"}],["$","$Ld",null,{"href":"/exercises","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Exercise library"}],["$","$Ld",null,{"href":"/methodology","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Training methodology"}],["$","$Ld",null,{"href":"/blog","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Training Library"}],["$","$Ld",null,{"href":"/blog/alternatives-to-rp-hypertrophy-app","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"RP Hypertrophy alternatives"}],["$","$Ld",null,{"href":"/support","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Support"}],["$","$Ld",null,{"href":"/privacy","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Privacy"}],["$","$Ld",null,{"href":"/terms","style":{"color":"#b7b0a3","textDecoration":"none","fontSize":"0.86rem","fontWeight":650},"children":"Terms"}]]}],["$","p",null,{"style":{"margin":0,"fontSize":"0.9rem"},"children":"© 2026 Surpass. Progressive overload, on the set."}]]}]
-17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-15:null
-19:[["$","title","0",{"children":"Surpass: Adaptive Hypertrophy Tracker"}],["$","meta","1",{"name":"description","content":"Get bigger on purpose. Surpass is an adaptive hypertrophy tracker for iPhone with free unlimited logging, live all-time PR alerts, no account, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp. Surpass Pro adds next-set targets beside last time."}],["$","meta","2",{"name":"author","content":"Surpass"}],["$","meta","3",{"name":"keywords","content":"adaptive hypertrophy tracker,hypertrophy tracker,progressive overload app,gym workout tracker,next set targets,workout log,Hevy alternative,Strong alternative,1RM calculator,plate calculator"}],["$","meta","4",{"name":"creator","content":"Surpass"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/"}],["$","meta","8",{"property":"og:title","content":"Surpass: Adaptive Hypertrophy Tracker"}],["$","meta","9",{"property":"og:description","content":"Get bigger on purpose. Free unlimited iPhone gym logging with live all-time PR alerts and no account. Surpass Pro puts today’s load and reps beside what you lifted last time."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass gym workout tracker for iPhone"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Surpass: Adaptive Hypertrophy Tracker"}],["$","meta","17",{"name":"twitter:description","content":"Get bigger on purpose. Free unlimited iPhone gym logging with live PR alerts and on-device history. Surpass Pro adds next-set targets."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]
+        0:{"P":null,"c":["",""],"q":"","i":false,"f":[[["",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0tf7m5w3n1x9v.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Surpass training library RSS feed","href":"/feed.xml"}],["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8"}],["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3"]}]]}],{"children":["$L4",{},null,false,null]},null,false,null],"$L5",false]],"m":"$undefined","G":["$6",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pcMPr_flf3CZyEMIHKzsY"}
+7:I[30101,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+8:I[79520,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
+9:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
+a:I[39756,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+b:I[37457,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+13:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"ViewportBoundary"]
+15:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"MetadataBoundary"]
+16:"$Sreact.suspense"
+:HL["/home.css?v=66a38c29a4","style"]
+:HL["/marketing/screens/surpass-web-01-480.avif","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w","imageSizes":"(max-width: 760px) 72vw, 370px"}]
+3:["$","body",null,{"style":{"margin":0,"fontFamily":"-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Inter\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif","lineHeight":1.6,"color":"#F2F4F8","backgroundColor":"#050507"},"children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Skip to main content"}],["$","$L7",null,{}],["$","$L8",null,{"src":"/surpass-analytics.js","strategy":"lazyOnload"}],["$","header",null,{"className":"site-header","children":["$","nav",null,{"className":"site-header-nav","aria-label":"Primary navigation","children":[["$","$L9",null,{"href":"/","className":"site-header-logo","children":"SURPASS"}],["$","div",null,{"className":"site-header-links site-header-desktop-links","children":[["$","$L9",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L9",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$L9",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$L9",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$L9",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Training Library"}],["$","$L9",null,{"href":"/about","className":"site-header-link site-header-optional","data-nav-section":"about","children":"About"}],["$","$L9",null,{"href":"/support","className":"site-header-link site-header-optional","data-nav-section":"support","children":"Support"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-desktop","data-global-cta":"header","data-app-store-placement":"header","data-copy-version":"header_promise_v1","children":"Start free"}]]}],["$","div",null,{"className":"site-header-mobile-actions","children":[["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-mobile","data-global-cta":"header_mobile","data-app-store-placement":"header_mobile","data-copy-version":"header_promise_v1","children":"Start free"}],["$","details",null,{"className":"site-header-menu","children":[["$","summary",null,{"className":"site-header-menu-toggle","aria-label":"Open navigation","children":"Menu"}],["$","div",null,{"className":"site-header-menu-panel","children":[["$","$L9",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L9",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$L9",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$L9",null,{"href":"/muscles","className":"site-header-link","children":"Muscles"}],["$","$L9",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$L9",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Training Library"}],["$","$L9",null,{"href":"/about","className":"site-header-link","data-nav-section":"about","children":"About"}],["$","$L9",null,{"href":"/support","className":"site-header-link","data-nav-section":"support","children":"Support"}]]}]]}]]}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"style":{"margin":"0 auto","padding":0,"minHeight":"calc(100vh - 200px)","backgroundColor":"#050507"},"children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"style":{"width":"min(920px, calc(100% - 32px))","minHeight":"62vh","margin":"0 auto","padding":"clamp(72px, 13vw, 150px) 0 90px","color":"#F2F4F8"},"children":[["$","p",null,{"style":{"margin":0,"color":"#FFD60A","fontSize":"0.84rem","fontWeight":700},"children":"Surpass / 404"}],["$","h1",null,{"style":{"maxWidth":"700px","margin":"14px 0 18px","fontSize":"clamp(2.5rem, 6vw, 4.8rem)","lineHeight":0.96,"letterSpacing":"-0.025em"},"children":"That page missed the set."}],"$Lc","$Ld"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$Le"]}]
+f:T8b1,{"@context":"https://schema.org","@type":"MobileApplication","name":"Surpass: Adaptive Hypertrophy Tracker","alternateName":["Surpass","Surpass: Progressive Overload"],"operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging with 9 progression systems, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.","url":"https://jacked.coach/","image":"https://jacked.coach/icon-512.png","downloadUrl":"https://apps.apple.com/app/id6757132605","installUrl":"https://apps.apple.com/app/id6757132605","screenshot":["https://jacked.coach/marketing/screens/surpass-web-01-640.webp","https://jacked.coach/marketing/screens/surpass-web-02-640.webp","https://jacked.coach/marketing/screens/surpass-web-03-640.webp","https://jacked.coach/marketing/screens/surpass-web-04-640.webp","https://jacked.coach/marketing/screens/surpass-web-05-640.webp","https://jacked.coach/marketing/screens/surpass-web-06-640.webp"],"offers":[{"@type":"Offer","name":"Surpass Free","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Surpass Pro Monthly","price":"7.99","priceCurrency":"USD","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Surpass Pro Annual","price":"39.99","priceCurrency":"USD","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Surpass Pro Lifetime","price":"99.99","priceCurrency":"USD","availability":"https://schema.org/InStock"}],"featureList":["Adaptive next-set load and rep targets with plain-English rationale","9 progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets","Custom keypad with live per-side bar plate calculator and kg/lb switching","Weekly muscle coverage map with priority targets and one-tap deloads","Gym Profiles and Time-Crunch workout adjustments","Unlimited free routines and workout history stored locally with iCloud sync","CSV import with full preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp","Lock Screen and Dynamic Island rest timer that never interrupts music"]}4:["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"/home.css?v=66a38c29a4","precedence":"default"}],["$","link",null,{"rel":"preload","as":"image","type":"image/avif","href":"/marketing/screens/surpass-web-01-480.avif","imageSrcSet":"/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w","imageSizes":"(max-width: 760px) 72vw, 370px","fetchPriority":"high","precedence":"default"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Surpass\",\"url\":\"https://jacked.coach/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://jacked.coach/blog/?search={search_term_string}\",\"query-input\":\"required name=search_term_string\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Surpass\",\"url\":\"https://jacked.coach/\",\"logo\":\"https://jacked.coach/icon-512.png\",\"founder\":{\"@type\":\"Person\",\"name\":\"Donncha O'Toole\",\"url\":\"https://jacked.coach/about/\"},\"sameAs\":[\"https://apps.apple.com/app/id6757132605\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"url\":\"https://jacked.coach/support/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$f"}}],"$L10"],["$L11"],"$L12"]}]
+5:["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","div",null,{"hidden":true,"children":["$","$L15",null,{"children":["$","$16",null,{"name":"Next.Metadata","children":"$L17"}]}]}],null]}]
+18:I[28627,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js","/_next/static/chunks/3sqxdwo_8njku.js"],"default"]
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
+c:["$","p",null,{"style":{"maxWidth":"600px","margin":0,"color":"#A8B3C2","fontSize":"1.12rem","lineHeight":1.65},"children":"The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Surpass on iPhone."}]
+d:["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":12,"marginTop":30},"children":[["$","$L9",null,{"href":"/","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 20px","borderRadius":10,"background":"#FFD60A","color":"#050507","fontWeight":800,"textDecoration":"none"},"children":"Back to Surpass"}],["$","$L9",null,{"href":"/tools","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 20px","border":"1px solid #2A2E38","background":"#12141A","borderRadius":10,"color":"#F2F4F8","fontWeight":700,"textDecoration":"none"},"children":"Browse training tools"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_404&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"404_store","data-app-store-placement":"not_found","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 20px","border":"1px solid #2A2E38","background":"#12141A","borderRadius":10,"color":"#FFD60A","fontWeight":750,"textDecoration":"none"},"children":"Get the iPhone app"}]]}]
+e:["$","footer",null,{"style":{"backgroundColor":"#0A0C10","borderTop":"1px solid #2A2E38","color":"#808A99","padding":"2.2rem 1.5rem","textAlign":"center"},"children":[["$","div",null,{"style":{"display":"flex","justifyContent":"center","gap":"1.15rem","flexWrap":"wrap","marginBottom":"0.95rem"},"children":[["$","$L9",null,{"href":"/workout-tracker","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Workout tracker"}],["$","$L9",null,{"href":"/progressive-overload","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Progressive overload"}],["$","$L9",null,{"href":"/hypertrophy-app","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Hypertrophy app"}],["$","$L9",null,{"href":"/import-workout-history","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Import CSV"}],["$","$L9",null,{"href":"/surpass-vs-hevy","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Surpass vs Hevy"}],["$","$L9",null,{"href":"/hevy-alternative","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Hevy alternative"}],["$","$L9",null,{"href":"/strong-alternative","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Strong alternative"}],["$","$L9",null,{"href":"/programs","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Programs"}],["$","$L9",null,{"href":"/exercises","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Exercises"}],["$","$L9",null,{"href":"/muscles","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Muscles"}],["$","$L9",null,{"href":"/tools","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Tools"}],["$","$L9",null,{"href":"/methodology","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Methodology"}],["$","$L9",null,{"href":"/blog","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Training Library"}],["$","$L9",null,{"href":"/press","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Press Kit"}],["$","$L9",null,{"href":"/support","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Support"}],["$","$L9",null,{"href":"/privacy","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Privacy"}],["$","$L9",null,{"href":"/terms","style":{"color":"#A8B3C2","textDecoration":"none","fontSize":"0.88rem","fontWeight":650},"children":"Terms"}]]}],["$","p",null,{"style":{"margin":0,"fontSize":"0.88rem"},"children":"© 2026 Surpass. Adaptive hypertrophy tracker for iPhone."}]]}]
+10:["$","$L18",null,{}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/3sqxdwo_8njku.js","async":true,"nonce":"$undefined"}]
+12:["$","$L19",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:[["$","title","0",{"children":"Surpass — Adaptive Hypertrophy Tracker for iPhone"}],["$","meta","1",{"name":"description","content":"The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/"}],["$","meta","8",{"property":"og:title","content":"Surpass — Adaptive Hypertrophy Tracker for iPhone"}],["$","meta","9",{"property":"og:description","content":"Get bigger on purpose. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Surpass adaptive hypertrophy tracker for iPhone"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Surpass — Adaptive Hypertrophy Tracker for iPhone"}],["$","meta","17",{"name":"twitter:description","content":"Get bigger on purpose. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]
+1a:null
