@@ -8,7 +8,9 @@ import {
   equipmentLabel,
   exerciseBySlug,
   exercises,
+  formatIncrement,
   formatRir,
+  formatRirPhrase,
   libraryAppStoreUrl,
   muscleGroups,
   musclePageBySlug,
@@ -66,12 +68,29 @@ export async function generateMetadata({ params }) {
   }
 }
 
-function muscleLink(key) {
+function muscleLink(key, role) {
   const group = muscleGroups[key]
+  const cls = role === 'primary' ? 'lib-chip-primary' : 'lib-chip-secondary'
+  const roleLabel = role === 'primary' ? 'Primary' : 'Secondary'
+  const inner = (
+    <>
+      <span className={`lib-diagram-dot ${role === 'primary' ? 'lib-diagram-dot-primary' : 'lib-diagram-dot-secondary'}`} aria-hidden="true" />
+      <span>{muscleName(key)}</span>
+      <span className="lib-chip-role">{roleLabel}</span>
+    </>
+  )
   if (group && musclePageBySlug[group.slug]) {
-    return <Link key={key} href={`/muscles/${group.slug}`}>{group.name}</Link>
+    return (
+      <Link key={`${role}-${key}`} className={cls} href={`/muscles/${group.slug}`}>
+        {inner}
+      </Link>
+    )
   }
-  return <span key={key}>{muscleName(key)}</span>
+  return (
+    <span key={`${role}-${key}`} className={cls}>
+      {inner}
+    </span>
+  )
 }
 
 export default async function ExercisePage({ params }) {
@@ -89,11 +108,8 @@ export default async function ExercisePage({ params }) {
   const primaryHub = muscleGroups[exercise.primary[0]]
   const url = `${SITE}/exercises/${exercise.slug}/`
   const campaign = `exercise_${exercise.id}`.slice(0, 60)
-  const incrementText = !exercise.increment
-    ? 'Add reps, then difficulty'
-    : exercise.incrementType === 'machineSteps'
-      ? `${exercise.increment} kg / one stack step`
-      : `${exercise.increment} kg jumps`
+  const incrementText = formatIncrement(exercise)
+  const rirPhrase = formatRirPhrase(exercise.rir)
 
   const graph = [
     {
@@ -105,6 +121,8 @@ export default async function ExercisePage({ params }) {
       ],
     },
   ]
+
+  const hasBothProgramsAndTools = usedIn.length > 0 && relatedTools.length > 0
 
   return (
     <div className="lib-page">
@@ -119,53 +137,88 @@ export default async function ExercisePage({ params }) {
             <Link href={`/muscles/${primaryHub.slug}`}>{primaryHub.name}</Link>
           </>
         )}
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{exercise.name}</span>
       </nav>
 
-      <section className="lib-wrap lib-hero">
+      <section className="lib-wrap lib-exercise-hero">
         <div>
-          <p className="lib-eyebrow">{patternLabel(exercise.pattern)} · {exercise.equipment.map(equipmentLabel).join(', ')}</p>
+          <div className="lib-meta-pills">
+            <span className="lib-meta-pill lib-meta-pill-accent">{patternLabel(exercise.pattern)}</span>
+            {exercise.equipment.map((eq) => (
+              <span key={eq} className="lib-meta-pill">{equipmentLabel(eq)}</span>
+            ))}
+            <span className="lib-meta-pill">{exercise.isCompound ? 'Compound' : 'Isolation'}</span>
+          </div>
           <h1>{exercise.name}</h1>
-          <p>{guide ? guide.summary : exercise.instructions}</p>
+          <p className="lib-lead">{guide ? guide.summary : exercise.instructions}</p>
+          <dl className="lib-spec-grid">
+            <div className="lib-spec-cell">
+              <dt>Primary muscle</dt>
+              <dd>{exercise.primary.map(muscleName).join(', ')}</dd>
+            </div>
+            <div className="lib-spec-cell">
+              <dt>Starting rep range</dt>
+              <dd>{exercise.repMin}–{exercise.repMax} reps</dd>
+            </div>
+            <div className="lib-spec-cell">
+              <dt>Target effort</dt>
+              <dd>{rirPhrase}</dd>
+            </div>
+            <div className="lib-spec-cell">
+              <dt>Progression</dt>
+              <dd>{incrementText}</dd>
+            </div>
+          </dl>
         </div>
-        <dl className="lib-facts">
-          <div><dt>Primary</dt><dd>{exercise.primary.map(muscleName).join(', ')}</dd></div>
-          {exercise.secondary.length > 0 && <div><dt>Secondary</dt><dd>{exercise.secondary.map(muscleName).join(', ')}</dd></div>}
-          <div><dt>Starting rep range</dt><dd>{exercise.repMin}–{exercise.repMax} reps</dd></div>
-          <div><dt>Target effort</dt><dd>{formatRir(exercise.rir)} reps in reserve</dd></div>
-          <div><dt>Progression</dt><dd>{incrementText}</dd></div>
-        </dl>
+
+        <MuscleDiagram primary={exercise.primary} secondary={exercise.secondary} />
       </section>
 
       {guide && (
         <section className="lib-wrap lib-section">
-          <h2>Muscles worked</h2>
           <div className="lib-two">
             <div>
-              <ul className="lib-chips" style={{ marginBottom: 14 }}>
-                {[...exercise.primary, ...exercise.secondary].map((key) => <li key={key}>{muscleLink(key)}</li>)}
-              </ul>
+              <h2>Muscles worked</h2>
               <p>{guide.musclesNote}</p>
             </div>
-            <MuscleDiagram primary={exercise.primary} secondary={exercise.secondary} />
+            <div className="lib-muscle-roles">
+              <div className="lib-muscle-role-row">
+                <span className="lib-muscle-role-label">Primary movers</span>
+                <ul className="lib-chips">
+                  {exercise.primary.map((key) => <li key={key}>{muscleLink(key, 'primary')}</li>)}
+                </ul>
+              </div>
+              {exercise.secondary.length > 0 && (
+                <div className="lib-muscle-role-row">
+                  <span className="lib-muscle-role-label">Secondary synergists</span>
+                  <ul className="lib-chips">
+                    {exercise.secondary.map((key) => <li key={key}>{muscleLink(key, 'secondary')}</li>)}
+                  </ul>
+                </div>
+              )}
+            </div>
           </div>
         </section>
       )}
 
       {guide && (
         <section className="lib-wrap lib-section">
-          <div className="lib-two">
-            <div>
+          <div className="lib-guide-grid">
+            <article className="lib-guide-card">
+              <span className="lib-guide-kicker">Step 01 · Setup</span>
               <h2>How to set up</h2>
-              <ol className="lib-steps">
+              <ol className="lib-steps-numbered">
                 {guide.setup.map((step) => <li key={step}>{step}</li>)}
               </ol>
-            </div>
-            <div>
+            </article>
+            <article className="lib-guide-card">
+              <span className="lib-guide-kicker">Step 02 · Execution</span>
               <h2>How to do each rep</h2>
-              <ol className="lib-steps">
+              <ol className="lib-steps-numbered">
                 {guide.execution.map((step) => <li key={step}>{step}</li>)}
               </ol>
-            </div>
+            </article>
           </div>
         </section>
       )}
@@ -175,7 +228,8 @@ export default async function ExercisePage({ params }) {
           <h2>Common {exercise.name.toLowerCase()} mistakes</h2>
           <div className="lib-mistakes">
             {guide.mistakes.map((item) => (
-              <article className="lib-card" key={item.mistake}>
+              <article className="lib-mistake-card" key={item.mistake}>
+                <span className="lib-mistake-badge">Form check</span>
                 <h3>{item.mistake}</h3>
                 <p>{item.fix}</p>
               </article>
@@ -189,13 +243,21 @@ export default async function ExercisePage({ params }) {
           <div>
             <h2>Sets, reps, and progression</h2>
             <p>
-              Surpass starts the {exercise.name.toLowerCase()} at {exercise.repMin}–{exercise.repMax} reps with about {formatRir(exercise.rir)} reps in reserve.
+              Surpass starts the {exercise.name.toLowerCase()} at {exercise.repMin}–{exercise.repMax} reps with about {rirPhrase}.
               {exercise.isCompound ? ' As a compound lift it usually belongs early in the session, when you are fresh.' : ' As an isolation exercise it fits well after your main compound lifts.'}
             </p>
             {guide && <p>{guide.progression}</p>}
           </div>
-          <div className="lib-cta">
+          <div className="lib-cta-featured">
             <strong>Know what to lift next time</strong>
+            <div className="lib-target-preview">
+              <span className="lib-target-tag">Next set</span>
+              <span>{exercise.repMin}–{exercise.repMax} reps</span>
+              <span aria-hidden="true">·</span>
+              <span>{formatRir(exercise.rir)} RIR</span>
+              <span aria-hidden="true">·</span>
+              <span>{incrementText}</span>
+            </div>
             <p>Surpass shows what you lifted last time beside a target for this set, and adjusts it from your reps and RIR. Free on iPhone, no account needed.</p>
             <div className="lib-actions">
               <a
@@ -215,13 +277,18 @@ export default async function ExercisePage({ params }) {
 
       {alternatives.length > 0 && (
         <section className="lib-wrap lib-section">
-          <h2>{exercise.name} alternatives</h2>
+          <div className="lib-section-head">
+            <h2>{exercise.name} alternatives</h2>
+          </div>
           <p>These train the same main muscles. Swap when the equipment is busy, something hurts, or progress has stalled for several weeks.</p>
-          <div className="lib-grid">
+          <div className="lib-alt-grid">
             {alternatives.map((item) => (
               <Link key={item.id} className="lib-link-card" href={`/exercises/${item.slug}`}>
-                <strong>{item.name}</strong>
-                <span>{item.primary.map(muscleName).join(', ')} · {item.equipment.map(equipmentLabel).join(', ')}</span>
+                <div>
+                  <strong>{item.name}</strong>
+                  <span style={{ display: 'block', marginTop: 6 }}>{item.primary.map(muscleName).join(', ')} · {item.equipment.map(equipmentLabel).join(', ')}</span>
+                </div>
+                <span className="lib-card-meta">{item.repMin}–{item.repMax} reps · {formatRir(item.rir)} RIR</span>
               </Link>
             ))}
           </div>
@@ -230,8 +297,8 @@ export default async function ExercisePage({ params }) {
 
       {(usedIn.length > 0 || relatedTools.length > 0) && (
         <section className="lib-wrap lib-section">
-          <div className="lib-two">
-            {usedIn.length > 0 && (
+          {hasBothProgramsAndTools ? (
+            <div className="lib-two">
               <div>
                 <h2>Programs that use it</h2>
                 <div className="lib-grid">
@@ -243,32 +310,57 @@ export default async function ExercisePage({ params }) {
                   ))}
                 </div>
               </div>
-            )}
-            {relatedTools.length > 0 && (
               <div>
                 <h2>Calculators</h2>
                 <div className="lib-grid">
                   {relatedTools.map((tool) => (
                     <Link key={tool.slug} className="lib-link-card" href={`/tools/${tool.slug}`}>
                       <strong>{tool.name}</strong>
+                      {tool.promise && <span>{tool.promise}</span>}
                     </Link>
                   ))}
                 </div>
               </div>
-            )}
-          </div>
+            </div>
+          ) : usedIn.length > 0 ? (
+            <div>
+              <h2>Programs that use it</h2>
+              <div className="lib-tools-grid">
+                {usedIn.map((program) => (
+                  <Link key={program.slug} className="lib-link-card" href={`/programs/${program.slug}`}>
+                    <strong>{program.h1}</strong>
+                    <span>{program.daysPerWeek} days a week · {program.difficulty}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <div>
+              <h2>Calculators</h2>
+              <div className="lib-tools-grid">
+                {relatedTools.map((tool) => (
+                  <Link key={tool.slug} className="lib-link-card" href={`/tools/${tool.slug}`}>
+                    <strong>{tool.name}</strong>
+                    {tool.promise && <span>{tool.promise}</span>}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
       )}
 
       {guide && (
-        <section className="lib-wrap lib-section lib-faq">
+        <section className="lib-wrap lib-section">
           <h2>Questions</h2>
-          {guide.faq.map((item) => (
-            <article key={item.q}>
-              <h3>{item.q}</h3>
-              <p>{item.a}</p>
-            </article>
-          ))}
+          <div className="lib-faq-grid">
+            {guide.faq.map((item) => (
+              <article className="lib-faq-card" key={item.q}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </article>
+            ))}
+          </div>
         </section>
       )}
     </div>

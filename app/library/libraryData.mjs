@@ -159,7 +159,20 @@ function formatRir(value) {
   return Number.isInteger(value) ? String(value) : value.toFixed(1)
 }
 
-export { formatRir }
+function formatRirPhrase(value) {
+  return Number(value) === 1 ? '1 rep in reserve' : `${formatRir(value)} reps in reserve`
+}
+
+function formatIncrement(exercise) {
+  if (!exercise.increment) return 'Add reps, then difficulty'
+  if (exercise.incrementType === 'machineSteps') {
+    return `+${exercise.increment} kg / one stack step`
+  }
+  const lb = Number((exercise.increment * 2).toFixed(1))
+  return `+${exercise.increment} kg (${lb} lb) jumps`
+}
+
+export { formatIncrement, formatRir, formatRirPhrase }
 
 function deterministicUuid(seed) {
   const hex = createHash('sha256').update(`surpass-web-program:${seed}`).digest('hex')
