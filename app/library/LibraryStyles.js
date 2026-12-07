@@ -18,6 +18,9 @@ export default function LibraryStyles() {
         min-height: 100vh;
         padding-bottom: 32px;
       }
+      .lib-page [hidden] {
+        display: none !important;
+      }
       .lib-wrap {
         width: min(1160px, calc(100% - 32px));
         margin: 0 auto;
