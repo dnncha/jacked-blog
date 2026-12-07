@@ -188,6 +188,7 @@ const faqs = [
 ]
 
 const curatedLinks = [
+  ['/research', 'Surpass Research Lab'],
   ['/surpass-vs-hevy', 'Surpass vs Hevy'],
   ['/hevy-alternative', 'Hevy alternative'],
   ['/import-workout-history', 'Import 5-app CSV'],
@@ -195,6 +196,24 @@ const curatedLinks = [
   ['/exercises', 'Exercise library'],
   ['/muscles', 'Muscle groups guide'],
   ['/blog', 'Training guides'],
+]
+
+const researchWaveItems = [
+  {
+    code: '01 · Volume Dose',
+    title: 'Hold baseline vs +2 hard sets',
+    copy: 'Find out whether extra weekly sets actually speed up your progression or just add fatigue.',
+  },
+  {
+    code: '02 · Rest Intervals',
+    title: '90s vs 150s iso · 150s vs 210s comp',
+    copy: 'Measure how rest length changes rep retention and strength gain on your own lifts.',
+  },
+  {
+    code: '03 · Rep Ceiling',
+    title: 'Add weight now vs push +1–2 reps',
+    copy: 'Test which progression trigger keeps your e1RM climbing fastest without early stalls.',
+  },
 ]
 
 function AppStoreButton({
@@ -328,6 +347,43 @@ export default function HomeClient() {
                 <p className="bento-copy">{item.copy}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section className="section-band">
+          <div className="research-spotlight">
+            <div className="research-spotlight-head">
+              <p className="research-spotlight-kicker">
+                <span className="research-spotlight-dot" aria-hidden="true" />
+                Surpass Research Lab · Wave 1 Forming
+              </p>
+              <h2 className="section-title">
+                Stop guessing what grows muscle. Join the open N-of-1 hypertrophy experiment.
+              </h2>
+              <p className="section-lead">
+                University studies average 24 untrained students for 8 weeks. We are building an opt-in, anonymous real-world hypertrophy lab inside Surpass — training stronger models on real logged sets and shipping signed updates straight back to your iPhone.
+              </p>
+              <div className="research-spotlight-actions">
+                <Link href="/research" className="app-store-button" data-nav-section="research_lab">
+                  <span>Explore Research Lab</span>
+                </Link>
+                <Link href="/import-workout-history" className="secondary-button">
+                  Import your CSV for Wave 1
+                </Link>
+              </div>
+            </div>
+            <div className="research-spotlight-grid">
+              {researchWaveItems.map((item) => (
+                <article className="research-spotlight-card" key={item.code}>
+                  <p className="mono-index">{item.code}</p>
+                  <h3>{item.title}</h3>
+                  <p>{item.copy}</p>
+                </article>
+              ))}
+            </div>
+            <p className="research-spotlight-foot">
+              100% opt-in &amp; anonymous · Zero accounts · Offline &lt; 1 ms inference under the bar · Founding lifters who import history now start Wave 1 with baselines ready.
+            </p>
           </div>
         </section>
 

@@ -299,6 +299,9 @@ export default function RootLayout({ children }) {
               <Link href="/#hiw" className="site-header-link" data-nav-section="how_it_works">
                 How it works
               </Link>
+              <Link href="/research" className="site-header-link" data-nav-section="research">
+                Research Lab
+              </Link>
               <Link href="/programs" className="site-header-link" data-nav-section="programs">
                 Programs
               </Link>
@@ -350,6 +353,9 @@ export default function RootLayout({ children }) {
                 <div className="site-header-menu-panel">
                   <Link href="/#hiw" className="site-header-link" data-nav-section="how_it_works">
                     How it works
+                  </Link>
+                  <Link href="/research" className="site-header-link" data-nav-section="research">
+                    Research Lab
                   </Link>
                   <Link href="/programs" className="site-header-link" data-nav-section="programs">
                     Programs
@@ -434,6 +440,9 @@ export default function RootLayout({ children }) {
             </Link>
             <Link href="/methodology" className="site-footer-link">
               Methodology
+            </Link>
+            <Link href="/research" className="site-footer-link">
+              Research Lab
             </Link>
             <Link href="/blog" className="site-footer-link">
               Training Library
