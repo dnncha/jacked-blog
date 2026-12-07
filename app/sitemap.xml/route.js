@@ -46,6 +46,7 @@ export async function GET() {
     staticUrl('/exercises'),
     staticUrl('/muscles'),
     staticUrl('/programs'),
+    staticUrl('/research', '2026-12-07'),
     staticUrl('/methodology'),
     staticUrl('/workout-tracker'),
     staticUrl('/gym-workout-planner'),
