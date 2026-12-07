@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import LibraryStyles from '../library/LibraryStyles'
-import MuscleDiagram from '../library/MuscleDiagram'
+import MuscleDiagram, { MuscleAnatomySprite } from '../library/MuscleDiagram'
 import { SITE, exercises, musclePages } from '../library/libraryData.mjs'
 
 export const metadata = {
@@ -29,23 +29,24 @@ export default function MusclesHubPage() {
   return (
     <div className="lib-page">
       <LibraryStyles />
+      <MuscleAnatomySprite />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <nav className="lib-wrap lib-crumbs" aria-label="Breadcrumb">
         <Link href="/">Home</Link>
         <span aria-hidden="true">/</span>
-        <Link href="/exercises">Exercises</Link>
+        <span aria-current="page">Muscles</span>
       </nav>
 
       <section className="lib-wrap lib-hero">
         <div>
-          <p className="lib-eyebrow">Surpass anatomy guide · 13 muscle groups</p>
+          <p className="lib-eyebrow">Surpass anatomy guide · {musclePages.length} muscle groups</p>
           <h1>Muscle groups &amp; exercises</h1>
-          <p>
+          <p className="lib-lead">
             Browse {exercises.length} exercises organized by the primary muscle trained, compound movements first, plus weekly working set targets from Surpass’s free programs.
           </p>
         </div>
-        <div className="lib-cta">
+        <div className="lib-cta-featured">
           <strong>Track weekly sets by muscle</strong>
           <p>Surpass Pro maps every completed set across your week against target ranges so lagging muscles never get skipped.</p>
           <div className="lib-actions">
@@ -61,7 +62,7 @@ export default function MusclesHubPage() {
         <div className="lib-grid">
           {musclePages.map((group) => (
             <Link key={group.slug} className="lib-link-card" href={`/muscles/${group.slug}`}>
-              <MuscleDiagram primary={[group.key]} secondary={[]} compact />
+              <MuscleDiagram primary={[group.key]} secondary={[]} compact useSprite />
               <strong>{group.name}</strong>
               <span>{group.primary.length} primary exercises · {group.secondary.length} secondary</span>
             </Link>

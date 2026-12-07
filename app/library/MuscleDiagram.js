@@ -1,3 +1,13 @@
+import {
+  BACK_OUTLINE,
+  BACK_PARTS,
+  BACK_VIEWBOX,
+  FRONT_OUTLINE,
+  FRONT_PARTS,
+  FRONT_VIEWBOX,
+  MUSCLE_TO_ANATOMY,
+} from './muscleAnatomyPaths.mjs'
+
 const MUSCLE_LABELS = {
   chest: 'Chest',
   back: 'Back',
@@ -16,26 +26,146 @@ const MUSCLE_LABELS = {
   calves: 'Calves',
 }
 
+const STRUCTURAL_PARTS = new Set(['neck', 'knees', 'ankles', 'feet', 'hands', 'tibialis'])
+
+function collectTargets(muscles, side) {
+  const targets = new Set()
+  for (const key of muscles) {
+    const mapped = MUSCLE_TO_ANATOMY[key]
+    if (!mapped) continue
+    for (const slug of mapped[side]) targets.add(slug)
+  }
+  return targets
+}
+
+function partStyle(slug, primarySet, secondarySet) {
+  if (primarySet.has(slug)) {
+    return { tier: 'primary', fill: '#FFD60A', stroke: '#FFF08A', fillOpacity: 1, strokeWidth: 1.4 }
+  }
+  if (secondarySet.has(slug)) {
+    return { tier: 'secondary', fill: '#FF8A3D', stroke: '#FFB07A', fillOpacity: 0.88, strokeWidth: 1.2 }
+  }
+  if (slug === 'head') {
+    return { tier: 'base', fill: '#1D222E', stroke: '#2F3748', fillOpacity: 1, strokeWidth: 1.1 }
+  }
+  if (slug === 'hair') {
+    return { tier: 'base', fill: '#141821', stroke: '#2B3242', fillOpacity: 1, strokeWidth: 1.1 }
+  }
+  if (STRUCTURAL_PARTS.has(slug)) {
+    return { tier: 'base', fill: '#191E28', stroke: '#252C3A', fillOpacity: 1, strokeWidth: 0.8 }
+  }
+  return { tier: 'base', fill: '#222834', stroke: '#2E3545', fillOpacity: 1, strokeWidth: 0.8 }
+}
+
+function renderPartGroup(part, prefix, style, useSprite, compact) {
+  const strokeWidth = compact ? Math.min(style.strokeWidth, 0.7) : style.strokeWidth
+  if (useSprite) {
+    return (
+      <use
+        key={part.slug}
+        href={`#${prefix}-${part.slug}`}
+        fill={style.fill}
+        fillOpacity={style.fillOpacity}
+        stroke={style.stroke}
+        strokeWidth={strokeWidth}
+      />
+    )
+  }
+  return (
+    <g
+      key={part.slug}
+      fill={style.fill}
+      fillOpacity={style.fillOpacity}
+      stroke={style.stroke}
+      strokeWidth={strokeWidth}
+    >
+      {part.paths.map((d, index) => (
+        <path key={index} d={d} vectorEffect="non-scaling-stroke" />
+      ))}
+    </g>
+  )
+}
+
+function AnatomySide({ side, parts, outline, viewBox, primarySet, secondarySet, compact, useSprite }) {
+  const prefix = side === 'front' ? 'anat-f' : 'anat-b'
+  const baseNodes = []
+  const secondaryNodes = []
+  const primaryNodes = []
+
+  for (const part of parts) {
+    const style = partStyle(part.slug, primarySet, secondarySet)
+    const node = renderPartGroup(part, prefix, style, useSprite, compact)
+    if (style.tier === 'primary') primaryNodes.push(node)
+    else if (style.tier === 'secondary') secondaryNodes.push(node)
+    else baseNodes.push(node)
+  }
+
+  return (
+    <div className="lib-anatomy-figure">
+      <svg
+        viewBox={viewBox}
+        className={compact ? 'lib-anatomy-svg lib-anatomy-svg-compact' : 'lib-anatomy-svg'}
+        aria-hidden="true"
+      >
+        <path
+          d={outline}
+          fill="none"
+          stroke="#353E50"
+          strokeWidth={compact ? 1.1 : 1.4}
+          strokeLinejoin="round"
+          vectorEffect="non-scaling-stroke"
+        />
+        <g>{baseNodes}</g>
+        {secondaryNodes.length > 0 && <g>{secondaryNodes}</g>}
+        {primaryNodes.length > 0 && (
+          <g className={compact ? undefined : 'lib-anat-primary-glow'}>{primaryNodes}</g>
+        )}
+      </svg>
+      <span className={compact ? 'lib-anatomy-label lib-anatomy-label-compact' : 'lib-anatomy-label'} aria-hidden="true">
+        {side === 'front' ? 'Front' : 'Back'}
+      </span>
+    </div>
+  )
+}
+
+export function MuscleAnatomySprite() {
+  return (
+    <svg
+      aria-hidden="true"
+      focusable="false"
+      style={{ position: 'absolute', width: 0, height: 0, overflow: 'hidden', pointerEvents: 'none' }}
+    >
+      <defs>
+        {FRONT_PARTS.map((part) => (
+          <g key={`f-${part.slug}`} id={`anat-f-${part.slug}`}>
+            {part.paths.map((d, index) => (
+              <path key={index} d={d} vectorEffect="non-scaling-stroke" />
+            ))}
+          </g>
+        ))}
+        {BACK_PARTS.map((part) => (
+          <g key={`b-${part.slug}`} id={`anat-b-${part.slug}`}>
+            {part.paths.map((d, index) => (
+              <path key={index} d={d} vectorEffect="non-scaling-stroke" />
+            ))}
+          </g>
+        ))}
+      </defs>
+    </svg>
+  )
+}
+
 export default function MuscleDiagram({
   primary = [],
   secondary = [],
   compact = false,
   showLegend = !compact,
+  useSprite = false,
 }) {
-  const primarySet = new Set(primary)
-  const secondarySet = new Set(secondary)
-
-  const fill = (key) => {
-    if (primarySet.has(key)) return '#FFD60A'
-    if (secondarySet.has(key)) return '#808A99'
-    return '#1A1D24'
-  }
-
-  const stroke = (key) => {
-    if (primarySet.has(key)) return '#FFD60A'
-    if (secondarySet.has(key)) return '#A8B3C2'
-    return '#2A2E38'
-  }
+  const primFront = collectTargets(primary, 'front')
+  const primBack = collectTargets(primary, 'back')
+  const secFront = collectTargets(secondary, 'front')
+  const secBack = collectTargets(secondary, 'back')
 
   const primaryNames = primary.map((k) => MUSCLE_LABELS[k] || k).join(', ')
   const secondaryNames = secondary.map((k) => MUSCLE_LABELS[k] || k).join(', ')
@@ -43,96 +173,55 @@ export default function MuscleDiagram({
     ? `Muscle map highlighting primary ${primaryNames || 'muscles'} and secondary ${secondaryNames}`
     : `Muscle map highlighting ${primaryNames || 'muscles'}`
 
+  const figures = (
+    <div className={compact ? 'lib-anatomy-stage lib-anatomy-stage-compact' : 'lib-anatomy-stage'}>
+      <AnatomySide
+        side="front"
+        parts={FRONT_PARTS}
+        outline={FRONT_OUTLINE}
+        viewBox={FRONT_VIEWBOX}
+        primarySet={primFront}
+        secondarySet={secFront}
+        compact={compact}
+        useSprite={useSprite}
+      />
+      <AnatomySide
+        side="back"
+        parts={BACK_PARTS}
+        outline={BACK_OUTLINE}
+        viewBox={BACK_VIEWBOX}
+        primarySet={primBack}
+        secondarySet={secBack}
+        compact={compact}
+        useSprite={useSprite}
+      />
+    </div>
+  )
+
+  if (compact) {
+    return (
+      <div className="lib-anatomy-compact" role="img" aria-label={ariaLabel}>
+        {figures}
+      </div>
+    )
+  }
+
   return (
-    <div className={compact ? undefined : 'lib-diagram-panel'}>
-      <svg
-        viewBox="0 0 280 215"
-        width={compact ? 168 : 280}
-        height={compact ? 129 : 215}
-        role="img"
-        aria-label={ariaLabel}
-        style={{ display: 'block', maxWidth: '100%', height: 'auto' }}
-      >
-        {/* Front silhouette (left, center x=70) */}
-        <g stroke="#2A2E38" strokeWidth="1">
-          <circle cx="70" cy="18" r="10" fill="#12141A" />
-          <path d="M52,32 L88,32 L96,42 L94,88 L88,108 L52,108 L46,88 L44,42 Z" fill="#12141A" />
-          {/* Front Delts */}
-          <ellipse cx="44" cy="41" rx="7" ry="6" fill={fill('deltsFront')} stroke={stroke('deltsFront')} />
-          <ellipse cx="96" cy="41" rx="7" ry="6" fill={fill('deltsFront')} stroke={stroke('deltsFront')} />
-          {/* Side Delts (outer edge front+back) */}
-          <path d="M36,38 Q39,45 38,53 L43,50 L43,39 Z" fill={fill('deltsSide')} stroke={stroke('deltsSide')} />
-          <path d="M104,38 Q101,45 102,53 L97,50 L97,39 Z" fill={fill('deltsSide')} stroke={stroke('deltsSide')} />
-          {/* Chest */}
-          <path d="M51,37 L69,39 L69,56 L51,54 Z" rx="2" fill={fill('chest')} stroke={stroke('chest')} />
-          <path d="M89,37 L71,39 L71,56 L89,54 Z" rx="2" fill={fill('chest')} stroke={stroke('chest')} />
-          {/* Abs */}
-          <rect x="61" y="59" width="8" height="10" rx="2" fill={fill('abs')} stroke={stroke('abs')} />
-          <rect x="71" y="59" width="8" height="10" rx="2" fill={fill('abs')} stroke={stroke('abs')} />
-          <rect x="61" y="71" width="8" height="10" rx="2" fill={fill('abs')} stroke={stroke('abs')} />
-          <rect x="71" y="71" width="8" height="10" rx="2" fill={fill('abs')} stroke={stroke('abs')} />
-          <rect x="62" y="83" width="16" height="11" rx="3" fill={fill('abs')} stroke={stroke('abs')} />
-          {/* Biceps */}
-          <ellipse cx="38" cy="64" rx="5" ry="11" fill={fill('biceps')} stroke={stroke('biceps')} />
-          <ellipse cx="102" cy="64" rx="5" ry="11" fill={fill('biceps')} stroke={stroke('biceps')} />
-          {/* Forearms */}
-          <path d="M32,77 L41,77 L38,105 L31,103 Z" fill={fill('forearms')} stroke={stroke('forearms')} />
-          <path d="M99,77 L108,77 L109,103 L102,105 Z" fill={fill('forearms')} stroke={stroke('forearms')} />
-          {/* Quads */}
-          <path d="M49,108 L65,108 L64,152 L51,150 Z" fill={fill('quads')} stroke={stroke('quads')} />
-          <path d="M75,108 L91,108 L89,150 L76,152 Z" fill={fill('quads')} stroke={stroke('quads')} />
-          {/* Adductors */}
-          <path d="M64,108 L69,112 L68,144 L64,144 Z" fill={fill('adductors')} stroke={stroke('adductors')} />
-          <path d="M76,108 L71,112 L72,144 L76,144 Z" fill={fill('adductors')} stroke={stroke('adductors')} />
-          {/* Shins */}
-          <path d="M52,155 L63,155 L61,192 L54,192 Z" fill="#12141A" />
-          <path d="M77,155 L88,155 L86,192 L79,192 Z" fill="#12141A" />
-        </g>
-
-        {/* Back silhouette (right, center x=210) */}
-        <g stroke="#2A2E38" strokeWidth="1">
-          <circle cx="210" cy="18" r="10" fill="#12141A" />
-          <path d="M192,32 L228,32 L236,42 L232,90 L228,108 L192,108 L188,90 L184,42 Z" fill="#12141A" />
-          {/* Traps */}
-          <path d="M196,29 L210,31 L224,29 L217,48 L210,55 L203,48 Z" fill={fill('traps')} stroke={stroke('traps')} />
-          {/* Rear Delts */}
-          <ellipse cx="184" cy="41" rx="7" ry="6" fill={fill('deltsRear')} stroke={stroke('deltsRear')} />
-          <ellipse cx="236" cy="41" rx="7" ry="6" fill={fill('deltsRear')} stroke={stroke('deltsRear')} />
-          {/* Back / Lats & Mid-back */}
-          <path d="M190,46 L208,54 L208,82 L193,78 Z" fill={fill('back')} stroke={stroke('back')} />
-          <path d="M230,46 L212,54 L212,82 L227,78 Z" fill={fill('back')} stroke={stroke('back')} />
-          {/* Triceps */}
-          <ellipse cx="178" cy="64" rx="5" ry="11" fill={fill('triceps')} stroke={stroke('triceps')} />
-          <ellipse cx="242" cy="64" rx="5" ry="11" fill={fill('triceps')} stroke={stroke('triceps')} />
-          {/* Forearms (back) */}
-          <path d="M172,77 L181,77 L178,105 L171,103 Z" fill={fill('forearms')} stroke={stroke('forearms')} />
-          <path d="M239,77 L248,77 L249,103 L242,105 Z" fill={fill('forearms')} stroke={stroke('forearms')} />
-          {/* Glutes */}
-          <ellipse cx="200" cy="105" rx="10" ry="11" fill={fill('glutes')} stroke={stroke('glutes')} />
-          <ellipse cx="220" cy="105" rx="10" ry="11" fill={fill('glutes')} stroke={stroke('glutes')} />
-          {/* Hamstrings */}
-          <path d="M191,117 L207,117 L205,152 L192,150 Z" fill={fill('hamstrings')} stroke={stroke('hamstrings')} />
-          <path d="M213,117 L229,117 L228,150 L215,152 Z" fill={fill('hamstrings')} stroke={stroke('hamstrings')} />
-          {/* Calves */}
-          <ellipse cx="198" cy="171" rx="6" ry="14" fill={fill('calves')} stroke={stroke('calves')} />
-          <ellipse cx="222" cy="171" rx="6" ry="14" fill={fill('calves')} stroke={stroke('calves')} />
-        </g>
-
-        <text x="70" y="210" textAnchor="middle" fill="#808A99" fontSize="11" fontWeight="600">Front</text>
-        <text x="210" y="210" textAnchor="middle" fill="#808A99" fontSize="11" fontWeight="600">Back</text>
-      </svg>
-
+    <div className="lib-anatomy-card" role="img" aria-label={ariaLabel}>
+      {figures}
       {showLegend && (
-        <div className="lib-diagram-legend" aria-hidden="true">
-          <span>
-            <i className="lib-diagram-dot" style={{ background: '#FFD60A' }} />
-            Primary
-          </span>
+        <div className="lib-anatomy-legend" aria-hidden="true">
+          <div className="lib-anatomy-legend-item">
+            <span className="lib-diagram-dot lib-diagram-dot-primary" />
+            <span className="lib-anatomy-legend-role">Primary</span>
+            {primaryNames && <span className="lib-anatomy-legend-muscles">{primaryNames}</span>}
+          </div>
           {secondary.length > 0 && (
-            <span>
-              <i className="lib-diagram-dot" style={{ background: '#808A99' }} />
-              Secondary
-            </span>
+            <div className="lib-anatomy-legend-item">
+              <span className="lib-diagram-dot lib-diagram-dot-secondary" />
+              <span className="lib-anatomy-legend-role">Secondary</span>
+              {secondaryNames && <span className="lib-anatomy-legend-muscles">{secondaryNames}</span>}
+            </div>
           )}
         </div>
       )}

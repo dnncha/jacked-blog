@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import LibraryStyles from '../library/LibraryStyles'
 import { SITE, equipmentLabel, exercises, musclePages, muscleName, programs } from '../library/libraryData.mjs'
+import ExerciseFilterBar from './ExerciseFilterBar'
 
 const title = 'Exercise Library: How to Do 110+ Gym Exercises'
 const description = 'Free gym exercise library with form cues, common mistakes, muscles worked, rep ranges, and alternatives for over 110 barbell, dumbbell, cable, and machine exercises.'
@@ -15,6 +16,12 @@ export const metadata = {
 const hubKeys = new Set(musclePages.map((page) => page.key))
 // Muscles with too few exercises for their own hub page still need a route in.
 const unlisted = exercises.filter((exercise) => !hubKeys.has(exercise.primary[0]))
+
+const equipmentOptions = Array.from(
+  new Set(exercises.flatMap((exercise) => exercise.equipment)),
+)
+  .map((key) => ({ key, label: equipmentLabel(key) }))
+  .sort((a, b) => a.label.localeCompare(b.label))
 
 export default function ExercisesIndex() {
   const jsonLd = {
@@ -44,12 +51,12 @@ export default function ExercisesIndex() {
         <div>
           <p className="lib-eyebrow">Exercise library</p>
           <h1>Every exercise, explained.</h1>
-          <p>
+          <p className="lib-lead">
             How to set up and perform {exercises.length} gym exercises, the muscles they work, the mistakes that cost progress,
             and what to swap in when the machine is taken. Every exercise here is also in the Surpass exercise list.
           </p>
         </div>
-        <div className="lib-cta">
+        <div className="lib-cta-featured">
           <strong>Looking for a full plan?</strong>
           <p>{programs.length} free programs with sets, reps, and rest for every day.</p>
           <div className="lib-actions">
@@ -59,20 +66,29 @@ export default function ExercisesIndex() {
       </section>
 
       <section className="lib-wrap lib-section">
-        <h2>Browse by muscle</h2>
+        <h2>Browse by muscle &amp; equipment</h2>
         <ul className="lib-chips">
           {musclePages.map((page) => (
             <li key={page.slug}><Link href={`/muscles/${page.slug}`}>{page.name} ({page.primary.length})</Link></li>
           ))}
         </ul>
+        <ExerciseFilterBar equipmentOptions={equipmentOptions} totalCount={exercises.length} />
       </section>
 
       {musclePages.map((page) => (
-        <section className="lib-wrap lib-section" key={page.slug} id={page.slug}>
+        <section className="lib-wrap lib-section" key={page.slug} id={page.slug} data-muscle-section={page.slug}>
           <h2><Link href={`/muscles/${page.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>{page.name}</Link></h2>
           <div className="lib-grid">
             {page.primary.filter((exercise) => exercise.primary[0] === page.key).map((exercise) => (
-              <Link key={exercise.id} className="lib-link-card" href={`/exercises/${exercise.slug}`}>
+              <Link
+                key={exercise.id}
+                className="lib-link-card"
+                href={`/exercises/${exercise.slug}`}
+                data-exercise-card="1"
+                data-exercise-name={exercise.name}
+                data-exercise-muscle={`${page.name} ${exercise.secondary.map(muscleName).join(' ')}`}
+                data-exercise-equipment={exercise.equipment.join(',')}
+              >
                 <strong>{exercise.name}</strong>
                 <span>
                   {exercise.equipment.map(equipmentLabel).join(', ')}
@@ -85,11 +101,19 @@ export default function ExercisesIndex() {
       ))}
 
       {unlisted.length > 0 && (
-        <section className="lib-wrap lib-section" id="other">
+        <section className="lib-wrap lib-section" id="other" data-muscle-section="other">
           <h2>Other</h2>
           <div className="lib-grid">
             {unlisted.map((exercise) => (
-              <Link key={exercise.id} className="lib-link-card" href={`/exercises/${exercise.slug}`}>
+              <Link
+                key={exercise.id}
+                className="lib-link-card"
+                href={`/exercises/${exercise.slug}`}
+                data-exercise-card="1"
+                data-exercise-name={exercise.name}
+                data-exercise-muscle={`${exercise.primary.map(muscleName).join(' ')} ${exercise.secondary.map(muscleName).join(' ')}`}
+                data-exercise-equipment={exercise.equipment.join(',')}
+              >
                 <strong>{exercise.name}</strong>
                 <span>{exercise.primary.map(muscleName).join(', ')} · {exercise.equipment.map(equipmentLabel).join(', ')}</span>
               </Link>

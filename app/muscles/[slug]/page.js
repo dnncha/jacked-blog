@@ -87,27 +87,22 @@ export default async function MusclePage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className="lib-wrap lib-crumbs" aria-label="Breadcrumb">
+        <Link href="/">Home</Link>
+        <span aria-hidden="true">/</span>
         <Link href="/muscles">Muscles</Link>
         <span aria-hidden="true">/</span>
-        <Link href="/exercises">Exercises</Link>
+        <span aria-current="page">{page.name}</span>
       </nav>
 
-      <section className="lib-wrap lib-hero">
+      <section className="lib-wrap lib-exercise-hero">
         <div>
-          <p className="lib-eyebrow">{page.name}</p>
+          <p className="lib-eyebrow">{page.name} · {primary.length} primary exercises</p>
           <h1>Best {page.plural}</h1>
-          <p>
+          <p className="lib-lead">
             {primary.length} exercises that train the {page.name.toLowerCase()} directly, compound lifts first. Pick one or two that
             suit your gym and train them hard and consistently. Steady progress on a few lifts beats rotating through all of them.
           </p>
-          <div style={{ marginTop: 18, maxWidth: 300 }}>
-            <MuscleDiagram primary={[page.key]} secondary={[]} />
-          </div>
-        </div>
-        <div className="lib-cta">
-          <strong>Program it, then beat it</strong>
-          <p>Surpass gives every set a target based on last time, so you know when to add weight.</p>
-          <div className="lib-actions">
+          <div className="lib-actions" style={{ marginTop: 22 }}>
             <a
               className="lib-button lib-button-primary"
               href={libraryAppStoreUrl(`muscle_${page.key}`)}
@@ -118,20 +113,32 @@ export default async function MusclePage({ params }) {
             >
               Start free on iPhone
             </a>
+            <Link className="lib-button lib-button-secondary" href="/exercises">
+              Full exercise library
+            </Link>
           </div>
         </div>
+        <MuscleDiagram primary={[page.key]} secondary={[]} />
       </section>
 
       <section className="lib-wrap lib-section">
-        {primary.map((exercise, index) => (
-          <article key={exercise.id} className="lib-day">
-            <div className="lib-day-head">
-              <h3><Link href={`/exercises/${exercise.slug}`} style={{ color: 'inherit' }}>{index + 1}. {exercise.name}</Link></h3>
-              <span>{exercise.equipment.map(equipmentLabel).join(', ')} · {exercise.repMin}–{exercise.repMax} reps @ {formatRir(exercise.rir)} RIR</span>
-            </div>
-            <p>{exercise.guide?.summary || exercise.instructions}</p>
-          </article>
-        ))}
+        <h2>Direct {page.name.toLowerCase()} exercises</h2>
+        <div className="lib-ranked-list">
+          {primary.map((exercise, index) => (
+            <Link key={exercise.id} className="lib-ranked-card" href={`/exercises/${exercise.slug}`}>
+              <span className="lib-rank-num">{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <div className="lib-ranked-head">
+                  <strong>{exercise.name}</strong>
+                  <span className="lib-ranked-meta">
+                    {exercise.equipment.map(equipmentLabel).join(', ')} · {exercise.repMin}–{exercise.repMax} reps @ {formatRir(exercise.rir)} RIR
+                  </span>
+                </div>
+                <p>{exercise.guide?.summary || exercise.instructions}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
       </section>
 
       {page.secondary.length > 0 && (

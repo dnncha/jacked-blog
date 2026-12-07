@@ -6,9 +6,13 @@ import {
   alternativesFor,
   exerciseById,
   exercises,
+  formatIncrement,
+  formatRirPhrase,
+  muscleGroups,
   musclePages,
   programs,
 } from './libraryData.mjs'
+import { BACK_PARTS, FRONT_PARTS, MUSCLE_TO_ANATOMY } from './muscleAnatomyPaths.mjs'
 
 const catalogIds = new Set(catalog.map((entry) => entry.id))
 
@@ -77,3 +81,42 @@ const broSessionSets = byKey.broSplit.days.map((day) => day.exercises.reduce((to
 assert.deepEqual([Math.min(...broSessionSets), Math.max(...broSessionSets)], [17, 22], 'bro split copy says 17 to 22 sets per session')
 
 console.log(`library: ${exercises.length} exercises, ${musclePages.length} muscle pages, ${programs.length} programs OK`)
+
+// Every muscle group maps to real anatomical front/back SVG paths.
+const frontSlugs = new Set(FRONT_PARTS.map((part) => part.slug))
+const backSlugs = new Set(BACK_PARTS.map((part) => part.slug))
+for (const key of Object.keys(muscleGroups)) {
+  const mapped = MUSCLE_TO_ANATOMY[key]
+  assert.ok(mapped, `missing anatomy mapping for ${key}`)
+  assert.ok(mapped.front.length + mapped.back.length > 0, `empty anatomy mapping for ${key}`)
+  for (const slug of mapped.front) {
+    assert.ok(frontSlugs.has(slug), `unknown front anatomy slug ${slug} for ${key}`)
+    assert.ok(FRONT_PARTS.find((part) => part.slug === slug)?.paths?.length > 0, `no paths for front ${slug}`)
+  }
+  for (const slug of mapped.back) {
+    assert.ok(backSlugs.has(slug), `unknown back anatomy slug ${slug} for ${key}`)
+    assert.ok(BACK_PARTS.find((part) => part.slug === slug)?.paths?.length > 0, `no paths for back ${slug}`)
+  }
+}
+
+// Formatting helpers avoid singular/plural grammar bugs and clarify weight steps.
+assert.equal(formatRirPhrase(1), '1 rep in reserve')
+assert.equal(formatRirPhrase(1.5), '1.5 reps in reserve')
+assert.equal(formatRirPhrase(2), '2 reps in reserve')
+assert.equal(formatIncrement({ increment: 0 }), 'Add reps, then difficulty')
+assert.equal(formatIncrement({ increment: 5, incrementType: 'machineSteps' }), '+5 kg / one stack step')
+assert.equal(formatIncrement({ increment: 2.5, incrementType: 'fixedKg' }), '+2.5 kg (5 lb) jumps')
+
+// Progression prose must never contradict the catalog's starting rep range.
+for (const exercise of exercises) {
+  const matches = [...exercise.guide.progression.matchAll(/(\d+)[–-](\d+)\s+reps\b/g)]
+  for (const match of matches) {
+    const low = Number(match[1])
+    const high = Number(match[2])
+    assert.deepEqual(
+      [low, high],
+      [exercise.repMin, exercise.repMax],
+      `${exercise.id} progression range ${low}-${high} contradicts catalog ${exercise.repMin}-${exercise.repMax}`,
+    )
+  }
+}
