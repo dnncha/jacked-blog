@@ -1,3 +1,3 @@
 :HL["/home.css?v=66a38c29a4","style"]
 :HL["/marketing/screens/surpass-web-01-480.avif","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w","imageSizes":"(max-width: 760px) 72vw, 370px"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"pcMPr_flf3CZyEMIHKzsY"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"69vqkgcqWTRVe0dB394g_"}
