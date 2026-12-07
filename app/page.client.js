@@ -78,22 +78,26 @@ const appStoreUrl = (placement, campaignOverride = '') => {
 
 const pillars = [
   {
-    kicker: '01 · Exact targets',
+    index: '01',
+    label: 'Exact targets',
     title: 'Exact weight and reps to beat — plus why',
     copy: 'See today’s target beside your last set, powered by Adaptive, Double Progression, RIR-Based, Wave Loading, and 5 more progression models.',
   },
   {
-    kicker: '02 · Built for between sets',
+    index: '02',
+    label: 'Built for between sets',
     title: 'Two-tap logging with inline plate math',
     copy: 'Use a custom keypad with +5/-5 bumps, RIR chips, kg/lb switching, live plates per side, and Lock Screen rest timers that keep music playing.',
   },
   {
-    kicker: '03 · Balanced growth',
+    index: '03',
+    label: 'Balanced growth',
     title: 'Weekly muscle coverage and instant pivots',
     copy: 'Track hard weekly sets on a live body map, trigger one-tap deloads, switch Gym Profiles, or trim workouts when short on time.',
   },
   {
-    kicker: '04 · Local-first ownership',
+    index: '04',
+    label: 'Local-first ownership',
     title: 'Unlimited routines with zero account wall',
     copy: 'Save unlimited routines free, keep workout history on device with iCloud sync, and browse 250+ exercises with no forced sign-up.',
   },
@@ -101,21 +105,24 @@ const pillars = [
 
 const walkthrough = [
   {
-    step: 'Step 01 · Walk in ready',
+    index: '01',
+    step: 'Walk in ready',
     screen: 4,
     title: 'Open today’s split with targets queued',
     copy: 'Pick a Gym Profile or Short on Time, check weekly sets, and start in one tap.',
     alt: 'Surpass Today screen showing Push A exercises, gym profile switcher, and weekly set targets',
   },
   {
-    step: 'Step 02 · Under the bar',
+    index: '02',
+    step: 'Under the bar',
     screen: 2,
     title: 'Log faster without bar math',
     copy: 'See plates per side (45 + 25 + 5 + 2.5 lb), bump load, and keep music playing.',
     alt: 'Surpass custom weight keypad with live bar plate breakdown per side and +5 / -5 buttons',
   },
   {
-    step: 'Step 03 · Prove the trend',
+    index: '03',
+    step: 'Prove the trend',
     screen: 5,
     title: 'Track estimated 1RM and hard sets',
     copy: 'Watch estimated 1RM curves, Rep & Load Ladders, and live all-time PR alerts.',
@@ -264,18 +271,15 @@ export default function HomeClient() {
       <div className="home-main">
         <section className="hero-band">
           <div className="hero-copy">
-            <h1 className="hero-title">Get bigger on purpose.</h1>
+            <h1 className="hero-title">Get bigger on purpose</h1>
             <p className="hero-lead">
               The fast gym log that tells you the exact weight to beat — and why. Built for lifters training for measurable muscle growth on iPhone.
-            </p>
-            <p className="hero-proof-line">
-              Free unlimited logging · No account required · Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp
             </p>
             <div ref={heroActionsRef} className="hero-cta-row">
               <AppStoreButton
                 href={appStoreUrl('hero', heroVariant.campaign)}
                 content="homepage_hero"
-                eyebrow="Free on the App Store · Pro optional"
+                eyebrow=""
                 experiment={HOMEPAGE_HERO_EXPERIMENT.name}
                 variant={heroVariant.variant}
                 heroPresentation="screen"
@@ -288,6 +292,9 @@ export default function HomeClient() {
                 See how it works
               </a>
             </div>
+            <p className="hero-proof-line">
+              Free unlimited logging · No account required · Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp
+            </p>
           </div>
 
           <div className="hero-media" data-analytics-media="app_preview">
@@ -305,7 +312,7 @@ export default function HomeClient() {
 
         <section className="section-band">
           <div className="section-head">
-            <h2 className="section-title">No spreadsheets. No random routines.</h2>
+            <h2 className="section-title">No spreadsheets, no random routines</h2>
             <p className="section-lead">
               Every detail during your session answers one question: what load and reps build the set you are about to do?
             </p>
@@ -313,7 +320,10 @@ export default function HomeClient() {
           <div className="bento-grid">
             {pillars.map((item) => (
               <article className="bento-card" key={item.title}>
-                <p className="bento-kicker">{item.kicker}</p>
+                <p className="bento-kicker">
+                  <span className="mono-index">{item.index}</span>
+                  <span>{item.label}</span>
+                </p>
                 <h3 className="bento-title">{item.title}</h3>
                 <p className="bento-copy">{item.copy}</p>
               </article>
@@ -331,7 +341,10 @@ export default function HomeClient() {
           <div className="walkthrough-grid">
             {walkthrough.map((item) => (
               <article className="walkthrough-card" key={item.step}>
-                <p className="walkthrough-step">{item.step}</p>
+                <p className="walkthrough-step">
+                  <span className="mono-index">{item.index}</span>
+                  <span>{item.step}</span>
+                </p>
                 <div className="walkthrough-media">
                   <AppScreenshot
                     index={item.screen}
@@ -351,7 +364,7 @@ export default function HomeClient() {
           <div className="section-head">
             <h2 className="section-title">Free vs Surpass Pro, clearly separated</h2>
             <p className="section-lead">
-              Use Surpass forever as a clean, unlimited gym log—or upgrade to unlock automated hypertrophy programming.
+              Use Surpass forever as an unlimited gym log, or upgrade to Pro for automated hypertrophy programming.
             </p>
           </div>
           <div className="compare-table-wrap">
@@ -376,12 +389,12 @@ export default function HomeClient() {
           </div>
           <div className="pricing-strip">
             <p>
-              <strong>Surpass Pro:</strong> $7.99/month, $39.99/year, or $99.99 lifetime. Save unlimited routines free.
+              <strong>Surpass Pro</strong> <span className="mono-figures">$7.99/month, $39.99/year, or $99.99 lifetime.</span> Save unlimited routines free.
             </p>
             <AppStoreButton
               href={appStoreUrl('download')}
               content="homepage_download"
-              eyebrow="Unlimited routines included free"
+              eyebrow=""
               experiment="homepage_lower_cta"
               variant="outcome_v1"
               copyVersion={HOMEPAGE_COPY_VERSION}
@@ -456,14 +469,14 @@ export default function HomeClient() {
 
           <div className="final-cta-band">
             <div>
-              <h2>Train with a number to beat today.</h2>
-              <p>Download free on iPhone. Import your CSV in one minute—no account required.</p>
+              <h2>Train with a number to beat today</h2>
+              <p>Download free on iPhone. Import your CSV in one minute — no account required.</p>
             </div>
             <div className="final-cta-actions">
               <AppStoreButton
                 href={appStoreUrl('final_cta')}
                 content="homepage_final"
-                eyebrow="Free on iPhone · No login"
+                eyebrow=""
                 experiment="homepage_lower_cta"
                 variant="outcome_v1"
                 copyVersion={HOMEPAGE_COPY_VERSION}
