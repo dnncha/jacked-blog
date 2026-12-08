@@ -1,11 +1,11 @@
 {
-  "name": "Surpass: Progressive Overload Gym Log",
-  "short_name": "Surpass",
-  "description": "iPhone gym log with next-set targets beside last time, live PR alerts, and no account.",
+  "name": "Racked: Adaptive Strength & Hypertrophy",
+  "short_name": "Racked",
+  "description": "Get stronger. Every session. Every set adapts to beat your last with live plate math and zero account wall.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b0b0a",
-  "theme_color": "#0b0b0a",
+  "background_color": "#050507",
+  "theme_color": "#050507",
   "icons": [
     {
       "src": "/icon-192.png",

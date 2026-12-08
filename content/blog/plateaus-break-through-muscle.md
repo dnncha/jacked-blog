@@ -53,13 +53,13 @@ Most people plateau because:
 
 Fixing these three things gives you better evidence about why progress has stalled; it does not guarantee that every block will move at the same rate.
 
-## Surpass Handles This Automatically
+## Racked Handles This Automatically
 
 - **Auto-progression**: Weights increase when you hit targets
 - **Volume tracking**: See sets per muscle per week
 - **Fatigue management**: Adjusts based on recovery
 
-Surpass can reduce the bookkeeping: it keeps previous performance, progression targets, and weekly volume visible. It cannot make plateaus disappear or promise a faster result.
+Racked can reduce the bookkeeping: it keeps previous performance, progression targets, and weekly volume visible. It cannot make plateaus disappear or promise a faster result.
 
 ## Diagnose Before You Change Everything
 

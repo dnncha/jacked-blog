@@ -48,9 +48,9 @@ The right increase is the smallest change that preserves technique and leaves th
 
 An algorithm sees the data you record. It does not see pain, poor technique, a change in equipment, or a stressful week unless you record that context. A suggested load is therefore a starting point, not an instruction. Skip or modify a recommendation when it conflicts with symptoms, safety, or the plan from a qualified coach or clinician.
 
-## What Surpass Does Differently
+## What Racked Does Differently
 
-Surpass is designed to make the next decision visible:
+Racked is designed to make the next decision visible:
 1. Tracks every set, rep, and weight
 2. Turns recent performance into next-set targets
 3. Keeps weekly muscle targets and recovery context in view
@@ -58,12 +58,12 @@ Surpass is designed to make the next decision visible:
 
 That is the difference between a passive logbook and a training system that helps you act on your history. The useful test is not whether an app promises faster gains; it is whether the record makes a sensible next decision easier to repeat.
 
-See how that next-set workflow is presented in [Surpass for hypertrophy
+See how that next-set workflow is presented in [Racked for hypertrophy
 training on iPhone](/hypertrophy-app).
 
 ## Start Free on iPhone
 
-Download Surpass and start free on iPhone. Bring your workout history, build with clear targets, and judge the system by what your own training record shows.
+Download Racked and start free on iPhone. Bring your workout history, build with clear targets, and judge the system by what your own training record shows.
 
 ## Related reading
 

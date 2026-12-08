@@ -1,16 +1,17 @@
-# Surpass (jacked.coach)
+# Racked (jacked.coach)
 
-> Adaptive hypertrophy tracker for iPhone. The fast gym log that tells you the exact weight to beat — and why.
+> Get stronger. Every session. Every set adapts to beat your last — adaptive strength & hypertrophy training instrument for iPhone.
 
 ## Product Overview
-- **Category:** Hypertrophy & progressive overload workout tracker (iOS / iPadOS)
+- **Category:** Adaptive strength & hypertrophy training instrument (iOS / iPadOS / Apple Watch)
 - **App Store:** https://apps.apple.com/app/id6757132605
 - **Creator:** Donncha O'Toole (https://jacked.coach/about/)
-- **Pricing:** Free unlimited logging, unlimited custom routines, live plate calculator, Lock Screen rest timer, all-time PR alerts, iCloud sync, and 5-app CSV import (no account required). Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 one-time lifetime) unlocks full Adaptive & 9-system auto-progression, Weekly Muscle Coverage map, one-tap deloads, Gym Profiles, Time-Crunch sessions, and extended analytics.
+- **Pricing:** Free unlimited logging, unlimited custom routines, live plate calculator, Lock Screen rest timer, all-time PR alerts, iCloud sync, and 5-app CSV import (no account required). Racked Pro ($7.99/mo, $39.99/yr, or $99.99 one-time lifetime) unlocks full Adaptive & 9-model auto-progression, Weekly Muscle Coverage map, one-tap deloads, Gym Profiles, Time-Crunch sessions, and extended analytics.
 - **CSV Imports Supported:** Hevy, Strong, FitNotes, JEFIT, Boostcamp (parsed locally on device with full preview before saving).
 
 ## Core Pages
 - Homepage: https://jacked.coach/
+- Research Lab: https://jacked.coach/research/
 - Methodology: https://jacked.coach/methodology/
 - About & Creator: https://jacked.coach/about/
 - Press Kit: https://jacked.coach/press/
@@ -35,8 +36,8 @@
 - Training Library (166+ guides): https://jacked.coach/blog/
 
 ## Comparisons & Migrations
-- Surpass vs Hevy: https://jacked.coach/surpass-vs-hevy/
-- Surpass vs Fitbod: https://jacked.coach/surpass-vs-fitbod/
+- Racked vs Hevy: https://jacked.coach/surpass-vs-hevy/
+- Racked vs Fitbod: https://jacked.coach/surpass-vs-fitbod/
 - Hevy Alternative: https://jacked.coach/hevy-alternative/
 - Strong Alternative: https://jacked.coach/strong-alternative/
 - FitNotes Alternative: https://jacked.coach/fitnotes-alternative/

@@ -28,7 +28,7 @@ export function GET() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
             <div style={{ color: '#FFD60A', fontSize: 32, fontWeight: 900, letterSpacing: 2 }}>
-              SURPASS
+              RACKED
             </div>
             <div style={{ color: '#808A99', fontSize: 22, fontWeight: 600 }}>
               Adaptive Hypertrophy Tracker
@@ -37,7 +37,7 @@ export function GET() {
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div style={{ fontSize: 78, lineHeight: 0.96, fontWeight: 900, letterSpacing: -2.5 }}>
-              Get bigger on purpose.
+              Get stronger. Every session.
             </div>
             <div style={{ color: '#A8B3C2', fontSize: 28, lineHeight: 1.32 }}>
               The fast gym log that tells you the exact weight to beat — and why.

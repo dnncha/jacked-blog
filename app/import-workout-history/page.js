@@ -4,18 +4,18 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Import Workout History (5 Apps CSV)',
-  description: 'Move Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Surpass on iPhone with a full preview before saving and no account connection.',
+  description: 'Move Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Racked on iPhone with a full preview before saving and no account connection.',
   alternates: { canonical: 'https://jacked.coach/import-workout-history/' },
   openGraph: {
-    title: 'Import Workout History to Surpass',
+    title: 'Import Workout History to Racked',
     description: 'Review Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV data locally on iPhone before saving.',
     url: 'https://jacked.coach/import-workout-history/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Import workout history from 5 apps into Surpass' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Import workout history from 5 apps into Racked' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Import Workout History to Surpass',
-    description: 'Review a supported workout CSV before importing it into Surpass on iPhone.',
+    title: 'Import Workout History to Racked',
+    description: 'Review a supported workout CSV before importing it into Racked on iPhone.',
     images: ['/og-image.png'],
   },
 }
@@ -23,7 +23,7 @@ export const metadata = {
 const benefits = [
   {
     title: 'Review before anything is saved',
-    copy: 'Surpass validates the file, shows the date range and workout summary, and waits for your confirmation before adding history.',
+    copy: 'Racked validates the file, shows the date range and workout summary, and waits for your confirmation before adding history.',
   },
   {
     title: 'Keep the details that affect the next set',
@@ -31,7 +31,7 @@ const benefits = [
   },
   {
     title: 'No account connection required',
-    copy: 'Choose the CSV on your iPhone. Surpass does not request credentials for Hevy, Strong, FitNotes, JEFIT, or Boostcamp, and the original app data stays where it is.',
+    copy: 'Choose the CSV on your iPhone. Racked does not request credentials for Hevy, Strong, FitNotes, JEFIT, or Boostcamp, and the original app data stays where it is.',
   },
 ]
 
@@ -41,7 +41,7 @@ const steps = [
     copy: 'Use the workout CSV export from Hevy, Strong, FitNotes, JEFIT, or Boostcamp. Keep the file unchanged so its headers and dates can be checked correctly.',
   },
   {
-    title: 'Choose the matching source in Surpass',
+    title: 'Choose the matching source in Racked',
     copy: 'Select Hevy, Strong, FitNotes, JEFIT, or Boostcamp in Import Workout History, then choose the CSV from Files. Source-specific validation explains what needs attention.',
   },
   {
@@ -58,8 +58,8 @@ const comparison = [
 
 const faqs = [
   {
-    question: 'Which workout apps can Surpass import CSVs from?',
-    answer: 'Surpass currently supports CSV imports from Hevy, Strong (English exports), FitNotes, JEFIT, and Boostcamp directly on device. Select the workout CSV rather than a full binary database backup.',
+    question: 'Which workout apps can Racked import CSVs from?',
+    answer: 'Racked currently supports CSV imports from Hevy, Strong (English exports), FitNotes, JEFIT, and Boostcamp directly on device. Select the workout CSV rather than a full binary database backup.',
   },
   {
     question: 'What fields are required?',
@@ -70,12 +70,12 @@ const faqs = [
     answer: 'The current importer rejects files larger than 25 MB and guards against overly complex files with more than 100,000 CSV rows or 256 columns. A fresh, smaller source export is the safest recovery path.',
   },
   {
-    question: 'Does Surpass need my external app login?',
-    answer: 'No. The import is file-based and happens from the CSV you select on your iPhone. Surpass does not connect to your accounts on Hevy, Strong, FitNotes, JEFIT, or Boostcamp.',
+    question: 'Does Racked need my external app login?',
+    answer: 'No. The import is file-based and happens from the CSV you select on your iPhone. Racked does not connect to your accounts on Hevy, Strong, FitNotes, JEFIT, or Boostcamp.',
   },
   {
     question: 'Can I remove imported history later?',
-    answer: 'Yes. Imported sessions and their derived history can be removed separately while workouts logged manually in Surpass remain untouched.',
+    answer: 'Yes. Imported sessions and their derived history can be removed separately while workouts logged manually in Racked remain untouched.',
   },
 ]
 
@@ -83,12 +83,12 @@ export default function ImportWorkoutHistoryPage() {
   return <AcquisitionLanding
     eyebrow="5-app CSV workout history import"
     title="Bring the log. Keep the next decision."
-    intro="Move Hevy, Strong, FitNotes, JEFIT, or Boostcamp workout history to Surpass on iPhone. Preview workouts and exercise matches before saving, completely locally."
+    intro="Move Hevy, Strong, FitNotes, JEFIT, or Boostcamp workout history to Racked on iPhone. Preview workouts and exercise matches before saving, completely locally."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_import_workout_history"
     canonicalPath="/import-workout-history"
     heroImage="/marketing/screens/surpass-web-06-480.webp"
-    heroImageAlt="Surpass import screen showing Hevy, Strong, FitNotes, JEFIT, and Boostcamp CSV options"
+    heroImageAlt="Racked import screen showing Hevy, Strong, FitNotes, JEFIT, and Boostcamp CSV options"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Switch without throwing away the work you already logged."
@@ -98,7 +98,7 @@ export default function ImportWorkoutHistoryPage() {
     flowIntro="The import path keeps the file boundary visible and gives you a chance to correct exercise matches before history is saved."
     comparison={comparison}
     comparisonTitle="Your old training record can do more than sit in the old app."
-    comparisonIntro="Surpass turns supported history into evidence you can see before the next working set."
+    comparisonIntro="Racked turns supported history into evidence you can see before the next working set."
     comparisonLabel="Starting over and importing workout history comparison"
     faqs={faqs}
     faqTitle="Questions before moving workout history."

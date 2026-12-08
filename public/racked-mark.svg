@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Racked Split Rack R signal yellow</title>
+  <g id="symbol" fill="#FFD60A">
+    <rect x="38" y="32" width="44" height="192"/>
+    <path d="M 96 32 H 152 A 56 56 0 0 1 170.08 141.0 L 218 224 H 168 L 121.81 144 H 96 V 106 H 148 A 18 18 0 0 0 148 70 H 96 Z"/>
+  </g>
+</svg>

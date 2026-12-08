@@ -82,9 +82,9 @@ The most important time to use a workout app is during training. That means the 
 
 If the live workout state is fragile, the data will be fragile too.
 
-## Where Surpass Is Different
+## Where Racked Is Different
 
-Surpass is designed around a Now Training workflow:
+Racked is designed around a Now Training workflow:
 
 - Today: start or resume the right session
 - Train: log sets, RIR, rest, and next-target guidance

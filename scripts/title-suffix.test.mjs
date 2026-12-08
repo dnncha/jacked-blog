@@ -4,7 +4,7 @@ import path from 'node:path'
 
 const root = new URL('..', import.meta.url)
 const layout = await readFile(new URL('./app/layout.js', root), 'utf8')
-assert.match(layout, /template:\s*'%s \| Surpass'/, 'the root title template should add the brand once')
+assert.match(layout, /template:\s*'%s \| Racked'/, 'the root title template should add the brand once')
 
 async function filesUnder(dir) {
   const entries = await readdir(dir, { withFileTypes: true })
@@ -62,10 +62,10 @@ const doubled = []
 for (const file of sources) {
   const source = await readFile(file, 'utf8')
   const visible = withoutAbsoluteTitles(stripBlocks(stripBlocks(source, 'openGraph'), 'twitter'))
-  for (const match of visible.matchAll(/title:\s*(['"])([^'"]*\| Surpass)\1/g)) {
+  for (const match of visible.matchAll(/title:\s*(['"])([^'"]*\| Racked)\1/g)) {
     doubled.push(`${path.relative(appDir.pathname, file)}: ${match[2]}`)
   }
 }
 
-assert.deepEqual(doubled, [], 'metadata titles must not include "| Surpass" while the layout template also appends it')
+assert.deepEqual(doubled, [], 'metadata titles must not include "| Racked" while the layout template also appends it')
 console.log('title suffix test passed')

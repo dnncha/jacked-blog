@@ -36,7 +36,7 @@ for (const phrase of forbiddenClaims) {
 }
 
 for (const phrase of [
-  'Get bigger on purpose.',
+  'Get stronger. Every session.',
   'The fast gym log that tells you the exact weight to beat — and why.',
   'No account required',
   'Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp',
@@ -60,7 +60,7 @@ assert.match(homepageClientSource, /\.conversion-dock \.app-store-button > span\
 assert.match(homepageClientSource, /setShowConversionDock\(!entry\.isIntersecting\)/, 'mobile conversion dock should wait until the hero CTA leaves the viewport')
 assert.match(homepageClientSource, /conversion-dock-visible/, 'mobile conversion dock should have an explicit visible state')
 assert.match(homepageClientSource, /aria-hidden=\{!showConversionDock\}/, 'hidden mobile conversion dock should stay out of the accessibility tree')
-assert.match(homepageClientSource, /ariaLabel="Start free with Surpass on iPhone"/, 'mobile conversion CTA should expose its destination to assistive technology')
+assert.match(homepageClientSource, /ariaLabel="Start free with Racked on iPhone"/, 'mobile conversion CTA should expose its destination to assistive technology')
 assert.match(homepageServerSource, /<link[\s\S]*rel="preload"[\s\S]*as="image"[\s\S]*type="image\/avif"[\s\S]*surpass-web-01-480\.avif 480w[\s\S]*fetchPriority="high"/, 'homepage server entry should preload the hero AVIF image')
 assert.ok(!homepageClientSource.includes("'@type': 'FAQPage'"), 'homepage must not emit FAQPage structured data')
 assert.match(homepageClientSource, /HOMEPAGE_HERO_EXPERIMENT = Object\.freeze/, 'homepage hero CTA should have an explicit experiment contract')
@@ -138,6 +138,6 @@ for (const phrase of ['iphone only', 'iphone-only', 'never seen before', 'guaran
   assert.ok(!publicFacingCopy.includes(phrase), `public-facing source must not use unsupported positioning: ${phrase}`)
 }
 
-assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage tier table should separate Free vs Surpass Pro automation honestly')
+assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage tier cards should separate Free vs Racked Pro automation honestly')
 
 console.log('homepage product truth tests passed')

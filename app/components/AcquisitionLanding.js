@@ -66,15 +66,15 @@ export default function AcquisitionLanding({
   canonicalPath = '/',
   heroPresentation = 'photo',
   benefitsTitle = 'Less admin between sets. More useful training context.',
-  benefitsIntro = 'Surpass keeps the details that change your next decision inside the active workout.',
+  benefitsIntro = 'Racked keeps the details that change your next decision inside the active workout.',
   flowTitle = 'From your last result to the next working set.',
   flowIntro = 'The app stays focused on the workout you are running, not a feed or a generic dashboard.',
   comparisonTitle = 'A training log should help with the next decision.',
   comparisonIntro = 'History is most useful when it is visible before the set it affects.',
-  comparisonLabel = 'Basic workout log and Surpass comparison',
+  comparisonLabel = 'Basic workout log and Racked comparison',
   comparisonLeftLabel = 'Basic log',
   comparisonMomentLabel = 'Training moment',
-  comparisonRightLabel = 'Surpass',
+  comparisonRightLabel = 'Racked',
   faqTitle = 'Questions lifters ask before switching.',
   sources = [],
   sourcesNote = '',
@@ -105,10 +105,10 @@ export default function AcquisitionLanding({
     name: title,
     description: intro,
     url: `https://jacked.coach${canonicalPath === '/' ? '/' : `${canonicalPath.replace(/\/$/, '')}/`}`,
-    isPartOf: { '@type': 'WebSite', name: 'Surpass', url: 'https://jacked.coach' },
+    isPartOf: { '@type': 'WebSite', name: 'Racked', url: 'https://jacked.coach' },
     about: {
       '@type': 'SoftwareApplication',
-      name: 'Surpass',
+      name: 'Racked',
       operatingSystem: 'iOS',
       applicationCategory: 'HealthApplication',
     },
@@ -117,7 +117,7 @@ export default function AcquisitionLanding({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Surpass', item: 'https://jacked.coach/' },
+      { '@type': 'ListItem', position: 1, name: 'Racked', item: 'https://jacked.coach/' },
       { '@type': 'ListItem', position: 2, name: title, item: `https://jacked.coach${canonicalPath}` },
     ],
   }
@@ -497,7 +497,7 @@ export default function AcquisitionLanding({
               <details key={question}><summary>{question}</summary><p>{answer}</p></details>
             ))}
           </div>
-          <div className="acquisition-related" aria-label="Related Surpass guides">
+          <div className="acquisition-related" aria-label="Related Racked guides">
             {related.map(([href, label]) => <Link href={href} key={href}>{label}</Link>)}
           </div>
         </div>
@@ -514,7 +514,7 @@ export default function AcquisitionLanding({
       <div
         className={`acquisition-mobile-dock${showMobileDock ? ' acquisition-mobile-dock-visible' : ''}`}
         aria-hidden={!showMobileDock}
-        aria-label="Start Surpass on iPhone"
+        aria-label="Start Racked on iPhone"
       >
         <div className="acquisition-mobile-dock-copy">
           <strong>{dockTitle}</strong>
@@ -526,7 +526,7 @@ export default function AcquisitionLanding({
           experimentName="acquisition_mobile_cta"
           experimentVariant="sticky_outcome_v1"
           className="acquisition-mobile-dock-link"
-          ariaLabel="Start free with Surpass on iPhone"
+          ariaLabel="Start free with Racked on iPhone"
           heroPresentation={heroPresentation}
           copyVersion={copyVersion}
         >

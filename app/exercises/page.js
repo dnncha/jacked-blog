@@ -53,7 +53,7 @@ export default function ExercisesIndex() {
           <h1>Every exercise, explained.</h1>
           <p className="lib-lead">
             How to set up and perform {exercises.length} gym exercises, the muscles they work, the mistakes that cost progress,
-            and what to swap in when the machine is taken. Every exercise here is also in the Surpass exercise list.
+            and what to swap in when the machine is taken. Every exercise here is also in the Racked exercise list.
           </p>
         </div>
         <div className="lib-cta-featured">

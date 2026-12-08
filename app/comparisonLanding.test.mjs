@@ -57,7 +57,7 @@ assert.ok(priorityModule.includes('`${APP_STORE_BASE}&ct=${page.campaign}&mt=8`'
 const allCopy = [...Object.values(comparisonSources), priorityModule].join('\n')
 assert.ok(allCopy.includes('7-day trial on annual') || allCopy.includes('7-day free trial on the annual plan'), 'the trial must be described as annual-only')
 assert.ok(!/free trial on (?:every|all|both) plan/i.test(allCopy), 'the trial must not be offered on the monthly plan')
-for (const phrase of ['analyzes your photo', 'analyses your photo', 'AI analysis', 'automatic analysis', 'automatically analy', 'Surpass scores', 'your physique score', 'guaranteed']) {
+for (const phrase of ['analyzes your photo', 'analyses your photo', 'AI analysis', 'automatic analysis', 'automatically analy', 'Racked scores', 'your physique score', 'guaranteed']) {
   assert.ok(!allCopy.includes(phrase), `Frame Check copy must not claim automatic photo analysis or outcomes: ${phrase}`)
 }
 assert.ok(allCopy.includes('photos stay on your phone') || allCopy.includes('Photos stay on your phone') || allCopy.includes('keeps them on your phone'), 'photo privacy must be stated')
@@ -65,7 +65,7 @@ for (const phrase of ['crush your goals', 'fitness journey', 'best self', 'trust
   assert.ok(!allCopy.toLowerCase().includes(phrase), `banned brand copy must not appear: ${phrase}`)
 }
 
-assert.ok(landing.includes("comparisonRightLabel = 'Surpass'"), 'existing pages keep Surpass as the right-hand comparison column')
+assert.ok(landing.includes("comparisonRightLabel = 'Racked'"), 'existing pages keep Racked as the right-hand comparison column')
 assert.ok(landing.includes("dockTitle = 'Keep your next set clear.'"), 'existing pages keep their mobile dock title')
 assert.ok(landing.includes('data-label={comparisonLeftLabel}'), 'narrow comparison rows must name the column each cell belongs to')
 
