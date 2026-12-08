@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Racked iOS App Icon</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="128" y1="0" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151820"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="0" fill="url(#bgGrad)"/>
+  <g id="symbol" transform="translate(40.96 40.96) scale(0.6800)" fill="#FFD60A">
+    <rect x="38" y="32" width="44" height="192"/>
+    <path d="M 96 32 H 152 A 56 56 0 0 1 170.08 141.0 L 218 224 H 168 L 121.81 144 H 96 V 106 H 148 A 18 18 0 0 0 148 70 H 96 Z"/>
+  </g>
+</svg>
