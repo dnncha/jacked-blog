@@ -51,7 +51,7 @@ Do not add volume, shorten rest, increase intensity, and add a training day simu
 
 Functional overreaching is usually described as a short, planned period of fatigue with subsequent recovery. Overtraining syndrome is a clinical problem involving prolonged underperformance and broader symptoms. It cannot be diagnosed by a low readiness score or a single bad week. Persistent performance decline, mood change, sleep disruption, illness, or unexplained fatigue warrants qualified medical evaluation.
 
-## How Surpass can help
+## How Racked can help
 
 The useful product problem is not predicting a magical peak. It is keeping the recent training history visible, showing whether a target was completed, and helping a lifter choose a sensible next session. Any recommendation should remain adjustable when the person reports pain, illness, or an unusual readiness context.
 

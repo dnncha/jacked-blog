@@ -10,7 +10,7 @@ export const metadata = {
     title: 'Workout Tracker for iPhone That Guides Your Next Set',
     description: 'Fast set logging, next-lift targets, rest timers, weekly muscle targets, and compatible Hevy import.',
     url: 'https://jacked.coach/workout-tracker/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass strength training for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked strength training for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,9 +40,9 @@ const comparison = [
 ]
 
 const faqs = [
-  { question: 'Is Surpass free to use as a workout tracker?', answer: 'Yes. Unlimited workout logging, unlimited custom routines, live plate math, Lock Screen rest timers, all-time PR alerts, iCloud sync, and 5-app CSV import are free with no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive auto-progression and weekly muscle coverage planning.' },
-  { question: 'Can I use my own workout routine?', answer: 'Yes. You keep control of your routine, exercise selection, set targets, and rep ranges. Surpass helps you run and record the session.' },
-  { question: 'Can I import workouts from Hevy, Strong, FitNotes, JEFIT, or Boostcamp?', answer: 'Yes. Surpass imports workout CSV exports directly on your iPhone with a full preview before saving.' },
+  { question: 'Is Racked free to use as a workout tracker?', answer: 'Yes. Unlimited workout logging, unlimited custom routines, live plate math, Lock Screen rest timers, all-time PR alerts, iCloud sync, and 5-app CSV import are free with no account required. Racked Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive auto-progression and weekly muscle coverage planning.' },
+  { question: 'Can I use my own workout routine?', answer: 'Yes. You keep control of your routine, exercise selection, set targets, and rep ranges. Racked helps you run and record the session.' },
+  { question: 'Can I import workouts from Hevy, Strong, FitNotes, JEFIT, or Boostcamp?', answer: 'Yes. Racked imports workout CSV exports directly on your iPhone with a full preview before saving.' },
   { question: 'Where is my workout data stored?', answer: 'Workout history is stored locally on your iPhone with private iCloud sync. You do not need to create an account to start training.' },
 ]
 
@@ -50,12 +50,12 @@ export default function WorkoutTrackerPage() {
   return <AcquisitionLanding
     eyebrow="Workout tracker for iPhone"
     title="Log the set. Know what comes next."
-    intro="Surpass is a focused weight-lifting tracker for lifters who want fast logging, visible training history, inline bar math, rest timing, and clear next-set targets."
+    intro="Racked is a focused weight-lifting tracker for lifters who want fast logging, visible training history, inline bar math, rest timing, and clear next-set targets."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_workout_tracker"
     canonicalPath="/workout-tracker"
     heroImage="/marketing/screens/surpass-web-04-480.webp"
-    heroImageAlt="Surpass Today screen with gym profile, active split, and weekly set targets"
+    heroImageAlt="Racked Today screen with gym profile, active split, and weekly set targets"
     heroPresentation="screen"
     benefits={benefits}
     steps={steps}

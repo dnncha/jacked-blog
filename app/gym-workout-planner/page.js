@@ -10,7 +10,7 @@ export const metadata = {
     title: 'Gym Workout Planner for iPhone with Next-Set Targets',
     description: 'Plan the workout, log the result, and carry recent performance into the next load and rep target.',
     url: 'https://jacked.coach/gym-workout-planner/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass gym workout planner for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked gym workout planner for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,21 +40,21 @@ const comparison = [
 
 const faqs = [
   { question: 'Can I create my own gym routine?', answer: 'Yes. You control the training days, exercises, working sets, rep ranges, rest targets, and effort targets in your plan.' },
-  { question: 'Can I start a workout without building a full plan?', answer: 'Yes. Surpass supports starting a freestyle workout, so you can log the session first and organize a repeatable plan when it is useful.' },
-  { question: 'Does the planner track weekly sets by muscle?', answer: 'Yes. Surpass shows completed hard sets and sets left against weekly muscle targets, using the workouts recorded in the app.' },
-  { question: 'Does Surpass automatically replace my program?', answer: 'No. You remain in control of the routine and every exercise. Surpass keeps recent results and target context visible so you can make a clearer progression decision.' },
+  { question: 'Can I start a workout without building a full plan?', answer: 'Yes. Racked supports starting a freestyle workout, so you can log the session first and organize a repeatable plan when it is useful.' },
+  { question: 'Does the planner track weekly sets by muscle?', answer: 'Yes. Racked shows completed hard sets and sets left against weekly muscle targets, using the workouts recorded in the app.' },
+  { question: 'Does Racked automatically replace my program?', answer: 'No. You remain in control of the routine and every exercise. Racked keeps recent results and target context visible so you can make a clearer progression decision.' },
 ]
 
 export default function GymWorkoutPlannerPage() {
   return <AcquisitionLanding
     eyebrow="Gym workout planner for iPhone"
     title="Plan the workout. Know the next set."
-    intro="Surpass connects your training split, weekly muscle targets, rep ranges, and recent lift history to the workout you are about to run."
+    intro="Racked connects your training split, weekly muscle targets, rep ranges, and recent lift history to the workout you are about to run."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_gym_workout_planner"
     canonicalPath="/gym-workout-planner"
     heroImage="/marketing/screens/surpass-web-03-480.webp"
-    heroImageAlt="Surpass Plan screen showing Push Pull Legs split and weekly muscle coverage map"
+    heroImageAlt="Racked Plan screen showing Push Pull Legs split and weekly muscle coverage map"
     heroPresentation="screen"
     benefits={benefits}
     steps={steps}
@@ -67,13 +67,13 @@ export default function GymWorkoutPlannerPage() {
       ['/tools/weekly-volume-checker', 'Weekly volume checker'],
     ]}
     benefitsTitle="A plan that stays connected to the work."
-    benefitsIntro="Surpass keeps program structure, weekly muscle targets, and recent performance close enough to guide the next session."
+    benefitsIntro="Racked keeps program structure, weekly muscle targets, and recent performance close enough to guide the next session."
     flowTitle="Plan, train, and adjust in one loop."
     flowIntro="The routine becomes more useful when the result of each workout is available before the next one starts."
     comparisonTitle="Move beyond a static exercise checklist."
     comparisonIntro="A useful gym planner should connect the week you intended to the sets you actually completed."
-    comparisonLabel="Static gym planner and Surpass comparison"
-    faqTitle="Questions about planning workouts in Surpass."
+    comparisonLabel="Static gym planner and Racked comparison"
+    faqTitle="Questions about planning workouts in Racked."
     finalTitle="Build the week. Run the next set."
     finalCopy="Start free on iPhone to plan training days, log working sets, track weekly muscle targets, and use recent performance in the next workout."
   />

@@ -2,8 +2,8 @@ import assert from 'node:assert/strict'
 import { auditHtml } from './public-brand-check.mjs'
 
 const ready = auditHtml(`
-  <html><head><title>Surpass | Workout tracker</title></head>
-  <body><header>SURPASS</header><main><h1>Get bigger on purpose.</h1><p>Start with Surpass.</p></main></body></html>
+  <html><head><title>Racked | Workout tracker</title></head>
+  <body><header>RACKED</header><main><h1>Get stronger. Every session.</h1><p>Start with Racked.</p></main></body></html>
 `, { url: 'https://jacked.coach/' })
 
 assert.equal(ready.status, 'pass')
@@ -11,7 +11,7 @@ assert.equal(ready.expected_brand_visible, true)
 assert.equal(ready.stale_brand_visible, false)
 
 const canonicalDomain = auditHtml(`
-  <html><head><title>Support | Surpass</title></head>
+  <html><head><title>Support | Racked</title></head>
   <body><main><h1>Support</h1><p>Email support@jacked.coach for help.</p></main></body></html>
 `, { url: 'https://jacked.coach/support/' })
 
@@ -27,10 +27,10 @@ const stale = auditHtml(`
 assert.equal(stale.status, 'fail')
 assert.equal(stale.expected_brand_visible, false)
 assert.equal(stale.stale_brand_visible, true)
-assert.deepEqual(stale.failures, ['missing visible Surpass brand', 'stale visible Jacked brand'])
+assert.deepEqual(stale.failures, ['missing visible Racked brand', 'stale visible Jacked brand'])
 
 const unavailable = auditHtml('', { url: 'https://jacked.coach/', httpStatus: 503 })
 assert.equal(unavailable.status, 'fail')
-assert.deepEqual(unavailable.failures, ['HTTP 503', 'missing visible Surpass brand'])
+assert.deepEqual(unavailable.failures, ['HTTP 503', 'missing visible Racked brand'])
 
 console.log('public brand check tests passed')

@@ -14,9 +14,9 @@ const APP_STORE_RESEARCH_FINAL =
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_research_final&mt=8'
 
 const pageUrl = 'https://jacked.coach/research/'
-const pageTitle = 'Surpass Research Lab — The Open Hypertrophy Experiment'
+const pageTitle = 'Racked Research Lab — The Open Hypertrophy Experiment'
 const pageDescription =
-  'Stop guessing what builds muscle. Surpass Research Lab is building the largest opt-in, real-world N-of-1 hypertrophy experiment inside an iPhone lifting app — shipping stronger on-device models straight back to every lifter.'
+  'Stop guessing what builds muscle. Racked Research Lab is building the largest opt-in, real-world N-of-1 hypertrophy experiment inside an iPhone lifting app — shipping stronger on-device models straight back to every lifter.'
 
 export const metadata = {
   title: pageTitle,
@@ -31,7 +31,7 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Surpass Research Lab — The Open Hypertrophy Experiment',
+        alt: 'Racked Research Lab — The Open Hypertrophy Experiment',
       },
     ],
   },
@@ -57,7 +57,7 @@ const thesisCards = [
   {
     index: '03',
     title: 'Every real set makes the engine sharper',
-    copy: 'Opted-in, anonymized trajectories train heavy longitudinal models in the cloud and distill verified, lightweight updates back to every Surpass install — keeping the gym floor 100% offline and instant.',
+    copy: 'Opted-in, anonymized trajectories train heavy longitudinal models in the cloud and distill verified, lightweight updates back to every Racked install — keeping the gym floor 100% offline and instant.',
   },
 ]
 
@@ -80,7 +80,7 @@ const personalBenefits = [
   {
     kicker: 'Founding cohort',
     title: 'Start Wave 1 with months of baseline ready',
-    copy: 'Lifters who download Surpass now and import their Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV enter Wave 1 with clean multi-month history already calibrated on device.',
+    copy: 'Lifters who download Racked now and import their Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV enter Wave 1 with clean multi-month history already calibrated on device.',
   },
 ]
 
@@ -140,7 +140,7 @@ const privacyGuarantees = [
 const joinSteps = [
   {
     num: 'STEP 01',
-    title: 'Download Surpass free on iPhone',
+    title: 'Download Racked free on iPhone',
     copy: 'Get unlimited workout logging, unlimited routines, inline plate math, and Lock Screen rest timers free forever — with zero account wall.',
   },
   {
@@ -184,7 +184,7 @@ export default function ResearchLabPage() {
         <section className="research-hero">
           <p className="research-kicker">
             <span className="research-dot" aria-hidden="true" />
-            Surpass Research Lab · Wave 1 Forming
+            Racked Research Lab · Wave 1 Forming
           </p>
           <h1 className="research-title">
             Stop guessing what builds muscle.{' '}
@@ -236,7 +236,7 @@ export default function ResearchLabPage() {
             <p className="research-band-eyebrow">The Thesis</p>
             <h2 className="research-band-title">Why lifting apps are about to leave static spreadsheets behind</h2>
             <p className="research-band-lead">
-              Manual loggers just remember what you lifted last week. Static coaching apps lock you into one rigid formula. Surpass is built to close the loop between real-world training data and the next set on your bar.
+              Manual loggers just remember what you lifted last week. Static coaching apps lock you into one rigid formula. Racked is built to close the loop between real-world training data and the next set on your bar.
             </p>
           </div>
           <div className="research-three-grid">
@@ -332,7 +332,7 @@ export default function ResearchLabPage() {
             <p className="research-band-eyebrow">Founding Cohort</p>
             <h2 className="research-band-title">Get your baseline ready before Wave 1 opens</h2>
             <p className="research-band-lead">
-              The fastest way to benefit on day one is to move your training history into Surpass now — it takes one minute and costs nothing.
+              The fastest way to benefit on day one is to move your training history into Racked now — it takes one minute and costs nothing.
             </p>
           </div>
           <div className="research-steps">
@@ -349,7 +349,7 @@ export default function ResearchLabPage() {
             <div>
               <h2>Be early to the next generation of hypertrophy training</h2>
               <p>
-                Download Surpass free on iPhone, import your Hevy or Strong CSV in 60 seconds, and lock in your baseline for Research Lab Wave 1.
+                Download Racked free on iPhone, import your Hevy or Strong CSV in 60 seconds, and lock in your baseline for Research Lab Wave 1.
               </p>
             </div>
             <div className="research-cta-row" style={{ paddingTop: 0 }}>

@@ -5,12 +5,12 @@ const pageUrl = 'https://jacked.coach/about/'
 export const metadata = {
   title: 'About',
   description:
-    'Surpass is an adaptive hypertrophy tracker for iPhone built by Donncha O’Toole. Fast set logging, next-set targets, weekly muscle coverage, and local-first privacy.',
+    'Racked is an adaptive hypertrophy tracker for iPhone built by Donncha O’Toole. Fast set logging, next-set targets, weekly muscle coverage, and local-first privacy.',
   alternates: {
     canonical: pageUrl,
   },
   openGraph: {
-    title: 'About Surpass',
+    title: 'About Racked',
     description:
       'Built by Donncha O’Toole for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
     url: pageUrl,
@@ -19,13 +19,13 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Surpass adaptive hypertrophy tracker for iPhone',
+        alt: 'Racked adaptive hypertrophy tracker for iPhone',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Surpass',
+    title: 'About Racked',
     description:
       'Built by Donncha O’Toole for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
     images: ['/og-image.png'],
@@ -39,14 +39,14 @@ const aboutSchema = {
   '@graph': [
     {
       '@type': 'AboutPage',
-      name: 'About Surpass',
+      name: 'About Racked',
       url: pageUrl,
       mainEntity: { '@id': `${pageUrl}#org` },
     },
     {
       '@type': 'Organization',
       '@id': `${pageUrl}#org`,
-      name: 'Surpass',
+      name: 'Racked',
       url: 'https://jacked.coach/',
       logo: 'https://jacked.coach/icon-512.png',
       founder: { '@id': `${pageUrl}#founder` },
@@ -61,7 +61,7 @@ const aboutSchema = {
       '@type': 'Person',
       '@id': `${pageUrl}#founder`,
       name: "Donncha O'Toole",
-      jobTitle: 'Creator of Surpass',
+      jobTitle: 'Creator of Racked',
       url: pageUrl,
       worksFor: { '@id': `${pageUrl}#org` },
     },
@@ -75,14 +75,14 @@ export default function About() {
 
       <section style={{ width: 'min(920px, calc(100% - 32px))', margin: '0 auto', padding: '64px 0 84px' }}>
         <p style={{ margin: '0 0 12px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>
-          About Surpass
+          About Racked
         </p>
         <h1 style={{ fontSize: 'clamp(2.5rem, 6vw, 4.4rem)', lineHeight: 0.98, fontWeight: 850, margin: '0 0 22px', letterSpacing: '-0.025em' }}>
           Built for lifters who care about the next set.
         </h1>
 
         <p style={{ fontSize: '1.14rem', lineHeight: 1.7, color: '#A8B3C2', margin: '0 0 32px', maxWidth: '68ch' }}>
-          Surpass is an iPhone hypertrophy tracker focused on one job: tell you the exact weight and reps to beat today — and why — without slowing down between sets or locking routines behind an account wall.
+          Racked is an iPhone hypertrophy tracker focused on one job: tell you the exact weight and reps to beat today — and why — without slowing down between sets or locking routines behind an account wall.
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', margin: '28px 0 40px' }}>
@@ -103,7 +103,7 @@ export default function About() {
           <p style={{ margin: '0 0 8px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>Creator</p>
           <h2 style={{ margin: '0 0 12px', fontSize: '1.65rem', lineHeight: 1.15, color: '#F2F4F8' }}>Donncha O&apos;Toole</h2>
           <p style={{ margin: '0 0 12px', color: '#A8B3C2', lineHeight: 1.7 }}>
-            Surpass is designed, engineered, and maintained independently by Donncha O&apos;Toole. Every training calculator, progression model overview, and guide in the{' '}
+            Racked is designed, engineered, and maintained independently by Donncha O&apos;Toole. Every training calculator, progression model overview, and guide in the{' '}
             <Link href="/blog" style={{ color: '#FFD60A' }}>Training Library</Link> is built to support the same practical rule used inside the app: make progressive overload legible while you are still holding the barbell.
           </p>
           <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.7 }}>
@@ -114,9 +114,9 @@ export default function About() {
         </section>
 
         <section style={{ padding: '32px', background: '#1A1D24', border: '1px solid #2A2E38', color: '#F2F4F8', borderRadius: '18px' }}>
-          <h2 style={{ margin: '0 0 10px', fontSize: '1.85rem', lineHeight: 1.1 }}>Try Surpass on iPhone</h2>
+          <h2 style={{ margin: '0 0 10px', fontSize: '1.85rem', lineHeight: 1.1 }}>Try Racked on iPhone</h2>
           <p style={{ margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>
-            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import—no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive progression and weekly muscle coverage planning.
+            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import—no account required. Racked Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive progression and weekly muscle coverage planning.
           </p>
           <a
             href={appStoreUrl}
@@ -125,7 +125,7 @@ export default function About() {
             data-global-cta="about_final"
             data-app-store-placement="about_final"
             data-copy-version="about_promise_v1"
-            aria-label="Start free with Surpass on iPhone"
+            aria-label="Start free with Racked on iPhone"
             style={{
               display: 'inline-flex',
               alignItems: 'center',

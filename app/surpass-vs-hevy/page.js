@@ -3,19 +3,19 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_hevy&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log | Surpass' },
-  description: 'Hevy is a free, social workout log. Surpass gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account. An honest comparison, with prices.',
+  title: { absolute: 'Racked vs Hevy (2026): Targets vs Log | Racked' },
+  description: 'Hevy is a free, social workout log. Racked gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account. An honest comparison, with prices.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-hevy/' },
   openGraph: {
-    title: 'Surpass vs Hevy: physique plan or workout log?',
-    description: 'An honest comparison of Surpass and Hevy for lifters who want to look bigger, not just log more.',
+    title: 'Racked vs Hevy: physique plan or workout log?',
+    description: 'An honest comparison of Racked and Hevy for lifters who want to look bigger, not just log more.',
     url: 'https://jacked.coach/surpass-vs-hevy/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass compared with Hevy' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked compared with Hevy' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Surpass vs Hevy: physique plan or workout log?',
-    description: 'An honest comparison of Surpass and Hevy, with prices.',
+    title: 'Racked vs Hevy: physique plan or workout log?',
+    description: 'An honest comparison of Racked and Hevy, with prices.',
     images: ['/og-image.png'],
   },
 }
@@ -27,8 +27,8 @@ const benefits = [
 ]
 
 const steps = [
-  { title: 'Bring your Hevy history', copy: 'Export your workout CSV from Hevy, select it in Surpass, and review the preview before anything is saved.' },
-  { title: 'Pick one visible priority', copy: 'Answer “What do you want people to notice first?” and Surpass builds a block with anchor lifts and a weekly set target for it.' },
+  { title: 'Bring your Hevy history', copy: 'Export your workout CSV from Hevy, select it in Racked, and review the preview before anything is saved.' },
+  { title: 'Pick one visible priority', copy: 'Answer “What do you want people to notice first?” and Racked builds a block with anchor lifts and a weekly set target for it.' },
   { title: 'Train it, then check it', copy: 'Every set has a weight and rep target beside your last result. Compare your progress photos to see whether the priority is showing.' },
 ]
 
@@ -49,43 +49,43 @@ const sources = [
 ]
 
 const faqs = [
-  { question: 'Is Surpass better than Hevy?', answer: 'For a different job. Hevy is a great free workout log with a large community and a social feed. Surpass is for lifters who want to change how they look: it plans the week around one visible priority and keeps private photos that show whether it is working.' },
-  { question: 'Can I import my Hevy workouts into Surpass?', answer: 'Yes. Export your workout CSV from Hevy, choose Hevy on the Surpass import screen, and check the preview. Nothing is saved until you confirm, and Surpass never asks for your Hevy login.' },
-  { question: 'Hevy has free progress photos. Why pay for Surpass?', answer: 'Photos on their own do not tell you what to train. Surpass links them to a block: you pick the muscle, the plan gives it the sets, and progress photos show whether it is coming through. Logging, import and progress photos stay free.' },
-  { question: 'Does Surpass rate my physique?', answer: 'No. There is no score and no comparison with other people, only with your own past check-ins. Your photos stay on your phone.' },
-  { question: 'When should I stay with Hevy?', answer: 'If you want free logging with friends, a social feed, or a very large exercise library with videos, Hevy is a strong choice. You can also use both: keep Hevy for its community and import your history into Surpass whenever you want to try a block.' },
+  { question: 'Is Racked better than Hevy?', answer: 'For a different job. Hevy is a great free workout log with a large community and a social feed. Racked is for lifters who want to change how they look: it plans the week around one visible priority and keeps private photos that show whether it is working.' },
+  { question: 'Can I import my Hevy workouts into Racked?', answer: 'Yes. Export your workout CSV from Hevy, choose Hevy on the Racked import screen, and check the preview. Nothing is saved until you confirm, and Racked never asks for your Hevy login.' },
+  { question: 'Hevy has free progress photos. Why pay for Racked?', answer: 'Photos on their own do not tell you what to train. Racked links them to a block: you pick the muscle, the plan gives it the sets, and progress photos show whether it is coming through. Logging, import and progress photos stay free.' },
+  { question: 'Does Racked rate my physique?', answer: 'No. There is no score and no comparison with other people, only with your own past check-ins. Your photos stay on your phone.' },
+  { question: 'When should I stay with Hevy?', answer: 'If you want free logging with friends, a social feed, or a very large exercise library with videos, Hevy is a strong choice. You can also use both: keep Hevy for its community and import your history into Racked whenever you want to try a block.' },
 ]
 
 export default function SurpassVsHevyPage() {
   return <AcquisitionLanding
-    eyebrow="Surpass vs Hevy"
-    title="Hevy logs it. Surpass builds it."
-    intro="Hevy is a free, social workout log used by millions of lifters. Surpass asks what you want people to notice first, builds a training block around that muscle, and keeps private photos that show whether it is working. Here is how they differ."
+    eyebrow="Racked vs Hevy"
+    title="Hevy logs it. Racked builds it."
+    intro="Hevy is a free, social workout log used by millions of lifters. Racked asks what you want people to notice first, builds a training block around that muscle, and keeps private photos that show whether it is working. Here is how they differ."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_surpass_vs_hevy"
     canonicalPath="/surpass-vs-hevy"
     heroImage="/marketing/screens/surpass-web-01-480.webp"
-    heroImageAlt="Surpass workout log showing Barbell Bench Press previous set beside today's target"
+    heroImageAlt="Racked workout log showing Barbell Bench Press previous set beside today's target"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Priority, block, proof."
-    benefitsIntro="Surpass is built as one loop: choose the change, train for it, and see it showing."
+    benefitsIntro="Racked is built as one loop: choose the change, train for it, and see it showing."
     steps={steps}
     flowTitle="Switching from Hevy takes three steps."
     flowIntro="Your history comes with you, so your first block starts from real weights instead of a blank log."
     comparison={comparison}
-    comparisonTitle="Surpass and Hevy, side by side."
+    comparisonTitle="Racked and Hevy, side by side."
     comparisonIntro="Hevy is excellent at what it sets out to do. This table shows where the two apps take different routes."
-    comparisonLabel="Surpass and Hevy comparison"
+    comparisonLabel="Racked and Hevy comparison"
     comparisonMomentLabel="Moment"
     comparisonLeftLabel="Hevy"
     sources={sources}
     sourcesNote="Hevy details and prices were checked on 29 September 2026 and may have changed since."
     faqs={faqs}
-    faqTitle="Questions before choosing between Surpass and Hevy."
+    faqTitle="Questions before choosing between Racked and Hevy."
     related={[
       ['/hevy-alternative', 'Import your Hevy history'],
-      ['/surpass-vs-fitbod', 'Surpass vs Fitbod'],
+      ['/surpass-vs-fitbod', 'Racked vs Fitbod'],
       ['/best-physique-tracker-apps', 'Best physique tracker apps'],
       ['/bigger-arms', 'Bigger arms'],
       ['/wider-shoulders', 'Wider shoulders'],
@@ -93,6 +93,6 @@ export default function SurpassVsHevyPage() {
     ]}
     finalTitle="Keep the history. Pick what you want to build."
     finalCopy="Start free on iPhone, import your Hevy CSV, and let your first block aim at the muscle you want people to notice."
-    dockTitle="Get bigger on purpose."
+    dockTitle="Get stronger. Every session."
   />
 }

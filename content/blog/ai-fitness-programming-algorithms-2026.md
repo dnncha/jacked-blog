@@ -80,7 +80,7 @@ Be cautious if a product:
 
 AI can reduce planning friction and apply progression rules consistently. The underlying training principles are still ordinary: appropriate exercise selection, progressive overload, sufficient volume, manageable effort, recovery, and honest feedback. Choose software that makes those decisions visible and reversible.
 
-For Surpass, the practical value is a connected logbook and progression workflow: record the set, capture effort, review the trend, and make the next decision with context. That is a useful product claim. It is not a claim that an algorithm can perfectly optimize a person.
+For Racked, the practical value is a connected logbook and progression workflow: record the set, capture effort, review the trend, and make the next decision with context. That is a useful product claim. It is not a claim that an algorithm can perfectly optimize a person.
 
 ## Related reading
 

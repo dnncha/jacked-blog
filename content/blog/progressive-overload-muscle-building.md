@@ -35,18 +35,18 @@ Here's where most apps fail: they leave you to figure out your progression yours
 
 That's cognitive overhead that gets in the way of training.
 
-## How Surpass Handles Progressive Overload
+## How Racked Handles Progressive Overload
 
-Surpass helps reduce the bookkeeping around progression:
+Racked helps reduce the bookkeeping around progression:
 
 - **Auto-weight suggestions**: The app can use the performance you recorded to suggest a next load when a target is met
 - **Rep goal tracking**: Your target and result stay together for the next comparison
-- **Weekly volume review**: Surpass keeps sets per muscle group visible so changes are deliberate
+- **Weekly volume review**: Racked keeps sets per muscle group visible so changes are deliberate
 - **Deload context**: A lighter week remains a decision you can make when the record and your recovery support it
 
 ## How to Apply It Yourself
 
-If you're not using Surpass, here's how to progress:
+If you're not using Racked, here's how to progress:
 
 **Weekly Progression Template:**
 - Week 1: 3 sets × 8 reps at RPE 7
@@ -66,7 +66,7 @@ Progressive overload is useful, but it is not a guarantee of muscle growth on it
 
 The question is: are you tracking it properly, or just hoping you'll remember what to lift?
 
-**Surpass keeps the math and training context together. Start free on iPhone and build with intent.**
+**Racked keeps the math and training context together. Start free on iPhone and build with intent.**
 
 ## Related reading
 

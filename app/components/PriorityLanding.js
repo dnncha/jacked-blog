@@ -2,7 +2,7 @@ import AcquisitionLanding from './AcquisitionLanding'
 
 const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
 
-const PRICE_ANSWER = 'Logging, history, and CSV import are free. Surpass Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
+const PRICE_ANSWER = 'Logging, history, and CSV import are free. Racked Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
 const NO_SCORE_ANSWER = 'No. Progress photos stay on your phone, with your last photo shown faintly as a guide so each one lines up. There is no score and no comparison with anyone else, only with your own past photos.'
 const VOLUME_SOURCE = 'Schoenfeld, Ogborn and Krieger, 2017'
 
@@ -12,17 +12,17 @@ export const PRIORITY_LANDINGS = {
     goal: 'bigger arms',
     campaign: 'seo_priority_bigger_arms',
     image: '/marketing/screens/surpass-web-03-480.webp',
-    imageAlt: 'Surpass Plan screen showing weekly muscle coverage targets and exercises',
-    seoTitle: 'Bigger Arms Workout Plan for iPhone | Surpass',
-    seoDescription: 'Pick Bigger arms in Surpass and get a training block that gives your biceps and triceps their own weekly set target, a weight and rep target for every set, and private photos that show the change.',
+    imageAlt: 'Racked Plan screen showing weekly muscle coverage targets and exercises',
+    seoTitle: 'Bigger Arms Workout Plan for iPhone | Racked',
+    seoDescription: 'Pick Bigger arms in Racked and get a training block that gives your biceps and triceps their own weekly set target, a weight and rep target for every set, and private photos that show the change.',
     keywords: ['bigger arms workout', 'how to get bigger arms', 'arm workout plan', 'biceps and triceps workout app', 'arm hypertrophy program'],
     title: 'Bigger arms, on purpose.',
-    intro: 'Surpass asks one question first: what do you want people to notice? Pick Bigger arms and your block puts extra weekly sets on your biceps and triceps, gives every set a weight and rep target, and keeps private photos that show whether your arms are changing.',
+    intro: 'Racked asks one question first: what do you want people to notice? Pick Bigger arms and your block puts extra weekly sets on your biceps and triceps, gives every set a weight and rep target, and keeps private photos that show whether your arms are changing.',
     benefitsTitle: 'What actually grows your arms.',
     benefitsIntro: 'Arm size comes from the biceps and triceps getting enough hard sets every week, on lifts whose load keeps climbing.',
     benefits: [
       { title: 'Train the triceps as hard as the biceps', copy: 'The triceps make up more of the upper arm than the biceps. Give them direct work, including an overhead extension, instead of leaving them to presses.' },
-      { title: 'Enough sets, every week', copy: 'Surpass gives each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and shows how many are left.' },
+      { title: 'Enough sets, every week', copy: 'Racked gives each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and shows how many are left.' },
       { title: 'Proof from the same angles', copy: 'Arms show best from the front and the side. Each progress photo is lined up with your last one, so you compare like with like.' },
     ],
     exercises: 'Curls for the biceps (incline, cable or hammer) and pushdowns plus an overhead extension for the triceps. Keep the same exercises through the block so the load can climb.',
@@ -39,12 +39,12 @@ export const PRIORITY_LANDINGS = {
     goal: 'wider shoulders',
     campaign: 'seo_priority_wider_shoulders',
     image: '/marketing/screens/surpass-web-03-480.webp',
-    imageAlt: 'Surpass Plan screen highlighting Side Delts in the weekly muscle coverage map',
-    seoTitle: 'Wider Shoulders Workout Plan for iPhone | Surpass',
-    seoDescription: 'Pick Wider shoulders in Surpass and get a training block led by side-delt work, a weight and rep target for every set, and private photos that show your frame getting wider.',
+    imageAlt: 'Racked Plan screen highlighting Side Delts in the weekly muscle coverage map',
+    seoTitle: 'Wider Shoulders Workout Plan for iPhone | Racked',
+    seoDescription: 'Pick Wider shoulders in Racked and get a training block led by side-delt work, a weight and rep target for every set, and private photos that show your frame getting wider.',
     keywords: ['wider shoulders workout', 'how to get wider shoulders', 'side delt workout', 'shoulder workout plan', 'boulder shoulders program'],
     title: 'Wider shoulders, on purpose.',
-    intro: 'Surpass asks one question first: what do you want people to notice? Pick Wider shoulders and your block puts extra weekly sets on your delts, led by lateral raises for the side delts, then keeps private photos that show your frame getting wider.',
+    intro: 'Racked asks one question first: what do you want people to notice? Pick Wider shoulders and your block puts extra weekly sets on your delts, led by lateral raises for the side delts, then keeps private photos that show your frame getting wider.',
     benefitsTitle: 'What actually makes shoulders look wider.',
     benefitsIntro: 'Width comes mostly from the side delts. Pressing trains the front of the shoulder; the side and rear need their own work.',
     benefits: [
@@ -66,12 +66,12 @@ export const PRIORITY_LANDINGS = {
     goal: 'a bigger chest',
     campaign: 'seo_priority_more_chest',
     image: '/marketing/screens/surpass-web-04-480.webp',
-    imageAlt: 'Surpass Today screen with Push A chest exercises and weekly chest set target',
-    seoTitle: 'Bigger Chest Workout Plan for iPhone | Surpass',
-    seoDescription: 'Pick More chest in Surpass and get a training block that gives your chest its own weekly set target, a weight and rep target for every set, and private photos that show the change.',
+    imageAlt: 'Racked Today screen with Push A chest exercises and weekly chest set target',
+    seoTitle: 'Bigger Chest Workout Plan for iPhone | Racked',
+    seoDescription: 'Pick More chest in Racked and get a training block that gives your chest its own weekly set target, a weight and rep target for every set, and private photos that show the change.',
     keywords: ['bigger chest workout', 'how to build a bigger chest', 'chest workout plan', 'upper chest workout', 'chest hypertrophy program'],
     title: 'More chest, on purpose.',
-    intro: 'Surpass asks one question first: what do you want people to notice? Pick More chest and your block puts extra weekly sets on your chest, gives every press and fly a weight and rep target, and keeps private photos that show whether it is filling out.',
+    intro: 'Racked asks one question first: what do you want people to notice? Pick More chest and your block puts extra weekly sets on your chest, gives every press and fly a weight and rep target, and keeps private photos that show whether it is filling out.',
     benefitsTitle: 'What actually builds a fuller chest.',
     benefitsIntro: 'A bigger chest comes from pressing and fly work at enough weekly sets, on the same lifts long enough for the load to climb.',
     benefits: [
@@ -93,12 +93,12 @@ export const PRIORITY_LANDINGS = {
     goal: 'a wider back',
     campaign: 'seo_priority_wider_back',
     image: '/marketing/screens/surpass-web-05-480.webp',
-    imageAlt: 'Surpass Barbell Row progression chart and weekly Rep & Load Ladder',
-    seoTitle: 'Wider Back and V-Taper Workout Plan for iPhone | Surpass',
-    seoDescription: 'Pick Wider back in Surpass and get a training block that gives your lats their own weekly set target, a weight and rep target for every set, and private photos that show your V-taper.',
+    imageAlt: 'Racked Barbell Row progression chart and weekly Rep & Load Ladder',
+    seoTitle: 'Wider Back and V-Taper Workout Plan for iPhone | Racked',
+    seoDescription: 'Pick Wider back in Racked and get a training block that gives your lats their own weekly set target, a weight and rep target for every set, and private photos that show your V-taper.',
     keywords: ['wider back workout', 'v taper workout', 'lat workout plan', 'how to get a wider back', 'back width exercises'],
     title: 'A wider back, on purpose.',
-    intro: 'Surpass asks one question first: what do you want people to notice? Pick Wider back and your block puts extra weekly sets on your lats, gives every pulldown and row a weight and rep target, and keeps private photos that show your V-taper coming in.',
+    intro: 'Racked asks one question first: what do you want people to notice? Pick Wider back and your block puts extra weekly sets on your lats, gives every pulldown and row a weight and rep target, and keeps private photos that show your V-taper coming in.',
     benefitsTitle: 'What actually makes a back look wider.',
     benefitsIntro: 'Back width is mostly your lats. Vertical pulls and rows train them; rear delts and biceps help from the side.',
     benefits: [
@@ -120,12 +120,12 @@ export const PRIORITY_LANDINGS = {
     goal: 'a bigger upper body',
     campaign: 'seo_priority_whole_frame',
     image: '/marketing/screens/surpass-web-04-480.webp',
-    imageAlt: 'Surpass Today screen showing Push A upper-body exercises and weekly set bars',
-    seoTitle: 'Aesthetic Physique Workout Plan for iPhone | Surpass',
-    seoDescription: 'Pick Better whole frame in Surpass and get a training block that builds chest, back and shoulders together, with a weight and rep target for every set and private photos that show the change.',
+    imageAlt: 'Racked Today screen showing Push A upper-body exercises and weekly set bars',
+    seoTitle: 'Aesthetic Physique Workout Plan for iPhone | Racked',
+    seoDescription: 'Pick Better whole frame in Racked and get a training block that builds chest, back and shoulders together, with a weight and rep target for every set and private photos that show the change.',
     keywords: ['aesthetic physique workout plan', 'upper body hypertrophy program', 'v taper workout plan', 'physique workout app', 'build a bigger upper body'],
     title: 'A better whole frame, on purpose.',
-    intro: 'Surpass asks one question first: what do you want people to notice? Pick Better whole frame and your block puts extra weekly sets on your chest, back and side delts, the three muscles that shape how your upper body looks in a T-shirt, then keeps private photos that show it.',
+    intro: 'Racked asks one question first: what do you want people to notice? Pick Better whole frame and your block puts extra weekly sets on your chest, back and side delts, the three muscles that shape how your upper body looks in a T-shirt, then keeps private photos that show it.',
     benefitsTitle: 'What actually changes your whole frame.',
     benefitsIntro: 'Chest, back and side delts set the outline of your upper body. Arms and traps follow from the same work.',
     benefits: [
@@ -157,7 +157,7 @@ export function priorityMetadata(slug) {
       title: page.seoTitle,
       description: page.seoDescription,
       url,
-      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `Surpass: ${page.choice}` }],
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `Racked: ${page.choice}` }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -176,16 +176,16 @@ export function PriorityLandingPage({ slug }) {
     { title: 'Check it showing', copy: `Take ${page.poses} progress photos lined up with your last ones and compare them side by side. Your photos stay on your phone.` },
   ]
   const faqs = [
-    { question: `How many sets a week does it take to build ${page.goal}?`, answer: `Research on weekly volume favors roughly 10 or more hard sets per muscle a week for growth (${VOLUME_SOURCE}). Surpass starter plans give each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and Today shows how many are left.` },
+    { question: `How many sets a week does it take to build ${page.goal}?`, answer: `Research on weekly volume favors roughly 10 or more hard sets per muscle a week for growth (${VOLUME_SOURCE}). Racked starter plans give each priority muscle a second exercise on the days that train it, aiming for about 10 to 20 hard sets a week, and Today shows how many are left.` },
     { question: 'Which exercises should I use?', answer: page.exercises },
     page.extraFaq,
-    { question: 'Does Surpass rate my physique from a photo?', answer: NO_SCORE_ANSWER },
-    { question: 'What does Surpass cost?', answer: PRICE_ANSWER },
+    { question: 'Does Racked rate my physique from a photo?', answer: NO_SCORE_ANSWER },
+    { question: 'What does Racked cost?', answer: PRICE_ANSWER },
   ]
   const related = [
     ...PRIORITY_SLUGS.filter(other => other !== slug).map(other => [`/${other}`, PRIORITY_LANDINGS[other].choice]),
     ['/best-physique-tracker-apps', 'Best physique tracker apps'],
-    ['/surpass-vs-hevy', 'Surpass vs Hevy'],
+    ['/surpass-vs-hevy', 'Racked vs Hevy'],
   ]
 
   return <AcquisitionLanding
@@ -207,15 +207,15 @@ export function PriorityLandingPage({ slug }) {
     comparison={page.comparison}
     comparisonTitle="A generic split, and a block built for one change."
     comparisonIntro={`Most programs spread sets evenly. A ${page.choice} block puts them where you want the change to show.`}
-    comparisonLabel={`Generic split and Surpass ${page.choice} block comparison`}
+    comparisonLabel={`Generic split and Racked ${page.choice} block comparison`}
     comparisonMomentLabel="Moment"
     comparisonLeftLabel="Generic split"
-    comparisonRightLabel={`Surpass, ${page.choice}`}
+    comparisonRightLabel={`Racked, ${page.choice}`}
     faqs={faqs}
     faqTitle={`Questions about building ${page.goal}.`}
     related={related}
     finalTitle={`Pick ${page.choice}. Start the block.`}
     finalCopy="Free on iPhone. The first screen asks what you want people to notice first, and your first workout follows your answer."
-    dockTitle="Get bigger on purpose."
+    dockTitle="Get stronger. Every session."
   />
 }

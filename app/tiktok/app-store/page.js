@@ -1,8 +1,8 @@
 import AppStoreRedirectClient from './AppStoreRedirectClient'
 
 export const metadata = {
-  title: 'Open Surpass on the App Store',
-  description: 'Continue to the Surpass gym workout tracker on the App Store.',
+  title: 'Open Racked on the App Store',
+  description: 'Continue to the Racked gym workout tracker on the App Store.',
   robots: {
     index: false,
     follow: false,

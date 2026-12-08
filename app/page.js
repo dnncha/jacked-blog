@@ -3,7 +3,6 @@ import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import HomeClient from './page.client'
 
-// Content hash so a cached old stylesheet is never paired with new homepage markup.
 const HOME_CSS_VERSION = createHash('sha256')
   .update(readFileSync(path.join(process.cwd(), 'public', 'home.css')))
   .digest('hex')
@@ -11,25 +10,25 @@ const HOME_CSS_VERSION = createHash('sha256')
 
 export const metadata = {
   title: {
-    absolute: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+    absolute: 'Racked — Adaptive Strength & Hypertrophy Instrument for iPhone',
   },
   description:
-    'The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import.',
+    'Get stronger. Every session. The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
-    title: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+    title: 'Racked — Get stronger. Every session.',
     description:
-      'Get bigger on purpose. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import.',
+      'Every set adapts to beat your last. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import.',
     url: 'https://jacked.coach/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass adaptive hypertrophy tracker for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked adaptive strength and hypertrophy instrument for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Surpass — Adaptive Hypertrophy Tracker for iPhone',
+    title: 'Racked — Get stronger. Every session.',
     description:
-      'Get bigger on purpose. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import.',
+      'Every set adapts to beat your last. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import.',
     images: ['/og-image.png'],
   },
 }
@@ -37,7 +36,8 @@ export const metadata = {
 const siteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'Surpass',
+  name: 'Racked',
+  alternateName: ['Surpass', 'jacked.coach'],
   url: 'https://jacked.coach/',
   potentialAction: {
     '@type': 'SearchAction',
@@ -49,7 +49,7 @@ const siteSchema = {
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Surpass',
+  name: 'Racked',
   url: 'https://jacked.coach/',
   logo: 'https://jacked.coach/icon-512.png',
   founder: {
@@ -68,12 +68,12 @@ const organizationSchema = {
 const appSchema = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
-  name: 'Surpass: Adaptive Hypertrophy Tracker',
-  alternateName: ['Surpass', 'Surpass: Progressive Overload'],
+  name: 'Racked: Adaptive Strength & Hypertrophy',
+  alternateName: ['Racked', 'Surpass: Adaptive Hypertrophy Tracker'],
   operatingSystem: 'iOS 17 or later',
   applicationCategory: 'HealthApplication',
   description:
-    'The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging with 9 progression systems, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+    'Get stronger. Every session. The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging with 9 deterministic progression models, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
   url: 'https://jacked.coach/',
   image: 'https://jacked.coach/icon-512.png',
   downloadUrl: 'https://apps.apple.com/app/id6757132605',
@@ -89,28 +89,28 @@ const appSchema = {
   offers: [
     {
       '@type': 'Offer',
-      name: 'Surpass Free',
+      name: 'Racked Free',
       price: '0',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Surpass Pro Monthly',
+      name: 'Racked Pro Monthly',
       price: '7.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Surpass Pro Annual',
+      name: 'Racked Pro Annual',
       price: '39.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Surpass Pro Lifetime',
+      name: 'Racked Pro Lifetime',
       price: '99.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
@@ -118,8 +118,8 @@ const appSchema = {
   ],
   featureList: [
     'Adaptive next-set load and rep targets with plain-English rationale',
-    '9 progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets',
-    'Custom keypad with live per-side bar plate calculator and kg/lb switching',
+    '9 deterministic progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets',
+    'Custom keypad with live color-coded per-side bar plate calculator and kg/lb switching',
     'Weekly muscle coverage map with priority targets and one-tap deloads',
     'Gym Profiles and Time-Crunch workout adjustments',
     'Unlimited free routines and workout history stored locally with iCloud sync',
@@ -140,6 +140,15 @@ export default function Home() {
         imageSrcSet="/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w"
         imageSizes="(max-width: 760px) 72vw, 370px"
         fetchPriority="high"
+        precedence="default"
+      />
+      <link
+        rel="preload"
+        as="image"
+        type="image/avif"
+        href="/marketing/hero-iron-1440.avif"
+        imageSrcSet="/marketing/hero-iron-960.avif 960w, /marketing/hero-iron-1440.avif 1440w, /marketing/hero-iron-1920.avif 1920w"
+        imageSizes="100vw"
         precedence="default"
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />

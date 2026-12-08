@@ -3,27 +3,27 @@ import { canonicalBlogPosts } from './posts'
 
 export const metadata = {
   title: 'Training Library',
-  description: 'Search the Surpass training library for hypertrophy, progressive overload, RIR, deloads, exercise selection, recovery, supplements, and workout app guidance.',
+  description: 'Search the Racked training library for hypertrophy, progressive overload, RIR, deloads, exercise selection, recovery, supplements, and workout app guidance.',
   alternates: {
     canonical: 'https://jacked.coach/blog/',
   },
   openGraph: {
-    title: 'Training Library | Surpass',
-    description: 'Practical hypertrophy articles and workout app guides from Surpass.',
+    title: 'Training Library | Racked',
+    description: 'Practical hypertrophy articles and workout app guides from Racked.',
     url: 'https://jacked.coach/blog/',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Surpass training library',
+        alt: 'Racked training library',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Training Library | Surpass',
-    description: 'Practical hypertrophy articles and workout app guides from Surpass.',
+    title: 'Training Library | Racked',
+    description: 'Practical hypertrophy articles and workout app guides from Racked.',
     images: ['/og-image.png'],
   },
 }
@@ -52,7 +52,7 @@ export default function BlogIndex() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Surpass Training Library',
+    name: 'Racked Training Library',
     description: metadata.description,
     url: 'https://jacked.coach/blog/',
     mainEntity: {

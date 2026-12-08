@@ -63,7 +63,7 @@ function isImportChecker(tool) {
 }
 
 function resultHandoffCopy(tool) {
-  if (isImportChecker(tool)) return 'Bring this checked history into your next Surpass workout.'
+  if (isImportChecker(tool)) return 'Bring this checked history into your next Racked workout.'
   if (tool.type === 'next-set') return 'Keep the next target beside your set log, history, and rest timer.'
   if (tool.type === 'rir') return 'Keep the target load and effort together while you train.'
   if (tool.type === 'one-rm' || tool.type === 'strength-level') return 'Turn this estimate into a repeatable training target.'
@@ -170,7 +170,7 @@ function useToolState(tool) {
     for (const key of Object.keys(next)) {
       if (params.has(key)) next[key] = params.get(key)
     }
-    // Keep old shared calculator URLs working while presenting the Surpass
+    // Keep old shared calculator URLs working while presenting the Racked
     // label to visitors after the rebrand.
     if (next.formula === 'jacked') next.formula = 'surpass'
     if (params.has('range')) {
@@ -240,7 +240,7 @@ export default function ToolCalculator({ tool }) {
   const share = async () => {
     const url = sharedToolUrl(window.location.origin, tool.slug)
     const shareData = {
-      title: `${tool.name} | Surpass`,
+      title: `${tool.name} | Racked`,
       text: tool.promise,
       url,
     }
@@ -344,7 +344,7 @@ export default function ToolCalculator({ tool }) {
               value={values.formula}
               onChange={updateValue}
               options={[
-                { value: 'surpass', label: 'Surpass average' },
+                { value: 'surpass', label: 'Racked average' },
                 { value: 'epley', label: 'Epley' },
                 { value: 'brzycki', label: 'Brzycki' },
                 { value: 'lander', label: 'Lander' },
@@ -730,7 +730,7 @@ export default function ToolCalculator({ tool }) {
 
         {tool.type === 'hevy' && (
           <>
-            <h2>{result.ready ? 'Ready for Surpass' : 'Paste or upload a CSV'}</h2>
+            <h2>{result.ready ? 'Ready for Racked' : 'Paste or upload a CSV'}</h2>
             <div className="mini-grid">
               <ResultLine label="Workouts">{result.workouts}</ResultLine>
               <ResultLine label="Sets">{result.sets}</ResultLine>
@@ -738,14 +738,14 @@ export default function ToolCalculator({ tool }) {
               <ResultLine label="Measurements">{result.measurements}</ResultLine>
             </div>
             <ResultLine label="Likely match confidence">{result.matchConfidence}%</ResultLine>
-            <p><strong>Why:</strong> This preview found dated set rows and exercise names that Surpass can use to make imported history useful.</p>
+            <p><strong>Why:</strong> This preview found dated set rows and exercise names that Racked can use to make imported history useful.</p>
             <p className="tool-muted">{result.privacy}</p>
           </>
         )}
 
         {tool.type === 'strong-import' && (
           <>
-            <h2>{result.ready ? 'Ready to preview in Surpass' : result.status}</h2>
+            <h2>{result.ready ? 'Ready to preview in Racked' : result.status}</h2>
             <div className="mini-grid">
               <ResultLine label="Workouts">{result.workouts}</ResultLine>
               <ResultLine label="Sets">{result.sets}</ResultLine>

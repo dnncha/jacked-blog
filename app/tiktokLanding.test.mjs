@@ -15,13 +15,13 @@ const client = sources['./tiktok/TikTokLandingClient.js']
 const styles = sources['./tiktok/TikTokLanding.module.css']
 
 for (const phrase of [
-  'Get bigger on purpose.',
+  'Get stronger. Every session.',
   'Built for iPhone',
   'Choose what you want to change.',
   'Free to download',
   'No account required',
   'Requires iOS 17 or later',
-  'Real Surpass interface. Prepared session preview.',
+  'Real Racked interface. Prepared session preview.',
 ]) {
   assert.ok(all.includes(phrase), `TikTok landing path should contain: ${phrase}`)
 }

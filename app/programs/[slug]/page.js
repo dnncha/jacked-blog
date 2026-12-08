@@ -40,7 +40,7 @@ function AddToSurpass({ program, placement }) {
         data-program-open={program.id}
         data-app-store-placement={`program_open_${placement}`}
       >
-        Add to Surpass
+        Add to Racked
       </a>
       <a
         className="lib-button lib-button-secondary"
@@ -50,7 +50,7 @@ function AddToSurpass({ program, placement }) {
         data-global-cta={`program_${program.id}_${placement}`}
         data-app-store-placement={`program_${placement}`}
       >
-        Get Surpass free
+        Get Racked free
       </a>
     </div>
   )
@@ -115,9 +115,9 @@ export default async function ProgramPage({ params }) {
 
       <section className="lib-wrap" style={{ paddingBottom: 30 }}>
         <div className="lib-cta">
-          <strong>Run this program in Surpass</strong>
+          <strong>Run this program in Racked</strong>
           <p>
-            On your iPhone with Surpass installed, tap <em>Add to Surpass</em> to copy every day, exercise, rep range, RIR target, and rest time
+            On your iPhone with Racked installed, tap <em>Add to Racked</em> to copy every day, exercise, rep range, RIR target, and rest time
             into an editable plan. Each set then shows what you lifted last time and a target to beat.
           </p>
           <AddToSurpass program={program} placement="top" />
@@ -199,10 +199,10 @@ export default async function ProgramPage({ params }) {
       <section className="lib-wrap lib-section">
         <div className="lib-cta">
           <h2>Share it with a training partner</h2>
-          <p>The link opens this exact plan. Anyone with Surpass can copy it into their own plan, and anyone without it can still read it.</p>
+          <p>The link opens this exact plan. Anyone with Racked can copy it into their own plan, and anyone without it can still read it.</p>
           <div className="lib-actions">
             <CopyPlanLink url={program.shareLink} programId={program.id} />
-            <a className="lib-button lib-button-primary" href={program.appLink} data-program-open={program.id} data-app-store-placement="program_open_bottom">Add to Surpass</a>
+            <a className="lib-button lib-button-primary" href={program.appLink} data-program-open={program.id} data-app-store-placement="program_open_bottom">Add to Racked</a>
           </div>
         </div>
       </section>

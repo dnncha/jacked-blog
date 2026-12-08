@@ -92,9 +92,9 @@ The better target may be to repeat 30kg, improve reps, or reduce load slightly d
 
 This is the distinction: progressive overload is not a blind rule. It is a decision system.
 
-## How Surpass Handles This
+## How Racked Handles This
 
-Surpass is built around the live workout. The Train view can surface overload guidance before the set using recent performance, targets, and effort context. The goal is to make the next attempt obvious while keeping set logging fast.
+Racked is built around the live workout. The Train view can surface overload guidance before the set using recent performance, targets, and effort context. The goal is to make the next attempt obvious while keeping set logging fast.
 
 The broader workflow matters too:
 

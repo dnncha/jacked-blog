@@ -33,7 +33,7 @@ Use the [CDC sleep guidance](https://www.cdc.gov/sleep/about_sleep/how_much_slee
 
 These are practical habits, not guarantees. Sleep-hygiene interventions have mixed evidence, and the most useful change differs between people.
 
-## The Surpass role
+## The Racked role
 
 An app can help you record sessions, effort, and subjective readiness so you can notice whether poor sleep coincides with lower performance. It cannot measure muscle-protein synthesis from a wrist sensor or diagnose a sleep disorder. Use recovery data as context for a decision, not as a medical score.
 

@@ -69,7 +69,7 @@ export default function LegalPage({ title, intro, updated, children, links = tru
       `}</style>
       <section className="static-page" style={{ width: 'min(860px, calc(100% - 32px))', margin: '0 auto', padding: '56px 0 82px' }}>
         <Link href="/" style={{ display: 'inline-flex', marginBottom: '24px', color: '#A8B3C2', fontSize: '0.92rem' }}>
-          Back to Surpass
+          Back to Racked
         </Link>
         <h1 style={{ margin: 0, color: '#F2F4F8', fontSize: 'clamp(2.4rem, 6vw, 4.4rem)', lineHeight: 0.98, fontWeight: 850, letterSpacing: '-0.025em' }}>
           {title}

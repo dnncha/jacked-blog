@@ -2,7 +2,7 @@ import LegalPage from '../components/LegalPage'
 
 export const metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for Surpass, the iPhone hypertrophy workout logger and training coach.',
+  description: 'Terms of Service for Racked, the iPhone hypertrophy workout logger and training coach.',
   alternates: {
     canonical: 'https://jacked.coach/terms/',
   },
@@ -13,21 +13,21 @@ export default function TermsPage() {
     <LegalPage
       title="Terms of Service"
       updated="Last updated: November 24, 2026"
-      intro="By downloading, installing, or using Surpass, you agree to these terms. If you do not agree, do not use the app."
+      intro="By downloading, installing, or using Racked, you agree to these terms. If you do not agree, do not use the app."
     >
       <h2>Description of service</h2>
       <p>
-        Surpass is a strength and hypertrophy training app that helps you plan workouts, log sets, track progression, review progress, and manage training volume.
+        Racked is a strength and hypertrophy training app that helps you plan workouts, log sets, track progression, review progress, and manage training volume.
       </p>
 
       <h2>Use of the app</h2>
       <p>
-        You agree to use Surpass for personal fitness tracking and training support. You must be at least 13 years old to use the app.
+        You agree to use Racked for personal fitness tracking and training support. You must be at least 13 years old to use the app.
       </p>
 
       <h2>Health disclaimer</h2>
       <p>
-        Surpass is a fitness tracking tool, not a medical device. Training suggestions are algorithmically generated from logged data and should not be treated as medical advice.
+        Racked is a fitness tracking tool, not a medical device. Training suggestions are algorithmically generated from logged data and should not be treated as medical advice.
       </p>
       <ul>
         <li>Consult a qualified healthcare professional before starting a new exercise program.</li>
@@ -42,7 +42,7 @@ export default function TermsPage() {
 
       <h2>In-app purchases</h2>
       <p>
-        Surpass is free to download. Surpass Pro is an optional auto-renewing subscription sold through Apple&apos;s In-App Purchase system. The price, billing period and any free trial are shown in the app before you confirm, and Apple charges your Apple ID.
+        Racked is free to download. Racked Pro is an optional auto-renewing subscription sold through Apple&apos;s In-App Purchase system. The price, billing period and any free trial are shown in the app before you confirm, and Apple charges your Apple ID.
       </p>
       <ul>
         <li>Your subscription renews automatically unless you cancel it at least 24 hours before the end of the current period.</li>
@@ -59,7 +59,7 @@ export default function TermsPage() {
 
       <h2>Limitation of liability</h2>
       <p>
-        To the maximum extent permitted by law, Surpass and its developers are not liable for indirect, incidental, special, consequential, or punitive damages arising from use of the app.
+        To the maximum extent permitted by law, Racked and its developers are not liable for indirect, incidental, special, consequential, or punitive damages arising from use of the app.
       </p>
 
       <h2>Governing law</h2>
