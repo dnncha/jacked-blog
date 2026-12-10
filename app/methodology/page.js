@@ -8,18 +8,18 @@ const pageDescription = 'How Surpass turns reps, RIR, rep ranges, recent perform
 const principles = [
   {
     number: '01',
-    title: 'Start with a valid signal',
-    copy: 'A recent set gives the method weight, reps, rep range, and reps in reserve when available. Missing or uncertain inputs reduce confidence instead of being disguised as precision.',
+    title: 'Start with real sets',
+    copy: 'Surpass looks at your recent weight, reps, rep range, and RIR when you log it. Missing inputs lower confidence instead of faking precision.',
   },
   {
     number: '02',
-    title: 'Choose the smallest useful move',
-    copy: 'The next action can be add reps, add a small amount of load, hold steady, or reduce the target. The result depends on the range and effort target, not load alone.',
+    title: 'Make the smallest useful jump',
+    copy: 'Your next target is either more reps, a small weight jump, the same load, or a step back. It depends on your rep range and effort, not weight alone.',
   },
   {
     number: '03',
     title: 'Keep context beside the set',
-    copy: 'RIR, recent performance, rest timing, and weekly hard-set coverage make a number more useful than a one-off max estimate.',
+    copy: 'Recent sets, rest time, RIR, and weekly muscle sets tell you far more than a single 1RM estimate.',
   },
 ]
 
@@ -92,10 +92,10 @@ export default function MethodologyPage() {
           Surpass / Methodology
         </p>
         <h1 style={{ maxWidth: '860px', margin: 0, fontSize: 'clamp(2.4rem, 6vw, 4.6rem)', lineHeight: 0.98, letterSpacing: '-0.025em', fontWeight: 850 }}>
-          A clear method for the next useful decision.
+          How Surpass picks your next set.
         </h1>
         <p style={{ maxWidth: '720px', margin: '20px 0 0', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 1.8vw, 1.22rem)', lineHeight: 1.65 }}>
-          Surpass turns a recent set into training context: what to try next, how hard to take it, and how the work fits the week. This page explains the logic, the assumptions, and where the method stops.
+          Surpass turns your recent sets into a clear target for what to lift next, how hard to push, and how the session fits your week. Here is the math, the assumptions, and where the estimates stop.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '28px' }}>
           <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>

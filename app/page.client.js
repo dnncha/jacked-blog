@@ -78,22 +78,22 @@ const appStoreUrl = (placement, campaignOverride = '') => {
 
 const LOOP_PILLARS = [
   {
-    verb: 'Prescribe',
-    metric: '9 MODELS',
-    title: 'Exact weight and reps to beat — plus why',
-    copy: 'Every working set lands beside last time with a clear target calculated from your recent performance, recovery curve, and equipment rounding.',
+    verb: 'Next target',
+    metric: '10 MODELS',
+    title: 'Know the weight to beat',
+    copy: 'Every working set sits beside last time with a clear target based on your recent lifts, recovery, and gym plates.',
   },
   {
-    verb: 'Rack',
+    verb: 'Load the bar',
     metric: '< 1 MS',
-    title: 'Zero bar math between sets',
-    copy: 'Tap a custom keypad built for chalky hands: live color-coded plates per side, optional RIR chips, kg/lb switching, and Lock Screen rest timers that never pause music.',
+    title: 'Skip the plate math',
+    copy: 'Log one-handed with a custom keypad: plates per side, optional RIR chips, kg or lb switching, and Lock Screen rest timers that keep your music playing.',
   },
   {
-    verb: 'Beat',
+    verb: 'Track gains',
     metric: '14 MUSCLES',
-    title: 'Turn sessions into strength proof',
-    copy: 'Track hard weekly sets on a live body map, watch estimated 1RM curves climb, and close every workout with a strength-tier receipt.',
+    title: 'See which lifts are moving',
+    copy: 'Track weekly hard sets across 14 muscles, watch your estimated 1RM climb, and finish each workout with a clear summary of what went up.',
   },
 ]
 
@@ -145,7 +145,7 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
       nextWeight = weight + step * 2
       nextReps = Math.max(lift.minRep, reps - 2)
       badge = `WAVE +${step * 2} LB`
-      rationale = `Top of the ${lift.minRep}–${lift.maxRep} wave cleared at ${weight} × ${reps}. Loading +${step * 2} lb and resetting to ${nextReps} reps drives peak mechanical tension.`
+      rationale = `Top of the ${lift.minRep}-${lift.maxRep} wave cleared at ${weight} x ${reps}. Add ${step * 2} lb and reset to ${nextReps} reps.`
     } else {
       nextWeight = weight + step
       nextReps = Math.max(lift.minRep, reps - 1)
@@ -157,7 +157,7 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
       nextWeight = weight + step * 2
       nextReps = reps
       badge = `LOAD +${step * 2} LB`
-      rationale = `${rir} reps left in reserve signals clear headroom. Jumping +${step * 2} lb at ${reps} reps puts you right inside the RIR 1–2 hypertrophy window.`
+      rationale = `${rir} reps in reserve means clear headroom. Add ${step * 2} lb at ${reps} reps to land in the RIR 1-2 range.`
     } else if (rir === 2) {
       nextWeight = weight + step
       nextReps = Math.max(lift.minRep, reps - 1)
@@ -187,14 +187,14 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
       nextReps = reps + 1
       badge = 'ADD +1 REP'
       badgeTone = 'signal'
-      rationale = `Still inside your ${lift.minRep}–${lift.maxRep} rep range. Hold ${weight} lb and earn ${nextReps} clean reps to trigger the next +${step} lb jump.`
+      rationale = `Still inside your ${lift.minRep}-${lift.maxRep} rep range. Hold ${weight} lb and hit ${nextReps} clean reps to earn the next +${step} lb jump.`
     }
   } else {
     if (reps >= lift.maxRep && rir >= 1) {
       nextWeight = weight + step
       nextReps = rir >= 2 ? reps : Math.max(lift.minRep, reps - 1)
       badge = `TIER UP · +${step} LB`
-      rationale = `Cleared ${weight} × ${reps} (RIR ${rir}) at the top of your ${lift.minRep}–${lift.maxRep} window. Stepping +${step} lb to ${nextWeight} × ${nextReps} raises projected e1RM cleanly.`
+      rationale = `Cleared ${weight} x ${reps} (RIR ${rir}) at the top of your ${lift.minRep}-${lift.maxRep} range. Move up ${step} lb to ${nextWeight} x ${nextReps}.`
     } else if (rir >= 3) {
       nextWeight = weight + step
       nextReps = reps
@@ -273,49 +273,49 @@ const WALKTHROUGH_STEPS = [
 
 const RESEARCH_PROTOCOLS = [
   {
-    code: '01 · Volume Dose',
-    studyId: 'study_volume_dose_v1',
-    title: 'Hold baseline vs +2 hard sets',
-    copy: 'Find out whether extra weekly sets actually speed up your progression or just accumulate fatigue.',
+    code: '01 · Extra Sets',
+    studyId: 'Volume Dose',
+    title: 'Hold baseline vs add 2 hard sets',
+    copy: 'Test whether 2 extra weekly sets speed up your lifts or just pile on fatigue.',
   },
   {
-    code: '02 · Rest Intervals',
-    studyId: 'study_rest_interval_v1',
+    code: '02 · Rest Time',
+    studyId: 'Rest Intervals',
     title: '90s vs 150s iso · 150s vs 210s comp',
-    copy: 'Measure how rest length changes rep retention and strength velocity on your own lifts.',
+    copy: 'Measure how longer rest changes your rep drop-off and strength gains.',
   },
   {
-    code: '03 · Rep Ceiling',
-    studyId: 'study_ceiling_progression_v1',
-    title: 'Add weight now vs push +1–2 reps',
-    copy: 'Test which progression trigger keeps your estimated 1RM climbing fastest without early stalls.',
+    code: '03 · Adding Weight',
+    studyId: 'Rep Ceiling',
+    title: 'Add weight now vs push 1-2 extra reps',
+    copy: 'See whether jumping weight right away or pushing extra reps first keeps your lifts climbing longer.',
   },
 ]
 
 const ENGINE_PIPELINE = [
   { step: 'Inputs', value: 'Sets · Reps · RIR · Fatigue · Gym Plates' },
-  { step: 'Engine', value: '10 Deterministic Models + 4 On-Device Neural Nets' },
-  { step: 'Output', value: 'Exact Next Load + Rationale in < 1 ms Offline' },
+  { step: 'Engine', value: '10 Progression Models + On-Device ML' },
+  { step: 'Output', value: 'Exact Next Weight & Reps Offline' },
 ]
 
 const MANIFESTO_PILLARS = [
   {
-    title: 'Zero social feed.',
-    copy: 'You are on the platform to move iron, not farm likes or scroll workout selfies.',
+    title: 'No social feed.',
+    copy: 'Open the app, log your sets, and get back under the bar.',
   },
   {
-    title: 'Zero account wall.',
-    copy: 'Open Surpass and log set one immediately. History lives on your iPhone and syncs privately through your own iCloud.',
+    title: 'No account wall.',
+    copy: 'Log set one right away. Your history stays on your iPhone and backs up through your private iCloud.',
   },
   {
-    title: 'Zero routine caps.',
-    copy: 'Save unlimited routines free forever. Bring years of logs from Hevy, Strong, FitNotes, JEFIT, or Boostcamp in 60 seconds.',
+    title: 'Unlimited routines, free.',
+    copy: 'Save as many routines as you want. Bring years of logs from Hevy, Strong, FitNotes, JEFIT, or Boostcamp in 60 seconds.',
   },
 ]
 
 const FREE_CAPABILITIES = [
   'Unlimited workout logging & full history on device',
-  'Unlimited custom routines (no 3–4 routine cap)',
+  'Unlimited custom routines (no 3-4 routine cap)',
   'Inline bar plate calculator & Lock Screen rest timers',
   '250+ exercises & private 5-app CSV import with preview',
   'Basic progression & guided preview of adaptive targets',
@@ -337,9 +337,9 @@ const FAQS = [
       'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unlocks Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
   },
   {
-    question: 'Is this another bolt-on AI workout generator?',
+    question: 'Is this another AI workout generator?',
     answer:
-      'No. Surpass runs 10 transparent, deterministic progression models and 4 compiled on-device neural nets locally on your iPhone in under a millisecond — and shows you the plain-English math behind every target. Our upcoming Surpass Research Lab will add free, opt-in N-of-1 crossover experiments on top of that offline foundation.',
+      'No. Surpass uses 10 clear progression models and offline on-device checks to calculate your next set in under a millisecond, and shows you the plain math behind every target. Upcoming Research Lab self-tests will be free and opt-in.',
   },
   {
     question: 'Can I import workouts from Hevy or Strong?',
@@ -513,14 +513,14 @@ export default function HomeClient() {
           <div className="hero-copy">
             <p className="hero-telemetry-line">
               <span className="status-dot-ion" aria-hidden="true" />
-              <span>iPhone &amp; Apple Watch · 9 Deterministic Progression Models</span>
+              <span>iPhone · 10 Progression Models · Offline First</span>
             </p>
             <h1 className="hero-title">
               <span>Get stronger.</span>
               <span className="hero-title-signal">Every session.</span>
             </h1>
             <p className="hero-lead">
-              Every set adapts to beat your last. The fast gym log that tells you the exact weight to beat — and why. Built for lifters chasing measurable strength and muscle growth on iPhone.
+              The fast gym log that tells you the exact weight to beat, and why. Every set adapts from your last workout so you never guess what to load next.
             </p>
             <div ref={heroActionsRef} className="hero-cta-row">
               <AppStoreButton
@@ -606,11 +606,11 @@ export default function HomeClient() {
         <section id="engine" className="section-band">
           <div className="section-head section-head-split">
             <div>
-              <p className="section-kicker">Interactive instrument preview</p>
-              <h2 className="section-title">Test the progression engine under your own numbers</h2>
+              <p className="section-kicker">Try it live</p>
+              <h2 className="section-title">Test the progression engine with your own numbers</h2>
             </div>
             <p className="section-lead">
-              Deterministic progression science — not an AI prompt guessing your weights. Dial in your last working set and watch Surpass prescribe the next load, per-side plate stack, and rationale instantaneously.
+              Enter your last working set. Surpass calculates the next weight, reps, and plates per side using clear rules you can inspect right here.
             </p>
           </div>
 
@@ -780,13 +780,13 @@ export default function HomeClient() {
             <div className="research-spotlight-head">
               <p className="research-spotlight-kicker">
                 <span className="status-dot-ion" aria-hidden="true" />
-                <span>Surpass Research Lab · Wave 1 Spec Published</span>
+                <span>Surpass Research Lab · Wave 1 Specs Published</span>
               </p>
               <h2 className="section-title">
-                Stop guessing what grows muscle. Join the open N-of-1 hypertrophy experiment.
+                Stop guessing what builds muscle. Test it on your own workouts.
               </h2>
               <p className="section-lead">
-                University studies average 24 untrained students for 8 weeks. Surpass already ships 4 offline neural models on iPhone today and is preparing free, opt-in N-of-1 crossover protocols for Wave 1.
+                Most lifting studies track 24 college students for 8 weeks. Surpass is adding free, opt-in 2-week self-tests so you can measure whether extra sets, longer rest, or extra reps make your lifts move faster.
               </p>
               <div className="research-spotlight-actions">
                 <Link href="/research/#experiments" className="app-store-button" data-nav-section="research_lab">
@@ -829,11 +829,11 @@ export default function HomeClient() {
         <section id="hiw" className="section-band">
           <div className="section-head section-head-split">
             <div>
-              <p className="section-kicker">Gym-floor ergonomics</p>
-              <h2 className="section-title">Inside a session from warm-up to PR</h2>
+              <p className="section-kicker">During a workout</p>
+              <h2 className="section-title">From warm-up to new PR</h2>
             </div>
             <p className="section-lead">
-              Built for chalky hands, loud headphones, and zero tapping friction. Step through how Surpass runs a full training session.
+              Made for one-handed logging between sets with headphones on. Step through how Surpass runs a full workout.
             </p>
           </div>
 
@@ -882,10 +882,10 @@ export default function HomeClient() {
         <section id="switch" className="section-band">
           <div className="manifesto-split">
             <div className="manifesto-copy">
-              <p className="section-kicker">Built for the platform, not the feed</p>
-              <h2 className="section-title">Zero distractions. Switch in 60 seconds.</h2>
+              <p className="section-kicker">Switch in 60 seconds</p>
+              <h2 className="section-title">Bring your workout history. Keep training.</h2>
               <p className="section-lead">
-                Bring years of sets, routines, and PRs from Hevy, Strong, FitNotes, JEFIT, or Boostcamp. Preview every mapped lift locally on your iPhone before saving.
+                Import your sets, routines, and PRs from Hevy, Strong, FitNotes, JEFIT, or Boostcamp. Preview every lift on your iPhone before saving.
               </p>
 
               <div className="manifesto-list">
@@ -920,11 +920,11 @@ export default function HomeClient() {
         <section className="section-band">
           <div className="section-head section-head-split">
             <div>
-              <p className="section-kicker">Transparent membership</p>
-              <h2 className="section-title">Free forever to log. Pro to automate progression.</h2>
+              <p className="section-kicker">Pricing</p>
+              <h2 className="section-title">Free forever to log. Pro for automatic targets.</h2>
             </div>
             <p className="section-lead">
-              No routine paywalls, no hardware lock-in. Use Surpass Free indefinitely, or unlock the full 9-model progression engine for a fraction of one coaching session.
+              Use Surpass Free for as long as you want with unlimited routines. Upgrade to Pro when you want automatic weight targets and all 10 progression models.
             </p>
           </div>
 
@@ -1009,9 +1009,9 @@ export default function HomeClient() {
 
           <div className="final-cta-band">
             <div>
-              <p className="section-kicker">Ready on the platform</p>
+              <p className="section-kicker">Start today</p>
               <h2>Train with a number to beat today</h2>
-              <p>Download Surpass free on iPhone. Import your CSV in 60 seconds — no account required.</p>
+              <p>Download Surpass free on iPhone. Import your CSV in 60 seconds. No account required.</p>
             </div>
             <div className="final-cta-actions">
               <AppStoreButton

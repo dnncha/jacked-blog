@@ -82,15 +82,15 @@ export default function About() {
         </h1>
 
         <p style={{ fontSize: '1.14rem', lineHeight: 1.7, color: '#A8B3C2', margin: '0 0 32px', maxWidth: '68ch' }}>
-          Surpass is an iPhone hypertrophy tracker focused on one job: tell you the exact weight and reps to beat today — and why — without slowing down between sets or locking routines behind an account wall.
+          Surpass is an iPhone lifting tracker built for one job: show you the exact weight and reps to beat today, and why, without slowing you down between sets or forcing an account.
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', margin: '28px 0 40px' }}>
           {[
-            ['Clear next-set targets', 'See what you lifted last time alongside today’s adaptive load and rep target across 9 progression systems.'],
-            ['Fast set logging', 'Use a custom keypad with inline plates per side, +5/-5 bumps, optional RIR, and a Lock Screen rest timer that never stops your music.'],
-            ['Weekly muscle coverage', 'Track hard working sets across every muscle group, adjust sessions with Gym Profiles or Time-Crunch mode, and trigger one-tap deloads.'],
-            ['Local-first & 5-app CSV', 'Import full history from Hevy, Strong, FitNotes, JEFIT, or Boostcamp on device. Keep unlimited routines free with private iCloud sync.'],
+            ['Clear next-set targets', 'See what you lifted last time beside today’s target weight and reps across 10 progression systems.'],
+            ['Fast set logging', 'Use a custom keypad with plates per side, +5/-5 bumps, optional RIR, and a Lock Screen rest timer that never stops your music.'],
+            ['Weekly muscle coverage', 'Track hard working sets by muscle, adjust sessions with Gym Profiles or Short on Time mode, and run one-tap deloads.'],
+            ['Private & 5-app CSV import', 'Import full history from Hevy, Strong, FitNotes, JEFIT, or Boostcamp on your phone. Keep unlimited routines free with private iCloud backup.'],
           ].map(([title, copy]) => (
             <div key={title} style={{ padding: '22px', borderRadius: '14px', border: '1px solid #2A2E38', background: '#12141A' }}>
               <h2 style={{ fontSize: '1.08rem', margin: '0 0 8px', color: '#F2F4F8' }}>{title}</h2>
@@ -103,8 +103,8 @@ export default function About() {
           <p style={{ margin: '0 0 8px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>Creator</p>
           <h2 style={{ margin: '0 0 12px', fontSize: '1.65rem', lineHeight: 1.15, color: '#F2F4F8' }}>Donncha O&apos;Toole</h2>
           <p style={{ margin: '0 0 12px', color: '#A8B3C2', lineHeight: 1.7 }}>
-            Surpass is designed, engineered, and maintained independently by Donncha O&apos;Toole. Every training calculator, progression model overview, and guide in the{' '}
-            <Link href="/blog" style={{ color: '#FFD60A' }}>Training Library</Link> is built to support the same practical rule used inside the app: make progressive overload legible while you are still holding the barbell.
+            Donncha O&apos;Toole designs, builds, and maintains Surpass independently. Every calculator and guide in the{' '}
+            <Link href="/blog" style={{ color: '#FFD60A' }}>Training Library</Link> follows the same rule as the app: make your next set obvious while you are standing at the bar.
           </p>
           <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.7 }}>
             Questions or bug reports go straight to support via the{' '}
@@ -116,7 +116,7 @@ export default function About() {
         <section style={{ padding: '32px', background: '#1A1D24', border: '1px solid #2A2E38', color: '#F2F4F8', borderRadius: '18px' }}>
           <h2 style={{ margin: '0 0 10px', fontSize: '1.85rem', lineHeight: 1.1 }}>Try Surpass on iPhone</h2>
           <p style={{ margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>
-            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import—no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks full adaptive progression and weekly muscle coverage planning.
+            Free unlimited logging, unlimited routines, inline bar math, and 5-app CSV import with no account required. Surpass Pro ($7.99/mo, $39.99/yr, or $99.99 lifetime) unlocks automatic weight targets and weekly muscle planning.
           </p>
           <a
             href={appStoreUrl}

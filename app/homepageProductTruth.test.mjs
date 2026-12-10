@@ -37,7 +37,7 @@ for (const phrase of forbiddenClaims) {
 
 for (const phrase of [
   'Get stronger. Every session.',
-  'The fast gym log that tells you the exact weight to beat — and why.',
+  'The fast gym log that tells you the exact weight to beat, and why.',
   'No account required',
   'Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp',
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8',
