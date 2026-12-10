@@ -49,7 +49,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="Last updated: December 3, 2026"
+      updated="Last updated: December 10, 2026"
       intro="Racked is an iPhone gym log. You don't need an account, and your training history lives on your phone. This page sets out what the app keeps, what leaves your device, who receives it, and how to remove it."
     >
       <section className="static-note" aria-labelledby="short-version">
@@ -119,6 +119,11 @@ export default function PrivacyPage() {
       </div>
       <p>
         RevenueCat, Mixpanel and DigitalOcean act as our processors under data-processing agreements. They may use the data only to provide their service to us.
+      </p>
+
+      <h2>Upcoming: Surpass Research Lab (not yet active)</h2>
+      <p>
+        No Research Lab study data leaves your iPhone in the current release. When opt-in Wave 1 study enrollment launches in a future Surpass update, participation will be free, strictly off by default, and limited to anonymized set trajectories tagged with a random device-only contributor ID (never name, email, GPS coordinates, gym names, workout notes, progress photos, or raw Apple Health records). Before Wave 1 activates, we will update this policy&apos;s recipient table, GDPR consent basis, retention period, and 1-tap remote deletion details, and let you inspect the exact payload in-app before opting in.
       </p>
 
       <h2>App analytics (optional)</h2>

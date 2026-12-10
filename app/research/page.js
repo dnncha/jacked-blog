@@ -14,9 +14,9 @@ const APP_STORE_RESEARCH_FINAL =
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_research_final&mt=8'
 
 const pageUrl = 'https://jacked.coach/research/'
-const pageTitle = 'Racked Research Lab — The Open Hypertrophy Experiment'
+const pageTitle = 'Surpass Research Lab — The Open Hypertrophy Experiment'
 const pageDescription =
-  'Stop guessing what builds muscle. Racked Research Lab is building the largest opt-in, real-world N-of-1 hypertrophy experiment inside an iPhone lifting app — shipping stronger on-device models straight back to every lifter.'
+  'Stop guessing what builds muscle. Surpass Research Lab pairs a live <1 ms on-device neural engine with upcoming free, opt-in N-of-1 hypertrophy crossovers inside Surpass for iPhone.'
 
 export const metadata = {
   title: pageTitle,
@@ -31,7 +31,7 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Racked Research Lab — The Open Hypertrophy Experiment',
+        alt: 'Surpass Research Lab — The Open Hypertrophy Experiment',
       },
     ],
   },
@@ -43,115 +43,130 @@ export const metadata = {
   },
 }
 
-const thesisCards = [
+const liveOnDeviceModels = [
   {
-    index: '01',
-    title: 'University studies are stuck at N = 24',
-    copy: 'Most hypertrophy debates cite 8-week trials on two dozen college students doing fixed programs. Population averages hide massive individual differences in volume tolerance, recovery speed, and rep response.',
+    index: '01 · SetCapacityNet',
+    title: 'Next-set rep & RIR forecasting',
+    copy: 'Predicts expected reps, proximity to failure, and fatigue drop-off across working sets in under 1 ms locally on iPhone using compiled Swift weights.',
   },
   {
-    index: '02',
-    title: 'Your body is an N = 1 experiment',
-    copy: 'Whether you progress faster on 12 weekly sets or 16, 90-second rest or 3 minutes, or pushing extra reps before adding weight depends on your own recovery curve — not an influencer’s clip.',
+    index: '02 · RecoveryDynamicsNet',
+    title: 'Readiness & 2-week overreach risk',
+    copy: 'Tracks 4-week volume ratios, e1RM velocity, rep drop-off, HRV z-score, and joint irritation to flag stalls before they turn into wasted weeks.',
   },
   {
-    index: '03',
-    title: 'Every real set makes the engine sharper',
-    copy: 'Opted-in, anonymized trajectories train heavy longitudinal models in the cloud and distill verified, lightweight updates back to every Racked install — keeping the gym floor 100% offline and instant.',
-  },
-]
-
-const personalBenefits = [
-  {
-    kicker: 'Personal clarity',
-    title: 'Your own N-of-1 training verdict',
-    copy: 'Join bounded 2-week within-user crossover blocks and see what actually accelerates your own lifts and recovery, instead of losing months to conflicting advice.',
+    index: '03 · MachineTransferNet',
+    title: 'Cross-gym & rush-hour load swaps',
+    copy: 'Translates working loads when a cable stack or machine is taken so you keep progressing without losing a session to guesswork.',
   },
   {
-    kicker: 'Compounding edge',
-    title: 'Stronger models shipped straight to your phone',
-    copy: 'As the real-world lifting dataset grows, signed over-the-air model packs upgrade next-set load targets, fatigue detection, and cross-machine swaps for every lifter automatically.',
-  },
-  {
-    kicker: 'Zero friction',
-    title: 'Instant and offline under the bar',
-    copy: 'Live set targets run in under a millisecond on your iPhone. Study blocks never mutate your saved templates, never add mid-workout surveys, and stay 1-tap overridable.',
-  },
-  {
-    kicker: 'Founding cohort',
-    title: 'Start Wave 1 with months of baseline ready',
-    copy: 'Lifters who download Racked now and import their Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV enter Wave 1 with clean multi-month history already calibrated on device.',
+    index: '04 · jacked_lab Simulator',
+    title: '12-week Monte Carlo policy stress tests',
+    copy: 'Every progression rule is stress-tested across 10 lifter archetypes (including ego lifters, poor recovery, and return-from-break) before shipping to iOS.',
   },
 ]
 
 const waveOneStudies = [
   {
+    protocolLabel: 'Protocol 01 · Volume Dose',
     code: 'study_volume_dose_v1',
-    status: 'Wave 1 protocol',
+    status: 'Pre-registered · Ships in Wave 1',
     title: 'Weekly Volume Dose Crossover',
-    copy: 'Tests whether adding +1.5 to +2.0 hard sets per week on a chosen priority muscle outperforms holding baseline volume across paired 2-week blocks — delivered as temporary session-only bonus sets so saved templates stay untouched.',
+    copy: 'Tests whether adding +1.5 to +2.0 hard sets per week on one priority muscle outperforms holding baseline volume across paired 2-week blocks.',
     arms: 'Hold baseline vs +1.5–2.0 sets',
-    window: 'Paired 2-week crossover',
+    window: '4 weeks (2w A / 2w B)',
     safety: 'Capped below fatigue ceiling',
+    outcome: 'Session-to-session e1RM velocity & rep retention on target muscle exercises',
+    gymFloorPreview: 'Push A adds 1 temporary bonus set on Incline DB Press marked "Wave 1 · Skip in 1 tap". Your saved template is never modified.',
+    rollbackRule: 'Auto-pauses bonus sets if soreness/joint pain spikes or working e1RM drops >4% across two consecutive sessions.',
   },
   {
+    protocolLabel: 'Protocol 02 · Rest Intervals',
     code: 'study_rest_interval_v1',
-    status: 'Wave 1 protocol',
+    status: 'Pre-registered · Ships in Wave 1',
     title: 'Rest Interval Crossover',
-    copy: 'Settles the short-vs-long rest debate on your own exercises by pairing shorter and longer rest targets directly inside the Lock Screen timer and measuring rep retention and session-to-session progression velocity.',
+    copy: 'Settles short-vs-long rest on your own lifts by pairing shorter and longer rest targets in the Lock Screen timer and tracking rep retention.',
     arms: '90s vs 150s iso · 150s vs 210s comp',
-    window: 'Paired 2-week crossover',
+    window: '4 weeks (2w A / 2w B)',
     safety: 'Bounded 60–240s, 1-tap skip',
+    outcome: 'Set-to-set rep drop-off, total effective reps, and session duration impact',
+    gymFloorPreview: 'Rest timer pre-sets to 150s (Arm A) for two weeks, then 210s (Arm B) for two weeks on compound lifts. Tap +30s or Skip anytime.',
+    rollbackRule: 'Overrides are logged cleanly without penalizing the lifter; any session over your Time-Crunch budget exits the block automatically.',
   },
   {
+    protocolLabel: 'Protocol 03 · Rep Ceiling',
     code: 'study_ceiling_progression_v1',
-    status: 'Wave 1 protocol',
+    status: 'Pre-registered · Ships in Wave 1',
     title: 'Rep-Ceiling Progression Crossover',
-    copy: 'Compares adding the next equipment increment immediately at the top of your rep range versus pushing +1 to +2 extra reps before jumping weight — revealing which trigger drives faster sustained e1RM gains without stalling.',
+    copy: 'Compares adding the next gym weight increment immediately at the top of your rep range versus pushing +1 to +2 extra reps before jumping load.',
     arms: '+1 increment vs +1–2 ceiling reps',
-    window: 'Paired 2-week crossover',
+    window: '4 weeks (2w A / 2w B)',
     safety: 'Max +1 jump · auto-rollback on stall',
+    outcome: 'Sustained e1RM slope and stall frequency over two consecutive mesocycles',
+    gymFloorPreview: 'Hit 3×10 at 185 lb: Arm A prescribes 190 lb next session; Arm B holds 185 lb to 11–12 reps before moving to 190 lb.',
+    rollbackRule: 'Never jumps more than one equipment increment; rolls back to baseline load immediately on two missed rep floors.',
   },
 ]
 
+const sampleWaveOnePayload = `{
+  "schema_version": "research_wave1_v1",
+  "contributor_id": "anon_9f4c2b8a-7e11-4d30-b9c1",
+  "study_id": "study_rest_interval_v1",
+  "block_arm": "long_rest_150_210",
+  "week_index": 3,
+  "sessions": [
+    {
+      "day_offset": 14,
+      "exercise_archetype": "incline_dumbbell_press",
+      "is_compound": true,
+      "sets": [
+        { "set_index": 1, "load_kg": 34.0, "reps": 10, "rir": 2, "rest_s": 210 },
+        { "set_index": 2, "load_kg": 34.0, "reps": 9, "rir": 1, "rest_s": 210 }
+      ]
+    }
+  ],
+  "excluded_fields": ["name", "email", "gps", "gym_name", "notes", "photos", "healthkit"]
+}`
+
 const privacyGuarantees = [
   {
-    kicker: '01 · Consent',
-    title: 'Off by default, zero surprise uploads',
-    copy: 'Contributing workout trajectories and enrolling in any study track are strictly opt-in. Your training log remains private on device and in your personal iCloud by default.',
+    kicker: '01 · Consent (Live & Wave 1)',
+    title: 'Off by default, free for every lifter',
+    copy: 'Today, zero Research Lab data leaves your iPhone. When Wave 1 launches in-app, every study track will be free, strictly opt-in, and separate from Surpass Pro.',
   },
   {
-    kicker: '02 · Anonymity',
+    kicker: '02 · Anonymity (Wave 1 Spec)',
     title: 'Zero accounts, zero PII on the wire',
-    copy: 'No email, no name, no GPS coordinates, no gym names, no workout notes, and no raw HealthKit uploads. Submissions use a random device-only contributor ID.',
+    copy: 'No email, name, GPS coordinates, gym names, workout notes, photos, or raw HealthKit uploads. Opted-in submissions will carry only a random device-only contributor ID.',
   },
   {
-    kicker: '03 · Integrity',
-    title: 'Hardware-attested data & signed model packs',
-    copy: 'Production submissions are protected with Apple App Attest so spoofed scripts cannot poison studies, and every over-the-air model pack is Ed25519-signed and sanity-checked on device before activation.',
+    kicker: '03 · Integrity (Wave 1 Spec)',
+    title: 'App Attest uploads & Ed25519-signed packs',
+    copy: 'Wave 1 ingestion is specified to require Apple App Attest so spoofed scripts cannot poison cohorts, and future over-the-air model packs will be Ed25519-signed and sanity-checked on device.',
   },
   {
-    kicker: '04 · Control',
-    title: '1-tap remote deletion & bundled fallback',
-    copy: 'Delete your contributed trajectory remotely in one tap at any time, inspect sample payloads before opting in, or pin the bundled on-device baseline weights whenever you want.',
+    kicker: '04 · Control (Wave 1 Spec)',
+    title: 'Inspect payloads, remote delete & baseline pin',
+    copy: 'Before opting in, lifters will be able to inspect the exact anonymized JSON payload, delete contributed trajectories remotely in one tap, or pin bundled on-device weights.',
+    showPayloadPreview: true,
   },
 ]
 
 const joinSteps = [
   {
     num: 'STEP 01',
-    title: 'Download Racked free on iPhone',
-    copy: 'Get unlimited workout logging, unlimited routines, inline plate math, and Lock Screen rest timers free forever — with zero account wall.',
+    title: 'Install Surpass free on iPhone',
+    copy: 'Get unlimited workout logging, unlimited routines, inline plate math, Lock Screen rest timers, and the 4-model on-device engine free forever.',
   },
   {
     num: 'STEP 02',
-    title: 'Import your history in 60 seconds',
-    copy: 'Bring years of sets from Hevy, Strong, FitNotes, JEFIT, or Boostcamp so your exercise baselines and progression curves are already live on device.',
+    title: 'Build or import your 20-session baseline',
+    copy: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV history in 60 seconds and track your baseline readiness in History → Telemetry Lab.',
   },
   {
     num: 'STEP 03',
-    title: 'Train now, opt into Wave 1 when it opens',
-    copy: 'Every session you log today builds your personal baseline. When Research Lab Wave 1 goes live in-app, founding lifters can opt into any study track in one tap.',
+    title: 'Opt into Wave 1 when enrollment opens',
+    copy: 'Subscribe to the Research Lab RSS feed for the Wave 1 release note. When enrollment opens in-app, all 3 study tracks will be free and 1-tap opt-in.',
   },
 ]
 
@@ -178,20 +193,21 @@ export default function ResearchLabPage() {
   return (
     <div className="research-shell">
       <link rel="stylesheet" href={`/research.css?v=${RESEARCH_CSS_VERSION}`} precedence="default" />
+      <link rel="alternate" type="application/rss+xml" title="Surpass Research Lab updates" href="/research/feed.xml" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="research-main">
         <section className="research-hero">
           <p className="research-kicker">
             <span className="research-dot" aria-hidden="true" />
-            Racked Research Lab · Wave 1 Forming
+            Surpass Research Lab · Wave 1 Spec Published
           </p>
           <h1 className="research-title">
             Stop guessing what builds muscle.{' '}
             <span className="research-title-accent">Prove it on your own body.</span>
           </h1>
           <p className="research-lead">
-            Most hypertrophy advice comes from 8-week studies on 24 college students or conflicting social clips. We are building the largest opt-in, real-world N-of-1 hypertrophy experiment inside a lifting app — training stronger models on real sets and shipping them straight back to your iPhone.
+            Most hypertrophy advice comes from 8-week trials on 24 college students. Surpass already ships 4 offline neural models and 10 progression systems on iPhone today—and is building free, opt-in N-of-1 crossover experiments inside the app next.
           </p>
           <div className="research-cta-row">
             <a
@@ -201,87 +217,68 @@ export default function ResearchLabPage() {
               className="research-primary-cta"
               data-global-cta="research_hero"
             >
-              Join as a Founding Lifter — Free on iPhone
+              Install Surpass &amp; Build Baseline — Free
             </a>
             <a href="#experiments" className="research-secondary-cta">
               Inspect Wave 1 protocols
             </a>
+            <a href="/research/feed.xml" className="research-secondary-cta">
+              Follow Wave 1 RSS
+            </a>
           </div>
           <p className="research-proof-line">
-            Live today: fast offline adaptive tracker + on-device neural engine · Rolling out next: opt-in Research Lab Wave 1
+            Live in iOS today: 4 compiled on-device neural nets (&lt; 1 ms offline) + 10 progression models · Shipping next: free opt-in Wave 1 study enrollment
           </p>
         </section>
 
-        <div className="research-stat-strip" aria-label="Research Lab architecture metrics">
+        <div className="research-stat-strip" aria-label="Research Lab metrics">
           <div className="research-stat-cell">
-            <p className="research-stat-value">3 studies</p>
-            <p className="research-stat-label">Pre-registered within-user crossover protocols in Wave 1</p>
+            <p className="research-stat-value">4 nets · &lt; 1 ms</p>
+            <p className="research-stat-label">Live on-device neural models running offline in Surpass today</p>
           </div>
           <div className="research-stat-cell">
-            <p className="research-stat-value">&lt; 1 ms</p>
-            <p className="research-stat-label">Offline on-device inference under the bar — zero cloud lag</p>
+            <p className="research-stat-value">3 protocols</p>
+            <p className="research-stat-label">Pre-registered 4-week N-of-1 crossovers scheduled for Wave 1</p>
           </div>
           <div className="research-stat-cell">
             <p className="research-stat-value">50+ / 150+</p>
-            <p className="research-stat-label">Minimum lifters &amp; paired blocks before any cohort finding publishes</p>
+            <p className="research-stat-label">Minimum lifters &amp; paired blocks before any cohort result publishes</p>
           </div>
           <div className="research-stat-cell">
-            <p className="research-stat-value">Zero PII</p>
-            <p className="research-stat-label">Strictly opt-in, anonymous, hardware-attested, 1-tap remote delete</p>
+            <p className="research-stat-value">Free · Opt-in</p>
+            <p className="research-stat-label">All Wave 1 study tracks stay free forever—never paywalled behind Pro</p>
           </div>
         </div>
-
-        <section className="research-band">
-          <div className="research-band-head">
-            <p className="research-band-eyebrow">The Thesis</p>
-            <h2 className="research-band-title">Why lifting apps are about to leave static spreadsheets behind</h2>
-            <p className="research-band-lead">
-              Manual loggers just remember what you lifted last week. Static coaching apps lock you into one rigid formula. Racked is built to close the loop between real-world training data and the next set on your bar.
-            </p>
-          </div>
-          <div className="research-three-grid">
-            {thesisCards.map((item) => (
-              <article className="research-card" key={item.index}>
-                <p className="research-card-kicker">{item.index}</p>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="research-band">
-          <div className="research-band-head">
-            <p className="research-band-eyebrow">What You Get</p>
-            <h2 className="research-band-title">Built to give serious lifters an unfair personal edge</h2>
-            <p className="research-band-lead">
-              You don’t join Research Lab out of charity. You join because knowing how your own body responds to volume, rest, and load jumps saves years of spinning your wheels.
-            </p>
-          </div>
-          <div className="research-two-grid">
-            {personalBenefits.map((item) => (
-              <article className="research-card research-card-featured" key={item.title}>
-                <p className="research-card-kicker">{item.kicker}</p>
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-              </article>
-            ))}
-          </div>
-        </section>
 
         <section id="experiments" className="research-band">
           <div className="research-band-head">
             <p className="research-band-eyebrow">Pre-Registered Wave 1</p>
             <h2 className="research-band-title">The first 3 open hypertrophy experiments</h2>
             <p className="research-band-lead">
-              Every Wave 1 study is a bounded, within-user crossover — meaning you are compared against yourself across paired 2-week blocks, never tossed into a multi-month control group.
+              Every Wave 1 study is a bounded, within-user crossover: you are compared against yourself across paired 2-week blocks, never tossed into a multi-month control group. Open any protocol below to inspect the exact workout mechanics and rollback rules.
             </p>
           </div>
+
+          <div className="research-status-bar" role="status" aria-label="Wave 1 collection status">
+            <div className="research-status-item">
+              <span className="research-status-label">Enrollment status</span>
+              <strong>Pre-registered spec · In-app opt-in shipping next</strong>
+            </div>
+            <div className="research-status-item">
+              <span className="research-status-label">Cohort progress</span>
+              <strong>0 / 50 lifters · 0 / 150 paired blocks</strong>
+            </div>
+            <div className="research-status-item">
+              <span className="research-status-label">Eligibility</span>
+              <strong>Free for all lifters · 20+ baseline sessions recommended</strong>
+            </div>
+          </div>
+
           <div className="research-three-grid">
             {waveOneStudies.map((study) => (
               <article className="research-card" key={study.code}>
                 <p className="research-card-kicker">
-                  <span>{study.code}</span>
+                  <span>{study.protocolLabel}</span>
                   <span className="research-badge">{study.status}</span>
                 </p>
                 <h3>{study.title}</h3>
@@ -300,20 +297,53 @@ export default function ResearchLabPage() {
                     <dd>{study.safety}</dd>
                   </div>
                 </dl>
+                <details className="research-details">
+                  <summary>Inspect protocol &amp; gym-floor preview</summary>
+                  <div className="research-details-body">
+                    <p><strong>Protocol ID:</strong> <code>{study.code}</code></p>
+                    <p><strong>Primary outcome:</strong> {study.outcome}</p>
+                    <p><strong>Under the bar:</strong> {study.gymFloorPreview}</p>
+                    <p><strong>Auto-rollback:</strong> {study.rollbackRule}</p>
+                  </div>
+                </details>
               </article>
             ))}
           </div>
+
           <div className="research-gate-note">
-            <strong>Published only when the math is real:</strong> Cohort results stay hidden until a study crosses its pre-registered threshold (at least 50 opted-in lifters and 150 completed paired blocks per randomized study, or 100+ lifters and 10,000+ working sets for observational models), complete with uncertainty intervals. Before a gate passes, we publish honest collection progress — never cherry-picked early spikes.
+            <strong>Published only when the math is real:</strong> Cohort results stay hidden until a study crosses its pre-registered threshold (at least 50 opted-in lifters and 150 completed paired blocks per randomized study, or 100+ lifters and 10,000+ working sets for observational models), complete with uncertainty intervals. Until enrollment opens, this status bar reports honest zero progress—never cherry-picked early spikes.
           </div>
         </section>
 
-        <section className="research-band">
+        <section id="live-engine" className="research-band">
+          <div className="research-band-head">
+            <p className="research-band-eyebrow">Live On-Device Today</p>
+            <h2 className="research-band-title">What already runs locally in Surpass right now</h2>
+            <p className="research-band-lead">
+              You do not have to wait for Wave 1 to train with Surpass’s engine. Four compiled Swift neural models and 10 deterministic progression systems already run offline in under a millisecond on your iPhone.
+            </p>
+          </div>
+          <div className="research-two-grid">
+            {liveOnDeviceModels.map((item) => (
+              <article className="research-card research-card-featured" key={item.index}>
+                <p className="research-card-kicker">{item.index}</p>
+                <h3>{item.title}</h3>
+                <p>{item.copy}</p>
+              </article>
+            ))}
+          </div>
+          <p className="research-proof-line" style={{ marginTop: 20 }}>
+            Want the deterministic math behind next-set targets, e1RM, and weekly hard sets?{' '}
+            <Link href="/methodology" className="research-inline-link">Read the progression methodology</Link>.
+          </p>
+        </section>
+
+        <section id="privacy-spec" className="research-band">
           <div className="research-band-head">
             <p className="research-band-eyebrow">Trust By Architecture</p>
-            <h2 className="research-band-title">Open science without sacrificing privacy</h2>
+            <h2 className="research-band-title">Wave 1 privacy &amp; integrity architecture</h2>
             <p className="research-band-lead">
-              You should never have to trade your personal identity or training ownership to benefit from better hypertrophy science.
+              No Research Lab data leaves your iPhone in the current release. Before Wave 1 opt-in ships, our <Link href="/privacy" className="research-inline-link">Privacy Policy</Link> will update to cover the exact architecture below.
             </p>
           </div>
           <div className="research-two-grid">
@@ -322,6 +352,12 @@ export default function ResearchLabPage() {
                 <p className="research-card-kicker">{item.kicker}</p>
                 <h3>{item.title}</h3>
                 <p>{item.copy}</p>
+                {item.showPayloadPreview ? (
+                  <details className="research-details">
+                    <summary>Inspect sample Wave 1 JSON payload</summary>
+                    <pre className="research-code-block"><code>{sampleWaveOnePayload}</code></pre>
+                  </details>
+                ) : null}
               </article>
             ))}
           </div>
@@ -330,9 +366,9 @@ export default function ResearchLabPage() {
         <section className="research-band">
           <div className="research-band-head">
             <p className="research-band-eyebrow">Founding Cohort</p>
-            <h2 className="research-band-title">Get your baseline ready before Wave 1 opens</h2>
+            <h2 className="research-band-title">Lock in your baseline before Wave 1 opens</h2>
             <p className="research-band-lead">
-              The fastest way to benefit on day one is to move your training history into Racked now — it takes one minute and costs nothing.
+              Import your existing log now so your exercise baselines and progression curves are already calibrated on device when Wave 1 switches on.
             </p>
           </div>
           <div className="research-steps">
@@ -347,9 +383,9 @@ export default function ResearchLabPage() {
 
           <div className="research-final-cta">
             <div>
-              <h2>Be early to the next generation of hypertrophy training</h2>
+              <h2>Ready for Wave 1—or already logging in Surpass?</h2>
               <p>
-                Download Racked free on iPhone, import your Hevy or Strong CSV in 60 seconds, and lock in your baseline for Research Lab Wave 1.
+                New lifters can install Surpass free and import a 5-app CSV in 60 seconds. Already using Surpass or on desktop? Follow the Research Lab RSS feed for the Wave 1 launch drop.
               </p>
             </div>
             <div className="research-cta-row" style={{ paddingTop: 0 }}>
@@ -365,6 +401,9 @@ export default function ResearchLabPage() {
               <Link href="/import-workout-history" className="research-secondary-cta">
                 See 5-app CSV import
               </Link>
+              <a href="/research/feed.xml" className="research-secondary-cta">
+                Research Lab RSS
+              </a>
             </div>
           </div>
         </section>

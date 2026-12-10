@@ -171,9 +171,14 @@ export default function MethodologyPage() {
           <p style={{ margin: '0 0 10px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 750 }}>Put it to work</p>
           <h2 style={{ margin: '0 0 12px', color: '#F2F4F8', fontSize: 'clamp(1.7rem, 3.8vw, 2.5rem)', lineHeight: 1.08 }}>Check the method. Then build with intent.</h2>
           <p style={{ maxWidth: '670px', margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>Use a calculator for one decision, or run the complete session in Racked with targets, rest timing, history, and progress review together.</p>
-          <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
-            Explore the training tools
-          </Link>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
+            <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
+              Explore the training tools
+            </Link>
+            <Link href="/research/#experiments" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '10px', border: '1px solid #2A2E38', background: '#1A1D24', color: '#F2F4F8', textDecoration: 'none', fontWeight: 700 }}>
+              Inspect Surpass Research Lab
+            </Link>
+          </div>
         </div>
       </section>
     </div>

@@ -294,7 +294,7 @@ const RESEARCH_PROTOCOLS = [
 
 const ENGINE_PIPELINE = [
   { step: 'Inputs', value: 'Sets · Reps · RIR · Fatigue · Gym Plates' },
-  { step: 'Engine', value: '9 Deterministic Models + Signed ML Packs' },
+  { step: 'Engine', value: '10 Deterministic Models + 4 On-Device Neural Nets' },
   { step: 'Output', value: 'Exact Next Load + Rationale in < 1 ms Offline' },
 ]
 
@@ -327,7 +327,7 @@ const PRO_CAPABILITIES = [
   'Weekly muscle coverage map across 14 muscles & one-tap deloads',
   'Gym Profiles (Commercial, Home, Travel) & Time-Crunch scaling',
   'Full estimated 1RM curves, Rep & Load Ladders, and Apex strength tiers',
-  'Priority access to Racked Research Lab N-of-1 study packs',
+  'On-device 4-model neural engine for fatigue, readiness, and machine load swaps',
 ]
 
 const FAQS = [
@@ -339,7 +339,7 @@ const FAQS = [
   {
     question: 'Is this another bolt-on AI workout generator?',
     answer:
-      'No. Racked runs 9 transparent, deterministic progression models locally on your iPhone in under a millisecond — and shows you the plain-English math behind every target. Our upcoming Racked Research Lab uses opt-in, anonymized N-of-1 lifting trajectories to train verified longitudinal models and ship signed updates back to your phone.',
+      'No. Surpass runs 10 transparent, deterministic progression models and 4 compiled on-device neural nets locally on your iPhone in under a millisecond — and shows you the plain-English math behind every target. Our upcoming Surpass Research Lab will add free, opt-in N-of-1 crossover experiments on top of that offline foundation.',
   },
   {
     question: 'Can I import workouts from Hevy or Strong?',
@@ -364,7 +364,7 @@ const FAQS = [
 ]
 
 const CURATED_LINKS = [
-  ['/research', 'Racked Research Lab'],
+  ['/research', 'Surpass Research Lab'],
   ['/methodology', 'Progression methodology'],
   ['/surpass-vs-hevy', 'Racked vs Hevy'],
   ['/hevy-alternative', 'Hevy alternative'],
@@ -780,17 +780,17 @@ export default function HomeClient() {
             <div className="research-spotlight-head">
               <p className="research-spotlight-kicker">
                 <span className="status-dot-ion" aria-hidden="true" />
-                <span>Racked Research Lab · Wave 1 Forming</span>
+                <span>Surpass Research Lab · Wave 1 Spec Published</span>
               </p>
               <h2 className="section-title">
                 Stop guessing what grows muscle. Join the open N-of-1 hypertrophy experiment.
               </h2>
               <p className="section-lead">
-                University studies average 24 untrained students for 8 weeks. We are building an opt-in, anonymous real-world progression lab inside Racked — training stronger longitudinal models on real logged sets and shipping signed updates straight back to your iPhone.
+                University studies average 24 untrained students for 8 weeks. Surpass already ships 4 offline neural models on iPhone today and is preparing free, opt-in N-of-1 crossover protocols for Wave 1.
               </p>
               <div className="research-spotlight-actions">
-                <Link href="/research" className="app-store-button" data-nav-section="research_lab">
-                  <span>Explore Research Lab</span>
+                <Link href="/research/#experiments" className="app-store-button" data-nav-section="research_lab">
+                  <span>Inspect Wave 1 protocols</span>
                 </Link>
                 <Link href="/methodology" className="secondary-button">
                   Read progression methodology
@@ -821,7 +821,7 @@ export default function HomeClient() {
             </div>
 
             <p className="research-spotlight-foot">
-              100% opt-in &amp; anonymous · Zero accounts · Apple App Attest + Ed25519 signed packs · Offline &lt; 1 ms inference under the bar · Founding lifters who import history now start Wave 1 with baselines ready.
+              Free &amp; opt-in when Wave 1 opens · Zero accounts · Offline &lt; 1 ms inference live today · Import history now so your 20-session baseline is ready.
             </p>
           </div>
         </section>

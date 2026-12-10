@@ -160,8 +160,8 @@ h1, h2, h3 {
   width: 6px;
   height: 6px;
   border-radius: 999px;
-  background: var(--ion);
-  box-shadow: 0 0 8px rgba(0, 255, 135, 0.75);
+  background: var(--signal);
+  box-shadow: 0 0 8px rgba(255, 214, 10, 0.55);
 }
 
 .site-header-cta {

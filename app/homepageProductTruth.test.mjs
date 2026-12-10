@@ -138,6 +138,14 @@ for (const phrase of ['iphone only', 'iphone-only', 'never seen before', 'guaran
   assert.ok(!publicFacingCopy.includes(phrase), `public-facing source must not use unsupported positioning: ${phrase}`)
 }
 
-assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage tier cards should separate Free vs Racked Pro automation honestly')
+assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage tier cards should separate Free vs Pro automation honestly')
+
+const researchPageSource = await readFile(new URL('./research/page.js', import.meta.url), 'utf8')
+const researchCssSource = await readFile(new URL('../public/research.css', import.meta.url), 'utf8')
+assert.ok(!homepageClientSource.includes('Priority access to Racked Research Lab'), 'homepage Pro tier must not paywall unshipped Research Lab study packs')
+assert.ok(researchPageSource.includes('Surpass Research Lab'), 'research page should use the Surpass brand')
+assert.ok(researchPageSource.includes('Inspect sample Wave 1 JSON payload'), 'research page should expose an inspectable sample Wave 1 JSON payload')
+assert.ok(researchPageSource.includes('0 / 50 lifters'), 'research page should show honest pre-launch Wave 1 collection progress')
+assert.ok(researchCssSource.includes('scroll-margin-top:'), 'research band anchor targets must clear the sticky header')
 
 console.log('homepage product truth tests passed')

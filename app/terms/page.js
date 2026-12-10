@@ -12,7 +12,7 @@ export default function TermsPage() {
   return (
     <LegalPage
       title="Terms of Service"
-      updated="Last updated: November 24, 2026"
+      updated="Last updated: December 10, 2026"
       intro="By downloading, installing, or using Racked, you agree to these terms. If you do not agree, do not use the app."
     >
       <h2>Description of service</h2>
@@ -37,7 +37,7 @@ export default function TermsPage() {
 
       <h2>Your data</h2>
       <p>
-        You own your workout data. See the <a href="/privacy/">Privacy Policy</a> for details on local storage, Apple Health, exports, and data handling.
+        You own your workout data. See the <a href="/privacy/">Privacy Policy</a> for details on local storage, Apple Health, exports, data handling, and the upcoming opt-in Surpass Research Lab architecture.
       </p>
 
       <h2>In-app purchases</h2>
