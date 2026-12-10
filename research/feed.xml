@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Surpass Research Lab Updates</title>
+    <link>https://jacked.coach/research/</link>
+    <atom:link href="https://jacked.coach/research/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Protocol pre-registrations, Wave 1 launch announcements, and cohort milestones from Surpass Research Lab.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Wave 1 Pre-Registration Published: 3 Open N-of-1 Hypertrophy Protocols</title>
+      <link>https://jacked.coach/research/#experiments</link>
+      <guid isPermaLink="false">surpass-research-wave1-prereg-2026-12</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Published pre-registered 4-week within-user crossover specs for Weekly Volume Dose (study_volume_dose_v1), Rest Intervals (study_rest_interval_v1), and Rep-Ceiling Progression (study_ceiling_progression_v1). In-app opt-in enrollment will be free for all lifters when Wave 1 opens.</description>
+    </item>
+  </channel>
+</rss>
