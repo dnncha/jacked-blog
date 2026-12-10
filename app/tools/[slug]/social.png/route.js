@@ -38,7 +38,7 @@ export async function GET(_request, { params }) {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
-            <div style={{ color: '#FFD60A', fontSize: 34, fontWeight: 900, letterSpacing: 2 }}>RACKED</div>
+            <div style={{ color: '#FFD60A', fontSize: 34, fontWeight: 900, letterSpacing: 2 }}>SURPASS</div>
             <div style={{ width: 48, height: 2, background: '#2A2E38' }} />
             <div style={{ color: '#808A99', fontSize: 22, fontWeight: 700, letterSpacing: 1.2 }}>
               {toolTypeLabel(tool.type)}

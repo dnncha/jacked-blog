@@ -72,7 +72,7 @@ assert.ok(sources['./components/AcquisitionLanding.js'].includes("from 'lucide-r
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('placement={`${campaignKey}_mobile_dock`}'), 'mobile conversion dock should retain a campaign-specific placement')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('experimentName="acquisition_mobile_cta"'), 'mobile conversion dock should identify its controlled experiment')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('experimentVariant="sticky_outcome_v1"'), 'mobile conversion dock should identify its bounded variant')
-assert.ok(sources['./components/AcquisitionLanding.js'].includes('ariaLabel="Start free with Racked on iPhone"'), 'mobile conversion dock should expose an accessible App Store label')
+assert.ok(sources['./components/AcquisitionLanding.js'].includes('ariaLabel="Start free with Surpass on iPhone"'), 'mobile conversion dock should expose an accessible App Store label')
 for (const page of [
   './workout-tracker/page.js',
   './gym-workout-planner/page.js',
@@ -119,7 +119,7 @@ assert.ok(sources['./import-workout-history/page.js'].includes('seo_import_worko
 assert.ok(sources['./alpha-progression-alternative/page.js'].includes('This comparison is intentionally honest.'), 'Alpha comparison page should use balanced switching guidance')
 assert.ok(sources['./alpha-progression-alternative/page.js'].includes('comparisonLeftLabel="Alpha Progression"'), 'Alpha comparison table should name the compared product explicitly')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('comparisonLeftLabel = \'Basic log\''), 'generic acquisition pages should retain their basic-log comparison label')
-assert.ok(sources['./alpha-progression-alternative/page.js'].includes('does not automatically change my program') || sources['./alpha-progression-alternative/page.js'].includes('Does Racked automatically change my program?'), 'Alpha comparison page should explain plan-control boundaries')
+assert.ok(sources['./alpha-progression-alternative/page.js'].includes('does not automatically change my program') || sources['./alpha-progression-alternative/page.js'].includes('Does Surpass automatically change my program?'), 'Alpha comparison page should explain plan-control boundaries')
 
 const internalPlanningPhrases = [
   'adoption evidence',

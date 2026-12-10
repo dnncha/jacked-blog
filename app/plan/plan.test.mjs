@@ -8,7 +8,7 @@ const contract = await import('./planContract.mjs')
 const associationRoute = await import('../.well-known/apple-app-site-association/route.js')
 
 assert.match(page, /<Suspense fallback=\{<LoadingPlan \/>\}>/)
-assert.match(page, /title: \{ absolute: 'Shared plan \| Racked' \}/)
+assert.match(page, /title: \{ absolute: 'Shared plan \| Surpass' \}/)
 assert.match(client, /decodePlanPayload/)
 assert.match(await readFile(new URL('./planContract.mjs', import.meta.url), 'utf8'), /MAX_URL_BYTES = 12_000/)
 assert.match(await readFile(new URL('./planContract.mjs', import.meta.url), 'utf8'), /MAX_ENCODED_PAYLOAD_BYTES = 8_000/)

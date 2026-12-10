@@ -120,7 +120,7 @@ for (const absolutePath of [...htmlFiles, ...textFiles]) {
   }
 
   const title = content.match(/<title>([^<]*)<\/title>/)
-  if (title && /(?:Racked\s*\|\s*Racked|Surpass\s*\|\s*Surpass)/.test(title[1])) {
+  if (title && /(?:Surpass\s*\|\s*Surpass|Surpass\s*\|\s*Surpass)/.test(title[1])) {
     failures.push(`${filePath}: document title repeats the brand (${title[1]})`)
   }
 }

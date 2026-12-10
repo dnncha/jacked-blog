@@ -59,7 +59,7 @@ function staleBrandAuditText(value = '') {
 
 export function auditHtml(html, {
   url = '',
-  expectedBrand = 'Racked',
+  expectedBrand = 'Surpass',
   staleBrand = 'Jacked',
   httpStatus = 200,
 } = {}) {

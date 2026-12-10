@@ -25,7 +25,7 @@ export const programContent = {
   pushPullLegs: {
     slug: 'push-pull-legs',
     title: 'Push Pull Legs Workout Plan (6-Day PPL Split)',
-    metaDescription: 'A free 6-day push/pull/legs routine with two variations of each day. Exact sets, rep ranges, RIR targets, and rest times you can copy into Racked.',
+    metaDescription: 'A free 6-day push/pull/legs routine with two variations of each day. Exact sets, rep ranges, RIR targets, and rest times you can copy into Surpass.',
     h1: 'Push Pull Legs (6-Day PPL)',
     intro: 'The classic push/pull/legs split run twice a week, with an A and B version of each day so the exercise selection rotates. Every muscle gets trained twice a week with moderate volume per session.',
     whoFor: [
@@ -44,7 +44,7 @@ export const programContent = {
   upperLower: {
     slug: 'upper-lower-split',
     title: 'Upper Lower Split Workout Plan (4 Days a Week)',
-    metaDescription: 'A free 4-day upper/lower split for strength and size. Every exercise with sets, reps, RIR, and rest, ready to open in the Racked gym log.',
+    metaDescription: 'A free 4-day upper/lower split for strength and size. Every exercise with sets, reps, RIR, and rest, ready to open in the Surpass gym log.',
     h1: 'Upper/Lower Split (4 Days)',
     intro: 'Two upper-body days and two lower-body days a week. It is one of the most reliable splits for both strength and size because every muscle is trained twice a week with full recovery between sessions.',
     whoFor: [
@@ -63,7 +63,7 @@ export const programContent = {
   fullBody: {
     slug: 'full-body-workout-3-days',
     title: '3-Day Full Body Workout Plan for Beginners',
-    metaDescription: 'A free 3-day full-body workout plan. Train every muscle three times a week with clear sets, reps, RIR, and rest times. Open it straight in Racked.',
+    metaDescription: 'A free 3-day full-body workout plan. Train every muscle three times a week with clear sets, reps, RIR, and rest times. Open it straight in Surpass.',
     h1: '3-Day Full Body Workout',
     intro: 'Three sessions a week, each one covering the whole body. Chest, back, shoulders, and legs are trained every session, which makes it a time-efficient starting point for beginners and a strong option for anyone short on time.',
     frequency: 'Chest, back, shoulders, legs 3x/week',
@@ -102,7 +102,7 @@ export const programContent = {
   broSplit: {
     slug: 'bro-split',
     title: '5-Day Bro Split Workout Plan',
-    metaDescription: 'A free 5-day bro split: chest, back, shoulders, legs, and arms days with sets, reps, RIR, and rest. Copy it into Racked in one tap.',
+    metaDescription: 'A free 5-day bro split: chest, back, shoulders, legs, and arms days with sets, reps, RIR, and rest. Copy it into Surpass in one tap.',
     h1: '5-Day Bro Split',
     intro: 'One major muscle group per day across five sessions. It trades frequency for focus: each muscle is trained once a week, but with lots of sets and variety in that one session.',
     whoFor: [
@@ -121,7 +121,7 @@ export const programContent = {
   pplUpperLower: {
     slug: 'ppl-upper-lower-hybrid',
     title: 'PPL Upper Lower Hybrid Split (5 Days a Week)',
-    metaDescription: 'A free 5-day hybrid split combining push/pull/legs with upper/lower. Sets, reps, RIR, and rest for each day, ready to open in Racked.',
+    metaDescription: 'A free 5-day hybrid split combining push/pull/legs with upper/lower. Sets, reps, RIR, and rest for each day, ready to open in Surpass.',
     h1: 'PPL + Upper/Lower Hybrid (5 Days)',
     intro: 'Push, pull, and legs early in the week, then an upper and a lower day to finish. Most muscles get trained about one and a half times a week in five sessions, a middle ground between PPL and upper/lower.',
     whoFor: [

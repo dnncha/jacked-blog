@@ -57,7 +57,7 @@ Choose the least complicated plan that lets you:
 
 If a program fails those tests, change the program. If it passes them, its creator's name matters less than the results you can measure.
 
-Racked can help with the logging and progression layer, but no app can decide whether a particular volume, exercise, or effort target is appropriate without the context of your performance and recovery.
+Surpass can help with the logging and progression layer, but no app can decide whether a particular volume, exercise, or effort target is appropriate without the context of your performance and recovery.
 
 ## The bottom line
 

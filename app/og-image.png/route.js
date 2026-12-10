@@ -28,7 +28,7 @@ export function GET() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
             <div style={{ color: '#FFD60A', fontSize: 32, fontWeight: 900, letterSpacing: 2 }}>
-              RACKED
+              SURPASS
             </div>
             <div style={{ color: '#808A99', fontSize: 22, fontWeight: 600 }}>
               Adaptive Hypertrophy Tracker

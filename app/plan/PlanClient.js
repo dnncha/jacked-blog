@@ -16,10 +16,10 @@ function ActionLinks() {
   return (
     <div className="shared-plan-actions">
       <a className="shared-plan-button shared-plan-button-primary" href={APP_STORE_URL}>
-        Build your own plan in Racked
+        Build your own plan in Surpass
       </a>
       <Link className="shared-plan-button shared-plan-button-secondary" href="/">
-        See how Racked works
+        See how Surpass works
       </Link>
     </div>
   )
@@ -31,7 +31,7 @@ function InvalidPlan() {
       <p className="shared-plan-eyebrow">PLAN LINK UNAVAILABLE</p>
       <h1>This plan link is invalid or incomplete.</h1>
       <p className="shared-plan-lede">
-        Ask the person who shared it to send the link again, or start a new plan in Racked.
+        Ask the person who shared it to send the link again, or start a new plan in Surpass.
       </p>
       <ActionLinks />
     </section>
@@ -43,7 +43,7 @@ function SharedPlan({ plan }) {
     <section className="shared-plan-shell" aria-live="polite">
       <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
       <h1>{plan.t}</h1>
-      <p className="shared-plan-lede">A clear plan for the work ahead, shared from Racked.</p>
+      <p className="shared-plan-lede">A clear plan for the work ahead, shared from Surpass.</p>
 
       <div className="shared-plan-days">
         {plan.d.map((day, index) => (
@@ -237,7 +237,7 @@ export default function PlanClient() {
           : <section className="shared-plan-shell" aria-live="polite">
             <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
             <h1>Loading shared plan…</h1>
-            <p className="shared-plan-lede">A clear plan for the work ahead, shared from Racked.</p>
+            <p className="shared-plan-lede">A clear plan for the work ahead, shared from Surpass.</p>
           </section>}
     </>
   )

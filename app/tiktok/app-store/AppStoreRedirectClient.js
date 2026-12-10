@@ -119,8 +119,8 @@ export default function AppStoreRedirectClient() {
 
   return (
     <div id="jacked-tiktok-app-store" className={styles.redirectPage}>
-      <span className={styles.brand}>RACKED</span>
-      <p>Opening Racked on the App Store…</p>
+      <span className={styles.brand}>SURPASS</span>
+      <p>Opening Surpass on the App Store…</p>
       <a
         href={APP_STORE_URL}
         data-global-cta="tiktok_direct_fallback"

@@ -3,7 +3,7 @@ import { appStoreUrl } from '../tools/toolData.mjs'
 
 const pageUrl = 'https://jacked.coach/methodology/'
 const pageTitle = 'Training Calculator Methodology'
-const pageDescription = 'How Racked turns reps, RIR, rep ranges, recent performance, and weekly hard-set targets into clear next-set guidance with explicit assumptions and privacy limits.'
+const pageDescription = 'How Surpass turns reps, RIR, rep ranges, recent performance, and weekly hard-set targets into clear next-set guidance with explicit assumptions and privacy limits.'
 
 const principles = [
   {
@@ -39,7 +39,7 @@ const limitations = [
 ]
 
 const faqs = [
-  ['Does Racked claim to predict muscle growth?', 'No. Racked uses training history, effort, and volume as decision context. The tools do not directly measure muscle growth or guarantee an outcome.'],
+  ['Does Surpass claim to predict muscle growth?', 'No. Surpass uses training history, effort, and volume as decision context. The tools do not directly measure muscle growth or guarantee an outcome.'],
   ['Is an estimated 1RM the same as a personal record?', 'No. An e1RM is calculated from a submaximal set. A personal record is a result you actually performed and logged.'],
   ['Are calculator inputs sent to a server?', 'The calculator inputs are handled in the browser. The privacy-safe web analytics contract records only bounded tool and context metadata, not exercise names, weights, reps, RIR, CSV contents, or result numbers.'],
 ]
@@ -52,7 +52,7 @@ export const metadata = {
     title: pageTitle,
     description: pageDescription,
     url: pageUrl,
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked training methodology' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass training methodology' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -89,13 +89,13 @@ export default function MethodologyPage() {
 
       <section style={{ width: 'min(1120px, calc(100% - 32px))', margin: '0 auto', padding: '56px 0 42px' }}>
         <p style={{ margin: '0 0 12px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>
-          Racked / Methodology
+          Surpass / Methodology
         </p>
         <h1 style={{ maxWidth: '860px', margin: 0, fontSize: 'clamp(2.4rem, 6vw, 4.6rem)', lineHeight: 0.98, letterSpacing: '-0.025em', fontWeight: 850 }}>
           A clear method for the next useful decision.
         </h1>
         <p style={{ maxWidth: '720px', margin: '20px 0 0', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 1.8vw, 1.22rem)', lineHeight: 1.65 }}>
-          Racked turns a recent set into training context: what to try next, how hard to take it, and how the work fits the week. This page explains the logic, the assumptions, and where the method stops.
+          Surpass turns a recent set into training context: what to try next, how hard to take it, and how the work fits the week. This page explains the logic, the assumptions, and where the method stops.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '28px' }}>
           <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px', padding: '0 20px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
@@ -170,7 +170,7 @@ export default function MethodologyPage() {
         <div style={{ padding: '30px', borderRadius: '18px', background: '#12141A', border: '1px solid #2A2E38' }}>
           <p style={{ margin: '0 0 10px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 750 }}>Put it to work</p>
           <h2 style={{ margin: '0 0 12px', color: '#F2F4F8', fontSize: 'clamp(1.7rem, 3.8vw, 2.5rem)', lineHeight: 1.08 }}>Check the method. Then build with intent.</h2>
-          <p style={{ maxWidth: '670px', margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>Use a calculator for one decision, or run the complete session in Racked with targets, rest timing, history, and progress review together.</p>
+          <p style={{ maxWidth: '670px', margin: '0 0 22px', color: '#A8B3C2', lineHeight: 1.68 }}>Use a calculator for one decision, or run the complete session in Surpass with targets, rest timing, history, and progress review together.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
             <Link href="/tools" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 18px', borderRadius: '10px', background: '#FFD60A', color: '#050507', textDecoration: 'none', fontWeight: 800 }}>
               Explore the training tools

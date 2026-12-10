@@ -37,7 +37,7 @@ Missing one workout is information, not a moral failure. Identify what interrupt
 
 ## Where an app helps and where it does not
 
-A tracker such as Racked can reduce memory and logging friction by saving the session, showing previous performance, and making the next action visible. That supports a routine; it does not independently create motivation, prove adherence, or guarantee muscle growth. Use the app to observe what you actually repeat, not to turn every missed session into a failure score.
+A tracker such as Surpass can reduce memory and logging friction by saving the session, showing previous performance, and making the next action visible. That supports a routine; it does not independently create motivation, prove adherence, or guarantee muscle growth. Use the app to observe what you actually repeat, not to turn every missed session into a failure score.
 
 ## A four-week experiment
 

@@ -16,7 +16,7 @@ export default function NewsletterSignup() {
         WebkitBackgroundClip: 'text',
         WebkitTextFillColor: 'transparent',
       }}>
-        Questions about Racked
+        Questions about Surpass
       </h3>
       <p style={{ color: '#888', marginBottom: '1.5rem' }}>
         Email support. This site does not collect a newsletter list.

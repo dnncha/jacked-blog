@@ -39,8 +39,8 @@ Rotate training phases:
 - Hypertrophy (moderate reps)
 - Peaking (low volume, max intensity)
 
-### 5. Auto-Regulation (The Racked Way)
-Let your performance and effort dictate the next decision. Good recovery may justify a small progression; feeling beat may justify repeating the load or reducing work. [Racked can keep those decisions beside your training history.](/)
+### 5. Auto-Regulation (The Surpass Way)
+Let your performance and effort dictate the next decision. Good recovery may justify a small progression; feeling beat may justify repeating the load or reducing work. [Surpass can keep those decisions beside your training history.](/)
 
 ## The Problem with Traditional Programs
 

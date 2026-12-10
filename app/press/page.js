@@ -2,30 +2,30 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Press and Creator Kit',
-  description: 'Racked product facts, 5.3.0 screenshots, pricing, and CSV import details for editorial and creator coverage.',
+  description: 'Surpass product facts, 5.3.0 screenshots, pricing, and CSV import details for editorial and creator coverage.',
   alternates: { canonical: 'https://jacked.coach/press/' },
   openGraph: {
-    title: 'Racked Press and Creator Kit',
-    description: 'Product facts and downloadable iPhone app screenshots for Racked, an adaptive hypertrophy tracker for iPhone.',
+    title: 'Surpass Press and Creator Kit',
+    description: 'Product facts and downloadable iPhone app screenshots for Surpass, an adaptive hypertrophy tracker for iPhone.',
     url: 'https://jacked.coach/press/',
     images: [{
       url: '/og-image.png',
       width: 1200,
       height: 630,
-      alt: 'Racked workout tracker for iPhone',
+      alt: 'Surpass workout tracker for iPhone',
     }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Racked Press and Creator Kit',
-    description: 'Product facts and downloadable iPhone app screenshots for Racked, an adaptive hypertrophy tracker for iPhone.',
+    title: 'Surpass Press and Creator Kit',
+    description: 'Product facts and downloadable iPhone app screenshots for Surpass, an adaptive hypertrophy tracker for iPhone.',
     images: ['/og-image.png'],
   },
 }
 
 const facts = [
   ['Platform', 'Native iPhone and iPad app (iOS 17+)'],
-  ['Pricing', 'Free unlimited logging & routines; Racked Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
+  ['Pricing', 'Free unlimited logging & routines; Surpass Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
   ['Account & privacy', 'No account required; workout history is stored locally on the iPhone with private iCloud sync'],
   ['Progression', '9 progression models including Adaptive, Double Progression, RIR-Based, and Wave Loading'],
   ['Workout flow', 'Inline plate math, optional RIR, Lock Screen timer (music-safe), Gym Profiles, and Time-Crunch'],
@@ -37,37 +37,37 @@ const screens = [
     title: 'Exact weight to beat',
     copy: 'Previous set and today’s adaptive target sit side-by-side with plain-English rationale.',
     image: '/marketing/screens/surpass-01-960.webp',
-    imageAlt: 'Racked App Store screenshot showing next-set targets beside last time',
+    imageAlt: 'Surpass App Store screenshot showing next-set targets beside last time',
   },
   {
     title: 'Built for gym speed',
     copy: 'Custom keypad with inline per-side bar plates, +5/-5 bumps, and kg/lb switching.',
     image: '/marketing/screens/surpass-02-960.webp',
-    imageAlt: 'Racked App Store screenshot showing the fast set keypad with live plate calculator',
+    imageAlt: 'Surpass App Store screenshot showing the fast set keypad with live plate calculator',
   },
   {
     title: 'Weekly muscle coverage',
     copy: 'Front and back weekly muscle map with priority hard-set tracking and one-tap deloads.',
     image: '/marketing/screens/surpass-03-960.webp',
-    imageAlt: 'Racked App Store screenshot showing the weekly muscle coverage map',
+    imageAlt: 'Surpass App Store screenshot showing the weekly muscle coverage map',
   },
   {
     title: 'Today & Gym Profiles',
     copy: 'Walk into the gym with Today organized by equipment profile and available time.',
     image: '/marketing/screens/surpass-04-960.webp',
-    imageAlt: 'Racked App Store screenshot of the Today screen with Gym Profile and Push A split',
+    imageAlt: 'Surpass App Store screenshot of the Today screen with Gym Profile and Push A split',
   },
   {
     title: 'Strength progression',
     copy: 'Estimated 1RM trends and Rep & Load Ladders over multi-week training blocks.',
     image: '/marketing/screens/surpass-05-960.webp',
-    imageAlt: 'Racked App Store screenshot showing Estimated 1RM chart and Rep & Load Ladder',
+    imageAlt: 'Surpass App Store screenshot showing Estimated 1RM chart and Rep & Load Ladder',
   },
   {
     title: 'Switch in 60 seconds',
     copy: 'Local CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
     image: '/marketing/screens/surpass-06-960.webp',
-    imageAlt: 'Racked App Store screenshot of 5-app CSV import',
+    imageAlt: 'Surpass App Store screenshot of 5-app CSV import',
   },
 ]
 
@@ -93,7 +93,7 @@ export default function PressPage() {
           Get stronger. Every session.
         </h1>
         <p style={{ maxWidth: '720px', margin: '0 0 28px', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 2vw, 1.24rem)', lineHeight: 1.65 }}>
-          Racked is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built by Donncha O&apos;Toole with local-first iCloud sync and zero mandatory accounts.
+          Surpass is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built by Donncha O&apos;Toole with local-first iCloud sync and zero mandatory accounts.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '56px' }}>
           <a
@@ -103,7 +103,7 @@ export default function PressPage() {
             data-global-cta="press_kit_hero"
             data-app-store-placement="press_kit_hero"
             data-copy-version="press_promise_v1"
-            aria-label="Start free with Racked on iPhone"
+            aria-label="Start free with Surpass on iPhone"
             style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}
           >
             Start free on iPhone
@@ -118,7 +118,7 @@ export default function PressPage() {
             <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Hero product screen</p>
             <h2 id="product-footage" style={{ margin: '0 0 14px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>High-resolution captures, ready to share.</h2>
             <p style={{ margin: '0 0 24px', color: '#A8B3C2', lineHeight: 1.68 }}>
-              These captures come directly from the Racked 5.3.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and 5-app CSV import.
+              These captures come directly from the Surpass 5.3.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and 5-app CSV import.
             </p>
             <a
               href="/marketing/screens/surpass-01-960.webp"
@@ -130,7 +130,7 @@ export default function PressPage() {
           </div>
           <img
             src="/marketing/screens/surpass-web-01-640.webp"
-            alt="Racked iPhone workout log showing adaptive target and previous set"
+            alt="Surpass iPhone workout log showing adaptive target and previous set"
             style={{ display: 'block', width: 'min(100%, 350px)', margin: '0 auto', borderRadius: '26px', border: '1px solid #2A2E38', background: '#0A0C10' }}
           />
         </section>
@@ -177,7 +177,7 @@ export default function PressPage() {
         <section aria-labelledby="usage-notes" style={{ padding: 'clamp(24px, 5vw, 38px)', background: '#12141A', border: '1px solid #2A2E38', color: '#F2F4F8', borderRadius: '18px' }}>
           <h2 id="usage-notes" style={{ margin: '0 0 12px', fontSize: 'clamp(1.6rem, 3.2vw, 2.3rem)', lineHeight: 1.1 }}>Editorial notes</h2>
           <p style={{ margin: '0 0 12px', color: '#A8B3C2', lineHeight: 1.68 }}>
-            The screenshots use prepared demo data and may be cropped or captioned for editorial coverage. Racked records user-entered training data; it does not provide form coaching from video or guarantee strength or muscle gain.
+            The screenshots use prepared demo data and may be cropped or captioned for editorial coverage. Surpass records user-entered training data; it does not provide form coaching from video or guarantee strength or muscle gain.
           </p>
           <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.68 }}>
             For interviews, reviewer access, or written responses, reach out via <a href="mailto:support@jacked.coach" style={{ color: '#FFD60A' }}>support@jacked.coach</a>.

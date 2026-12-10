@@ -45,7 +45,7 @@ export default function ProgramsIndex() {
           <h1>Pick a plan. Then beat it every week.</h1>
           <p>
             Complete gym programs with every exercise, set, rep range, effort target, and rest time written out. Read them here, or open
-            one in Racked on your iPhone and start logging today.
+            one in Surpass on your iPhone and start logging today.
           </p>
         </div>
         <div className="lib-cta">

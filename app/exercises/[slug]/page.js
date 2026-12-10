@@ -243,7 +243,7 @@ export default async function ExercisePage({ params }) {
           <div>
             <h2>Sets, reps, and progression</h2>
             <p>
-              Racked starts the {exercise.name.toLowerCase()} at {exercise.repMin}–{exercise.repMax} reps with about {rirPhrase}.
+              Surpass starts the {exercise.name.toLowerCase()} at {exercise.repMin}–{exercise.repMax} reps with about {rirPhrase}.
               {exercise.isCompound ? ' As a compound lift it usually belongs early in the session, when you are fresh.' : ' As an isolation exercise it fits well after your main compound lifts.'}
             </p>
             {guide && <p>{guide.progression}</p>}
@@ -258,7 +258,7 @@ export default async function ExercisePage({ params }) {
               <span aria-hidden="true">·</span>
               <span>{incrementText}</span>
             </div>
-            <p>Racked shows what you lifted last time beside a target for this set, and adjusts it from your reps and RIR. Free on iPhone, no account needed.</p>
+            <p>Surpass shows what you lifted last time beside a target for this set, and adjusts it from your reps and RIR. Free on iPhone, no account needed.</p>
             <div className="lib-actions">
               <a
                 className="lib-button lib-button-primary"
@@ -268,7 +268,7 @@ export default async function ExercisePage({ params }) {
                 data-global-cta={`exercise_${exercise.id}`}
                 data-app-store-placement="exercise_progression"
               >
-                Track it free in Racked
+                Track it free in Surpass
               </a>
             </div>
           </div>

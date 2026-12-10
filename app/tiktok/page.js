@@ -1,7 +1,7 @@
 import TikTokLandingClient from './TikTokLandingClient'
 
 export const metadata = {
-  title: 'Racked for iPhone | Get Bigger On Purpose',
+  title: 'Surpass for iPhone | Get Bigger On Purpose',
   description: 'Build the body people notice with a focused iPhone training system for clear sessions, honest progress evidence, and no account required.',
   alternates: {
     canonical: 'https://jacked.coach/tiktok/',
@@ -11,15 +11,15 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: 'Racked for iPhone | Get Bigger On Purpose',
-    description: 'Choose what you want to change. Racked turns it into today\'s clear session, then keeps the work and the evidence close together.',
+    title: 'Surpass for iPhone | Get Bigger On Purpose',
+    description: 'Choose what you want to change. Surpass turns it into today\'s clear session, then keeps the work and the evidence close together.',
     url: 'https://jacked.coach/tiktok/',
     images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Racked for iPhone | Get Bigger On Purpose',
-    description: 'Choose what you want to change. Racked turns it into today\'s clear session, then keeps the work and the evidence close together.',
+    title: 'Surpass for iPhone | Get Bigger On Purpose',
+    description: 'Choose what you want to change. Surpass turns it into today\'s clear session, then keeps the work and the evidence close together.',
     images: ['/og-image.png'],
   },
 }

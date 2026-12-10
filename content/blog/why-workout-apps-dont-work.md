@@ -47,9 +47,9 @@ Look for apps that:
 
 Muscle growth requires 10-20 sets per muscle per week. Generic apps can't tell you if you're hitting that. The good ones track it automatically.
 
-## The Racked Difference
+## The Surpass Difference
 
-Racked was built to solve these exact problems:
+Surpass was built to solve these exact problems:
 
 - **Auto-progression**: The app can suggest a next load from the performance you record.
 - **Training context**: Recent results, effort, rest, and weekly volume stay visible while you train.
@@ -65,7 +65,7 @@ Generic apps: Free or $5/month
 - Plateau within weeks
 - No support
 
-Racked: a focused iPhone workflow
+Surpass: a focused iPhone workflow
 - Progression suggestions
 - Training context and volume review
 - History you can use in the next session
@@ -74,7 +74,7 @@ Start free on iPhone. See what actual programming looks like.
 
 ## Related reading
 
-- [Strong to Racked Import Guide: Check Your CSV Before Switching Apps](/import-strong/)
+- [Strong to Surpass Import Guide: Check Your CSV Before Switching Apps](/import-strong/)
 - [Best Workout App for Hypertrophy: Features That Actually Matter](/hypertrophy-app/)
 
 ## Applying this article

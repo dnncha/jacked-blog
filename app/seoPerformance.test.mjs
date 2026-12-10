@@ -38,7 +38,7 @@ assert.ok(!layout.includes("'@type': 'FAQPage'"), 'FAQ schema must not be inject
 assert.ok(!layout.includes("'@type': 'MobileApplication'"), 'MobileApplication JSON-LD should live on the homepage, not in global layout')
 assert.ok(!layout.includes("'@type': 'Organization'"), 'Organization JSON-LD should not duplicate on every utility/404 page')
 assert.ok(layout.includes("color: '#A8B3C2'") || layout.includes("color: '#808A99'"), 'footer text should meet contrast on dark graphite background')
-assert.ok(layout.includes('Racked — Adaptive Strength & Hypertrophy Instrument for iPhone'), 'site title should match the current Racked positioning')
+assert.ok(layout.includes('Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone'), 'site title should match the current Surpass positioning')
 assert.ok(layout.includes('/favicon.ico'), 'sitewide icon links should use the shipped favicon')
 assert.ok(nextConfig.includes("value: 'jacked-blog.vercel.app'"), 'legacy Vercel host should keep its canonical redirect')
 assert.ok(nextConfig.includes("destination: 'https://jacked.coach/:path*'"), 'legacy Vercel redirect should preserve the requested path')
@@ -81,7 +81,7 @@ assert.ok(!exercisesPage.includes("'@type': 'HowTo'"), 'exercise pages must not 
 assert.ok(robots.includes('Disallow: /proof/'), 'robots.txt should block private proof receipts')
 assert.ok(llms.includes('jacked.coach/muscles/'), 'llms.txt should document key training directories')
 
-assert.ok(notFound.includes("title: { absolute: 'Page not found | Racked' }"), '404 responses should not inherit the homepage title')
+assert.ok(notFound.includes("title: { absolute: 'Page not found | Surpass' }"), '404 responses should not inherit the homepage title')
 assert.ok(notFound.includes('data-global-cta="404_store"'), '404 should provide a measurable App Store recovery CTA')
 assert.ok(progressArticle.includes('/blog/anabolic-resistance-older-adults-2026'), 'internal article links should resolve to the current anabolic-resistance slug')
 assert.ok(seoAudit.includes("url.pathname.startsWith('/cdn-cgi/')"), 'SEO audit should ignore Cloudflare email-protection shims')
@@ -89,7 +89,7 @@ assert.ok(seoAudit.includes('non-html content-type='), 'SEO audit should keep im
 assert.ok(seoAudit.includes('hasRedirect'), 'SEO audit should classify redirect chains as redirects rather than merge findings')
 
 assert.ok(rpAlternatives.includes('title: "Alternatives to RP Hypertrophy App (2026): Best Options for Serious Lifters"'), 'target article should keep exact-match RP alternatives title')
-assert.ok(rpAlternatives.includes('rankingItems: "Racked|Best overall alternative'), 'target article should keep ranked alternatives input data')
+assert.ok(rpAlternatives.includes('rankingItems: "Surpass|Best overall alternative'), 'target article should keep ranked alternatives input data')
 assert.ok(rpAlternatives.includes('RepLog|Best for lifters who want a lightweight RP alternative'), 'target article should cover RepLog as a direct SERP competitor')
 assert.ok(rpAlternatives.includes('[Best hypertrophy app for iOS](/blog/best-hypertrophy-app-ios-review)'), 'target article should link into the hypertrophy app cluster')
 assert.ok(rankingIosArticle.includes('[alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app)'), 'already-ranking iOS article should pass exact-query relevance to the RP alternatives page')

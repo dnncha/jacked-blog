@@ -4,32 +4,32 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Hevy Alternative for iPhone',
-  description: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Racked on iPhone. Free unlimited routines, zero account wall, and clear next-set targets.',
+  description: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Surpass on iPhone. Free unlimited routines, zero account wall, and clear next-set targets.',
   alternates: { canonical: 'https://jacked.coach/hevy-alternative/' },
   openGraph: {
-    title: 'Bring Your Workout History to Racked',
-    description: 'Review a Hevy, Strong, or FitNotes CSV before importing workout history into Racked on iPhone.',
+    title: 'Bring Your Workout History to Surpass',
+    description: 'Review a Hevy, Strong, or FitNotes CSV before importing workout history into Surpass on iPhone.',
     url: 'https://jacked.coach/hevy-alternative/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Bring your training history to Racked from Hevy, Strong, or FitNotes' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Bring your training history to Surpass from Hevy, Strong, or FitNotes' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bring Your Workout History to Racked',
-    description: 'Review a supported workout CSV before importing it into Racked on iPhone.',
+    title: 'Bring Your Workout History to Surpass',
+    description: 'Review a supported workout CSV before importing it into Surpass on iPhone.',
     images: ['/og-image.png'],
   },
 }
 
 const benefits = [
-  { title: 'Check the file before anything is saved', copy: 'Racked validates the CSV and shows a preview first. You choose whether to continue with the import.' },
-  { title: 'Keep useful training context', copy: 'Bring sessions, exercises, sets, notes, and history that Racked can use for lift stats, PRs, and weekly volume.' },
-  { title: 'Continue without creating an account', copy: 'The import uses a CSV file you select on your iPhone. Racked never asks for your Hevy, Strong, FitNotes, JEFIT, or Boostcamp password.' },
+  { title: 'Check the file before anything is saved', copy: 'Surpass validates the CSV and shows a preview first. You choose whether to continue with the import.' },
+  { title: 'Keep useful training context', copy: 'Bring sessions, exercises, sets, notes, and history that Surpass can use for lift stats, PRs, and weekly volume.' },
+  { title: 'Continue without creating an account', copy: 'The import uses a CSV file you select on your iPhone. Surpass never asks for your Hevy, Strong, FitNotes, JEFIT, or Boostcamp password.' },
 ]
 
 const steps = [
-  { title: 'Export your workout CSV', copy: 'Choose Hevy, Strong, FitNotes, JEFIT, or Boostcamp in Racked and follow the source-specific export instruction shown on screen.' },
+  { title: 'Export your workout CSV', copy: 'Choose Hevy, Strong, FitNotes, JEFIT, or Boostcamp in Surpass and follow the source-specific export instruction shown on screen.' },
   { title: 'Review and map the history', copy: 'Check the date range and workout counts, then review exercise matches. Unmatched exercises can remain custom.' },
-  { title: 'Confirm the import', copy: 'Racked adds the selected history only after confirmation. Imported data can be removed separately later.' },
+  { title: 'Confirm the import', copy: 'Surpass adds the selected history only after confirmation. Imported data can be removed separately later.' },
 ]
 
 const comparison = [
@@ -39,38 +39,38 @@ const comparison = [
 ]
 
 const faqs = [
-  { question: 'Can Racked import Hevy workout history?', answer: 'Yes. In Hevy, export the workout CSV from Settings, then select Hevy on the Racked import screen. Racked checks the file and shows a preview before saving anything.' },
-  { question: 'Can Racked import Strong, FitNotes, JEFIT, or Boostcamp too?', answer: 'Yes. Racked supports CSV imports from Hevy, Strong, FitNotes, JEFIT, and Boostcamp directly on device with a full preview before anything is saved.' },
-  { question: 'Does Racked connect to my existing account?', answer: 'No. The import uses a CSV file you select on your iPhone. Racked does not request credentials for any external tracker.' },
-  { question: 'What happens to exercises Racked does not recognize?', answer: 'You can review exercise matches before importing. Unmatched exercises can be imported as custom movements and mapped later.' },
-  { question: 'Can I remove imported data?', answer: 'Yes. Racked can remove imported sessions, templates, strength points, weekly volume, and imported measurements while leaving manually logged workouts untouched.' },
+  { question: 'Can Surpass import Hevy workout history?', answer: 'Yes. In Hevy, export the workout CSV from Settings, then select Hevy on the Surpass import screen. Surpass checks the file and shows a preview before saving anything.' },
+  { question: 'Can Surpass import Strong, FitNotes, JEFIT, or Boostcamp too?', answer: 'Yes. Surpass supports CSV imports from Hevy, Strong, FitNotes, JEFIT, and Boostcamp directly on device with a full preview before anything is saved.' },
+  { question: 'Does Surpass connect to my existing account?', answer: 'No. The import uses a CSV file you select on your iPhone. Surpass does not request credentials for any external tracker.' },
+  { question: 'What happens to exercises Surpass does not recognize?', answer: 'You can review exercise matches before importing. Unmatched exercises can be imported as custom movements and mapped later.' },
+  { question: 'Can I remove imported data?', answer: 'Yes. Surpass can remove imported sessions, templates, strength points, weekly volume, and imported measurements while leaving manually logged workouts untouched.' },
 ]
 
 export default function HevyAlternativePage() {
   return <AcquisitionLanding
     eyebrow="Switch workout trackers without starting over"
     title="Bring your training history with you."
-    intro="Racked imports supported Hevy, Strong, FitNotes, JEFIT, and Boostcamp workout CSVs on iPhone. Review the preview, confirm what is saved, then train with unlimited free routines and clear next-set targets."
+    intro="Surpass imports supported Hevy, Strong, FitNotes, JEFIT, and Boostcamp workout CSVs on iPhone. Review the preview, confirm what is saved, then train with unlimited free routines and clear next-set targets."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_hevy_alternative"
     canonicalPath="/hevy-alternative"
     heroImage="/marketing/screens/surpass-web-01-480.webp"
-    heroImageAlt="Racked screenshot with a next-set target beside what you lifted last time"
+    heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="Switch trackers without rebuilding every workout."
-    benefitsIntro="The import is file-based, reviewable, and separate from workouts you log manually in Racked."
+    benefitsIntro="The import is file-based, reviewable, and separate from workouts you log manually in Surpass."
     steps={steps}
     flowTitle="Export, review, then confirm."
     flowIntro="Nothing is added until you inspect the file summary and choose to import it."
     comparison={comparison}
     comparisonTitle="Your old log can stay useful."
-    comparisonIntro="Racked turns supported CSV history into training context instead of an archive you have to search manually."
+    comparisonIntro="Surpass turns supported CSV history into training context instead of an archive you have to search manually."
     comparisonLabel="Starting over and importing workout history comparison"
     faqs={faqs}
     faqTitle="Questions before moving workout history."
     related={[
-      ['/surpass-vs-hevy', 'Racked vs Hevy compared'],
+      ['/surpass-vs-hevy', 'Surpass vs Hevy compared'],
       ['/import-workout-history', 'Import workout history guide'],
       ['/import-hevy', 'Import Hevy CSV guide'],
       ['/strong-alternative', 'Strong alternative'],

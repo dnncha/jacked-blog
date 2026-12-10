@@ -293,7 +293,7 @@ export async function generateMetadata({ params }) {
           url: '/og-image.png',
           width: 1200,
           height: 630,
-          alt: `${post.title} | Racked`,
+          alt: `${post.title} | Surpass`,
         },
       ],
     },
@@ -383,7 +383,7 @@ export default async function BlogPost({ params }) {
         },
         publisher: {
           '@type': 'Organization',
-          name: 'Racked',
+          name: 'Surpass',
           logo: {
             '@type': 'ImageObject',
             url: 'https://jacked.coach/icon-512.png',
@@ -426,7 +426,7 @@ export default async function BlogPost({ params }) {
         <>
           <meta httpEquiv="refresh" content={`0;url=/blog/${canonicalSlug}/`} />
           <p style={{ margin: '0 0 1.5rem', padding: '0.85rem 1rem', border: '1px solid #2A2E38', borderRadius: '10px', color: '#FFD60A', background: '#12141A' }}>
-            This article has moved to its current Racked address. <a href={`/blog/${canonicalSlug}/`}>Continue to the updated guide</a>.
+            This article has moved to its current Surpass address. <a href={`/blog/${canonicalSlug}/`}>Continue to the updated guide</a>.
           </p>
         </>
       ) : null}
@@ -662,7 +662,7 @@ export default async function BlogPost({ params }) {
 
       {articleTools.length > 0 && (
         <section className="article-tools">
-          <h2>Use the matching Racked tool</h2>
+          <h2>Use the matching Surpass tool</h2>
           <p>Run the numbers from this topic, then use the result in your next session.</p>
           <div className="article-tool-links">
             {articleTools.map(tool => (

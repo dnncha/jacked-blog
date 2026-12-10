@@ -28,9 +28,9 @@ The best hypertrophy app for iOS should include:
 - Body weight, measurements, and progress-photo context
 - A migration path from old workout logs such as Hevy
 
-Racked is built around that workflow: plan the session, log the set quickly, apply progression guidance, and review the result in Progress.
+Surpass is built around that workflow: plan the session, log the set quickly, apply progression guidance, and review the result in Progress.
 
-If you are specifically comparing [alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app), the main question is whether you want the app to run a full mesocycle or help you execute your own hypertrophy training with less friction. The dedicated RP alternatives guide compares Racked, Mesostrength, Hevy, Strong, RepLog, Liftosaur, Alpha Progression, Fitbod, Dr. Muscle, and spreadsheets by switching reason.
+If you are specifically comparing [alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app), the main question is whether you want the app to run a full mesocycle or help you execute your own hypertrophy training with less friction. The dedicated RP alternatives guide compares Surpass, Mesostrength, Hevy, Strong, RepLog, Liftosaur, Alpha Progression, Fitbod, Dr. Muscle, and spreadsheets by switching reason.
 
 ## What Makes a Hypertrophy App Different?
 
@@ -68,7 +68,7 @@ Progressive overload is not just "add weight every week." A useful app should ac
 - Whether the lift repeated enough times to trust the trend
 - Whether a smaller load jump or rep target is more appropriate
 
-Racked uses the live workout context to surface practical next-load guidance rather than making the user open a spreadsheet.
+Surpass uses the live workout context to surface practical next-load guidance rather than making the user open a spreadsheet.
 
 If you want the underlying progression logic, read how a [progressive overload app](/blog/progressive-overload-app-works) should translate recent performance into the next set.
 
@@ -90,12 +90,12 @@ For hypertrophy, effort context helps distinguish easy volume from hard sets. An
 
 If you are switching from Hevy or another tracker, your old logbook should not become dead data. Imported workouts, routines, measurements, exercise notes, and set-type context help the new app understand where you are starting from.
 
-## Where Racked Fits
+## Where Surpass Fits
 
-Racked is not trying to be a general fitness app for every possible goal. It is focused on hypertrophy training on iPhone.
+Surpass is not trying to be a general fitness app for every possible goal. It is focused on hypertrophy training on iPhone.
 
 For a direct product walkthrough rather than a feature checklist, see the
-[Racked hypertrophy app for iPhone](/hypertrophy-app) page.
+[Surpass hypertrophy app for iPhone](/hypertrophy-app) page.
 
 Current product strengths include:
 

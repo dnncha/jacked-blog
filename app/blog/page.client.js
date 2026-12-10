@@ -12,7 +12,7 @@ const quickHubLinks = [
   ['/muscles', 'Muscle groups'],
   ['/programs', 'Free programs'],
   ['/tools', 'Lifting calculators'],
-  ['/surpass-vs-hevy', 'Racked vs Hevy'],
+  ['/surpass-vs-hevy', 'Surpass vs Hevy'],
   ['/import-workout-history', 'Import 5-app CSV'],
 ]
 
@@ -522,7 +522,7 @@ export default function BlogIndexClient({ allPosts, categories }) {
           <div className="blog-metrics">
             <span>{allPosts.length} guides</span>
             <span>{categories.length} topics</span>
-            <span>Built for Racked lifters</span>
+            <span>Built for Surpass lifters</span>
           </div>
           <div className="blog-hero-actions">
             <a
@@ -549,7 +549,7 @@ export default function BlogIndexClient({ allPosts, categories }) {
             <div>
               <h2>Find the reason behind the next set.</h2>
               <p>
-                Search the Racked library when you want the training logic behind the app: how to progress, when to hold back, what to track, and how to move your history.
+                Search the Surpass library when you want the training logic behind the app: how to progress, when to hold back, what to track, and how to move your history.
               </p>
             </div>
             <span>{allPosts.length} canonical guides</span>
@@ -641,7 +641,7 @@ export default function BlogIndexClient({ allPosts, categories }) {
             <section className="blog-cta">
               <div>
                 <h2>Use the research while you train.</h2>
-                <p>Racked turns RIR, volume, rest timing, imports, and progress history into a faster iPhone workout log.</p>
+                <p>Surpass turns RIR, volume, rest timing, imports, and progress history into a faster iPhone workout log.</p>
               </div>
               <a
                 href={APP_STORE_URL}

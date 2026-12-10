@@ -10,7 +10,7 @@ export const metadata = {
     title: 'Progressive Overload App for iPhone',
     description: 'Turn rep ranges and recent performance into a clearer repeat, add-reps, or add-load decision.',
     url: 'https://jacked.coach/progressive-overload/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked strength training for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass strength training for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,7 +40,7 @@ const comparison = [
 
 const faqs = [
   { question: 'What is double progression?', answer: 'Double progression increases reps within a target range before increasing load. For example, you may build from 6 to 10 reps at one weight, then add load and return to the lower end of the range.' },
-  { question: 'Does Racked Pro automate next-set progression?', answer: 'Yes. Racked Pro unlocks 9 progression systems including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets to put an exact load and rep target beside your last set—while you still choose whether to override or adjust.' },
+  { question: 'Does Surpass Pro automate next-set progression?', answer: 'Yes. Surpass Pro unlocks 9 progression systems including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets to put an exact load and rep target beside your last set—while you still choose whether to override or adjust.' },
   { question: 'Do I have to rate RIR on every set?', answer: 'No. Weight and reps drive progression automatically; optional RIR chips live inside the keypad if you want effort-based auto-regulation.' },
   { question: 'Is progressive overload only about adding weight?', answer: 'No. Adding reps, improving execution within the same target, and managing weekly training volume can all be part of a progression plan.' },
 ]
@@ -49,12 +49,12 @@ export default function ProgressiveOverloadPage() {
   return <AcquisitionLanding
     eyebrow="Progressive overload app for iPhone"
     title="Progress every lift without guessing."
-    intro="Racked keeps your rep range, recent result, optional RIR, and weekly hard-set targets right inside the active set so the next weight to beat is obvious."
+    intro="Surpass keeps your rep range, recent result, optional RIR, and weekly hard-set targets right inside the active set so the next weight to beat is obvious."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_progressive_overload"
     canonicalPath="/progressive-overload"
     heroImage="/marketing/screens/surpass-web-01-480.webp"
-    heroImageAlt="Racked screenshot with a next-set target beside what you lifted last time"
+    heroImageAlt="Surpass screenshot with a next-set target beside what you lifted last time"
     heroPresentation="screen"
     benefits={benefits}
     steps={steps}

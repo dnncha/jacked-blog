@@ -246,7 +246,7 @@ assert.equal(strongImport.ready, true)
 assert.equal(strongImport.workouts, 2)
 assert.equal(strongImport.sets, 3)
 assert.equal(strongImport.exercises, 2)
-assert.match(strongImport.nextAction, /Racked/i)
+assert.match(strongImport.nextAction, /Surpass/i)
 
 const fitNotesImport = calculateFitNotesImportPreview(`Date,Exercise,Category,Weight (kg),Weight (lbs),Reps,Distance,Distance Unit,Time,Notes,Kind
 2026-01-06,Bench Press,Chest,100,,5,,,,Paused reps,wr

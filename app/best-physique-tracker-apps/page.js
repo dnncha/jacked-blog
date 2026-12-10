@@ -3,8 +3,8 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_best_physique_tracker_apps&mt=8'
 
 export const metadata = {
-  title: { absolute: 'Best Physique Tracker Apps (2026) | Racked' },
-  description: 'Physique and hypertrophy tracker apps compared: Racked, HyperBody, GainFrame, Rate My Physique, PhysiqueAI, ZOZOFIT, Hevy, and RP Hypertrophy.',
+  title: { absolute: 'Best Physique Tracker Apps (2026) | Surpass' },
+  description: 'Physique and hypertrophy tracker apps compared: Surpass, HyperBody, GainFrame, Rate My Physique, PhysiqueAI, ZOZOFIT, Hevy, and RP Hypertrophy.',
   alternates: { canonical: 'https://jacked.coach/best-physique-tracker-apps/' },
   openGraph: {
     title: 'Best physique tracker apps in 2026',
@@ -33,7 +33,7 @@ const steps = [
 ]
 
 const comparison = [
-  ['Racked (our app)', 'Pick the muscle you want people to notice, get a training block for it with a weight and rep target on every set, and check it with matched private photos.', 'No body-fat estimate or physique score, by design. Available on iPhone, not Android.'],
+  ['Surpass (our app)', 'Pick the muscle you want people to notice, get a training block for it with a weight and rep target on every set, and check it with matched private photos.', 'No body-fat estimate or physique score, by design. Available on iPhone, not Android.'],
   ['HyperBody', 'Upload 5 photos; it maps muscle groups, scores weak points and builds a plan that updates weekly, with a re-scan every 30 days. First scan free.', 'The plan starts from a photo score, and photo scores can shift with light, pump and pose.'],
   ['GainFrame', 'Side-by-side check-ins with body-fat estimates, scores for 12 muscle groups, FFMI trends and “Future You” projections. Connects to Hevy and Apple Health.', 'Built around scores and estimates; your workouts are logged in another app.'],
   ['Rate My Physique', 'An estimated body-fat percentage and physique rating from a photo, plus an AI image of your “future physique”.', 'A rating and a picture, not a training plan.'],
@@ -59,20 +59,20 @@ const faqs = [
   { question: 'What is a physique tracker app?', answer: 'An app that helps you see how your body is changing, usually with photos, scans or measurements. Some add a score or body-fat estimate; a few also plan the training that is meant to cause the change.' },
   { question: 'Are AI physique scores accurate?', answer: 'Most apps do not publish how their scores were validated, and an estimate from one photo can move with light, pump and pose. Apple’s App Review Guidelines (1.4.1) ask apps that make health measurements to show their accuracy. Treat a score as a rough guide, and trust photos you took the same way over time.' },
   { question: 'Which physique tracker is best for building muscle?', answer: 'One that connects the photo to the training. If you want an app to tell you which muscle to grow and plan the weekly sets for it, pick one with a plan. If you only want measurements, a scanner such as ZOZOFIT does that well.' },
-  { question: 'Is rating your physique bad for you?', answer: 'Researchers have raised concerns that constant rating can feed body-image worries, especially in young men. If scores make training feel worse, choose an app that does not give them. Racked compares you only with your own past check-ins.' },
-  { question: 'What does Racked cost?', answer: 'Logging, unlimited routines, history, and 5-app CSV import are free. Racked Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime.' },
+  { question: 'Is rating your physique bad for you?', answer: 'Researchers have raised concerns that constant rating can feed body-image worries, especially in young men. If scores make training feel worse, choose an app that does not give them. Surpass compares you only with your own past check-ins.' },
+  { question: 'What does Surpass cost?', answer: 'Logging, unlimited routines, history, and 5-app CSV import are free. Surpass Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime.' },
 ]
 
 export default function BestPhysiqueTrackerAppsPage() {
   return <AcquisitionLanding
     eyebrow="Best physique tracker apps, 2026"
     title="A score is not a plan."
-    intro="We compared eight apps people use to track their physique. Scanners and raters tell you where you are. Loggers record the work. Racked is built to join the two: pick the muscle you want people to notice, train a block for it, and check it with private photos."
+    intro="We compared eight apps people use to track their physique. Scanners and raters tell you where you are. Loggers record the work. Surpass is built to join the two: pick the muscle you want people to notice, train a block for it, and check it with private photos."
     campaignUrl={APP_STORE_URL}
     campaignKey="seo_best_physique_tracker_apps"
     canonicalPath="/best-physique-tracker-apps"
     heroImage="/marketing/screens/surpass-web-05-480.webp"
-    heroImageAlt="Racked Estimated 1RM trend and Rep & Load Ladder screen for Barbell Row"
+    heroImageAlt="Surpass Estimated 1RM trend and Rep & Load Ladder screen for Barbell Row"
     heroPresentation="screen"
     benefits={benefits}
     benefitsTitle="What to look for in a physique tracker."
@@ -82,7 +82,7 @@ export default function BestPhysiqueTrackerAppsPage() {
     flowIntro="Whatever app you use, the photo routine decides whether a comparison means anything."
     comparison={comparison}
     comparisonTitle="Eight physique apps, compared."
-    comparisonIntro="Racked is our app, so it is listed first. Every other row describes what that app says it does."
+    comparisonIntro="Surpass is our app, so it is listed first. Every other row describes what that app says it does."
     comparisonLabel="Physique tracker apps comparison"
     comparisonMomentLabel="App"
     comparisonLeftLabel="What it gives you"
@@ -92,8 +92,8 @@ export default function BestPhysiqueTrackerAppsPage() {
     faqs={faqs}
     faqTitle="Questions about physique tracker apps."
     related={[
-      ['/surpass-vs-hevy', 'Racked vs Hevy'],
-      ['/surpass-vs-fitbod', 'Racked vs Fitbod'],
+      ['/surpass-vs-hevy', 'Surpass vs Hevy'],
+      ['/surpass-vs-fitbod', 'Surpass vs Fitbod'],
       ['/bigger-arms', 'Bigger arms'],
       ['/wider-shoulders', 'Wider shoulders'],
       ['/bigger-chest', 'More chest'],

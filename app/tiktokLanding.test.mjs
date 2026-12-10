@@ -21,7 +21,7 @@ for (const phrase of [
   'Free to download',
   'No account required',
   'Requires iOS 17 or later',
-  'Real Racked interface. Prepared session preview.',
+  'Real Surpass interface. Prepared session preview.',
 ]) {
   assert.ok(all.includes(phrase), `TikTok landing path should contain: ${phrase}`)
 }

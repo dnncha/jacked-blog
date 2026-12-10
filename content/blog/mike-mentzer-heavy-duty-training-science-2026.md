@@ -62,7 +62,7 @@ It is a weaker fit when every session becomes a maximal effort, when you need lo
 
 Mike Mentzer's useful contribution was to challenge the assumption that more gym time automatically means better training. The modern takeaway is more measured: use the smallest repeatable dose that produces progress, then adjust it from your own performance and recovery record.
 
-That is the part an app can help with. Racked keeps loads, reps, targets, and training context together so you can see whether a lower-volume block is actually moving forward. Download Racked and start free on iPhone.
+That is the part an app can help with. Surpass keeps loads, reps, targets, and training context together so you can see whether a lower-volume block is actually moving forward. Download Surpass and start free on iPhone.
 
 ## Related reading
 

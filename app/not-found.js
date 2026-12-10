@@ -1,8 +1,8 @@
 import Link from 'next/link'
 
 export const metadata = {
-  title: { absolute: 'Page not found | Racked' },
-  description: 'Find the Racked workout tracker, training tools, or support you were looking for.',
+  title: { absolute: 'Page not found | Surpass' },
+  description: 'Find the Surpass workout tracker, training tools, or support you were looking for.',
   robots: {
     index: false,
     follow: true,
@@ -23,20 +23,20 @@ export default function NotFound() {
       }}
     >
       <p style={{ margin: 0, color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700, fontFamily: 'var(--font-mono), monospace' }}>
-        Racked / 404
+        Surpass / 404
       </p>
       <h1 style={{ maxWidth: '700px', margin: '14px 0 18px', fontSize: 'clamp(2.8rem, 6.5vw, 5.2rem)', lineHeight: 0.94, letterSpacing: '-0.02em' }}>
         That page missed the set.
       </h1>
       <p style={{ maxWidth: '600px', margin: 0, color: '#A8B3C2', fontSize: '1.08rem', lineHeight: 1.65 }}>
-        The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Racked on iPhone.
+        The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Surpass on iPhone.
       </p>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 30 }}>
         <Link
           href="/"
           style={{ display: 'inline-flex', alignItems: 'center', minHeight: 50, padding: '0 22px', borderRadius: 999, background: '#FFD60A', color: '#050507', fontWeight: 700, textDecoration: 'none' }}
         >
-          Back to Racked
+          Back to Surpass
         </Link>
         <Link
           href="/tools"

@@ -104,11 +104,11 @@ function AppMotion() {
             src="/marketing/screens/surpass-web-01-480.webp"
             width={1080}
             height={2040}
-            alt="Racked workout screen showing next-set target beside what you lifted last time"
+            alt="Surpass workout screen showing next-set target beside what you lifted last time"
           />
         </picture>
       </div>
-      <figcaption>Real Racked interface. Prepared session preview.</figcaption>
+      <figcaption>Real Surpass interface. Prepared session preview.</figcaption>
     </figure>
   )
 }
@@ -145,7 +145,7 @@ export default function TikTokLandingClient() {
         <div className={styles.heroShade} aria-hidden="true" />
         <div className={styles.shell}>
           <div className={styles.brandRow}>
-            <span className={styles.brand}>RACKED</span>
+            <span className={styles.brand}>SURPASS</span>
             <span className={styles.platform}>Built for iPhone</span>
           </div>
 
@@ -154,12 +154,12 @@ export default function TikTokLandingClient() {
               <p className={styles.kicker}>For lifters who train like the next set matters</p>
               <h1>Get stronger. Every session.</h1>
               <p className={styles.lede}>
-                Choose what you want to change. Racked turns it into today&apos;s clear session, then keeps
+                Choose what you want to change. Surpass turns it into today&apos;s clear session, then keeps
                 the work and the evidence close together.
               </p>
 
               <div ref={heroCtaRef} className={styles.actions}>
-                <AppStoreLink placement="hero">Get Racked on the App Store</AppStoreLink>
+                <AppStoreLink placement="hero">Get Surpass on the App Store</AppStoreLink>
                 <a className={styles.motionLink} href="#real-app" onClick={() => track('tiktok_landing_motion_link')}>
                   See the real app work
                 </a>
@@ -198,15 +198,15 @@ export default function TikTokLandingClient() {
             <h2>Know the work. Log the work. Earn the next target.</h2>
             <p>
               Bring compatible CSV history from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, or start
-              with a ready-made split. Racked keeps targets, plates, rest timing, and progression in one place.
+              with a ready-made split. Surpass keeps targets, plates, rest timing, and progression in one place.
             </p>
-            <AppStoreLink placement="final">Try Racked on your next workout</AppStoreLink>
+            <AppStoreLink placement="final">Try Surpass on your next workout</AppStoreLink>
           </div>
         </div>
       </section>
 
       <div className={`${styles.mobileDock} ${showMobileDock ? styles.mobileDockVisible : ''}`}>
-        <AppStoreLink placement="sticky">Get Racked for iPhone</AppStoreLink>
+        <AppStoreLink placement="sticky">Get Surpass for iPhone</AppStoreLink>
       </div>
     </div>
   )

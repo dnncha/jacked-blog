@@ -28,20 +28,20 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata = {
   metadataBase: new URL('https://jacked.coach'),
   title: {
-    default: 'Racked — Adaptive Strength & Hypertrophy Instrument for iPhone',
-    template: '%s | Racked',
+    default: 'Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone',
+    template: '%s | Surpass',
   },
   description:
     'Get stronger. Every session. Every set adapts to beat your last with 9 deterministic progression models, live plate math, muscle coverage, and 5-app CSV import.',
   authors: [{ name: "Donncha O'Toole", url: 'https://jacked.coach/about/' }],
   creator: "Donncha O'Toole",
-  publisher: 'Racked',
+  publisher: 'Surpass',
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: 'https://jacked.coach',
-    siteName: 'Racked',
-    title: 'Racked — Get stronger. Every session.',
+    siteName: 'Surpass',
+    title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. Free unlimited iPhone strength logging with zero account wall, live bar plate math, muscle map, and 5-app CSV import.',
     images: [
@@ -49,13 +49,13 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Racked adaptive strength and hypertrophy instrument for iPhone',
+        alt: 'Surpass adaptive strength and hypertrophy instrument for iPhone',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Racked — Get stronger. Every session.',
+    title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. Free unlimited iPhone strength logging with zero account wall, live bar plate math, muscle map, and 5-app CSV import.',
     images: ['/og-image.png'],
@@ -82,7 +82,7 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
         <link rel="manifest" href="/manifest.json" />
-        <link rel="alternate" type="application/rss+xml" title="Racked training library RSS feed" href="/feed.xml" />
+        <link rel="alternate" type="application/rss+xml" title="Surpass training library RSS feed" href="/feed.xml" />
         <meta name="apple-itunes-app" content="app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8" />
       </head>
       <body>
@@ -93,15 +93,15 @@ export default function RootLayout({ children }) {
         <Script src="/surpass-analytics.js" strategy="lazyOnload" />
         <header className="site-header">
           <nav className="site-header-nav" aria-label="Primary navigation">
-            <Link href="/" className="site-header-logo" aria-label="Racked home">
+            <Link href="/" className="site-header-logo" aria-label="Surpass home">
               <img
-                src="/racked-mark.svg"
+                src="/surpass-icon.png"
                 alt=""
                 width="24"
                 height="24"
                 className="site-header-mark"
               />
-              <span>RACKED</span>
+              <span>SURPASS</span>
             </Link>
             <div className="site-header-links site-header-desktop-links">
               <Link href="/#hiw" className="site-header-link" data-nav-section="how_it_works">
@@ -124,7 +124,7 @@ export default function RootLayout({ children }) {
                 href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Download Racked on iPhone"
+                aria-label="Download Surpass on iPhone"
                 className="site-header-cta site-header-cta-desktop"
                 data-global-cta="header"
                 data-app-store-placement="header"
@@ -138,7 +138,7 @@ export default function RootLayout({ children }) {
                 href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Download Racked on iPhone"
+                aria-label="Download Surpass on iPhone"
                 className="site-header-cta site-header-cta-mobile"
                 data-global-cta="header_mobile"
                 data-app-store-placement="header_mobile"
@@ -192,13 +192,13 @@ export default function RootLayout({ children }) {
             <div className="site-footer-top">
               <Link href="/" className="site-footer-brand">
                 <img
-                  src="/racked-mark.svg"
+                  src="/surpass-icon.png"
                   alt=""
                   width="22"
                   height="22"
                   className="site-header-mark"
                 />
-                <span>RACKED</span>
+                <span>SURPASS</span>
               </Link>
               <p className="site-footer-tagline">
                 Get stronger. Every session. Every set adapts to beat your last.
@@ -224,7 +224,7 @@ export default function RootLayout({ children }) {
                 Import CSV
               </Link>
               <Link href="/surpass-vs-hevy" className="site-footer-link">
-                Racked vs Hevy
+                Surpass vs Hevy
               </Link>
               <Link href="/hevy-alternative" className="site-footer-link">
                 Hevy alternative
@@ -263,7 +263,7 @@ export default function RootLayout({ children }) {
                 Terms
               </Link>
             </div>
-            <p className="site-footer-copy">© 2026 Racked. Adaptive strength &amp; hypertrophy instrument for iPhone.</p>
+            <p className="site-footer-copy">© 2026 Surpass. Adaptive strength &amp; hypertrophy instrument for iPhone.</p>
           </div>
         </footer>
       </body>

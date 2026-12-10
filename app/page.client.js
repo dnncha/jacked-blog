@@ -240,7 +240,7 @@ const WALKTHROUGH_STEPS = [
     metric: '25 / 32 WEEKLY SETS',
     title: 'Open today’s split with targets queued',
     copy: 'Switch Gym Profiles, trigger Short on Time when the floor is packed, check muscle readiness bars, and launch Push A in one tap.',
-    alt: 'Racked Today screen showing weekly muscle progress bars, Gym Profile switcher, and Push A session ready to start',
+    alt: 'Surpass Today screen showing weekly muscle progress bars, Gym Profile switcher, and Push A session ready to start',
   },
   {
     index: '02',
@@ -249,7 +249,7 @@ const WALKTHROUGH_STEPS = [
     metric: '195 × 9 → 200 × 9',
     title: 'Exact target beside last time, zero clutter',
     copy: 'Every set sits in high-contrast Signal Yellow with the live color-coded bar stack right in the header and one-tap completion.',
-    alt: 'Racked active workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9 with Adaptive progression badge',
+    alt: 'Surpass active workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9 with Adaptive progression badge',
   },
   {
     index: '03',
@@ -258,7 +258,7 @@ const WALKTHROUGH_STEPS = [
     metric: '45 + 25 + 5 + 2.5 / SIDE',
     title: 'Color-coded barbell sleeve in one tap',
     copy: 'See exact plates per side for your gym’s bar and plate inventory, bump +5 / -5 lb, and keep Spotify or Apple Music playing uninterrupted.',
-    alt: 'Racked interactive Plate Calculator showing 200 lb loaded as 45 + 25 + 5 + 2.5 per side on a color-coded barbell sleeve',
+    alt: 'Surpass interactive Plate Calculator showing 200 lb loaded as 45 + 25 + 5 + 2.5 per side on a color-coded barbell sleeve',
   },
   {
     index: '04',
@@ -267,7 +267,7 @@ const WALKTHROUGH_STEPS = [
     metric: '1000 SCORE · APEX',
     title: 'Strength tier, streak, and moving-forward receipts',
     copy: 'Watch every lift moving forward (+5 lb, +10 lb, +1 rep), track 12-week volume benchmarks, and audit weekly coverage across 14 muscles.',
-    alt: 'Racked History screen showing 1000 Apex strength score ring, 9-week streak, 17 lifts moving forward, and per-lift gains',
+    alt: 'Surpass History screen showing 1000 Apex strength score ring, 9-week streak, 17 lifts moving forward, and per-lift gains',
   },
 ]
 
@@ -305,7 +305,7 @@ const MANIFESTO_PILLARS = [
   },
   {
     title: 'Zero account wall.',
-    copy: 'Open Racked and log set one immediately. History lives on your iPhone and syncs privately through your own iCloud.',
+    copy: 'Open Surpass and log set one immediately. History lives on your iPhone and syncs privately through your own iCloud.',
   },
   {
     title: 'Zero routine caps.',
@@ -332,9 +332,9 @@ const PRO_CAPABILITIES = [
 
 const FAQS = [
   {
-    question: 'What is free vs Racked Pro?',
+    question: 'What is free vs Surpass Pro?',
     answer:
-      'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Racked Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unlocks Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
+      'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unlocks Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
   },
   {
     question: 'Is this another bolt-on AI workout generator?',
@@ -352,7 +352,7 @@ const FAQS = [
       'No. Weight and reps drive progression automatically. Optional RIR chips sit right inside the keypad whenever you want tighter autoregulation.',
   },
   {
-    question: 'Does Racked require creating an account?',
+    question: 'Does Surpass require creating an account?',
     answer:
       'No. Your training history stays on your iPhone and syncs privately through your personal iCloud account.',
   },
@@ -366,7 +366,7 @@ const FAQS = [
 const CURATED_LINKS = [
   ['/research', 'Surpass Research Lab'],
   ['/methodology', 'Progression methodology'],
-  ['/surpass-vs-hevy', 'Racked vs Hevy'],
+  ['/surpass-vs-hevy', 'Surpass vs Hevy'],
   ['/hevy-alternative', 'Hevy alternative'],
   ['/import-workout-history', 'Import 5-app CSV'],
   ['/tools', 'Free lifting calculators'],
@@ -563,7 +563,7 @@ export default function HomeClient() {
                 variant="web"
                 priority
                 sizes="(max-width: 760px) 72vw, 370px"
-                alt="Racked workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9"
+                alt="Surpass workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9"
               />
             </div>
 
@@ -610,7 +610,7 @@ export default function HomeClient() {
               <h2 className="section-title">Test the progression engine under your own numbers</h2>
             </div>
             <p className="section-lead">
-              Deterministic progression science — not an AI prompt guessing your weights. Dial in your last working set and watch Racked prescribe the next load, per-side plate stack, and rationale instantaneously.
+              Deterministic progression science — not an AI prompt guessing your weights. Dial in your last working set and watch Surpass prescribe the next load, per-side plate stack, and rationale instantaneously.
             </p>
           </div>
 
@@ -833,7 +833,7 @@ export default function HomeClient() {
               <h2 className="section-title">Inside a session from warm-up to PR</h2>
             </div>
             <p className="section-lead">
-              Built for chalky hands, loud headphones, and zero tapping friction. Step through how Racked runs a full training session.
+              Built for chalky hands, loud headphones, and zero tapping friction. Step through how Surpass runs a full training session.
             </p>
           </div>
 
@@ -910,7 +910,7 @@ export default function HomeClient() {
                   index={6}
                   variant="web"
                   sizes="(max-width: 860px) 84vw, 350px"
-                  alt="Racked CSV import screen supporting Hevy, Strong, FitNotes, JEFIT, and Boostcamp"
+                  alt="Surpass CSV import screen supporting Hevy, Strong, FitNotes, JEFIT, and Boostcamp"
                 />
               </div>
             </div>
@@ -924,7 +924,7 @@ export default function HomeClient() {
               <h2 className="section-title">Free forever to log. Pro to automate progression.</h2>
             </div>
             <p className="section-lead">
-              No routine paywalls, no hardware lock-in. Use Racked Free indefinitely, or unlock the full 9-model progression engine for a fraction of one coaching session.
+              No routine paywalls, no hardware lock-in. Use Surpass Free indefinitely, or unlock the full 9-model progression engine for a fraction of one coaching session.
             </p>
           </div>
 
@@ -932,7 +932,7 @@ export default function HomeClient() {
             <article className="tier-card">
               <div className="tier-head">
                 <div>
-                  <span className="mono-meta">RACKED FREE</span>
+                  <span className="mono-meta">SURPASS FREE</span>
                   <h3 className="tier-price">$0 <span>forever</span></h3>
                 </div>
                 <span className="tier-badge">No account wall</span>
@@ -950,13 +950,13 @@ export default function HomeClient() {
             <article className="tier-card tier-card-pro">
               <div className="tier-head">
                 <div>
-                  <span className="mono-meta text-signal">RACKED PRO</span>
+                  <span className="mono-meta text-signal">SURPASS PRO</span>
                   <h3 className="tier-price">$39.99 <span>/ year</span></h3>
                 </div>
                 <span className="ion-pill">Full Engine</span>
               </div>
               <p className="tier-desc">
-                <strong>Racked Pro</strong> is <span className="mono-figures">$7.99/month, $39.99/year, or $99.99 lifetime.</span> Save unlimited routines free.
+                <strong>Surpass Pro</strong> is <span className="mono-figures">$7.99/month, $39.99/year, or $99.99 lifetime.</span> Save unlimited routines free.
               </p>
               <ul className="tier-list">
                 {PRO_CAPABILITIES.map((line) => (
@@ -997,7 +997,7 @@ export default function HomeClient() {
           </div>
 
           <div className="explore-strip">
-            <h3>Explore Racked tools, comparisons, and guides</h3>
+            <h3>Explore Surpass tools, comparisons, and guides</h3>
             <div className="explore-links">
               {CURATED_LINKS.map(([href, label]) => (
                 <Link href={href} className="explore-link" key={href}>
@@ -1011,7 +1011,7 @@ export default function HomeClient() {
             <div>
               <p className="section-kicker">Ready on the platform</p>
               <h2>Train with a number to beat today</h2>
-              <p>Download Racked free on iPhone. Import your CSV in 60 seconds — no account required.</p>
+              <p>Download Surpass free on iPhone. Import your CSV in 60 seconds — no account required.</p>
             </div>
             <div className="final-cta-actions">
               <AppStoreButton
@@ -1032,10 +1032,10 @@ export default function HomeClient() {
       <div
         className={`conversion-dock${showConversionDock ? ' conversion-dock-visible' : ''}`}
         aria-hidden={!showConversionDock}
-        aria-label="Download Racked on iPhone"
+        aria-label="Download Surpass on iPhone"
       >
         <div className="conversion-dock-copy">
-          <strong>Racked for iPhone</strong>
+          <strong>Surpass for iPhone</strong>
           <span>Free unlimited routines · 5-app CSV import</span>
         </div>
         <AppStoreButton
@@ -1045,7 +1045,7 @@ export default function HomeClient() {
           experiment="homepage_lower_cta"
           variant="outcome_v1"
           copyVersion={HOMEPAGE_COPY_VERSION}
-          ariaLabel="Start free with Racked on iPhone"
+          ariaLabel="Start free with Surpass on iPhone"
         >
           Start free
         </AppStoreButton>

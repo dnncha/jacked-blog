@@ -10,7 +10,7 @@ const HOME_CSS_VERSION = createHash('sha256')
 
 export const metadata = {
   title: {
-    absolute: 'Racked — Adaptive Strength & Hypertrophy Instrument for iPhone',
+    absolute: 'Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone',
   },
   description:
     'Get stronger. Every session. The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import.',
@@ -18,15 +18,15 @@ export const metadata = {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
-    title: 'Racked — Get stronger. Every session.',
+    title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import.',
     url: 'https://jacked.coach/',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Racked adaptive strength and hypertrophy instrument for iPhone' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass adaptive strength and hypertrophy instrument for iPhone' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Racked — Get stronger. Every session.',
+    title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import.',
     images: ['/og-image.png'],
@@ -36,7 +36,7 @@ export const metadata = {
 const siteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'Racked',
+  name: 'Surpass',
   alternateName: ['Surpass', 'jacked.coach'],
   url: 'https://jacked.coach/',
   potentialAction: {
@@ -49,7 +49,7 @@ const siteSchema = {
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Racked',
+  name: 'Surpass',
   url: 'https://jacked.coach/',
   logo: 'https://jacked.coach/icon-512.png',
   founder: {
@@ -68,8 +68,8 @@ const organizationSchema = {
 const appSchema = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
-  name: 'Racked: Adaptive Strength & Hypertrophy',
-  alternateName: ['Racked', 'Surpass: Adaptive Hypertrophy Tracker'],
+  name: 'Surpass: Adaptive Strength & Hypertrophy',
+  alternateName: ['Surpass', 'Surpass: Adaptive Hypertrophy Tracker'],
   operatingSystem: 'iOS 17 or later',
   applicationCategory: 'HealthApplication',
   description:
@@ -89,28 +89,28 @@ const appSchema = {
   offers: [
     {
       '@type': 'Offer',
-      name: 'Racked Free',
+      name: 'Surpass Free',
       price: '0',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Racked Pro Monthly',
+      name: 'Surpass Pro Monthly',
       price: '7.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Racked Pro Annual',
+      name: 'Surpass Pro Annual',
       price: '39.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
     },
     {
       '@type': 'Offer',
-      name: 'Racked Pro Lifetime',
+      name: 'Surpass Pro Lifetime',
       price: '99.99',
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',

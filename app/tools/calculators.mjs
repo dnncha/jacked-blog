@@ -346,7 +346,7 @@ export function calculateStrengthLevel({
     confidence: e1rm.confidence,
     nextAction: actionTarget,
     why: `${liftName} e1RM is ${roundDisplay(e1rm.rounded)} ${units}, which is ${Number(ratio.toFixed(2))}x bodyweight for a ${sexKey} lifter at ${roundDisplay(bodyMass)} ${units}.`,
-    caveat: `These are transparent Racked practical standards, not federation records or copied user-population data. ${ageContext(age)}`,
+    caveat: `These are transparent Surpass practical standards, not federation records or copied user-population data. ${ageContext(age)}`,
   }
 }
 
@@ -1202,8 +1202,8 @@ export function calculateWorkoutCsvValidation(csvText) {
   const nextAction = blockers
     ? `Fix ${issues.find((issue) => issue.severity === 'blocker')?.field || 'the CSV'} before importing.`
     : issues.length
-      ? 'Spot-check the warnings, then import a copy into Racked.'
-      : 'Keep the original export, then import into Racked and check your main lifts first.'
+      ? 'Spot-check the warnings, then import a copy into Surpass.'
+      : 'Keep the original export, then import into Surpass and check your main lifts first.'
 
   return {
     status,
@@ -1236,7 +1236,7 @@ export function calculateStrongImportPreview(csvText) {
     ready: validation.status !== 'Fix before import' && validation.sets > 0,
     nextAction: validation.status === 'Fix before import'
       ? validation.nextAction
-      : 'Download Racked, keep the original Strong export, then import and review your main lifts.',
+      : 'Download Surpass, keep the original Strong export, then import and review your main lifts.',
   }
 }
 
@@ -1307,7 +1307,7 @@ export function calculateFitNotesImportPreview(csvText) {
     notesFound: notesIndex >= 0,
     nextAction: blockers
       ? 'Export a fresh workout CSV from FitNotes and fix the first blocker before importing.'
-      : 'Keep the original export, import a copy into Racked, then spot-check dates, main lifts, and cardio rows.',
+      : 'Keep the original export, import a copy into Surpass, then spot-check dates, main lifts, and cardio rows.',
     privacy: 'The CSV is parsed in your browser. Nothing is uploaded by this web tool.',
   }
 }

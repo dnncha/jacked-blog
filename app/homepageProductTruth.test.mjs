@@ -60,7 +60,7 @@ assert.match(homepageClientSource, /\.conversion-dock \.app-store-button > span\
 assert.match(homepageClientSource, /setShowConversionDock\(!entry\.isIntersecting\)/, 'mobile conversion dock should wait until the hero CTA leaves the viewport')
 assert.match(homepageClientSource, /conversion-dock-visible/, 'mobile conversion dock should have an explicit visible state')
 assert.match(homepageClientSource, /aria-hidden=\{!showConversionDock\}/, 'hidden mobile conversion dock should stay out of the accessibility tree')
-assert.match(homepageClientSource, /ariaLabel="Start free with Racked on iPhone"/, 'mobile conversion CTA should expose its destination to assistive technology')
+assert.match(homepageClientSource, /ariaLabel="Start free with Surpass on iPhone"/, 'mobile conversion CTA should expose its destination to assistive technology')
 assert.match(homepageServerSource, /<link[\s\S]*rel="preload"[\s\S]*as="image"[\s\S]*type="image\/avif"[\s\S]*surpass-web-01-480\.avif 480w[\s\S]*fetchPriority="high"/, 'homepage server entry should preload the hero AVIF image')
 assert.ok(!homepageClientSource.includes("'@type': 'FAQPage'"), 'homepage must not emit FAQPage structured data')
 assert.match(homepageClientSource, /HOMEPAGE_HERO_EXPERIMENT = Object\.freeze/, 'homepage hero CTA should have an explicit experiment contract')
@@ -142,7 +142,7 @@ assert.ok(publicCopy.includes('Adaptive & 9 auto-progression models'), 'homepage
 
 const researchPageSource = await readFile(new URL('./research/page.js', import.meta.url), 'utf8')
 const researchCssSource = await readFile(new URL('../public/research.css', import.meta.url), 'utf8')
-assert.ok(!homepageClientSource.includes('Priority access to Racked Research Lab'), 'homepage Pro tier must not paywall unshipped Research Lab study packs')
+assert.ok(!homepageClientSource.includes('Priority access to Surpass Research Lab'), 'homepage Pro tier must not paywall unshipped Research Lab study packs')
 assert.ok(researchPageSource.includes('Surpass Research Lab'), 'research page should use the Surpass brand')
 assert.ok(researchPageSource.includes('Inspect sample Wave 1 JSON payload'), 'research page should expose an inspectable sample Wave 1 JSON payload')
 assert.ok(researchPageSource.includes('0 / 50 lifters'), 'research page should show honest pre-launch Wave 1 collection progress')
