@@ -6,8 +6,8 @@
 :HL["/_next/static/media/d9b5d46d9a89ffe6-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/effe91970fc4db64-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/racked-mark.svg","image"]
+:HL["/surpass-icon.png","image"]
 :HL["/home.css?v=b73f938882","style"]
 :HL["/marketing/screens/surpass-web-01-480.avif","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w","imageSizes":"(max-width: 760px) 72vw, 370px"}]
 :HL["/marketing/hero-iron-1440.avif","image",{"type":"image/avif","imageSrcSet":"/marketing/hero-iron-960.avif 960w, /marketing/hero-iron-1440.avif 1440w, /marketing/hero-iron-1920.avif 1920w","imageSizes":"100vw"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"SCDWRDD8RESkED5nfc7_U"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4224,"slots":null}}},"staleTime":300,"buildId":"_h92ijDOO2AOcJEepjUuA"}
