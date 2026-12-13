@@ -8,6 +8,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 const BLOG_HUB_COPY_VERSION = 'blog_hub_promise_v2'
 
 const quickHubLinks = [
+  ['/doggcrapp-training', 'Doggcrapp (DC) guide'],
   ['/exercises', 'Exercise library'],
   ['/muscles', 'Muscle groups'],
   ['/programs', 'Free programs'],

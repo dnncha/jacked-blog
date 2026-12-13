@@ -55,6 +55,7 @@ Myo-reps and rest-pause sets are reasonable options for making accessory trainin
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: Complete Guide & Blueprint](/doggcrapp-training/)
 - [Drop sets and intensity techniques](/blog/drop-sets-intensity-techniques-science)
 - [How to apply hypertrophy research](/blog/apply-hypertrophy-research-training-practical-guide)
 - [Alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app)

@@ -98,9 +98,15 @@ export default function ProgramsIndex() {
       </section>
 
       <section className="lib-wrap lib-section">
-        <h2>Need exercise help?</h2>
-        <p>Every exercise in these programs links to a guide with setup, cues, common mistakes, and alternatives.</p>
-        <Link className="lib-button lib-button-secondary" href="/exercises">Open the exercise library</Link>
+        <h2>Looking for Doggcrapp (DC) Training?</h2>
+        <p>
+          Read our complete guide to Dante Trudel’s 2-way and 3-way splits, rest-pause rules, 3-exercise rotation,
+          20-rep Widowmakers, extreme stretching, and Blast-and-Cruise periodization.
+        </p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
+          <Link className="lib-button" href="/doggcrapp-training">Read the Doggcrapp Training Guide</Link>
+          <Link className="lib-button lib-button-secondary" href="/exercises">Open the exercise library</Link>
+        </div>
       </section>
     </div>
   )

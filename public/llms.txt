@@ -30,6 +30,8 @@
 - CSV Import Checkers: https://jacked.coach/tools/hevy-import-checker/ , https://jacked.coach/tools/strong-csv-import-checker/ , https://jacked.coach/tools/fitnotes-csv-import-checker/
 
 ## Training Libraries
+- Doggcrapp (DC) Training Complete Guide: https://jacked.coach/doggcrapp-training/
+- Doggcrapp Logbook & Rest-Pause Calculator: https://jacked.coach/doggcrapp-logbook/
 - Muscle Groups Hub (13 muscles): https://jacked.coach/muscles/
 - Exercise Library (112 exercises): https://jacked.coach/exercises/
 - Free Workout Programs (7 programs): https://jacked.coach/programs/

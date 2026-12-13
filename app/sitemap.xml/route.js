@@ -57,6 +57,7 @@ export async function GET() {
     staticUrl('/strong-alternative'),
     staticUrl('/fitnotes-alternative'),
     staticUrl('/training-audit'),
+    staticUrl('/doggcrapp-training', '2026-12-13'),
     staticUrl('/doggcrapp-logbook'),
     staticUrl('/import-workout-history'),
     staticUrl('/surpass-vs-hevy'),

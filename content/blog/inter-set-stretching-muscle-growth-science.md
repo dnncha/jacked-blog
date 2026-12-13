@@ -50,7 +50,7 @@ Inter-set stretching is not a proven hypertrophy shortcut and is not established
 
 ## Applying this article
 
-If you test inter-set stretching, keep it gentle and consistent, define the outcome first, and stop if it worsens pain, stability, or performance. Treat flexibility and hypertrophy as separate outcomes.
+If you test inter-set stretching, keep it gentle and consistent, define the outcome first, and stop if it worsens pain, stability, or performance. Treat flexibility and hypertrophy as separate outcomes. For a full breakdown of how loaded post-set stretching is used in practice, see our [Doggcrapp (DC) Training Guide](/doggcrapp-training/#extreme-stretching).
 
 ## Limits of the evidence
 

@@ -236,6 +236,9 @@ export default function RootLayout({ children }) {
               <Link href="/programs" className="site-footer-link">
                 Programs
               </Link>
+              <Link href="/doggcrapp-training" className="site-footer-link">
+                Doggcrapp guide
+              </Link>
               <Link href="/exercises" className="site-footer-link">
                 Exercises
               </Link>
