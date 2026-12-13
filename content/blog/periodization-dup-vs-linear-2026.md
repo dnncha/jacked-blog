@@ -113,7 +113,7 @@ Here's a practical chest/triceps day example following DUP principles:
 
 Rotate through these weekly, adjusting loads based on RPE (Rate of Perceived Exertion) or RIR (Reps In Reserve).
 
-## The Bottom Line
+## Practical takeaway
 
 **Both linear and undulating periodization build muscle effectively** when volume is equated. The 2025 research suggests the difference is minimal for pure hypertrophy. However:
 

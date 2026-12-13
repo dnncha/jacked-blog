@@ -55,7 +55,7 @@ Velocity can provide an objective signal when the device and movement are consis
 
 An app can make autoregulation easier by recording the set, calculating the next suggestion, and retaining the trend. It should make the rule visible, allow corrections, and avoid promising that it will prevent overtraining or optimize every session.
 
-## The bottom line
+## Practical takeaway
 
 Autoregulation is a defensible way to account for daily performance variation. Current evidence suggests it can improve maximal-strength outcomes in some settings, but network rankings are not a universal leaderboard. Pick the simplest method you can apply consistently, monitor the actual result, and keep judgment in the loop.
 

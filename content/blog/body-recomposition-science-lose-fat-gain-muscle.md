@@ -83,7 +83,7 @@ For eight to twelve weeks:
 
 This is a framework, not a promise that everyone will gain muscle in a deficit.
 
-## The bottom line
+## Practical takeaway
 
 Recomposition is real but not equally available to every lifter. It is most credible when resistance training is progressive, protein and energy are adequate, the deficit is manageable, and success is assessed with more than scale weight. For advanced lean lifters, preserving muscle while losing fat may be the high-quality outcome.
 

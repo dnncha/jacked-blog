@@ -59,7 +59,7 @@ Public reporting and Nippard's own channels describe a Muscle Lab facility with 
 
 Use a video or article to generate a small, reversible training hypothesis. Keep the rest of the routine stable, record the outcome that matters, and review several comparable sessions. If a recommendation improves performance without worsening recovery or symptoms, keep it. If it does not, change it without treating the result as a referendum on the creator.
 
-## The bottom line
+## Practical takeaway
 
 Jeff Nippard has helped make research literacy part of mainstream lifting content, but “science-based” is a method of handling uncertainty, not a guarantee of optimal advice. Follow the evidence to the level it supports, keep coaching judgement visible, and let your own repeatable training data decide between reasonable options.
 

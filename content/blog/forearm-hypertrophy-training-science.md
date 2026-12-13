@@ -89,7 +89,7 @@ Based on the science, here's how to approach forearm training:
 - Heavy pulling + direct finger flexor work (hammer curls, thick-grip work) maximizes size
 - Wrist flexor visibility is genetics-dependent: some people have more prominent brachioradialis
 
-## The Bottom Line
+## Practical takeaway
 
 Your forearms get a lot of indirect work from pulling exercises, but that doesn't mean they're being optimized. If you want bigger, stronger forearms, or better grip for heavy pulls, dedicated training accelerates results.
 

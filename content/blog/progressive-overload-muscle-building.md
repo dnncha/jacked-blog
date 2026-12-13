@@ -60,7 +60,7 @@ If you're not using Surpass, here's how to progress:
 - Weekly volume per muscle group
 - RPE or RIR for each set
 
-## The Bottom Line
+## Practical takeaway
 
 Progressive overload is useful, but it is not a guarantee of muscle growth on its own.
 

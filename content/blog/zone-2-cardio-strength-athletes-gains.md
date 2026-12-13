@@ -50,7 +50,7 @@ If lower-body performance is falling, legs remain heavy, or total activity is co
 
 A meet peak, a period of severe energy restriction, an injury, or a schedule already full of hard sessions may not be the right time to add conditioning. Conversely, avoiding all aerobic work can be a poor trade if cardiovascular health, work capacity, or enjoyment is a priority. Make the decision from the whole program rather than from the word “Zone.”
 
-## The bottom line
+## Practical takeaway
 
 Easy aerobic training and hypertrophy are compatible for many lifters, but no intensity label removes the need to manage dose and scheduling. Use a conversational effort, start small, separate priorities when practical, and watch actual lifting performance and recovery. Keep the cardio if it improves the life and training you want; reduce it if it quietly steals from the sessions that matter most.
 

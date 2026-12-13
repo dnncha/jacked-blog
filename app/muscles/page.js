@@ -6,7 +6,7 @@ import { SITE, exercises, musclePages } from '../library/libraryData.mjs'
 export const metadata = {
   title: 'Muscle Groups & Anatomy Guide',
   description:
-    'Browse exercises and weekly training volume targets across 13 major muscle groups — chest, back, shoulders, arms, abs, quads, hamstrings, glutes, and calves.',
+    'Browse exercises and weekly training volume targets across 13 major muscle groups: chest, back, shoulders, arms, abs, quads, hamstrings, glutes, and calves.',
   alternates: { canonical: `${SITE}/muscles/` },
   openGraph: {
     title: 'Muscle Groups & Anatomy Guide | Surpass',

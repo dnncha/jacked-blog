@@ -68,7 +68,7 @@ If the answer is not yet clear, treat the result as an interesting hypothesis. D
 
 The established training foundations remain ordinary and measurable: progressive resistance training, adequate energy and protein, sleep, manageable fatigue, and consistent execution. Research on load, sets, and frequency supports multiple workable prescriptions rather than one influencer-specific optimum.
 
-## The bottom line
+## Practical takeaway
 
 The Muscle Lab could narrow the gap between exercise research and real gym practice if its work is transparent, appropriately designed, and independently scrutinised. The facility itself is not proof of that outcome. Follow the methods and published evidence, not the equipment tour.
 

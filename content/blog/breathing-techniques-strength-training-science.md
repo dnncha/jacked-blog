@@ -72,7 +72,7 @@ Use the warm-up to rehearse the skill:
 
 For persistent back pain, breathlessness, fainting, or uncertainty about a medical condition, seek an individual assessment rather than experimenting with maximal breath-holds.
 
-## The bottom line
+## Practical takeaway
 
 Use breathing to support a stable, repeatable lift, not to chase a breath-hold record. A brief, task-appropriate brace can be useful in heavy work; comfortable breathing is usually better for longer sets. Keep the load manageable, reset between reps, and treat adverse symptoms as a stop signal.
 

@@ -70,7 +70,7 @@ Before increasing a load, check that the exercise, technique, range of motion, r
 
 If performance falls across several movements, do not solve the problem by adding more work. First review sleep, food, illness, life stress, and the length of the current training block. A short reduction in volume can give you better information than pushing through a noisy week.
 
-## The Bottom Line
+## Practical takeaway
 
 1. Track everything
 2. Add weight or reps when it gets easy

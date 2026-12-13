@@ -32,7 +32,7 @@ If you are a morning trainee, use a longer warm-up if you need it. If you are an
 
 Light exposure, regular wake times, meal timing, and exercise can influence sleep timing. Large changes are not always comfortable or sustainable. If you have persistent insomnia, excessive daytime sleepiness, or a suspected sleep disorder, seek clinical advice rather than trying to “hack” your chronotype.
 
-## The bottom line
+## Practical takeaway
 
 Chronotype can change how a session feels and may affect acute performance. Long-term strength and hypertrophy evidence does not establish a universal best time. Consistency, sleep, and the ability to perform the work well are more important than a morning-versus-evening identity.
 

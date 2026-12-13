@@ -23,7 +23,7 @@ export const metadata = {
 const benefits = [
   { title: 'It starts with what you want people to notice', copy: 'Bigger arms, wider shoulders, more chest, a wider back or your whole frame. That one answer decides where your extra sets go all block.' },
   { title: 'The week is on your body, not in a list', copy: 'Today shows your block and a front and back body map. Priority muscles fill in as you close on this week’s set target.' },
-  { title: 'Proof stays private', copy: 'Front, side and back progress photos stay on your phone. No score, no feed, no comparison with anyone else.' },
+  { title: 'Proof stays private', copy: 'Front, side and back progress photos stay on your phone, with zero social feed or public comparison.' },
 ]
 
 const steps = [

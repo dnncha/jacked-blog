@@ -47,7 +47,7 @@ Failure is not mandatory for every set. A set that ends close to failure can be 
 
 Very slow repetitions and peak-contraction pauses are optional ways to make a set harder. They are not magic requirements, and they should not turn a controlled exercise into a painful one.
 
-## The bottom line
+## Practical takeaway
 
 Bands can support meaningful strength and hypertrophy training, especially when access, travel, or joint tolerance makes them the best practical tool. They do not produce a guaranteed weight-for-weight match, and band resistance is not as easy to quantify. Choose the setup you can repeat, progress it deliberately, and judge it by performance, size, and adherence rather than by the equipment’s reputation.
 

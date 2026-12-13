@@ -68,7 +68,7 @@ Return is better treated as a progression than a date. A useful sequence is:
 
 The exact order depends on the injury. A training log should include exercise, load, range, symptoms during the session, and function later that day and the next morning.
 
-## The bottom line
+## Practical takeaway
 
 You may be able to preserve training momentum during an injury, but the correct strategy is diagnosis- and symptom-dependent. Keep unaffected work only when it is genuinely symptom-free, modify cleared movements conservatively, and get professional guidance for new, persistent, or serious symptoms. Training around an injury is a coordination problem, not a toughness test.
 

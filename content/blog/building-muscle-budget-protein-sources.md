@@ -83,7 +83,7 @@ Here's what 150g+ of protein looks like on a budget:
 
 The point is the protein structure, not a fixed savings claim. Recalculate with local prices and the brands you actually buy.
 
-## The Bottom Line
+## Practical takeaway
 
 The best protein source is one you can afford, digest, and eat consistently. Eggs, poultry, fish, dairy, legumes, soy, and powders can all have a place. Use food labels and local prices, keep the overall diet varied, and treat any cost-per-gram comparison as temporary, not a scientific constant.
 

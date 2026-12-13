@@ -50,7 +50,7 @@ Keep the main programme stable and track:
 
 If an eccentric method improves one test but reduces the quality of the rest of the week, it may not be a useful net gain. Compare it with ordinary progressive training, not with doing nothing.
 
-## The bottom line
+## Practical takeaway
 
 Eccentric overload is an interesting tool for specific strength, power, rehabilitation, or equipment-based programmes. Current evidence does not establish that it is a universal hypertrophy shortcut, and the extra load must be paid for in fatigue and complexity.
 

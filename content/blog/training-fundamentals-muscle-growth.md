@@ -76,7 +76,7 @@ Frequency is a way to distribute weekly work. Once or twice per week can work; t
 - **Isolation lifts:** 1-2 minutes (hypertrophy)
 - **Rest long enough to repeat quality work:** Short rests save time but can reduce load and reps, especially on compound lifts
 
-## The Bottom Line
+## Practical takeaway
 
 1. Prioritize compound movements
 2. Start with a recoverable amount of weekly work and adjust from evidence

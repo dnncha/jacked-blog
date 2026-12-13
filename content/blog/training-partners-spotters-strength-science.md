@@ -46,7 +46,7 @@ More recent research has explored the nuances:
 - Using mirrors, filming yourself, or even having a friend check in via text before your heavy sets might provide some benefit
 - Focus on other proven factors (progressive overload, protein intake, sleep) first
 
-## The Bottom Line
+## Practical takeaway
 
 The research supports what gym rats have intuited for decades: training with a good spotter or partner doesn't just prevent injury, it actually helps you lift more. The mechanisms are psychological (social facilitation, increased arousal) and possibly physiological (greater motor unit recruitment under pressure).
 

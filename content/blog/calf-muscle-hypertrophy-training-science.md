@@ -43,7 +43,7 @@ Calf growth is slow to assess. Use several signals:
 
 If performance is flat and recovery is good, add a small amount of work. If Achilles or foot symptoms accumulate, reduce the provoking variable and seek assessment when the problem persists. More sets are not a substitute for a tolerable exercise and consistent execution.
 
-## The bottom line
+## Practical takeaway
 
 Calves can grow with progressive resistance training, but the best volume is individual. The 2024 study supports testing a higher dose than a minimal programme in untrained women; it does not justify a universal twelve-set rule or a promise of “stubborn calf” transformation. Train both knee positions when useful, use a controlled range, progress gradually, and measure the trend.
 

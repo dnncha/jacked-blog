@@ -70,7 +70,7 @@ While you can't completely prevent atrophy during time off, you can minimize it:
 3. **Do some kind of physical activity**: Walking, sports, anything maintains some muscle protein synthesis stimulus
 4. **Sleep and recover**: Recovery factors matter even when you're not training
 
-## The Bottom Line
+## Practical takeaway
 
 Muscle memory is real, and the 2025 research has quantified just how powerful it is. Your muscles remember what they've done before, so those gains aren't as fragile as you might fear. Whether you're coming back from injury, vacation, or just a lazy month, the cellular machinery for building muscle remains primed and ready.
 

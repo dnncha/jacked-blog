@@ -42,7 +42,7 @@ Use loading that matches the task:
 
 Warm-up sets can make a lifter feel and perform more ready, but there is no fixed warm-up sequence that guarantees full motor-unit recruitment or injury prevention.
 
-## The bottom line
+## Practical takeaway
 
 Neural adaptations are a real part of strength training, especially when a person is learning a task. They do not switch off after a universal number of weeks, and they do not mean that early training built no muscle. Train the movement, choose a tolerable loading range, progress the work, and measure the outcome you actually care about.
 

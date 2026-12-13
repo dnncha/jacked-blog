@@ -61,7 +61,7 @@ This is critical. You'll lose significant fluid through sweat. Drink 500-1000ml 
 
 **Recovery vs. growth:** The benefits appear stronger for recovery than direct muscle building. The best use case is supporting your training by enabling more frequent, higher-quality sessions.
 
-## The Bottom Line
+## Practical takeaway
 
 Regular sauna use won't build muscle by itself, but it can create conditions more favorable for muscle growth by:
 

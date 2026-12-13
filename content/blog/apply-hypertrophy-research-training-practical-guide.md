@@ -89,7 +89,7 @@ For a lifter with three to five sessions available:
 
 This is a testable default, not a universal programme.
 
-## The bottom line
+## Practical takeaway
 
 Apply hypertrophy research by managing a few variables well: repeatable exercises, enough challenging work, progressive performance, adequate food and protein, and recovery you can sustain. The evidence supports ranges and principles; it does not support exact set counts, mandatory frequency, a fixed rep range, or a guaranteed response.
 

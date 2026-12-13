@@ -46,7 +46,7 @@ A protein-rich evening meal can be convenient, but it is optional. Total daily i
 
 When calories are restricted, preserving resistance training and keeping protein consistent become more important. The higher end of the planning range may be useful for some people, but body composition, appetite, and medical context matter. Do not force-feed protein while recovery, carbohydrates, or overall food quality collapse.
 
-## The bottom line
+## Practical takeaway
 
 1. Use 1.6–2.2 g/kg as a planning range, not a universal minimum.
 2. Spread intake across meals that fit your routine.

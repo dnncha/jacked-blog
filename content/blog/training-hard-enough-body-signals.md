@@ -97,7 +97,7 @@ The exception: Occasional near-failure sets (RPE 9-10) are useful for testing st
 - You've become obsessed with numbers instead of results
 - You're using tracking to avoid trusting your body
 
-## The Bottom Line
+## Practical takeaway
 
 Muscle building isn't complicated. **Lift weights that challenge you, feel the muscles work, get stronger over time, and recover adequately between sessions.**
 

@@ -72,7 +72,7 @@ Consumer wearables estimate sleep stages and can be useful for broad trends, but
 
 Automation is useful for surfacing trends. It is not a substitute for symptom screening, sensible progression, or professional assessment when something is wrong.
 
-## The bottom line
+## Practical takeaway
 
 Recovery data is a context layer. Start with safety, how the session moves, the recent training dose, and the rest of your life. Then use wearable trends to refine the decision. A good system makes training more adaptable without turning noisy measurements into false certainty.
 

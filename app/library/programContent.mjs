@@ -10,7 +10,7 @@ export const programContent = {
     h1: '12-Week Physique Plan',
     intro: 'Four sessions a week built around the muscles that change how a physique looks in a T-shirt: upper chest, side delts, lats, and arms. Legs, traps, and abs still get a full day so proportions stay balanced.',
     whoFor: [
-      'Lifters with at least six months of consistent training who want a visible change in shape, not just bigger numbers.',
+      'Lifters with at least six months of consistent training who want visible muscle growth alongside stronger lifts.',
       'People who can train four days a week and have access to machines and cables as well as free weights.',
       'Anyone who wants a fixed 12-week block with a clear start and finish to judge progress against.',
     ],

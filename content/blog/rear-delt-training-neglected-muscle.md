@@ -127,7 +127,7 @@ Friday: Upper Body
 - Isolation: Rear delt work
 ```
 
-## The Bottom Line
+## Practical takeaway
 
 Rear delt development can improve shoulder balance and appearance, but no exercise guarantees a change by a fixed week. Give a simple plan enough time to assess, record the work, and stop or seek help if pain (not ordinary effort) drives the session.
 

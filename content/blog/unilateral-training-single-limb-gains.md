@@ -53,7 +53,7 @@ There is no required three-to-four-set, eight-to-twelve-repetition prescription.
 
 Single-limb work usually takes longer because each side needs its own setup. It can also be limited by balance, grip, or bracing before the target muscle is challenged. A bilateral lift may be the more efficient tool for total strength, while a supported unilateral exercise may be the better tool for isolating a side or working around equipment constraints.
 
-## The bottom line
+## Practical takeaway
 
 Unilateral and bilateral training are complementary. Research does not show a universal single-limb hypertrophy advantage, but it does support task-specific strength adaptations and a modest cross-education effect. Use unilateral work to solve a clear programming problem (specificity, side-to-side observation, equipment, or loading constraints), then judge it by repeatable performance and the outcome you actually want.
 

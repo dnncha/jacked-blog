@@ -51,7 +51,7 @@ The principle remains: gradually increase tension over time through more weight,
 
 If damage isn't required for growth, recovery becomes even more important. Sleep, protein intake, and managing training stress matter because they support the actual growth mechanism (protein synthesis), not because they "repair damage."
 
-## The Bottom Line
+## Practical takeaway
 
 Forget about destroying your muscles. Focus on progressively overloading with adequate protein and recovery. Muscle damage might make you sore, but soreness isn't a reliable indicator of growth, and in some cases, excessive damage can actually impair recovery and limit your ability to train consistently.
 

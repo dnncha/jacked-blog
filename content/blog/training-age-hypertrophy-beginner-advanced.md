@@ -56,7 +56,7 @@ Do not expect all measures to move together every week. Look for a trend over a 
 
 There is no biological requirement to “shock” a muscle. Novelty can help when it improves stimulus or adherence, but random variation makes it harder to learn what worked.
 
-## The bottom line
+## Practical takeaway
 
 Training age is useful context, not a prediction machine. Early gains often combine skill, coordination, and muscle growth; later progress is slower and easier to hide in measurement noise. Use longer time horizons, repeatable training, and multiple outcomes. Advanced lifters usually need better feedback, not a more extreme identity.
 

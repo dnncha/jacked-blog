@@ -68,7 +68,7 @@ Persistent fatigue, unexplained weight change, repeated illness, severe sleep pr
 
 Similarly, advanced supplements and intensity techniques should not be the first response to a basic energy, sleep, pain, or measurement problem.
 
-## The bottom line
+## Practical takeaway
 
 A plateau is a reason to collect better information, not proof that you have reached a genetic ceiling or need a more extreme programme. Confirm the trend, audit the training signal and recovery constraints, make one reversible change, and review the outcome over a long enough block to beat ordinary noise.
 

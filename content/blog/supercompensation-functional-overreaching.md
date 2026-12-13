@@ -55,7 +55,7 @@ Functional overreaching is usually described as a short, planned period of fatig
 
 The useful product problem is not predicting a magical peak. It is keeping the recent training history visible, showing whether a target was completed, and helping a lifter choose a sensible next session. Any recommendation should remain adjustable when the person reports pain, illness, or an unusual readiness context.
 
-## The bottom line
+## Practical takeaway
 
 Supercompensation is a helpful teaching model for the relationship between fatigue and recovery, but it is not a universal clock. Functional overreaching may suit a specific, well-monitored goal; most lifters can progress with ordinary recoverable training. Use performance trends and symptoms to manage load, not a promised peak window.
 

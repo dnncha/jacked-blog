@@ -96,7 +96,7 @@ const LOOP_PILLARS = [
     verb: 'Track gains',
     metric: '14 muscles',
     title: 'See which lifts are moving',
-    copy: 'Track weekly hard sets across 14 muscles, watch your estimated 1RM climb, and finish each session with clear receipts.',
+    copy: 'Track weekly hard sets across 14 muscles, watch your estimated 1RM climb, and finish each session knowing what went up.',
   },
 ]
 
@@ -281,10 +281,10 @@ const WALKTHROUGH_STEPS = [
     step: 'Prove the trend',
     screen: 5,
     metric: '1000 Strength · 1.06× ACWR',
-    title: 'Performance telemetry, workload corridor, and real receipts',
-    copy: 'Track your Apex strength score, acute-to-chronic workload ratio, weekly tonnage, density, and RIR zone in one cockpit—zero readiness surveys.',
+    title: 'Performance telemetry, workload corridor, and per-lift progress',
+    copy: 'Track your Apex strength score, acute-to-chronic workload ratio, weekly tonnage, density, and RIR zone in one view with zero readiness surveys.',
     highlights: ['ACWR optimal build corridor (0.8×–1.3×)', 'Weekly tonnage, density, hard sets & 9-week streak'],
-    alt: 'Surpass History Performance Telemetry cockpit showing 1000 Apex strength score, 1.06x ACWR workload corridor, 100% RIR zone, weekly tonnage, and muscle volume zones',
+    alt: 'Surpass History Performance Telemetry screen showing 1000 Apex strength score, 1.06x ACWR workload corridor, 100% RIR zone, weekly tonnage, and muscle volume zones',
   },
 ]
 
@@ -347,14 +347,14 @@ const PRO_CAPABILITIES = [
   'Weekly muscle coverage map across 14 muscles & one-tap deloads',
   'Gym Profiles (Commercial, Home, Travel) & Time-Crunch scaling',
   'Full estimated 1RM curves, Rep & Load Ladders, and Apex strength tiers',
-  'On-device 4-model neural engine for fatigue, readiness, and machine load swaps',
+  'On-device fatigue, readiness, and machine load-swap checks',
 ]
 
 const FAQS = [
   {
     question: 'What is free vs Surpass Pro?',
     answer:
-      'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unlocks Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
+      'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) includes Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
   },
   {
     question: 'Is this another AI workout generator?',
@@ -726,7 +726,7 @@ export default function HomeClient() {
             <div className="section-head-row">
               <h2 className="section-title">Test the math with your own numbers</h2>
               <p className="section-lead">
-                Enter your last working set. Surpass calculates the next weight, reps, and plates per side using deterministic rules you can inspect right here.
+                Enter your last working set. Surpass calculates the next weight, reps, and plates per side using clear rules you can inspect right here.
               </p>
             </div>
           </div>

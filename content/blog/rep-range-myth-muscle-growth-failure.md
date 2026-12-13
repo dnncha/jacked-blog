@@ -37,7 +37,7 @@ Choose a range such as 6–10 or 10–15 because it is easy to log. Keep the exe
 
 The numbers are organisational tools. They should not override the actual performance and recovery signal.
 
-## The bottom line
+## Practical takeaway
 
 Muscle growth is possible across a broad range of repetitions. Heavy work remains useful for strength, while moderate and higher-repetition work can make hypertrophy training efficient or more tolerable. Choose the range that lets you train the target muscle with controlled effort, progress over time, and recover well enough to repeat it.
 

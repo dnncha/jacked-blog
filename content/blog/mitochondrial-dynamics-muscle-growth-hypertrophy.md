@@ -40,7 +40,7 @@ You do not need a mitochondria-specific lifting protocol. Instead:
 4. Treat sleep, energy intake, and protein as the practical support for both kinds of training.
 5. Use performance, body-composition trends, and conditioning outcomes to evaluate the programme; do not use one blood or biopsy marker as a verdict.
 
-## The bottom line
+## Practical takeaway
 
 Resistance and endurance training can produce overlapping cellular adaptations, and mitochondria are part of the muscle's adaptation machinery. The evidence does not support a secret mitochondrial switch, a universal concurrent-training schedule, or a supplement shortcut. Build the programme around the outcomes you want to measure.
 

@@ -4,7 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: { absolute: 'Import Strong Workouts on iPhone | Surpass' },
-  description: 'On iPhone, open Strong Settings and choose Export Strong Data. Review the English CSV in Surpass before saving—free unlimited routines included.',
+  description: 'On iPhone, open Strong Settings and choose Export Strong Data. Review the English CSV in Surpass before saving, with unlimited free routines.',
   alternates: { canonical: 'https://jacked.coach/import-strong/' },
   openGraph: {
     title: 'Import Strong workouts into Surpass',

@@ -58,7 +58,7 @@ Track the variables that matter:
 
 Progress the smallest variable that produces a stable improvement. A week with less pain is encouraging; it is not proof that a tendon or cartilage has structurally healed. Persistent symptoms, recurrent swelling, or uncertainty about the diagnosis are reasons for a physiotherapist or sports-medicine assessment.
 
-## The bottom line
+## Practical takeaway
 
 Knee-friendly training is not about finding a magical stance or avoiding force. It is about matching the current load and range to your capacity, watching the response, and progressing when the response is stable. Healthy knees can adapt to squatting; painful knees need a specific assessment and an individual plan.
 

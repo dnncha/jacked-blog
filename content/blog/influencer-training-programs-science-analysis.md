@@ -59,7 +59,7 @@ If a program fails those tests, change the program. If it passes them, its creat
 
 Surpass can help with the logging and progression layer, but no app can decide whether a particular volume, exercise, or effort target is appropriate without the context of your performance and recovery.
 
-## The bottom line
+## Practical takeaway
 
 Nippard-style moderate-volume programming and Mentzer-style high-effort, lower-volume programming can both contain useful ideas. Neither is a universal winner, and neither has been proven by the existence of a branded channel.
 

@@ -47,7 +47,7 @@ A session might use one or two compound patterns followed by targeted isolation 
 
 Track the load, repetitions, effort, range, and symptoms for each exercise. If two movements train the same target muscle, compare the trend in the work you can perform and recover from, not just the load on the stack.
 
-## The bottom line
+## Practical takeaway
 
 Compound movements are efficient and task-specific. Isolation movements can target muscles or regions that a compound lift does not fully train and can add work in a different fatigue profile. Both can build muscle when the training signal, progression, and recovery are appropriate.
 

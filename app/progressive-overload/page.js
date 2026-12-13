@@ -40,7 +40,7 @@ const comparison = [
 
 const faqs = [
   { question: 'What is double progression?', answer: 'Double progression increases reps within a target range before increasing load. For example, you may build from 6 to 10 reps at one weight, then add load and return to the lower end of the range.' },
-  { question: 'Does Surpass Pro automate next-set progression?', answer: 'Yes. Surpass Pro unlocks 9 progression systems including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets to put an exact load and rep target beside your last set—while you still choose whether to override or adjust.' },
+  { question: 'Does Surpass Pro automate next-set progression?', answer: 'Yes. Surpass Pro includes 9 progression systems including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets to put an exact load and rep target beside your last set, while you still choose whether to override or adjust.' },
   { question: 'Do I have to rate RIR on every set?', answer: 'No. Weight and reps drive progression automatically; optional RIR chips live inside the keypad if you want effort-based auto-regulation.' },
   { question: 'Is progressive overload only about adding weight?', answer: 'No. Adding reps, improving execution within the same target, and managing weekly training volume can all be part of a progression plan.' },
 ]

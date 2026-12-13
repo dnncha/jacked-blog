@@ -35,7 +35,7 @@ Periodisation can organise changes in volume, load, or exercise emphasis. It is 
 
 People differ in fibre composition, architecture, leverage, training history, and response to loading. Fibre type is one contributor, not a complete forecast of strength or hypertrophy. Commercial fibre tests and population percentages should not be used as a personal genetic ceiling without strong validation.
 
-## The bottom line
+## Practical takeaway
 
 Fibre types matter for force, fatigue, and task specificity. They do not make one rep range universally best for muscle growth. Train the outcome, use a recoverable range of loads, and let repeated performance and size data guide the next change.
 

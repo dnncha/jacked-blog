@@ -40,7 +40,7 @@ They also do not mean grip training disappears. If grip strength or hand enduran
 
 There is no evidence-based requirement to use straps above a fixed percentage of one-repetition maximum or for a fixed share of weekly pulling volume. Use the accessory for the problem it solves.
 
-## The bottom line
+## Practical takeaway
 
 Straps are a tool for managing grip as a limiting factor. They may help you accumulate target-muscle work in some pulling exercises, while leaving grip undertrained if used indiscriminately. Match their use to the session goal, and judge the result by the whole programme rather than by one heavier set.
 

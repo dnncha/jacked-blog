@@ -80,7 +80,7 @@ If your goal is maximizing muscle hypertrophy, MMC should be a staple of your tr
 
 6. **Flex between sets**: During your rest periods, flex and relax the muscle you're training. This keeps the neural pathway "hot" and reinforces the mind-muscle link.
 
-## The Bottom Line
+## Practical takeaway
 
 The mind-muscle connection is real, science-backed, and free. You don't need new supplements, new equipment, or a new program. You just need to pay attention.
 

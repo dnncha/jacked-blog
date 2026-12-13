@@ -61,7 +61,7 @@ Somatotype language becomes harmful when it turns a changeable problem into an i
 
 Training history, energy balance, health, and consistency provide better explanations and better levers.
 
-## The bottom line
+## Practical takeaway
 
 Body-type labels are descriptive, not destiny. Individual genetics influence response, but no somatotype chart can tell you the right volume, calorie target, or exercise. Track the outcomes that matter and let the plan adapt to observed data.
 

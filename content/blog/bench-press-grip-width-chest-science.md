@@ -46,7 +46,7 @@ There is no grip width that guarantees shoulder or pectoral safety. Load, fatigu
 
 For general hypertrophy, use the most comfortable repeatable grip on your main press and create variation with dumbbells, machines, cables, or a modest grip change if useful. For powerlifting, choose a width that meets the rules and improves performance without compromising control. For a shoulder-sensitive lifter, a coach or physiotherapist can help select the range and variations.
 
-## The bottom line
+## Practical takeaway
 
 Grip width affects leverage and estimated shoulder loading, but current biomechanics do not provide a universal chest-growth or injury-prevention prescription. Choose a comfortable, repeatable width, progress it gradually, and let performance and symptoms guide the next adjustment.
 

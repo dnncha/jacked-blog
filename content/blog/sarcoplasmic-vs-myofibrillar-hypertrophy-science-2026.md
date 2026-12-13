@@ -38,7 +38,7 @@ Choose loading based on the goal and the constraints:
 
 You do not need to chase a pump, a particular fibre fraction, or a “dense” look through a special programme. Add variety when it improves progression, skill, comfort, or adherence, not because a cellular ratio is guaranteed to change.
 
-## The bottom line
+## Practical takeaway
 
 Sarcoplasmic and myofibrillar changes are real ways to describe parts of muscle adaptation, but they are not separate switches that lifters can precisely select. Heavy and lighter training can both build muscle; choose the loading that matches the task and that you can progress and recover from.
 

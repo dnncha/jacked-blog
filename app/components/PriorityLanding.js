@@ -49,7 +49,7 @@ export const PRIORITY_LANDINGS = {
     benefitsIntro: 'Width comes mostly from the side delts. Pressing trains the front of the shoulder; the side and rear need their own work.',
     benefits: [
       { title: 'Side delts carry the width', copy: 'Lateral raises train the part of the shoulder that sticks out past your arms from the front. They lead the shoulder work in a Wider shoulders block.' },
-      { title: 'Rear delts finish the look', copy: 'Rear delts shape the shoulder from the side and back. A rear-delt fly or face pull keeps the whole cap growing, not just the front.' },
+      { title: 'Rear delts finish the look', copy: 'Rear delts shape the shoulder from the side and back. A rear-delt fly or face pull builds the full shoulder cap from every angle.' },
       { title: 'Proof from three angles', copy: 'Shoulders change from every side. Take front, side and back progress photos, each lined up with the last, so the comparison is fair.' },
     ],
     exercises: 'Lateral raises (dumbbell, cable or machine) for the side delts, a rear-delt fly or face pull for the rear delts, and one overhead press. High-rep raises taken close to failure work well here.',

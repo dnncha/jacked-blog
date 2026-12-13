@@ -48,7 +48,7 @@ Mechanotransduction supports familiar training principles:
 
 There is no validated mechanotransduction protocol requiring a particular 1–5-repetition, 8–12-repetition, or high-repetition zone. Nor does a “cellular” supplement become effective because it is linked to mTOR, FAK, YAP/TAZ, or Piezo1 in a diagram.
 
-## The bottom line
+## Practical takeaway
 
 Mechanical loading is translated into cellular signalling through a complex network. That biology reinforces progressive, repeatable resistance training, but it does not replace measurements of strength, muscle size, recovery, or symptoms. Use the mechanism to understand the training, not to promise more than the human outcome data show.
 

@@ -22,7 +22,7 @@ export const metadata = {
 
 const benefits = [
   { title: 'Build the routine you actually run', copy: 'Organize training days, exercises, working sets, rep ranges, rest targets, and RIR without giving up control of your program.' },
-  { title: 'Plan volume by muscle, not just by day', copy: 'Weekly hard-set targets show how the workouts in your split add up across chest, back, shoulders, arms, and legs.' },
+  { title: 'Plan volume by muscle across the week', copy: 'Weekly hard-set targets show how the workouts in your split add up across chest, back, shoulders, arms, and legs.' },
   { title: 'Connect the plan to recent performance', copy: 'The active workout keeps the previous result beside the next load and rep target instead of leaving the plan as a static checklist.' },
 ]
 

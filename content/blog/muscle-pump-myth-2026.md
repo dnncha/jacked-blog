@@ -80,7 +80,7 @@ The pump? It's a nice side effect. A reward for hard work. But not the mechanism
 
 **Enjoy the pump anyway.** There's nothing wrong with appreciating the temporary fullness. Just don't mistake the sensation for progress. Track your long-term metrics (strength gains, measurements, photos) rather than how puffy your muscles feel post-workout.
 
-## The Bottom Line
+## Practical takeaway
 
 The muscle pump is a relic of bodybuilding mythology, stubbornly persistent despite lacking scientific support. The 2025 evidence is clear: cell swelling and metabolite accumulation don't meaningfully contribute to hypertrophy.
 

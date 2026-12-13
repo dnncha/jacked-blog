@@ -48,7 +48,7 @@ Eat and drink what you can tolerate, prioritise sleep opportunity, and resume no
 
 Seek medical advice for persistent fever, breathing difficulty, dehydration, worsening symptoms, a significant underlying condition, or uncertainty about return to exercise. Competitive athletes should use their team clinician when available.
 
-## The bottom line
+## Practical takeaway
 
 Rest for fever, systemic symptoms, gastrointestinal illness, cardiopulmonary symptoms, or worsening infection. A mild, improving upper-respiratory illness may permit a cautious easy trial for some people, but the neck-check rule is not clearance. Let symptoms, safety, contagion, and the next-day response decide, not fear of losing gains.
 

@@ -43,7 +43,7 @@ Do not add a wave because a plateau automatically means the nervous system needs
 - Changing exercises and loading at the same time, so the result cannot be interpreted.
 - Assuming more variety means more hypertrophy.
 
-## The bottom line
+## Practical takeaway
 
 Wave loading is a reasonable programming format when it improves progression, fatigue management, or motivation. It is not a requirement for breaking a plateau and has not been shown to be universally better than linear, undulating, or simpler volume-equated training for muscle growth.
 

@@ -65,7 +65,7 @@ The stronger your muscle memory, the more "anchored" your gains become. Years of
 
 Adequate protein intake during both training and detraining periods supports the maintenance of muscle memory. The myonuclear domains that formed during training need protein to persist during periods of lower activity.
 
-## The Bottom Line
+## Practical takeaway
 
 Muscle memory is real, and it's backed by solid science. Your muscles aren't just passive tissue. They're adaptive, learning systems that remember what you've asked them to do before.
 

@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     question: 'How do multiple gym equipment profiles work?',
-    answer: 'You can create profiles for different gyms—such as a commercial gym and a home setup—so routines and machine swaps match the gear around you. With optional While Using the App location permission, Surpass detects which pinned gym you walked into while keeping your coordinates strictly on-device.',
+    answer: 'You can create profiles for different gyms (such as a commercial gym and a home setup) so routines and machine swaps match the gear around you. With optional While Using the App location permission, Surpass detects which pinned gym you walked into while keeping your coordinates strictly on-device.',
   },
   {
     question: 'Do I need an account?',
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     question: 'How do I delete my data?',
-    answer: 'Open Settings in Surpass and tap Delete all data to permanently erase local workouts, plans, measurements, photos, settings, and Surpass-saved Apple Health weigh-ins and workouts from your iPhone, and turn off analytics. Delete all data does not delete the copy in your private Apple iCloud database—to remove that cloud backup too, turn off Settings > iCloud backup and delete Surpass data under iOS Settings > [Your Name] > iCloud > Storage > Surpass. Export first if you want to keep a copy.',
+    answer: 'Open Settings in Surpass and tap Delete all data to permanently erase local workouts, plans, measurements, photos, settings, and Surpass-saved Apple Health weigh-ins and workouts from your iPhone, and turn off analytics. Delete all data does not delete the copy in your private Apple iCloud database. To remove that cloud backup too, turn off Settings > iCloud backup and delete Surpass data under iOS Settings > [Your Name] > iCloud > Storage > Surpass. Export first if you want to keep a copy.',
   },
 ]
 

@@ -39,7 +39,7 @@ The pathway does not create a special programme:
 
 Do not buy an “MGF” product or research chemical because a content page describes a local growth-factor response. Product identity, purity, legality, anti-doping status, and human safety are separate questions, and unapproved pathway manipulation is not a training recommendation.
 
-## The bottom line
+## Practical takeaway
 
 Local IGF-1 biology helps explain why muscle responds to mechanical loading, but it is not a simple switch that can be optimised with a fixed rep range, training frequency, supplement, or blood test. The actionable signal is still the repeatable training stimulus and the trend in performance and muscle size over time.
 

@@ -76,7 +76,7 @@ Be cautious if a product:
 - cannot record pain, substitutions, or manual corrections;
 - presents a recommendation as mandatory.
 
-## The bottom line
+## Practical takeaway
 
 AI can reduce planning friction and apply progression rules consistently. The underlying training principles are still ordinary: appropriate exercise selection, progressive overload, sufficient volume, manageable effort, recovery, and honest feedback. Choose software that makes those decisions visible and reversible.
 

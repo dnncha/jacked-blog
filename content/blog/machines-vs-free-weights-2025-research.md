@@ -49,7 +49,7 @@ There is no requirement to choose one equipment category for an entire programme
 
 An effective training log should let you swap an exercise without losing the training intent, record the actual load and repetitions, and review performance by movement or target muscle. That matters when comparing [alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app): the app should support the equipment you can use, not force a free-weight or machine identity.
 
-## The bottom line
+## Practical takeaway
 
 Machines and free weights can both support hypertrophy. Free weights are more specific for free-weight performance; machines may make stable, local, or time-efficient work easier. Choose the exercise you can perform with controlled technique, progress, recover from, and repeat.
 

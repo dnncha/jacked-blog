@@ -47,7 +47,7 @@ Treat music as a preference and adherence tool first.
 
 There is no evidence-based universal playlist tempo, decibel level, or “best” genre for hypertrophy. The best track is the one that supports your attention and effort without compromising safety.
 
-## The bottom line
+## Practical takeaway
 
 Preferred music is a reasonable low-cost aid for motivation and may improve performance in some repeated-effort tasks. The effect is context-dependent, and the current evidence does not justify claims that a particular BPM, volume, or playlist will maximise strength or muscle growth.
 

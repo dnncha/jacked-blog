@@ -63,7 +63,7 @@ Start with a load that allows you to keep your ribs, pelvis, and bar path contro
 
 For pain, recent injury, hernia concerns, or uncertainty about breathing under load, get individual guidance from a qualified clinician or coach rather than copying a powerlifting cue from a video.
 
-## The bottom line
+## Practical takeaway
 
 Bracing raises trunk muscle activity and can increase IAP in laboratory tasks. That makes it a useful technique for demanding lifts, not a shield against injury. Learn to create a controlled brace, match breath timing to the set, and keep the load and symptoms within your ability to manage.
 

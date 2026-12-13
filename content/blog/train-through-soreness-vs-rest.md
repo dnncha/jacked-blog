@@ -58,7 +58,7 @@ The most reliable intervention is a manageable progression. Avoid changing exerc
 
 Sleep, adequate food, and a training log help, but they do not make pain a simple recovery metric. If severe soreness keeps returning, look at the whole load pattern and consider whether the exercise, range, or frequency is appropriate for you.
 
-## The bottom line
+## Practical takeaway
 
 Mild, familiar soreness can coexist with a useful training session. It is not a badge of growth, and it is not a reason to ignore warning signs. Modify or stop when symptoms alter movement, worsen with loading, involve a joint or nerve, or fail to settle. Long-term progress comes from repeatable training, not from winning one uncomfortable workout.
 

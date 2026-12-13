@@ -39,7 +39,7 @@ Run a small trial over several sessions. Keep the exercise, load, rest time, and
 
 Do not change stretching, exercise selection, volume, failure proximity, and rest intervals at the same time. If performance falls, the stretch may have been too intense, or the total rest may have been too short. If flexibility improves but hypertrophy does not, that is still a useful outcome if flexibility was the goal.
 
-## The bottom line
+## Practical takeaway
 
 Inter-set stretching is not a proven hypertrophy shortcut and is not established as a universal risk. Passive stretching, active long-length training, and resting between sets should be discussed separately. Use stretching for the outcome it reliably targets, protect the quality of the next set, and let your own repeatable training record answer whether it belongs in your program.
 

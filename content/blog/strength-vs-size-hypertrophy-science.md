@@ -86,7 +86,7 @@ Rather than choosing one approach and ignoring the other, here's how to smartly 
 
 Block periodization is particularly effective for experienced lifters and mirrors how athletes typically train.
 
-## The Bottom Line
+## Practical takeaway
 
 The strength versus size debate is largely a false choice. Your body doesn't operate in silos: neural adaptations and muscle growth happen simultaneously, just at different rates depending on your training focus.
 

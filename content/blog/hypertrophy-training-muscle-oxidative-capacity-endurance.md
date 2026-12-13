@@ -40,7 +40,7 @@ Track the outcome rather than the mechanism:
 
 Do not infer an improved training block from a pump, a single extra repetition, or a change in a mitochondrial marker.
 
-## The bottom line
+## Practical takeaway
 
 Moderate- and high-repetition resistance training can improve more than one aspect of muscle function. The evidence does not make high-repetition failure work universally superior, and it does not turn oxidative capacity into a guaranteed hypertrophy or recovery effect. Choose the loading range that best matches the task and that you can progress and recover from.
 

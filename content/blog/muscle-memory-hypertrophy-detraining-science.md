@@ -74,7 +74,7 @@ The existence of muscle memory suggests:
 - **Consistency beats intensity in the long run**: regular training builds cumulative memory
 - **Taking occasional breaks isn't catastrophic**: the memory persists
 
-## The Bottom Line
+## Practical takeaway
 
 Muscle memory is real, well-documented, and works in your favor. Whether you're coming back from a break, cycling your training, or building your foundation, your muscles are keeping score, and they remember.
 

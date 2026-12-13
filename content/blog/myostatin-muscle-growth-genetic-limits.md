@@ -41,7 +41,7 @@ Researchers continue to test therapies that affect myostatin or related signalli
 
 For any medication, peptide, or research chemical, the relevant questions are clinical indication, trial evidence, adverse effects, product quality, interactions, and medical supervision, not whether a social-media claim calls it a “brake release.”
 
-## The bottom line
+## Practical takeaway
 
 Myostatin is biologically relevant, but it is not a practical shortcut. Current research supports studying the pathway, not promising healthy lifters a safe way to bypass their limits. Train progressively, eat enough to support the goal, recover, and treat pathway-modifying products as a medical and regulatory question rather than a supplement experiment.
 
