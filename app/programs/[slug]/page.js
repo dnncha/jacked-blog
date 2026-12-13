@@ -214,7 +214,7 @@ export default async function ProgramPage({ params }) {
           <p>The link opens this exact plan. Anyone with Surpass can copy it into their own plan, and anyone without it can still read it.</p>
           <div className="lib-actions">
             <CopyPlanLink url={program.shareLink} programId={program.id} />
-            <a className="lib-button lib-button-primary" href={program.appLink} data-program-open={program.id} data-app-store-placement="program_open_bottom">Add to Surpass</a>
+            <a className="lib-button lib-button-primary" href={program.shareLink} data-program-open={program.id} data-app-store-placement="program_open_bottom">Add to Surpass</a>
           </div>
         </div>
       </section>

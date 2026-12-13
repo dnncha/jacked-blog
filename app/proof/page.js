@@ -12,12 +12,12 @@ export const metadata = {
 
 function LoadingProof() {
   return (
-    <main className="proof-shell" aria-busy="true">
+    <div className="proof-shell" aria-busy="true">
       <section className="proof-card proof-state-card">
         <p className="proof-kicker">SURPASS PROOF</p>
         <h1>Opening receipt…</h1>
       </section>
-    </main>
+    </div>
   )
 }
 
