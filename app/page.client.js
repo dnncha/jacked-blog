@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import AppScreenshot from './components/AppScreenshot'
+import { calculatePlateLoad, estimateE1RM } from './tools/calculators.mjs'
 
 const APP_STORE_URL_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
 
@@ -101,10 +102,10 @@ const LOOP_PILLARS = [
 ]
 
 const ENGINE_LIFTS = [
-  { id: 'bench', name: 'Barbell Bench Press', defaultWeight: 195, defaultReps: 9, minRep: 7, maxRep: 9, step: 5 },
-  { id: 'squat', name: 'Back Squat', defaultWeight: 265, defaultReps: 8, minRep: 5, maxRep: 8, step: 5 },
-  { id: 'row', name: 'Barbell Row', defaultWeight: 175, defaultReps: 10, minRep: 8, maxRep: 10, step: 5 },
-  { id: 'ohp', name: 'Overhead Press', defaultWeight: 125, defaultReps: 8, minRep: 6, maxRep: 8, step: 5 },
+  { id: 'bench', name: 'Barbell Bench Press', defaultWeightLb: 195, defaultWeightKg: 87.5, defaultReps: 9, minRep: 7, maxRep: 9 },
+  { id: 'squat', name: 'Back Squat', defaultWeightLb: 265, defaultWeightKg: 120, defaultReps: 8, minRep: 5, maxRep: 8 },
+  { id: 'row', name: 'Barbell Row', defaultWeightLb: 175, defaultWeightKg: 80, defaultReps: 10, minRep: 8, maxRep: 10 },
+  { id: 'ohp', name: 'Overhead Press', defaultWeightLb: 125, defaultWeightKg: 57.5, defaultReps: 8, minRep: 6, maxRep: 8 },
 ]
 
 const ENGINE_MODELS = [
@@ -114,29 +115,15 @@ const ENGINE_MODELS = [
   { id: 'wave', label: 'Wave Loading' },
 ]
 
-const STANDARD_PLATES = [45, 35, 25, 10, 5, 2.5]
-
-function computePlatesPerSide(totalLb, barLb = 45) {
-  const load = Math.max(0, totalLb - barLb)
-  let remaining = load / 2
-  const plates = []
-  for (const p of STANDARD_PLATES) {
-    while (remaining >= p - 0.001 && plates.length < 8) {
-      plates.push(p)
-      remaining = Math.round((remaining - p) * 100) / 100
-    }
-  }
-  return { plates, perSide: Math.round((load / 2) * 10) / 10 }
+const PLATES_BY_UNIT = {
+  lb: { bar: 45, step: 5, max: 585, plates: [45, 35, 25, 10, 5, 2.5] },
+  kg: { bar: 20, step: 2.5, max: 265, plates: [25, 20, 15, 10, 5, 2.5, 1.25] },
 }
 
-function estimate1RM(weight, reps) {
-  if (reps <= 1) return weight
-  return Math.round(weight * (1 + reps / 30) * 10) / 10
-}
-
-function computeNextSet({ lift, model, weight, reps, rir }) {
-  const step = lift.step
-  const prev1RM = estimate1RM(weight, reps)
+function computeNextSet({ lift, model, weight, reps, rir, unit }) {
+  const cfg = PLATES_BY_UNIT[unit] || PLATES_BY_UNIT.lb
+  const step = cfg.step
+  const prev1RM = estimateE1RM({ weight, reps, rir, increment: 0.5 }).rounded
   let nextWeight = weight
   let nextReps = reps
   let badge = 'Tier up'
@@ -145,82 +132,83 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
 
   if (model === 'wave') {
     if (reps >= lift.maxRep) {
-      nextWeight = weight + step * 2
+      nextWeight = Math.round((weight + step * 2) * 10) / 10
       nextReps = Math.max(lift.minRep, reps - 2)
-      badge = `Wave +${step * 2} lb`
-      rationale = `Top of the ${lift.minRep}-${lift.maxRep} wave cleared at ${weight} x ${reps}. Add ${step * 2} lb and reset to ${nextReps} reps.`
+      badge = `Wave +${step * 2} ${unit}`
+      rationale = `Top of the ${lift.minRep}-${lift.maxRep} wave cleared at ${weight} ${unit} × ${reps}. Add ${step * 2} ${unit} and reset to ${nextReps} reps.`
     } else {
-      nextWeight = weight + step
+      nextWeight = Math.round((weight + step) * 10) / 10
       nextReps = Math.max(lift.minRep, reps - 1)
-      badge = `Step +${step} lb`
-      rationale = `Mid-wave climb: adding +${step} lb while trimming 1 rep keeps bar speed crisp and builds toward your top set.`
+      badge = `Step +${step} ${unit}`
+      rationale = `Mid-wave climb: adding +${step} ${unit} while trimming 1 rep keeps bar speed crisp and builds toward your top set.`
     }
   } else if (model === 'rir') {
     if (rir >= 3) {
-      nextWeight = weight + step * 2
+      nextWeight = Math.round((weight + step * 2) * 10) / 10
       nextReps = reps
-      badge = `Load +${step * 2} lb`
-      rationale = `${rir} reps in reserve means clear headroom. Add ${step * 2} lb at ${reps} reps to land in the RIR 1-2 range.`
+      badge = `Load +${step * 2} ${unit}`
+      rationale = `${rir} reps in reserve means clear headroom. Add ${step * 2} ${unit} at ${reps} reps to land in the RIR 1-2 range.`
     } else if (rir === 2) {
-      nextWeight = weight + step
+      nextWeight = Math.round((weight + step) * 10) / 10
       nextReps = Math.max(lift.minRep, reps - 1)
-      badge = `Step +${step} lb`
-      rationale = `Clean execution at RIR 2. Stepping +${step} lb to ${nextWeight} lb × ${nextReps} keeps proximity to failure dialed in without overshooting fatigue.`
+      badge = `Step +${step} ${unit}`
+      rationale = `Clean execution at RIR 2. Stepping +${step} ${unit} to ${nextWeight} ${unit} × ${nextReps} keeps proximity to failure dialed in without overshooting fatigue.`
     } else if (rir === 1) {
       nextWeight = weight
       nextReps = reps + 1
       badge = 'Push +1 rep'
       badgeTone = 'signal'
-      rationale = `Near-maximal effort (RIR 1). Holding ${weight} lb and chasing +1 rep locks in adaptation before the next plate jump.`
+      rationale = `Near-maximal effort (RIR 1). Holding ${weight} ${unit} and chasing +1 rep locks in adaptation before the next plate jump.`
     } else {
       nextWeight = weight
       nextReps = reps
       badge = 'Consolidate'
       badgeTone = 'signal'
-      rationale = `Taken to failure (RIR 0). Holding ${weight} × ${reps} lets you own the load with 1 rep in reserve before stepping weight up.`
+      rationale = `Taken to failure (RIR 0). Holding ${weight} ${unit} × ${reps} lets you own the load with 1 rep in reserve before stepping weight up.`
     }
   } else if (model === 'double') {
     if (reps >= lift.maxRep) {
-      nextWeight = weight + step
+      nextWeight = Math.round((weight + step) * 10) / 10
       nextReps = Math.max(lift.minRep, lift.maxRep - 1)
-      badge = `Step +${step} lb`
-      rationale = `Hit the ${lift.maxRep}-rep ceiling at ${weight} lb. Double Progression adds +${step} lb and resets your target to ${nextReps} reps.`
+      badge = `Step +${step} ${unit}`
+      rationale = `Hit the ${lift.maxRep}-rep ceiling at ${weight} ${unit}. Double Progression adds +${step} ${unit} and resets your target to ${nextReps} reps.`
     } else {
       nextWeight = weight
       nextReps = reps + 1
       badge = 'Add +1 rep'
       badgeTone = 'signal'
-      rationale = `Still inside your ${lift.minRep}-${lift.maxRep} rep range. Hold ${weight} lb and hit ${nextReps} clean reps to earn the next +${step} lb jump.`
+      rationale = `Still inside your ${lift.minRep}-${lift.maxRep} rep range. Hold ${weight} ${unit} and hit ${nextReps} clean reps to earn the next +${step} ${unit} jump.`
     }
   } else {
     if (reps >= lift.maxRep && rir >= 1) {
-      nextWeight = weight + step
+      nextWeight = Math.round((weight + step) * 10) / 10
       nextReps = rir >= 2 ? reps : Math.max(lift.minRep, reps - 1)
-      badge = `Tier up · +${step} lb`
-      rationale = `Cleared ${weight} x ${reps} (RIR ${rir}) at the top of your ${lift.minRep}-${lift.maxRep} range. Move up ${step} lb to ${nextWeight} x ${nextReps}.`
+      badge = `Tier up · +${step} ${unit}`
+      rationale = `Cleared ${weight} ${unit} × ${reps} (RIR ${rir}) at the top of your ${lift.minRep}-${lift.maxRep} range. Move up ${step} ${unit} to ${nextWeight} ${unit} × ${nextReps}.`
     } else if (rir >= 3) {
-      nextWeight = weight + step
+      nextWeight = Math.round((weight + step) * 10) / 10
       nextReps = reps
-      badge = `Step +${step} lb`
-      rationale = `High rep reserve (RIR ${rir}) shows under-dosed load. Adaptive steps +${step} lb right now at ${reps} reps so you don't waste a working week.`
+      badge = `Step +${step} ${unit}`
+      rationale = `High rep reserve (RIR ${rir}) shows under-dosed load. Adaptive steps +${step} ${unit} right now at ${reps} reps so you don't waste a working week.`
     } else if (rir === 0) {
       nextWeight = weight
       nextReps = reps
       badge = 'Hold & lock'
       badgeTone = 'signal'
-      rationale = `Grind set at RIR 0. Adaptive holds ${weight} × ${reps} next session to stabilize bar speed and prevent early CNS stall.`
+      rationale = `Grind set at RIR 0. Adaptive holds ${weight} ${unit} × ${reps} next session to stabilize bar speed and prevent early CNS stall.`
     } else {
       nextWeight = weight
       nextReps = reps + 1
       badge = 'Beat by +1 rep'
       badgeTone = 'signal'
-      rationale = `Solid working set at ${weight} × ${reps} (RIR ${rir}). Chasing +1 rep at ${weight} lb pushes estimated 1RM up before stepping the bar.`
+      rationale = `Solid working set at ${weight} ${unit} × ${reps} (RIR ${rir}). Chasing +1 rep at ${weight} ${unit} pushes estimated 1RM up before stepping the bar.`
     }
   }
 
-  const next1RM = estimate1RM(nextWeight, nextReps)
+  const next1RM = estimateE1RM({ weight: nextWeight, reps: nextReps, rir, increment: 0.5 }).rounded
   const deltaPct = prev1RM > 0 ? Math.round(((next1RM - prev1RM) / prev1RM) * 1000) / 10 : 0
-  const plateInfo = computePlatesPerSide(nextWeight)
+  const loaded = calculatePlateLoad({ targetWeight: nextWeight, barWeight: cfg.bar, plates: cfg.plates, units: unit })
+  const perSide = Math.round((Math.max(0, nextWeight - cfg.bar) / 2) * 100) / 100
 
   return {
     nextWeight,
@@ -231,7 +219,8 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
     prev1RM,
     next1RM,
     deltaPct,
-    plateInfo,
+    barWeight: cfg.bar,
+    plateInfo: { plates: loaded.eachSide.slice(0, 8), perSide },
   }
 }
 
@@ -428,10 +417,12 @@ function AppStoreButton({
   )
 }
 
-function plateClass(plate) {
+function plateClass(plate, unit = 'lb') {
   if (plate === 45) return 'plate-45'
   if (plate === 35) return 'plate-35'
-  if (plate === 25) return 'plate-25'
+  if (plate === 25) return unit === 'kg' ? 'plate-45' : 'plate-25'
+  if (plate === 20) return 'plate-35'
+  if (plate === 15) return 'plate-25'
   if (plate === 10) return 'plate-10'
   if (plate === 5) return 'plate-5'
   return 'plate-2-5'
@@ -445,13 +436,16 @@ export default function HomeClient() {
 
   const [selectedLiftId, setSelectedLiftId] = useState('bench')
   const [selectedModel, setSelectedModel] = useState('adaptive')
+  const [engineUnit, setEngineUnit] = useState('lb')
   const [lastWeight, setLastWeight] = useState(195)
+  const [weightInput, setWeightInput] = useState('195')
   const [lastReps, setLastReps] = useState(9)
   const [lastRir, setLastRir] = useState(2)
   const [activeStepIndex, setActiveStepIndex] = useState(0)
 
   const heroVariant = homepageHeroVariants[homepageHeroVariant] ?? homepageHeroVariants.control
   const selectedLift = ENGINE_LIFTS.find((l) => l.id === selectedLiftId) ?? ENGINE_LIFTS[0]
+  const unitConfig = PLATES_BY_UNIT[engineUnit] || PLATES_BY_UNIT.lb
 
   const engineOutput = useMemo(
     () =>
@@ -461,17 +455,36 @@ export default function HomeClient() {
         weight: lastWeight,
         reps: lastReps,
         rir: lastRir,
+        unit: engineUnit,
       }),
-    [selectedLift, selectedModel, lastWeight, lastReps, lastRir],
+    [selectedLift, selectedModel, lastWeight, lastReps, lastRir, engineUnit],
   )
 
   const activeStep = WALKTHROUGH_STEPS[activeStepIndex] ?? WALKTHROUGH_STEPS[0]
 
+  function setEngineWeight(nextWeight) {
+    const clamped = Math.max(unitConfig.bar, Math.min(unitConfig.max, Math.round(nextWeight * 10) / 10))
+    setLastWeight(clamped)
+    setWeightInput(String(clamped))
+  }
+
   function handleSelectLift(lift) {
+    const nextWeight = engineUnit === 'kg' ? lift.defaultWeightKg : lift.defaultWeightLb
     setSelectedLiftId(lift.id)
-    setLastWeight(lift.defaultWeight)
+    setLastWeight(nextWeight)
+    setWeightInput(String(nextWeight))
     setLastReps(lift.defaultReps)
     setLastRir(2)
+  }
+
+  function handleSelectUnit(nextUnit) {
+    if (nextUnit === engineUnit) return
+    const nextCfg = PLATES_BY_UNIT[nextUnit]
+    const converted = nextUnit === 'kg' ? lastWeight / 2.20462 : lastWeight * 2.20462
+    const snapped = Math.round(Math.max(nextCfg.bar, Math.min(nextCfg.max, Math.round(converted / nextCfg.step) * nextCfg.step)) * 10) / 10
+    setEngineUnit(nextUnit)
+    setLastWeight(snapped)
+    setWeightInput(String(snapped))
   }
 
   function stepWalkthrough(delta) {
@@ -738,7 +751,22 @@ export default function HomeClient() {
           <div className="engine-panel">
             <div className="engine-controls">
               <div className="engine-group">
-                <span className="engine-label">Exercise</span>
+                <div className="engine-group-head">
+                  <span className="engine-label">Exercise</span>
+                  <div className="unit-switch" role="group" aria-label="Weight unit">
+                    {['lb', 'kg'].map((u) => (
+                      <button
+                        key={u}
+                        type="button"
+                        onClick={() => handleSelectUnit(u)}
+                        className={`unit-switch-btn${engineUnit === u ? ' unit-switch-btn-active' : ''}`}
+                        aria-pressed={engineUnit === u}
+                      >
+                        {u}
+                      </button>
+                    ))}
+                  </div>
+                </div>
                 <div className="engine-pill-row" role="group" aria-label="Choose exercise">
                   {ENGINE_LIFTS.map((lift) => (
                     <button
@@ -773,24 +801,50 @@ export default function HomeClient() {
 
               <div className="engine-steppers">
                 <div className="engine-stepper-card">
-                  <span className="engine-label">Last load</span>
+                  <span className="engine-label">Last load ({engineUnit})</span>
                   <div className="stepper-row">
                     <button
                       type="button"
                       className="stepper-btn"
-                      onClick={() => setLastWeight((w) => Math.max(45, w - 5))}
-                      aria-label="Decrease weight by 5 lb"
+                      onClick={() => setEngineWeight(lastWeight - unitConfig.step)}
+                      aria-label={`Decrease weight by ${unitConfig.step} ${engineUnit}`}
                     >
-                      −5
+                      −{unitConfig.step}
                     </button>
-                    <strong className="stepper-val">{lastWeight} lb</strong>
+                    <input
+                      type="number"
+                      inputMode="decimal"
+                      className="stepper-input"
+                      aria-label={`Last working load in ${engineUnit}`}
+                      min={unitConfig.bar}
+                      max={unitConfig.max}
+                      step={unitConfig.step}
+                      value={weightInput}
+                      onChange={(e) => {
+                        const raw = e.target.value
+                        setWeightInput(raw)
+                        if (raw === '') return
+                        const parsed = Number(raw)
+                        if (Number.isFinite(parsed) && parsed >= unitConfig.bar && parsed <= unitConfig.max) {
+                          setLastWeight(Math.round(parsed * 10) / 10)
+                        }
+                      }}
+                      onBlur={() => {
+                        const parsed = Number(weightInput)
+                        if (weightInput === '' || !Number.isFinite(parsed)) {
+                          setWeightInput(String(lastWeight))
+                          return
+                        }
+                        setEngineWeight(parsed)
+                      }}
+                    />
                     <button
                       type="button"
                       className="stepper-btn"
-                      onClick={() => setLastWeight((w) => Math.min(585, w + 5))}
-                      aria-label="Increase weight by 5 lb"
+                      onClick={() => setEngineWeight(lastWeight + unitConfig.step)}
+                      aria-label={`Increase weight by ${unitConfig.step} ${engineUnit}`}
                     >
-                      +5
+                      +{unitConfig.step}
                     </button>
                   </div>
                 </div>
@@ -843,7 +897,7 @@ export default function HomeClient() {
                   <span className="engine-label">Prescribed next set</span>
                   <div className="engine-target-figure">
                     <span>{engineOutput.nextWeight}</span>
-                    <span className="engine-unit">lb</span>
+                    <span className="engine-unit">{engineUnit}</span>
                     <span className="engine-times">×</span>
                     <span>{engineOutput.nextReps}</span>
                   </div>
@@ -856,11 +910,11 @@ export default function HomeClient() {
               <div className="engine-e1rm-strip">
                 <div>
                   <span className="mono-meta">Previous e1RM</span>
-                  <strong>{engineOutput.prev1RM} lb</strong>
+                  <strong>{engineOutput.prev1RM} {engineUnit}</strong>
                 </div>
                 <div>
                   <span className="mono-meta">Projected e1RM</span>
-                  <strong className="text-ion">{engineOutput.next1RM} lb</strong>
+                  <strong className="text-ion">{engineOutput.next1RM} {engineUnit}</strong>
                 </div>
                 <div>
                   <span className="mono-meta">Delta</span>
@@ -872,18 +926,18 @@ export default function HomeClient() {
 
               <div className="engine-sleeve-box">
                 <div className="engine-sleeve-head">
-                  <span className="mono-meta">Load per side ({engineOutput.plateInfo.perSide} lb)</span>
+                  <span className="mono-meta">Load per side ({engineOutput.plateInfo.perSide} {engineUnit})</span>
                   <span className="mono-figures">
                     {engineOutput.plateInfo.plates.length
                       ? engineOutput.plateInfo.plates.join(' + ')
-                      : 'Bar only (45 lb)'}
+                      : `Bar only (${engineOutput.barWeight} ${engineUnit})`}
                   </span>
                 </div>
                 <div className="live-sleeve" aria-hidden="true">
                   <span className="sleeve-bar-stub" />
                   <span className="sleeve-collar" />
                   {engineOutput.plateInfo.plates.map((plate, i) => (
-                    <span key={`${plate}-${i}`} className={`live-plate ${plateClass(plate)}`}>
+                    <span key={`${plate}-${i}`} className={`live-plate ${plateClass(plate, engineUnit)}`}>
                       {plate >= 10 ? plate : ''}
                     </span>
                   ))}

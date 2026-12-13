@@ -104,19 +104,19 @@ export default function ProofClient() {
 
   if (state.status === 'loading') {
     return (
-      <main className="proof-shell" aria-busy="true">
+      <div className="proof-shell" aria-busy="true">
         <section className="proof-card proof-state-card">
           <p className="proof-kicker">SURPASS PROOF</p>
           <h1>Opening receipt…</h1>
         </section>
         <ProofStyles />
-      </main>
+      </div>
     )
   }
 
   if (state.status === 'invalid') {
     return (
-      <main className="proof-shell">
+      <div className="proof-shell">
         <section className="proof-card proof-state-card">
           <p className="proof-kicker">SURPASS PROOF</p>
           <h1>This receipt cannot be verified.</h1>
@@ -126,14 +126,14 @@ export default function ProofClient() {
           </a>
         </section>
         <ProofStyles />
-      </main>
+      </div>
     )
   }
 
   const proof = state.proof
 
   return (
-    <main className="proof-shell">
+    <div className="proof-shell">
       <section className="proof-card" aria-label="Shared Surpass proof receipt">
         <header className="proof-header">
           <div>
@@ -183,7 +183,7 @@ export default function ProofClient() {
         </footer>
       </section>
       <ProofStyles />
-    </main>
+    </div>
   )
 }
 

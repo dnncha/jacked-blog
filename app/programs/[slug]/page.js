@@ -48,7 +48,7 @@ function AddToSurpass({ program, placement }) {
     <div className="lib-actions">
       <a
         className="lib-button lib-button-primary"
-        href={program.appLink}
+        href={program.shareLink}
         data-program-open={program.id}
         data-app-store-placement={`program_open_${placement}`}
       >

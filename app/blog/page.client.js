@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 
 const PAGE_SIZE = 24
@@ -22,10 +22,7 @@ const FEATURED_SLUGS = [
   'rpe-vs-rir-autoregulation-2025',
 ]
 
-function initialSearchQuery() {
-  if (typeof window === 'undefined') return ''
-  return new URLSearchParams(window.location.search).get('search') || ''
-}
+const VALID_SORTS = new Set(['newest', 'oldest', 'title'])
 
 function formatDate(value) {
   if (!value || Number.isNaN(new Date(value).getTime())) return ''
@@ -33,10 +30,40 @@ function formatDate(value) {
 }
 
 export default function BlogIndexClient({ allPosts, categories }) {
-  const [query, setQuery] = useState(initialSearchQuery)
+  const [query, setQuery] = useState('')
   const [selectedCategory, setSelectedCategory] = useState('')
   const [sortBy, setSortBy] = useState('newest')
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
+  const hydratedRef = useRef(false)
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const initialQuery = params.get('search') || ''
+    const initialCategory = params.get('category') || ''
+    const initialSort = params.get('sort') || 'newest'
+    if (initialQuery) setQuery(initialQuery)
+    if (initialCategory && categories.includes(initialCategory)) setSelectedCategory(initialCategory)
+    if (VALID_SORTS.has(initialSort)) setSortBy(initialSort)
+    hydratedRef.current = true
+  }, [categories])
+
+  useEffect(() => {
+    if (!hydratedRef.current) return
+    const timer = window.setTimeout(() => {
+      const url = new URL(window.location.href)
+      const trimmed = query.trim()
+      if (trimmed) url.searchParams.set('search', trimmed)
+      else url.searchParams.delete('search')
+      if (selectedCategory) url.searchParams.set('category', selectedCategory)
+      else url.searchParams.delete('category')
+      if (sortBy !== 'newest') url.searchParams.set('sort', sortBy)
+      else url.searchParams.delete('sort')
+      const next = `${url.pathname}${url.search}${url.hash}`
+      const current = `${window.location.pathname}${window.location.search}${window.location.hash}`
+      if (next !== current) window.history.replaceState(null, '', next)
+    }, 350)
+    return () => window.clearTimeout(timer)
+  }, [query, selectedCategory, sortBy])
 
   const showFeatured = !query && !selectedCategory
   const featuredPosts = useMemo(() => {

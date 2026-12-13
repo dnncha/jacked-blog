@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     question: 'Where is my data stored?',
-    answer: 'On your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, plans, gym profiles, and preferences (no Surpass account required). Surpass operates no server storing your workouts or photos; photos, body entries, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup. The privacy policy lists every service that receives any data, and what each one gets.',
+    answer: 'On your iPhone. In Surpass, optional automatic private iCloud backup covers your workouts, plans, gym profiles, and preferences (no Surpass account required). Surpass operates no server storing your workouts or photos; photos, body entries, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup. The privacy policy lists every service that receives any data, and what each one gets.',
   },
   {
     question: 'Is Surpass free?',

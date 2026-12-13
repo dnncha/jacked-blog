@@ -56,7 +56,7 @@ export default function PrivacyPage() {
         <h2 id="short-version" style={{ marginTop: 0 }}>The short version</h2>
         <ul style={{ marginBottom: 0 }}>
           <li>No account. We never ask for your name, email address or phone number.</li>
-          <li>Your workouts, plans, measurements, and progress photos are stored on your iPhone. In Surpass 5.3+, optional automatic private iCloud backup covers your workouts, templates, gym profiles, and preferences via Apple&apos;s CloudKit private database (no Surpass account required). Progress photos, body measurements, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup.</li>
+          <li>Your workouts, plans, measurements, and progress photos are stored on your iPhone. In Surpass, optional automatic private iCloud backup covers your workouts, templates, gym profiles, and preferences via Apple&apos;s CloudKit private database (no Surpass account required). Progress photos, body measurements, and pinned gym GPS coordinates stay strictly on your iPhone and are excluded from Surpass iCloud backup.</li>
           <li>App analytics is off unless you turn it on. When it is on, it never includes your workouts, weights, notes, photos, location, or health data.</li>
           <li>Apple Health and location are optional. Surpass reads and writes body weight and optionally saves completed workouts to Apple Health (never sent to us). Location uses &ldquo;While Using the App&rdquo; only if you pin a gym or enable Gym Auto-Detect.</li>
           <li>No ads, no data sales, and no tracking across other companies&apos; apps or websites.</li>

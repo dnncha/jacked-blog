@@ -186,7 +186,46 @@ function useToolState(tool) {
       setStarted(true)
       track('tool_started', analyticsProps(tool, values))
     }
-    setValues((current) => ({ ...current, [name]: value }))
+    setValues((current) => {
+      if (name === 'units' && value !== current.units && (value === 'kg' || value === 'lb')) {
+        const toLb = value === 'lb'
+        const step = toLb ? 5 : 2.5
+        const convertLoad = (raw, snapStep = step) => {
+          const num = Number(raw)
+          if (!Number.isFinite(num) || num <= 0) return raw
+          const converted = toLb ? num * 2.20462 : num / 2.20462
+          return String(Math.max(snapStep, Math.round(converted / snapStep) * snapStep))
+        }
+        const next = { ...current, units: value }
+        for (const field of ['weight', 'targetWeight', 'liftWeight', 'topSetWeight']) {
+          if (field in current && current[field] !== '' && current[field] !== undefined) {
+            next[field] = convertLoad(current[field])
+          }
+        }
+        if ('bodyweight' in current && current.bodyweight !== '' && current.bodyweight !== undefined) {
+          next.bodyweight = convertLoad(current.bodyweight, 1)
+        }
+        if ('collarsEach' in current && Number(current.collarsEach) > 0) {
+          next.collarsEach = convertLoad(current.collarsEach, toLb ? 2.5 : 1.25)
+        }
+        if ('barWeight' in current) {
+          const bar = Number(current.barWeight)
+          if (bar === 20 && toLb) next.barWeight = '45'
+          else if (bar === 15 && toLb) next.barWeight = '35'
+          else if (bar === 45 && !toLb) next.barWeight = '20'
+          else if (bar === 35 && !toLb) next.barWeight = '15'
+          else next.barWeight = convertLoad(current.barWeight)
+        }
+        if ('increment' in current) {
+          next.increment = toLb ? '5' : '2.5'
+        }
+        if ('plates' in current) {
+          next.plates = toLb ? '45, 35, 25, 10, 5, 2.5' : '25, 20, 15, 10, 5, 2.5, 1.25'
+        }
+        return next
+      }
+      return { ...current, [name]: value }
+    })
   }
 
   return [values, updateValue]

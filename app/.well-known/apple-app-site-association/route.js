@@ -12,8 +12,20 @@ export function GET() {
             appIDs: [APP_ID],
             components: [
               {
+                '/': '/plan',
+                comment: 'Open shared Surpass plans in the native app.',
+              },
+              {
+                '/': '/plan/',
+                comment: 'Open shared Surpass plans in the native app.',
+              },
+              {
                 '/': '/plan/*',
                 comment: 'Open shared Surpass plans in the native app.',
+              },
+              {
+                '/': '/proof/*',
+                comment: 'Open shared Surpass proof receipts in the native app.',
               },
             ],
           },

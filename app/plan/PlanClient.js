@@ -12,13 +12,36 @@ function countLabel(count, singular, plural = `${singular}s`) {
   return `${count} ${count === 1 ? singular : plural}`
 }
 
-function ActionLinks() {
+function ActionLinks({ deepLink = '' }) {
   return (
     <div className="shared-plan-actions">
-      <a className="shared-plan-button shared-plan-button-primary" href={APP_STORE_URL}>
-        Build your own plan in Surpass
-      </a>
-      <Link className="shared-plan-button shared-plan-button-secondary" href="/">
+      {deepLink ? (
+        <>
+          <a className="shared-plan-button shared-plan-button-primary" href={deepLink}>
+            Open in Surpass
+          </a>
+          <a
+            className="shared-plan-button shared-plan-button-secondary"
+            href={APP_STORE_URL}
+            data-global-cta="plan_share_store"
+            data-app-store-placement="plan_share_web"
+            data-app-store-campaign="plan_share_web"
+          >
+            Start free on iPhone
+          </a>
+        </>
+      ) : (
+        <a
+          className="shared-plan-button shared-plan-button-primary"
+          href={APP_STORE_URL}
+          data-global-cta="plan_share_invalid_store"
+          data-app-store-placement="plan_share_invalid"
+          data-app-store-campaign="plan_share_web"
+        >
+          Start free on iPhone
+        </a>
+      )}
+      <Link className="shared-plan-button shared-plan-button-ghost" href="/">
         See how Surpass works
       </Link>
     </div>
@@ -38,7 +61,8 @@ function InvalidPlan() {
   )
 }
 
-function SharedPlan({ plan }) {
+function SharedPlan({ plan, query }) {
+  const deepLink = query ? `jacked://plan?${query}` : ''
   return (
     <section className="shared-plan-shell" aria-live="polite">
       <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
@@ -67,7 +91,7 @@ function SharedPlan({ plan }) {
         ))}
       </div>
 
-      <ActionLinks />
+      <ActionLinks deepLink={deepLink} />
       <p className="shared-plan-notice">
         This preview includes plan prescriptions only. It does not include private notes, logged history,
         account details, or independent training verification.
@@ -113,28 +137,33 @@ export default function PlanClient() {
           width: min(760px, calc(100% - 32px));
           margin: 0 auto;
           padding: clamp(56px, 9vw, 92px) 0 84px;
-          color: #f5f1e8;
+          color: var(--bone);
         }
         .shared-plan-eyebrow {
-          margin: 0 0 16px;
-          color: #e2c95f;
-          font-size: 0.75rem;
-          font-weight: 850;
-          letter-spacing: 0.17em;
+          margin: 0 0 14px;
+          color: var(--signal);
+          font-family: var(--font-mono), monospace;
+          font-size: 0.74rem;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
         }
         .shared-plan-shell h1 {
           max-width: 700px;
           margin: 0;
-          font-size: clamp(2.75rem, 8vw, 5.6rem);
-          line-height: 0.94;
-          letter-spacing: -0.06em;
+          font-family: var(--font-display), var(--font-sans), sans-serif;
+          font-size: clamp(2.4rem, 6vw, 4.2rem);
+          font-weight: 700;
+          line-height: 0.98;
+          letter-spacing: -0.04em;
+          color: var(--bone);
         }
         .shared-plan-lede {
           max-width: 620px;
-          margin: 24px 0 34px;
-          color: #bcb6a8;
-          font-size: 1.12rem;
-          line-height: 1.65;
+          margin: 18px 0 32px;
+          color: var(--fog);
+          font-size: 1.04rem;
+          line-height: 1.62;
         }
         .shared-plan-days {
           display: grid;
@@ -142,9 +171,10 @@ export default function PlanClient() {
         }
         .shared-plan-day {
           padding: 24px;
-          border: 1px solid rgba(226, 201, 95, 0.22);
-          border-radius: 22px;
-          background: linear-gradient(145deg, #171713, #0b0b0a);
+          border: 1px solid var(--hairline-strong);
+          border-radius: var(--radius-lg);
+          background: var(--ink);
+          box-shadow: var(--specular);
         }
         .shared-plan-day-heading {
           display: flex;
@@ -154,27 +184,31 @@ export default function PlanClient() {
           margin-bottom: 8px;
         }
         .shared-plan-day-number {
-          color: #e2c95f;
+          color: var(--signal);
+          font-family: var(--font-mono), monospace;
           font-size: 0.72rem;
-          font-weight: 850;
-          letter-spacing: 0.16em;
+          font-weight: 600;
+          letter-spacing: 0.08em;
         }
         .shared-plan-day h2 {
           margin: 0;
-          color: #f5f1e8;
-          font-size: 1.5rem;
-          letter-spacing: -0.03em;
+          color: var(--bone);
+          font-family: var(--font-display), var(--font-sans), sans-serif;
+          font-size: 1.4rem;
+          font-weight: 700;
+          letter-spacing: -0.025em;
         }
         .shared-plan-meta {
-          margin: 0 0 16px;
-          color: #bcb6a8;
-          font-size: 0.88rem;
+          margin: 0 0 14px;
+          color: var(--muted);
+          font-family: var(--font-mono), monospace;
+          font-size: 0.8rem;
         }
         .shared-plan-targets {
-          margin: -5px 0 16px;
-          color: #f5f1e8;
+          margin: -4px 0 14px;
+          color: var(--bone);
           font-size: 0.88rem;
-          font-weight: 750;
+          font-weight: 600;
         }
         .shared-plan-exercises {
           display: grid;
@@ -185,8 +219,8 @@ export default function PlanClient() {
         }
         .shared-plan-exercises li {
           padding-top: 10px;
-          border-top: 1px solid rgba(245, 241, 232, 0.1);
-          color: #e9e5dc;
+          border-top: 1px solid var(--hairline);
+          color: var(--bone);
           line-height: 1.5;
         }
         .shared-plan-actions {
@@ -198,40 +232,53 @@ export default function PlanClient() {
         .shared-plan-button {
           display: inline-flex;
           box-sizing: border-box;
-          min-height: 50px;
+          min-height: 48px;
           align-items: center;
           justify-content: center;
-          padding: 0 18px;
-          border-radius: 11px;
-          font-weight: 850;
+          padding: 0 22px;
+          border-radius: 999px;
+          font-size: 0.92rem;
+          font-weight: 600;
           text-decoration: none;
+          transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), transform 120ms var(--ease-out);
+        }
+        .shared-plan-button:active {
+          transform: scale(0.97);
         }
         .shared-plan-button-primary {
-          color: #17150f;
-          background: #e2c95f;
+          color: var(--void);
+          background: var(--signal);
+          border: 1px solid var(--signal);
         }
         .shared-plan-button-secondary {
-          border: 1px solid rgba(245, 241, 232, 0.2);
-          color: #f5f1e8;
+          border: 1px solid var(--hairline-strong);
+          background: var(--graphite);
+          color: var(--bone);
+        }
+        .shared-plan-button-ghost {
+          border: 1px solid var(--hairline);
+          background: transparent;
+          color: var(--fog);
         }
         .shared-plan-notice {
           margin: 22px 0 0;
           padding: 18px;
-          border: 1px solid rgba(245, 241, 232, 0.1);
-          border-radius: 16px;
-          color: #9d978b;
+          border: 1px solid var(--hairline);
+          border-radius: var(--radius-md);
+          background: var(--ink);
+          color: var(--muted);
           font-size: 0.82rem;
           line-height: 1.55;
         }
         @media (max-width: 560px) {
           .shared-plan-shell { width: min(100% - 28px, 760px); }
-          .shared-plan-day { padding: 20px; border-radius: 18px; }
+          .shared-plan-day { padding: 20px; }
           .shared-plan-actions { display: grid; }
           .shared-plan-button { width: 100%; }
         }
       `}</style>
       {state.status === 'ready' && state.plan
-        ? <SharedPlan plan={state.plan} />
+        ? <SharedPlan plan={state.plan} query={query} />
         : state.status === 'invalid'
           ? <InvalidPlan />
           : <section className="shared-plan-shell" aria-live="polite">

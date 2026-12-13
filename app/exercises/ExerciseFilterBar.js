@@ -1,11 +1,38 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 export default function ExerciseFilterBar({ equipmentOptions, totalCount }) {
   const [query, setQuery] = useState('')
   const [selectedEquipment, setSelectedEquipment] = useState('all')
   const [visibleCount, setVisibleCount] = useState(totalCount)
+  const hydratedRef = useRef(false)
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const initialQuery = params.get('q') || ''
+    const initialEq = params.get('eq') || 'all'
+    const validEq = initialEq === 'all' || equipmentOptions.some((option) => option.key === initialEq)
+    if (initialQuery) setQuery(initialQuery)
+    if (validEq && initialEq !== 'all') setSelectedEquipment(initialEq)
+    hydratedRef.current = true
+  }, [equipmentOptions])
+
+  useEffect(() => {
+    if (!hydratedRef.current) return
+    const timer = window.setTimeout(() => {
+      const url = new URL(window.location.href)
+      const trimmed = query.trim()
+      if (trimmed) url.searchParams.set('q', trimmed)
+      else url.searchParams.delete('q')
+      if (selectedEquipment !== 'all') url.searchParams.set('eq', selectedEquipment)
+      else url.searchParams.delete('eq')
+      const next = `${url.pathname}${url.search}${url.hash}`
+      const current = `${window.location.pathname}${window.location.search}${window.location.hash}`
+      if (next !== current) window.history.replaceState(null, '', next)
+    }, 350)
+    return () => window.clearTimeout(timer)
+  }, [query, selectedEquipment])
 
   useEffect(() => {
     const normalized = query.trim().toLowerCase()
