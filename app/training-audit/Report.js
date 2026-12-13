@@ -38,7 +38,7 @@ export default function Report() {
     reset()
     setBusy(true)
     const sample = !file
-    event('started', sample)
+    if (!unit) event('started', sample)
     try {
       if (file && file.size > 5000000) throw new Error('Choose a CSV smaller than 5 MB.')
       const result = audit(file ? await file.text() : example, unit)
