@@ -1,12 +1,19 @@
 :root {
-  --font-display: var(--font-sans);
-  --void: #08090c;
-  --ink: #0f1116;
-  --graphite: #151820;
-  --carbon: #1c202a;
-  --steel: #292e3a;
-  --hairline: rgba(255, 255, 255, 0.08);
-  --hairline-strong: rgba(255, 255, 255, 0.14);
+  --void: #0a0b0d;
+  --ink: #111318;
+  --graphite: #181b22;
+  --carbon: #20242e;
+  --steel: #2e3340;
+  --paper: #f5f4f0;
+  --paper-card: #ffffff;
+  --paper-subtle: #eae8e1;
+  --paper-ink: #0f1115;
+  --paper-fog: #4b5260;
+  --paper-muted: #6d7483;
+  --paper-hairline: rgba(15, 17, 21, 0.11);
+  --paper-hairline-strong: rgba(15, 17, 21, 0.2);
+  --hairline: rgba(255, 255, 255, 0.09);
+  --hairline-strong: rgba(255, 255, 255, 0.16);
   --specular: inset 0 1px 0 rgba(255, 255, 255, 0.06);
   --bone: #f4f6f9;
   --fog: #9da6b5;
@@ -18,10 +25,10 @@
   --caution: #f59e0b;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-xl: 22px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
 }
 
 *, *::before, *::after {
@@ -49,8 +56,8 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
-  letter-spacing: -0.025em;
+  font-family: var(--font-display), var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.03em;
 }
 
 :focus-visible {

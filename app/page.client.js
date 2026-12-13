@@ -606,23 +606,25 @@ export default function HomeClient() {
         </div>
       </section>
 
-      <div className="home-main">
-        <section className="section-band loop-band" aria-label="Core training loop">
+      <section className="band band-paper loop-band" aria-label="Core training loop">
+        <div className="band-inner">
           <div className="loop-grid">
             {LOOP_PILLARS.map((item) => (
               <article className="loop-card" key={item.verb}>
                 <div className="loop-card-top">
                   <span className="mono-index">{item.index} · {item.verb}</span>
-                  <span className="mono-metric">{item.metric}</span>
                 </div>
+                <div className="loop-big-metric">{item.metric}</div>
                 <h2 className="loop-title">{item.title}</h2>
                 <p className="loop-copy">{item.copy}</p>
               </article>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="hiw" className="section-band">
+      <section id="hiw" className="band band-dark">
+        <div className="band-inner">
           <div className="section-head">
             <p className="section-kicker">Interactive walkthrough</p>
             <div className="section-head-row">
@@ -718,9 +720,11 @@ export default function HomeClient() {
               </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="engine" className="section-band">
+      <section id="engine" className="band band-paper">
+        <div className="band-inner">
           <div className="section-head">
             <p className="section-kicker">Progression engine</p>
             <div className="section-head-row">
@@ -890,9 +894,11 @@ export default function HomeClient() {
               <p className="engine-rationale">{engineOutput.rationale}</p>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section className="section-band">
+      <section className="band band-dark">
+        <div className="band-inner">
           <div className="research-spotlight">
             <div className="research-spotlight-head">
               <p className="research-spotlight-kicker">
@@ -941,9 +947,11 @@ export default function HomeClient() {
               Free &amp; opt-in when Wave 1 opens · Zero accounts · Offline &lt; 1 ms inference live today · Import history now so your 20-session baseline is ready.
             </p>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="switch" className="section-band">
+      <section id="switch" className="band band-paper">
+        <div className="band-inner">
           <div className="manifesto-split">
             <div className="manifesto-copy">
               <p className="section-kicker">Switch in 60 seconds</p>
@@ -982,9 +990,11 @@ export default function HomeClient() {
               </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section className="section-band">
+      <section className="band band-paper band-paper-border">
+        <div className="band-inner">
           <div className="section-head">
             <p className="section-kicker">Pricing</p>
             <div className="section-head-row">
@@ -1044,9 +1054,11 @@ export default function HomeClient() {
               </div>
             </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section className="section-band">
+      <section className="band band-paper band-paper-border">
+        <div className="band-inner">
           <div className="section-head">
             <p className="section-kicker">Direct answers</p>
             <h2 className="section-title">Common questions</h2>
@@ -1073,10 +1085,14 @@ export default function HomeClient() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
 
+      <section className="band band-signal">
+        <div className="band-inner">
           <div className="final-cta-band">
             <div>
-              <p className="section-kicker">Start today</p>
+              <p className="section-kicker final-cta-kicker">Start today</p>
               <h2>Train with a number to beat today</h2>
               <p>Download Surpass free on iPhone. Import your CSV in 60 seconds. No account required.</p>
             </div>
@@ -1088,13 +1104,14 @@ export default function HomeClient() {
                 experiment="homepage_lower_cta"
                 variant="outcome_v1"
                 copyVersion={HOMEPAGE_COPY_VERSION}
+                className="app-store-button-dark"
               >
                 Start free on iPhone
               </AppStoreButton>
             </div>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
 
       <div
         className={`conversion-dock${showConversionDock ? ' conversion-dock-visible' : ''}`}
