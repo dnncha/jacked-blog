@@ -10,7 +10,7 @@
 :HL["/_next/static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/surpass-icon.png","image"]
 f:X
-0:{"P":null,"c":["","tools","deadlift-strength-level-calculator",""],"q":"","i":false,"f":[[["",{"children":["tools",{"children":[["slug","deadlift-strength-level-calculator","d",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xvd66hpsa_mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0tf7m5w3n1x9v.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"plus_jakarta_sans_69ea1ac5-module__KTpNKa__variable ibm_plex_mono_330900ed-module__WdA9pq__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Surpass training library RSS feed","href":"/feed.xml"}],["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8"}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Skip to main content"}],["$","$L2",null,{}],["$","$L3",null,{"src":"/surpass-analytics.js","strategy":"lazyOnload"}],["$","header",null,{"className":"site-header","children":["$","nav",null,{"className":"site-header-nav","aria-label":"Primary navigation","children":[["$","$L4",null,{"href":"/","className":"site-header-logo","aria-label":"Surpass home","children":[["$","img",null,{"src":"/surpass-icon.png","alt":"","width":"24","height":"24","className":"site-header-mark"}],["$","span",null,{"children":"SURPASS"}]]}],["$","div",null,{"className":"site-header-links site-header-desktop-links","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$L4",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$L4",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Library"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-desktop","data-global-cta":"header","data-app-store-placement":"header","data-copy-version":"header_promise_v1","children":"Start free"}]]}],["$","div",null,{"className":"site-header-mobile-actions","children":[["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-mobile","data-global-cta":"header_mobile","data-app-store-placement":"header_mobile","data-copy-version":"header_promise_v1","children":"Start free"}],["$","details",null,{"className":"site-header-menu","children":[["$","summary",null,{"className":"site-header-menu-toggle","aria-label":"Open navigation","children":"Menu"}],["$","div",null,{"className":"site-header-menu-panel","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],"$L5","$L6","$L7","$L8","$L9"]}]]}]]}]]}]}],"$La","$Lb"]}]]}]]}],{"children":["$Lc",{"children":["$Ld",{"children":["$Le",{},null,false,null]},null,false,"$f"]},null,false,"$f"]},null,false,null],"$L10",false]],"m":"$undefined","G":["$11",["$L12"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"PC89LspsUt3TfQfNV2LL3"}
+0:{"P":null,"c":["","tools","deadlift-strength-level-calculator",""],"q":"","i":false,"f":[[["",{"children":["tools",{"children":[["slug","deadlift-strength-level-calculator","d",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xvd66hpsa_mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0tf7m5w3n1x9v.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"plus_jakarta_sans_69ea1ac5-module__KTpNKa__variable ibm_plex_mono_330900ed-module__WdA9pq__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Surpass training library RSS feed","href":"/feed.xml"}],["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8"}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Skip to main content"}],["$","$L2",null,{}],["$","$L3",null,{"src":"/surpass-analytics.js","strategy":"lazyOnload"}],["$","header",null,{"className":"site-header","children":["$","nav",null,{"className":"site-header-nav","aria-label":"Primary navigation","children":[["$","$L4",null,{"href":"/","className":"site-header-logo","aria-label":"Surpass home","children":[["$","img",null,{"src":"/surpass-icon.png","alt":"","width":"24","height":"24","className":"site-header-mark"}],["$","span",null,{"children":"SURPASS"}]]}],["$","div",null,{"className":"site-header-links site-header-desktop-links","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$L4",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$L4",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Library"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-desktop","data-global-cta":"header","data-app-store-placement":"header","data-copy-version":"header_promise_v1","children":"Start free"}]]}],["$","div",null,{"className":"site-header-mobile-actions","children":[["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-mobile","data-global-cta":"header_mobile","data-app-store-placement":"header_mobile","data-copy-version":"header_promise_v1","children":"Start free"}],["$","details",null,{"className":"site-header-menu","children":[["$","summary",null,{"className":"site-header-menu-toggle","aria-label":"Open navigation","children":"Menu"}],["$","div",null,{"className":"site-header-menu-panel","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],"$L5","$L6","$L7","$L8","$L9"]}]]}]]}]]}]}],"$La","$Lb"]}]]}]]}],{"children":["$Lc",{"children":["$Ld",{"children":["$Le",{},null,false,null]},null,false,"$f"]},null,false,"$f"]},null,false,null],"$L10",false]],"m":"$undefined","G":["$11",["$L12"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eX8-Q9QrJjx2EKlOC7X8g"}
 13:I[39756,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
 14:I[37457,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
 16:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
@@ -30,10 +30,10 @@ e:["$","$1","c",{"children":["$L15",[["$","script","script-0",{"src":"/_next/sta
 10:["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1c"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
 12:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0xvd66hpsa_mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 f:C
-1d:T328c,
+1d:T35b4,
       .tools-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
       }
       .tools-wrap {
@@ -63,13 +63,19 @@ f:C
         max-width: 720px;
       }
       .tools-signal {
-        border: 1px solid #2A2E38;
-        background: #12141A;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
         border-radius: 14px;
         padding: 16px 18px;
-        color: #FFD60A;
-        font-weight: 650;
+        color: var(--fog, #9da6b5);
+        font-size: 0.94rem;
+        font-weight: 500;
         line-height: 1.55;
+      }
+      .tools-signal a {
+        color: var(--signal, #ffd60a);
+        text-decoration: underline;
+        text-underline-offset: 3px;
       }
       .tools-grid {
         display: grid;
@@ -81,17 +87,18 @@ f:C
         min-height: 156px;
         flex-direction: column;
         justify-content: space-between;
-        padding: 18px;
-        border-radius: 14px;
-        background: #12141A;
-        border: 1px solid #2A2E38;
+        padding: 20px;
+        border-radius: 16px;
+        background: var(--ink, #0f1116);
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
         color: inherit;
         text-decoration: none;
-        transition: border-color 140ms ease;
+        transition: border-color 140ms ease, background-color 140ms ease;
       }
       .tool-link-card:hover,
       .tool-link-card:focus-visible {
-        border-color: #FFD60A;
+        border-color: rgba(255, 255, 255, 0.28);
+        background: var(--graphite, #151820);
       }
       .tool-link-card strong {
         color: #F2F4F8;
@@ -509,14 +516,24 @@ f:C
       }
       .related-tools {
         display: flex;
-        gap: 10px;
+        gap: 8px;
         flex-wrap: wrap;
       }
       .related-tools a {
-        color: #FFD60A;
-        font-weight: 720;
+        padding: 7px 13px;
+        border-radius: 999px;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
+        color: var(--fog, #9da6b5);
+        font-size: 0.84rem;
+        font-weight: 500;
         text-decoration: none;
-        border-bottom: 1px solid #FFD60A;
+        transition: border-color 140ms ease, color 140ms ease;
+      }
+      .related-tools a:hover,
+      .related-tools a:focus-visible {
+        border-color: rgba(255, 255, 255, 0.28);
+        color: var(--bone, #f4f6f9);
       }
       .tool-cta-band {
         background: #12141A;

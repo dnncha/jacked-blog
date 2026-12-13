@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:T328c,
+2:T35b4,
       .tools-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
       }
       .tools-wrap {
@@ -32,13 +32,19 @@
         max-width: 720px;
       }
       .tools-signal {
-        border: 1px solid #2A2E38;
-        background: #12141A;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
         border-radius: 14px;
         padding: 16px 18px;
-        color: #FFD60A;
-        font-weight: 650;
+        color: var(--fog, #9da6b5);
+        font-size: 0.94rem;
+        font-weight: 500;
         line-height: 1.55;
+      }
+      .tools-signal a {
+        color: var(--signal, #ffd60a);
+        text-decoration: underline;
+        text-underline-offset: 3px;
       }
       .tools-grid {
         display: grid;
@@ -50,17 +56,18 @@
         min-height: 156px;
         flex-direction: column;
         justify-content: space-between;
-        padding: 18px;
-        border-radius: 14px;
-        background: #12141A;
-        border: 1px solid #2A2E38;
+        padding: 20px;
+        border-radius: 16px;
+        background: var(--ink, #0f1116);
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
         color: inherit;
         text-decoration: none;
-        transition: border-color 140ms ease;
+        transition: border-color 140ms ease, background-color 140ms ease;
       }
       .tool-link-card:hover,
       .tool-link-card:focus-visible {
-        border-color: #FFD60A;
+        border-color: rgba(255, 255, 255, 0.28);
+        background: var(--graphite, #151820);
       }
       .tool-link-card strong {
         color: #F2F4F8;
@@ -478,14 +485,24 @@
       }
       .related-tools {
         display: flex;
-        gap: 10px;
+        gap: 8px;
         flex-wrap: wrap;
       }
       .related-tools a {
-        color: #FFD60A;
-        font-weight: 720;
+        padding: 7px 13px;
+        border-radius: 999px;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
+        color: var(--fog, #9da6b5);
+        font-size: 0.84rem;
+        font-weight: 500;
         text-decoration: none;
-        border-bottom: 1px solid #FFD60A;
+        transition: border-color 140ms ease, color 140ms ease;
+      }
+      .related-tools a:hover,
+      .related-tools a:focus-visible {
+        border-color: rgba(255, 255, 255, 0.28);
+        color: var(--bone, #f4f6f9);
       }
       .tool-cta-band {
         background: #12141A;
@@ -537,7 +554,7 @@
     c:X
 11:X
 11:C
-0:{"buildId":"PC89LspsUt3TfQfNV2LL3","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"tools-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8",false,"$L9"]}],null,"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+0:{"buildId":"eX8-Q9QrJjx2EKlOC7X8g","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"tools-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8",false,"$L9"]}],null,"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
 15:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
 24:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
 25:"$Sreact.suspense"
