@@ -1,19 +1,12 @@
 import Link from 'next/link'
 import Script from 'next/script'
-import { Barlow_Condensed, IBM_Plex_Mono, Plus_Jakarta_Sans } from 'next/font/google'
+import { IBM_Plex_Mono, Plus_Jakarta_Sans } from 'next/font/google'
 import WebAnalytics from './components/WebAnalytics'
 import './globals.css'
 
-const barlowCondensed = Barlow_Condensed({
-  subsets: ['latin'],
-  weight: ['600', '700', '800'],
-  variable: '--font-display',
-  display: 'swap',
-})
-
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-sans',
   display: 'swap',
 })
@@ -75,7 +68,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${barlowCondensed.variable} ${plusJakartaSans.variable} ${ibmPlexMono.variable}`}
+      className={`${plusJakartaSans.variable} ${ibmPlexMono.variable}`}
     >
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />

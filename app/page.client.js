@@ -78,22 +78,25 @@ const appStoreUrl = (placement, campaignOverride = '') => {
 
 const LOOP_PILLARS = [
   {
+    index: '01',
     verb: 'Next target',
-    metric: '10 MODELS',
-    title: 'Know the weight to beat',
-    copy: 'Every working set sits beside last time with a clear target based on your recent lifts, recovery, and gym plates.',
+    metric: '10 models',
+    title: 'Know the exact weight to beat',
+    copy: 'Every working set sits beside last time with a clear target calculated from your recent lifts, recovery, and gym plates.',
   },
   {
+    index: '02',
     verb: 'Load the bar',
-    metric: '< 1 MS',
+    metric: '< 1 ms',
     title: 'Skip the plate math',
-    copy: 'Log one-handed with a custom keypad: plates per side, optional RIR chips, kg or lb switching, and Lock Screen rest timers that keep your music playing.',
+    copy: 'Log one-handed with a custom keypad: plates per side, optional RIR chips, kg or lb switching, and Lock Screen rest timers.',
   },
   {
+    index: '03',
     verb: 'Track gains',
-    metric: '14 MUSCLES',
+    metric: '14 muscles',
     title: 'See which lifts are moving',
-    copy: 'Track weekly hard sets across 14 muscles, watch your estimated 1RM climb, and finish each workout with a clear summary of what went up.',
+    copy: 'Track weekly hard sets across 14 muscles, watch your estimated 1RM climb, and finish each session with clear receipts.',
   },
 ]
 
@@ -136,7 +139,7 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
   const prev1RM = estimate1RM(weight, reps)
   let nextWeight = weight
   let nextReps = reps
-  let badge = 'TIER UP'
+  let badge = 'Tier up'
   let badgeTone = 'ion'
   let rationale = ''
 
@@ -144,35 +147,35 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
     if (reps >= lift.maxRep) {
       nextWeight = weight + step * 2
       nextReps = Math.max(lift.minRep, reps - 2)
-      badge = `WAVE +${step * 2} LB`
+      badge = `Wave +${step * 2} lb`
       rationale = `Top of the ${lift.minRep}-${lift.maxRep} wave cleared at ${weight} x ${reps}. Add ${step * 2} lb and reset to ${nextReps} reps.`
     } else {
       nextWeight = weight + step
       nextReps = Math.max(lift.minRep, reps - 1)
-      badge = `STEP +${step} LB`
+      badge = `Step +${step} lb`
       rationale = `Mid-wave climb: adding +${step} lb while trimming 1 rep keeps bar speed crisp and builds toward your top set.`
     }
   } else if (model === 'rir') {
     if (rir >= 3) {
       nextWeight = weight + step * 2
       nextReps = reps
-      badge = `LOAD +${step * 2} LB`
+      badge = `Load +${step * 2} lb`
       rationale = `${rir} reps in reserve means clear headroom. Add ${step * 2} lb at ${reps} reps to land in the RIR 1-2 range.`
     } else if (rir === 2) {
       nextWeight = weight + step
       nextReps = Math.max(lift.minRep, reps - 1)
-      badge = `STEP +${step} LB`
+      badge = `Step +${step} lb`
       rationale = `Clean execution at RIR 2. Stepping +${step} lb to ${nextWeight} lb × ${nextReps} keeps proximity to failure dialed in without overshooting fatigue.`
     } else if (rir === 1) {
       nextWeight = weight
       nextReps = reps + 1
-      badge = 'PUSH +1 REP'
+      badge = 'Push +1 rep'
       badgeTone = 'signal'
       rationale = `Near-maximal effort (RIR 1). Holding ${weight} lb and chasing +1 rep locks in adaptation before the next plate jump.`
     } else {
       nextWeight = weight
       nextReps = reps
-      badge = 'CONSOLIDATE'
+      badge = 'Consolidate'
       badgeTone = 'signal'
       rationale = `Taken to failure (RIR 0). Holding ${weight} × ${reps} lets you own the load with 1 rep in reserve before stepping weight up.`
     }
@@ -180,12 +183,12 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
     if (reps >= lift.maxRep) {
       nextWeight = weight + step
       nextReps = Math.max(lift.minRep, lift.maxRep - 1)
-      badge = `STEP +${step} LB`
+      badge = `Step +${step} lb`
       rationale = `Hit the ${lift.maxRep}-rep ceiling at ${weight} lb. Double Progression adds +${step} lb and resets your target to ${nextReps} reps.`
     } else {
       nextWeight = weight
       nextReps = reps + 1
-      badge = 'ADD +1 REP'
+      badge = 'Add +1 rep'
       badgeTone = 'signal'
       rationale = `Still inside your ${lift.minRep}-${lift.maxRep} rep range. Hold ${weight} lb and hit ${nextReps} clean reps to earn the next +${step} lb jump.`
     }
@@ -193,23 +196,23 @@ function computeNextSet({ lift, model, weight, reps, rir }) {
     if (reps >= lift.maxRep && rir >= 1) {
       nextWeight = weight + step
       nextReps = rir >= 2 ? reps : Math.max(lift.minRep, reps - 1)
-      badge = `TIER UP · +${step} LB`
+      badge = `Tier up · +${step} lb`
       rationale = `Cleared ${weight} x ${reps} (RIR ${rir}) at the top of your ${lift.minRep}-${lift.maxRep} range. Move up ${step} lb to ${nextWeight} x ${nextReps}.`
     } else if (rir >= 3) {
       nextWeight = weight + step
       nextReps = reps
-      badge = `STEP +${step} LB`
+      badge = `Step +${step} lb`
       rationale = `High rep reserve (RIR ${rir}) shows under-dosed load. Adaptive steps +${step} lb right now at ${reps} reps so you don't waste a working week.`
     } else if (rir === 0) {
       nextWeight = weight
       nextReps = reps
-      badge = 'HOLD & LOCK'
+      badge = 'Hold & lock'
       badgeTone = 'signal'
       rationale = `Grind set at RIR 0. Adaptive holds ${weight} × ${reps} next session to stabilize bar speed and prevent early CNS stall.`
     } else {
       nextWeight = weight
       nextReps = reps + 1
-      badge = 'BEAT BY +1 REP'
+      badge = 'Beat by +1 rep'
       badgeTone = 'signal'
       rationale = `Solid working set at ${weight} × ${reps} (RIR ${rir}). Chasing +1 rep at ${weight} lb pushes estimated 1RM up before stepping the bar.`
     }
@@ -237,9 +240,10 @@ const WALKTHROUGH_STEPS = [
     index: '01',
     step: 'Walk in ready',
     screen: 4,
-    metric: '25 / 32 WEEKLY SETS',
+    metric: '25 / 32 weekly sets',
     title: 'Open today’s split with targets queued',
-    copy: 'Switch Gym Profiles, trigger Short on Time when the floor is packed, check muscle readiness bars, and launch Push A in one tap.',
+    copy: 'Switch Gym Profiles, trigger Short on Time when the floor is packed, check weekly set bars, and launch Push A in one tap.',
+    highlights: ['Commercial / Home / Travel gym profiles', 'One-tap Short on Time scaling'],
     alt: 'Surpass Today screen showing weekly muscle progress bars, Gym Profile switcher, and Push A session ready to start',
   },
   {
@@ -248,25 +252,38 @@ const WALKTHROUGH_STEPS = [
     screen: 1,
     metric: '195 × 9 → 200 × 9',
     title: 'Exact target beside last time, zero clutter',
-    copy: 'Every set sits in high-contrast Signal Yellow with the live color-coded bar stack right in the header and one-tap completion.',
+    copy: 'Last time sits directly beside today’s adaptive target with inline bar plates, warm-up sets, and a single thumb tap to log.',
+    highlights: ['Live Adaptive target + PR indicator', 'One-handed thumb completion bar'],
     alt: 'Surpass active workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9 with Adaptive progression badge',
   },
   {
     index: '03',
     step: 'Zero bar math',
     screen: 2,
-    metric: '45 + 25 + 5 + 2.5 / SIDE',
+    metric: '45 + 25 + 5 + 2.5 / side',
     title: 'Color-coded barbell sleeve in one tap',
-    copy: 'See exact plates per side for your gym’s bar and plate inventory, bump +5 / -5 lb, and keep Spotify or Apple Music playing uninterrupted.',
+    copy: 'See exact plates per side for your gym’s bar and plate inventory, tap to add or strip plates, and keep your music playing.',
+    highlights: ['Custom gym plate & bar inventory', 'Interactive sleeve tap-to-strip'],
     alt: 'Surpass interactive Plate Calculator showing 200 lb loaded as 45 + 25 + 5 + 2.5 per side on a color-coded barbell sleeve',
   },
   {
     index: '04',
+    step: 'Muscle balance',
+    screen: 3,
+    metric: '14 muscles mapped',
+    title: 'Audit weekly volume across every muscle group',
+    copy: 'Spot under-trained muscles before the week closes, set priority targets, and adjust your 8-week block without spreadsheets.',
+    highlights: ['Front & back 14-muscle anatomy map', 'Priority volume targets per block'],
+    alt: 'Surpass Plan screen showing Push Pull Legs 8-week block and 14-muscle weekly coverage diagram',
+  },
+  {
+    index: '05',
     step: 'Prove the trend',
     screen: 5,
-    metric: '1000 SCORE · APEX',
+    metric: '1000 score · Apex',
     title: 'Strength tier, streak, and moving-forward receipts',
-    copy: 'Watch every lift moving forward (+5 lb, +10 lb, +1 rep), track 12-week volume benchmarks, and audit weekly coverage across 14 muscles.',
+    copy: 'Watch every lift climbing (+5 lb, +10 lb, +1 rep), track 12-week volume benchmarks, and see concrete proof of progress.',
+    highlights: ['Per-lift moving-forward receipts', '12-week cadence & volume tracking'],
     alt: 'Surpass History screen showing 1000 Apex strength score ring, 9-week streak, 17 lifts moving forward, and per-lift gains',
   },
 ]
@@ -300,14 +317,17 @@ const ENGINE_PIPELINE = [
 
 const MANIFESTO_PILLARS = [
   {
+    index: '01',
     title: 'No social feed.',
     copy: 'Open the app, log your sets, and get back under the bar.',
   },
   {
+    index: '02',
     title: 'No account wall.',
     copy: 'Log set one right away. Your history stays on your iPhone and backs up through your private iCloud.',
   },
   {
+    index: '03',
     title: 'Unlimited routines, free.',
     copy: 'Save as many routines as you want. Bring years of logs from Hevy, Strong, FitNotes, JEFIT, or Boostcamp in 60 seconds.',
   },
@@ -428,7 +448,7 @@ export default function HomeClient() {
   const [lastWeight, setLastWeight] = useState(195)
   const [lastReps, setLastReps] = useState(9)
   const [lastRir, setLastRir] = useState(2)
-  const [activeStepIndex, setActiveStepIndex] = useState(1)
+  const [activeStepIndex, setActiveStepIndex] = useState(0)
 
   const heroVariant = homepageHeroVariants[homepageHeroVariant] ?? homepageHeroVariants.control
   const selectedLift = ENGINE_LIFTS.find((l) => l.id === selectedLiftId) ?? ENGINE_LIFTS[0]
@@ -452,6 +472,20 @@ export default function HomeClient() {
     setLastWeight(lift.defaultWeight)
     setLastReps(lift.defaultReps)
     setLastRir(2)
+  }
+
+  function stepWalkthrough(delta) {
+    setActiveStepIndex((prev) => (prev + delta + WALKTHROUGH_STEPS.length) % WALKTHROUGH_STEPS.length)
+  }
+
+  function handleWalkthroughKeyDown(event) {
+    if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+      event.preventDefault()
+      stepWalkthrough(1)
+    } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+      event.preventDefault()
+      stepWalkthrough(-1)
+    }
   }
 
   useEffect(() => {
@@ -506,14 +540,13 @@ export default function HomeClient() {
             />
           </picture>
           <div className="hero-backdrop-scrim" />
-          <div className="hero-backdrop-glow" />
         </div>
 
         <div className="home-main hero-band">
           <div className="hero-copy">
             <p className="hero-telemetry-line">
               <span className="status-dot-ion" aria-hidden="true" />
-              <span>iPhone · 10 Progression Models · Offline First</span>
+              <span>iPhone · 10 progression models · Offline first</span>
             </p>
             <h1 className="hero-title">
               <span>Get stronger.</span>
@@ -535,8 +568,8 @@ export default function HomeClient() {
               >
                 {heroVariant.label}
               </AppStoreButton>
-              <a href="#engine" className="secondary-button" data-nav-section="try_engine">
-                Try the progression engine
+              <a href="#hiw" className="secondary-button" data-nav-section="how_it_works">
+                Walk through a session
               </a>
             </div>
             <p className="hero-proof-line">
@@ -545,55 +578,41 @@ export default function HomeClient() {
           </div>
 
           <div className="hero-media" data-analytics-media="app_preview">
-            <div className="hero-telemetry-chip hero-telemetry-top" aria-hidden="true">
-              <div className="telemetry-chip-head">
-                <span className="mono-meta">NEXT TARGET</span>
-                <span className="ion-pill">TIER UP</span>
-              </div>
-              <div className="telemetry-chip-figure">
-                <strong>200 lb × 9</strong>
-                <span className="telemetry-delta">+2.5% e1RM</span>
-              </div>
-              <div className="telemetry-chip-sub">Last set 195 × 9 · Adaptive</div>
-            </div>
-
             <div className="hero-phone-frame">
               <AppScreenshot
                 index={1}
                 variant="web"
                 priority
-                sizes="(max-width: 760px) 72vw, 370px"
+                sizes="(max-width: 760px) 78vw, 340px"
                 alt="Surpass workout logger showing Barbell Bench Press previous set 195 x 9 beside today target 200 x 9"
               />
             </div>
 
-            <div className="hero-telemetry-chip hero-telemetry-bottom" aria-hidden="true">
-              <div className="telemetry-chip-head">
-                <span className="mono-meta">77.5 LB / SIDE</span>
-                <span className="mono-meta">45 LB BAR</span>
+            <div className="hero-instrument-bar" aria-label="Live workout preview readout">
+              <div className="instrument-cell">
+                <span className="mono-meta">Next target</span>
+                <strong>200 lb × 9</strong>
               </div>
-              <div className="mini-sleeve">
-                <span className="sleeve-bar-stub" />
-                <span className="sleeve-collar" />
-                <span className="mini-plate plate-45">45</span>
-                <span className="mini-plate plate-25">25</span>
-                <span className="mini-plate plate-5">5</span>
-                <span className="mini-plate plate-2-5" />
-                <span className="sleeve-bar-end" />
+              <div className="instrument-cell">
+                <span className="mono-meta">Projected</span>
+                <strong className="text-ion">+2.5% e1RM</strong>
               </div>
-              <div className="telemetry-chip-sub">45 + 25 + 5 + 2.5 · Zero bar math</div>
+              <div className="instrument-cell">
+                <span className="mono-meta">Per side</span>
+                <strong>45 + 25 + 5 + 2.5</strong>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <div className="home-main">
-        <section className="section-band loop-band">
+        <section className="section-band loop-band" aria-label="Core training loop">
           <div className="loop-grid">
             {LOOP_PILLARS.map((item) => (
               <article className="loop-card" key={item.verb}>
                 <div className="loop-card-top">
-                  <span className="loop-verb">{item.verb}</span>
+                  <span className="mono-index">{item.index} · {item.verb}</span>
                   <span className="mono-metric">{item.metric}</span>
                 </div>
                 <h2 className="loop-title">{item.title}</h2>
@@ -603,15 +622,113 @@ export default function HomeClient() {
           </div>
         </section>
 
-        <section id="engine" className="section-band">
-          <div className="section-head section-head-split">
-            <div>
-              <p className="section-kicker">Try it live</p>
-              <h2 className="section-title">Test the progression engine with your own numbers</h2>
+        <section id="hiw" className="section-band">
+          <div className="section-head">
+            <p className="section-kicker">Interactive walkthrough</p>
+            <div className="section-head-row">
+              <h2 className="section-title">From warm-up to new PR</h2>
+              <p className="section-lead">
+                Built for one-handed logging between sets with headphones on. Step through five real screens from a live workout.
+              </p>
             </div>
-            <p className="section-lead">
-              Enter your last working set. Surpass calculates the next weight, reps, and plates per side using clear rules you can inspect right here.
-            </p>
+          </div>
+
+          <div className="stageshow-shell">
+            <div
+              className="stageshow-rail"
+              role="tablist"
+              aria-label="Session walkthrough phases"
+              onKeyDown={handleWalkthroughKeyDown}
+            >
+              {WALKTHROUGH_STEPS.map((item, idx) => {
+                const isActive = idx === activeStepIndex
+                return (
+                  <button
+                    key={item.step}
+                    type="button"
+                    role="tab"
+                    id={`stage-tab-${item.index}`}
+                    aria-controls={`stage-panel-${item.index}`}
+                    aria-selected={isActive}
+                    onClick={() => setActiveStepIndex(idx)}
+                    className={`stageshow-chapter${isActive ? ' stageshow-chapter-active' : ''}`}
+                  >
+                    <div className="stageshow-chapter-head">
+                      <span className="mono-index">{item.index} · {item.step}</span>
+                      <span className="stageshow-chapter-metric">{item.metric}</span>
+                    </div>
+                    <h3>{item.title}</h3>
+                    <p>{item.copy}</p>
+                  </button>
+                )
+              })}
+            </div>
+
+            <div
+              className="stageshow-stage"
+              role="tabpanel"
+              id={`stage-panel-${activeStep.index}`}
+              aria-labelledby={`stage-tab-${activeStep.index}`}
+            >
+              <div className="stageshow-toolbar">
+                <span className="mono-meta">
+                  Screen {activeStep.index} / 0{WALKTHROUGH_STEPS.length} · {activeStep.step}
+                </span>
+                <div className="stageshow-nav">
+                  <button
+                    type="button"
+                    className="stageshow-nav-btn"
+                    onClick={() => stepWalkthrough(-1)}
+                    aria-label="Previous walkthrough screen"
+                  >
+                    Prev
+                  </button>
+                  <button
+                    type="button"
+                    className="stageshow-nav-btn"
+                    onClick={() => stepWalkthrough(1)}
+                    aria-label="Next walkthrough screen"
+                  >
+                    Next
+                  </button>
+                </div>
+              </div>
+
+              <div className="stageshow-viewport">
+                <div className="session-phone-frame stageshow-phone-enter" key={activeStep.screen}>
+                  <AppScreenshot
+                    index={activeStep.screen}
+                    variant="web"
+                    sizes="(max-width: 860px) 82vw, 310px"
+                    alt={activeStep.alt}
+                  />
+                </div>
+              </div>
+
+              <div className="stageshow-ledger">
+                <div className="stageshow-ledger-metric">
+                  <span className="mono-meta">On screen</span>
+                  <strong>{activeStep.metric}</strong>
+                </div>
+                <ul className="stageshow-highlights">
+                  {activeStep.highlights.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="engine" className="section-band">
+          <div className="section-head">
+            <p className="section-kicker">Progression engine</p>
+            <div className="section-head-row">
+              <h2 className="section-title">Test the math with your own numbers</h2>
+              <p className="section-lead">
+                Enter your last working set. Surpass calculates the next weight, reps, and plates per side using deterministic rules you can inspect right here.
+              </p>
+            </div>
           </div>
 
           <div className="engine-panel">
@@ -652,7 +769,7 @@ export default function HomeClient() {
 
               <div className="engine-steppers">
                 <div className="engine-stepper-card">
-                  <span className="engine-label">Last working load</span>
+                  <span className="engine-label">Last load</span>
                   <div className="stepper-row">
                     <button
                       type="button"
@@ -698,7 +815,7 @@ export default function HomeClient() {
                 </div>
 
                 <div className="engine-stepper-card">
-                  <span className="engine-label">Effort (optional RIR)</span>
+                  <span className="engine-label">Effort (RIR)</span>
                   <div className="rir-row" role="group" aria-label="Reps in reserve">
                     {[0, 1, 2, 3].map((r) => (
                       <button
@@ -722,7 +839,7 @@ export default function HomeClient() {
                   <span className="engine-label">Prescribed next set</span>
                   <div className="engine-target-figure">
                     <span>{engineOutput.nextWeight}</span>
-                    <span className="engine-unit">LB</span>
+                    <span className="engine-unit">lb</span>
                     <span className="engine-times">×</span>
                     <span>{engineOutput.nextReps}</span>
                   </div>
@@ -734,15 +851,15 @@ export default function HomeClient() {
 
               <div className="engine-e1rm-strip">
                 <div>
-                  <span className="mono-meta">PREVIOUS e1RM</span>
+                  <span className="mono-meta">Previous e1RM</span>
                   <strong>{engineOutput.prev1RM} lb</strong>
                 </div>
                 <div>
-                  <span className="mono-meta">PROJECTED e1RM</span>
+                  <span className="mono-meta">Projected e1RM</span>
                   <strong className="text-ion">{engineOutput.next1RM} lb</strong>
                 </div>
                 <div>
-                  <span className="mono-meta">DELTA</span>
+                  <span className="mono-meta">Delta</span>
                   <strong className={engineOutput.deltaPct > 0 ? 'text-ion' : 'text-signal'}>
                     {engineOutput.deltaPct > 0 ? `+${engineOutput.deltaPct}%` : `${engineOutput.deltaPct}%`}
                   </strong>
@@ -751,7 +868,7 @@ export default function HomeClient() {
 
               <div className="engine-sleeve-box">
                 <div className="engine-sleeve-head">
-                  <span className="mono-meta">LOAD PER SIDE ({engineOutput.plateInfo.perSide} LB)</span>
+                  <span className="mono-meta">Load per side ({engineOutput.plateInfo.perSide} lb)</span>
                   <span className="mono-figures">
                     {engineOutput.plateInfo.plates.length
                       ? engineOutput.plateInfo.plates.join(' + ')
@@ -780,7 +897,7 @@ export default function HomeClient() {
             <div className="research-spotlight-head">
               <p className="research-spotlight-kicker">
                 <span className="status-dot-ion" aria-hidden="true" />
-                <span>Surpass Research Lab · Wave 1 Specs Published</span>
+                <span>Surpass Research Lab · Wave 1 specs published</span>
               </p>
               <h2 className="section-title">
                 Stop guessing what builds muscle. Test it on your own workouts.
@@ -826,59 +943,6 @@ export default function HomeClient() {
           </div>
         </section>
 
-        <section id="hiw" className="section-band">
-          <div className="section-head section-head-split">
-            <div>
-              <p className="section-kicker">During a workout</p>
-              <h2 className="section-title">From warm-up to new PR</h2>
-            </div>
-            <p className="section-lead">
-              Made for one-handed logging between sets with headphones on. Step through how Surpass runs a full workout.
-            </p>
-          </div>
-
-          <div className="session-stage">
-            <div className="session-tabs" role="tablist" aria-label="Session walkthrough phases">
-              {WALKTHROUGH_STEPS.map((item, idx) => {
-                const isActive = idx === activeStepIndex
-                return (
-                  <button
-                    key={item.step}
-                    type="button"
-                    role="tab"
-                    aria-selected={isActive}
-                    onClick={() => setActiveStepIndex(idx)}
-                    className={`session-tab${isActive ? ' session-tab-active' : ''}`}
-                  >
-                    <div className="session-tab-top">
-                      <span className="mono-index">{item.index} · {item.step}</span>
-                      <span className="session-tab-metric">{item.metric}</span>
-                    </div>
-                    <h3>{item.title}</h3>
-                    <p>{item.copy}</p>
-                  </button>
-                )
-              })}
-            </div>
-
-            <div className="session-preview" role="tabpanel">
-              <div className="session-preview-glow" aria-hidden="true" />
-              <div className="session-phone-frame">
-                <AppScreenshot
-                  index={activeStep.screen}
-                  variant="web"
-                  sizes="(max-width: 860px) 84vw, 350px"
-                  alt={activeStep.alt}
-                />
-              </div>
-              <div className="session-preview-caption">
-                <span className="mono-index">{activeStep.index} / 04</span>
-                <strong>{activeStep.metric}</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section id="switch" className="section-band">
           <div className="manifesto-split">
             <div className="manifesto-copy">
@@ -891,8 +955,11 @@ export default function HomeClient() {
               <div className="manifesto-list">
                 {MANIFESTO_PILLARS.map((item) => (
                   <article className="manifesto-item" key={item.title}>
-                    <h3>{item.title}</h3>
-                    <p>{item.copy}</p>
+                    <span className="mono-index">{item.index}</span>
+                    <div>
+                      <h3>{item.title}</h3>
+                      <p>{item.copy}</p>
+                    </div>
                   </article>
                 ))}
               </div>
@@ -909,7 +976,7 @@ export default function HomeClient() {
                 <AppScreenshot
                   index={6}
                   variant="web"
-                  sizes="(max-width: 860px) 84vw, 350px"
+                  sizes="(max-width: 860px) 82vw, 310px"
                   alt="Surpass CSV import screen supporting Hevy, Strong, FitNotes, JEFIT, and Boostcamp"
                 />
               </div>
@@ -918,21 +985,21 @@ export default function HomeClient() {
         </section>
 
         <section className="section-band">
-          <div className="section-head section-head-split">
-            <div>
-              <p className="section-kicker">Pricing</p>
+          <div className="section-head">
+            <p className="section-kicker">Pricing</p>
+            <div className="section-head-row">
               <h2 className="section-title">Free forever to log. Pro for automatic targets.</h2>
+              <p className="section-lead">
+                Use Surpass Free for as long as you want with unlimited routines. Upgrade to Pro when you want automatic weight targets and all 10 progression models.
+              </p>
             </div>
-            <p className="section-lead">
-              Use Surpass Free for as long as you want with unlimited routines. Upgrade to Pro when you want automatic weight targets and all 10 progression models.
-            </p>
           </div>
 
           <div className="tier-grid">
             <article className="tier-card">
               <div className="tier-head">
                 <div>
-                  <span className="mono-meta">SURPASS FREE</span>
+                  <span className="mono-meta">Surpass Free</span>
                   <h3 className="tier-price">$0 <span>forever</span></h3>
                 </div>
                 <span className="tier-badge">No account wall</span>
@@ -950,7 +1017,7 @@ export default function HomeClient() {
             <article className="tier-card tier-card-pro">
               <div className="tier-head">
                 <div>
-                  <span className="mono-meta text-signal">SURPASS PRO</span>
+                  <span className="mono-meta text-signal">Surpass Pro</span>
                   <h3 className="tier-price">$39.99 <span>/ year</span></h3>
                 </div>
                 <span className="ion-pill">Full Engine</span>

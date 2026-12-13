@@ -1,15 +1,15 @@
 :root {
-  --research-bg: var(--void, #050507);
-  --research-surface: var(--graphite, #12141a);
-  --research-raised: var(--carbon, #1a1d24);
-  --research-hairline: var(--hairline, rgba(242, 244, 248, 0.08));
-  --research-hairline-strong: var(--hairline-strong, rgba(242, 244, 248, 0.16));
-  --research-text: var(--bone, #f2f4f8);
-  --research-secondary: var(--fog, #a8b3c2);
-  --research-muted: var(--muted, #808a99);
+  --research-bg: var(--void, #08090c);
+  --research-surface: var(--ink, #0f1116);
+  --research-raised: var(--graphite, #151820);
+  --research-hairline: var(--hairline, rgba(255, 255, 255, 0.08));
+  --research-hairline-strong: var(--hairline-strong, rgba(255, 255, 255, 0.14));
+  --research-text: var(--bone, #f4f6f9);
+  --research-secondary: var(--fog, #9da6b5);
+  --research-muted: var(--muted, #6e7787);
   --research-accent: var(--signal, #ffd60a);
-  --research-accent-hover: var(--signal-hover, #ffe047);
-  --research-positive: var(--ion, #00ff87);
+  --research-accent-hover: var(--signal-hover, #ffe033);
+  --research-positive: var(--ion, #2dd4a0);
   --research-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -93,15 +93,15 @@
   justify-content: center;
   min-height: 46px;
   padding: 0 22px;
-  border-radius: 8px;
+  border-radius: 999px;
   background-color: var(--research-accent);
   border: 1px solid var(--research-accent);
-  color: #11100c;
+  color: #0b0c0e;
   text-decoration: none;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: 0.92rem;
+  font-weight: 600;
   white-space: nowrap;
-  transition: background-color 150ms var(--research-ease), transform 150ms var(--research-ease);
+  transition: background-color 140ms var(--research-ease), transform 140ms var(--research-ease);
 }
 
 .research-primary-cta:hover,
@@ -110,7 +110,7 @@
 }
 
 .research-primary-cta:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
 }
 
 .research-secondary-cta {
@@ -119,15 +119,19 @@
   justify-content: center;
   min-height: 46px;
   padding: 0 20px;
-  border-radius: 8px;
+  border-radius: 999px;
   border: 1px solid var(--research-hairline-strong);
   background-color: var(--research-surface);
   color: var(--research-text);
   text-decoration: none;
-  font-size: 0.9375rem;
+  font-size: 0.9rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: border-color 150ms var(--research-ease), background-color 150ms var(--research-ease);
+  transition: border-color 140ms var(--research-ease), background-color 140ms var(--research-ease), transform 140ms var(--research-ease);
+}
+
+.research-secondary-cta:active {
+  transform: scale(0.97);
 }
 
 .research-secondary-cta:hover,
