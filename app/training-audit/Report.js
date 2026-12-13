@@ -38,7 +38,7 @@ export default function Report() {
     reset()
     setBusy(true)
     const sample = !file
-    event('started', sample)
+    if (!unit) event('started', sample)
     try {
       if (file && file.size > 5000000) throw new Error('Choose a CSV smaller than 5 MB.')
       const result = audit(file ? await file.text() : example, unit)
@@ -54,7 +54,7 @@ export default function Report() {
   const repeats = report?.results.filter(r => r.repeated).length
   const campaign = report?.sample ? 'audit_demo' : 'audit_report'
   async function copy() {
-    const text = `My training audit · ${report.days} lifting days · ${report.total} weighted sets · ${gains} lifts with rep gains at the same weight. https://jacked.coach/training-audit/`
+    const text = `My training audit · ${report.days} lifting ${report.days === 1 ? 'day' : 'days'} · ${report.total} weighted ${report.total === 1 ? 'set' : 'sets'} · ${gains} ${gains === 1 ? 'lift' : 'lifts'} with rep gains at the same weight. https://jacked.coach/training-audit/`
     try {
       await navigator.clipboard.writeText(text)
       setCopied('Summary copied')
@@ -77,13 +77,13 @@ export default function Report() {
     {report && <section aria-label="Training report" className={s.report}>
       <div role="status">
         <small>{report.sample ? 'EXAMPLE DATA' : 'YOUR REPORT'} · 12 WEEKS ENDING {day(report.latest)}</small>
-        <h2>{report.days} lifting {report.days === 1 ? 'day' : 'days'} · {report.total} weighted sets</h2>
-        <p>{gains} lifts gained reps · {repeats} repeated three times · {report.excluded} rows excluded</p>
+        <h2>{report.days} lifting {report.days === 1 ? 'day' : 'days'} · {report.total} weighted {report.total === 1 ? 'set' : 'sets'}</h2>
+        <p>{gains} {gains === 1 ? 'lift' : 'lifts'} gained reps · {repeats} repeated three times · {report.excluded} {report.excluded === 1 ? 'row' : 'rows'} excluded</p>
       </div>
       {report.results.slice(0,limit).map(lift => <article key={lift.name + ':' + lift.label}>
         <strong>{lift.name}</strong>
         <div className={s.line}><b>{lift.load} {lift.label} × {lift.count}</b>
-          {lift.previous && <span>{lift.delta > 0 ? '+' : ''}{lift.delta} reps</span>}</div>
+          {lift.previous && <span>{lift.delta > 0 ? '+' : ''}{lift.delta} {Math.abs(lift.delta) === 1 ? 'rep' : 'reps'}</span>}</div>
         <small>{day(lift.time)}{lift.previous && ` · Previously ${lift.previous.count} reps on ${day(lift.previous.time)}`}</small>
         <p>{insight(lift)}</p>
       </article>)}
