@@ -106,6 +106,7 @@ export default function ToolsHub() {
 
       <section className="tools-wrap tool-section">
         <h2>Start with the live workout tools</h2>
+        <p><Link href="/training-audit/">Analyse your Hevy or Strong history · Free 12-week report →</Link></p>
         <div className="tools-grid">
           {hubTools.map((tool) => (
             <Link

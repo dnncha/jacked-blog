@@ -1,0 +1,103 @@
+'use client'
+
+import { useState } from 'react'
+import { audit, example } from './audit.mjs'
+import s from './audit.module.css'
+
+const day = value => new Date(value).toISOString().slice(0,10)
+
+function event(action, sample) {
+  try {
+    window.mixpanel?.track?.('training_audit_' + action, { source: sample ? 'sample' : 'file' })
+  } catch {}
+}
+
+function insight(lift) {
+  if (lift.repeated) return 'Same result three times. Compare your rest and effort before changing the load.'
+  if (lift.delta === null) return 'First comparison point at this load. Log effort next time too.'
+  if (lift.delta > 0) return 'More reps at the same weight. Check whether you reached the top of your rep range.'
+  if (lift.delta < 0) return 'Fewer reps this time. Check whether rest, exercise order or equipment changed.'
+  return 'Matched your last result. If your plan allows, aim for one more rep at the same effort.'
+}
+
+export default function Report() {
+  const [report, setReport] = useState(null)
+  const [pending, setPending] = useState(null)
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [limit, setLimit] = useState(6)
+  const [copied, setCopied] = useState('')
+  function reset() {
+    setPending(null)
+    setReport(null)
+    setError('')
+    setCopied('')
+    setLimit(6)
+  }
+  async function run(file, unit) {
+    reset()
+    setBusy(true)
+    const sample = !file
+    event('started', sample)
+    try {
+      if (file && file.size > 5000000) throw new Error('Choose a CSV smaller than 5 MB.')
+      const result = audit(file ? await file.text() : example, unit)
+      if (result.needsUnit) { setPending(file); return }
+      setReport({ ...result, sample })
+      event('completed', sample)
+    } catch (e) {
+      setError(e instanceof DOMException ? 'Could not open this file. Save it locally and try again.' : e.message)
+      event('failed', sample)
+    } finally { setBusy(false) }
+  }
+  const gains = report?.results.filter(r => r.delta > 0).length
+  const repeats = report?.results.filter(r => r.repeated).length
+  const campaign = report?.sample ? 'audit_demo' : 'audit_report'
+  async function copy() {
+    const text = `My training audit · ${report.days} lifting days · ${report.total} weighted sets · ${gains} lifts with rep gains at the same weight. https://jacked.coach/training-audit/`
+    try {
+      await navigator.clipboard.writeText(text)
+      setCopied('Summary copied')
+      event('copied', false)
+    } catch { setCopied(text) }
+  }
+  return <>
+    <div className={s.actions}>
+      <label className={s.primary}>Choose workout CSV<input type="file" accept=".csv,text/csv,text/plain" disabled={busy} onChange={e => {
+        const file = e.target.files[0]
+        e.target.value = ''
+        if (file) run(file)
+      }} /></label>
+      <button disabled={busy} onClick={() => run(null)}>Try example data</button>
+    </div>
+    {busy && <p role="status">Reading sets…</p>}
+    {error && <p role="alert">{error}</p>}
+    {pending && <section><h2>Which unit is missing?</h2><p>Choose the unit for all unlabelled weights in this file.</p>
+      <div className={s.actions}>{['kg','lb'].map(u => <button key={u} onClick={() => run(pending,u)}>{u}</button>)}<button onClick={reset}>Cancel</button></div></section>}
+    {report && <section aria-label="Training report" className={s.report}>
+      <div role="status">
+        <small>{report.sample ? 'EXAMPLE DATA' : 'YOUR REPORT'} · 12 WEEKS ENDING {day(report.latest)}</small>
+        <h2>{report.days} lifting {report.days === 1 ? 'day' : 'days'} · {report.total} weighted sets</h2>
+        <p>{gains} lifts gained reps · {repeats} repeated three times · {report.excluded} rows excluded</p>
+      </div>
+      {report.results.slice(0,limit).map(lift => <article key={lift.name + ':' + lift.label}>
+        <strong>{lift.name}</strong>
+        <div className={s.line}><b>{lift.load} {lift.label} × {lift.count}</b>
+          {lift.previous && <span>{lift.delta > 0 ? '+' : ''}{lift.delta} reps</span>}</div>
+        <small>{day(lift.time)}{lift.previous && ` · Previously ${lift.previous.count} reps on ${day(lift.previous.time)}`}</small>
+        <p>{insight(lift)}</p>
+      </article>)}
+      {limit < report.results.length && <button onClick={() => setLimit(limit + 10)}>Show more lifts</button>}
+      <div className={s.next}>
+        <h2>Know what to lift next.</h2>
+        <p>Open Surpass on iPhone, choose Import and select your original file. Review your starting target and try a guided workout free.</p>
+        <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8`}>Get Surpass for iPhone ↗</a>
+      </div>
+      <div className={s.actions}>
+        {!report.sample && <button onClick={copy}>Copy summary without lift names</button>}
+        <button onClick={reset}>Clear report</button>
+      </div>
+      {copied && <p role="status">{copied}</p>}
+    </section>}
+  </>
+}
