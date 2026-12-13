@@ -416,6 +416,7 @@ export default function AcquisitionLanding({
             <p className="acquisition-eyebrow">{eyebrow}</p>
             <h1>{title}</h1>
             <p>{intro}</p>
+            {/^seo_import_(hevy|strong|workout_history)$/.test(campaignKey) && <p><Link href="/training-audit/" style={{ color: 'var(--signal)', textDecoration: 'underline' }}>Analyse your Hevy or Strong CSV free →</Link></p>}
             <div ref={heroActionsRef} className="acquisition-actions">
               <AppStoreLink
                 href={campaignUrl}

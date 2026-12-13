@@ -70,8 +70,6 @@ export function estimateE1RM({ weight, reps, rir = 0, formula = 'surpass', incre
     lander: [lander(load, repsToFailure)],
     surpass: [epley(load, repsToFailure), brzycki(load, repsToFailure)].filter(Boolean),
   }
-  // `jacked` remains an input alias so existing shared links keep calculating
-  // correctly, but it is never exposed as a product label or default.
   const selectedFormula = formula === 'jacked' ? 'surpass' : formula
   const values = (formulas[selectedFormula] || formulas.surpass).filter(Boolean)
   const raw = values.reduce((sum, value) => sum + value, 0) / Math.max(values.length, 1)
@@ -1395,7 +1393,7 @@ export function calculateBackoffSets({
   }
 }
 
-function parseCsvRows(text) {
+export function parseCsvRows(text, delimiter = ',', strict = false) {
   const rows = []
   let row = []
   let cell = ''
@@ -1409,7 +1407,7 @@ function parseCsvRows(text) {
       index++
     } else if (char === '"') {
       quoted = !quoted
-    } else if (char === ',' && !quoted) {
+    } else if (char === delimiter && !quoted) {
       row.push(cell)
       cell = ''
     } else if ((char === '\n' || char === '\r') && !quoted) {
@@ -1422,6 +1420,7 @@ function parseCsvRows(text) {
       cell += char
     }
   }
+  if (strict && quoted) throw new Error('The CSV ends inside a quoted field. Export a fresh copy.')
   row.push(cell)
   if (row.some((value) => value.trim())) rows.push(row)
   return rows

@@ -568,8 +568,8 @@ export default function HomeClient() {
               >
                 {heroVariant.label}
               </AppStoreButton>
-              <a href="#hiw" className="secondary-button" data-nav-section="how_it_works">
-                Walk through a session
+              <a href="/training-audit/" className="secondary-button" data-nav-section="training_audit">
+                Analyse my training free
               </a>
             </div>
             <p className="hero-proof-line">

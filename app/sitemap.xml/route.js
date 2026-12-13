@@ -56,6 +56,7 @@ export async function GET() {
     staticUrl('/hevy-alternative'),
     staticUrl('/strong-alternative'),
     staticUrl('/fitnotes-alternative'),
+    staticUrl('/training-audit'),
     staticUrl('/import-workout-history'),
     staticUrl('/surpass-vs-hevy'),
     staticUrl('/surpass-vs-fitbod'),
