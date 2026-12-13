@@ -1,4 +1,4 @@
-.page { background:var(--void);color:var(--bone);padding:clamp(36px,7vw,88px) 20px 96px;min-height:90vh }
+.page { background:var(--void);color:var(--bone);padding:clamp(94px,9vw,120px) 20px 96px;min-height:90vh }
 .inner { max-width:760px;margin:auto;overflow-wrap:anywhere }
 .brand,.inner small { font:600 12px/1.6 var(--font-mono);letter-spacing:.04em }
 .brand span,.inner em,.inner>a,.line span { color:var(--signal);font-style:normal }
