@@ -251,11 +251,21 @@ export default function BlogIndexClient({ allPosts, categories }) {
         }
 
         .seo-links a {
-          color: #FFD60A;
-          font-size: 0.9rem;
-          font-weight: 700;
-          text-decoration: underline;
-          text-underline-offset: 4px;
+          padding: 7px 13px;
+          border-radius: 999px;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          background: var(--ink, #0f1116);
+          color: var(--fog, #9da6b5);
+          font-size: 0.84rem;
+          font-weight: 500;
+          text-decoration: none;
+          transition: border-color 140ms ease, color 140ms ease;
+        }
+
+        .seo-links a:hover,
+        .seo-links a:focus-visible {
+          border-color: rgba(255, 255, 255, 0.28);
+          color: var(--bone, #f4f6f9);
         }
 
         .featured-row {

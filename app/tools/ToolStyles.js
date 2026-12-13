@@ -2,8 +2,8 @@ export default function ToolStyles() {
   return (
     <style>{`
       .tools-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
       }
       .tools-wrap {
@@ -33,13 +33,19 @@ export default function ToolStyles() {
         max-width: 720px;
       }
       .tools-signal {
-        border: 1px solid #2A2E38;
-        background: #12141A;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
         border-radius: 14px;
         padding: 16px 18px;
-        color: #FFD60A;
-        font-weight: 650;
+        color: var(--fog, #9da6b5);
+        font-size: 0.94rem;
+        font-weight: 500;
         line-height: 1.55;
+      }
+      .tools-signal a {
+        color: var(--signal, #ffd60a);
+        text-decoration: underline;
+        text-underline-offset: 3px;
       }
       .tools-grid {
         display: grid;
@@ -51,17 +57,18 @@ export default function ToolStyles() {
         min-height: 156px;
         flex-direction: column;
         justify-content: space-between;
-        padding: 18px;
-        border-radius: 14px;
-        background: #12141A;
-        border: 1px solid #2A2E38;
+        padding: 20px;
+        border-radius: 16px;
+        background: var(--ink, #0f1116);
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
         color: inherit;
         text-decoration: none;
-        transition: border-color 140ms ease;
+        transition: border-color 140ms ease, background-color 140ms ease;
       }
       .tool-link-card:hover,
       .tool-link-card:focus-visible {
-        border-color: #FFD60A;
+        border-color: rgba(255, 255, 255, 0.28);
+        background: var(--graphite, #151820);
       }
       .tool-link-card strong {
         color: #F2F4F8;
@@ -479,14 +486,24 @@ export default function ToolStyles() {
       }
       .related-tools {
         display: flex;
-        gap: 10px;
+        gap: 8px;
         flex-wrap: wrap;
       }
       .related-tools a {
-        color: #FFD60A;
-        font-weight: 720;
+        padding: 7px 13px;
+        border-radius: 999px;
+        border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+        background: var(--ink, #0f1116);
+        color: var(--fog, #9da6b5);
+        font-size: 0.84rem;
+        font-weight: 500;
         text-decoration: none;
-        border-bottom: 1px solid #FFD60A;
+        transition: border-color 140ms ease, color 140ms ease;
+      }
+      .related-tools a:hover,
+      .related-tools a:focus-visible {
+        border-color: rgba(255, 255, 255, 0.28);
+        color: var(--bone, #f4f6f9);
       }
       .tool-cta-band {
         background: #12141A;

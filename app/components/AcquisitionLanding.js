@@ -199,17 +199,19 @@ export default function AcquisitionLanding({
         .acquisition-store-link {
           display: inline-flex;
           align-items: center;
-          gap: 13px;
-          min-height: 58px;
-          padding: 0 22px;
+          gap: 12px;
+          min-height: 54px;
+          padding: 0 24px;
           border: 1px solid var(--acq-gold);
-          border-radius: 12px;
-          color: #11100c;
+          border-radius: 999px;
+          color: #0b0c0e;
           background: var(--acq-gold);
           text-decoration: none;
-          font-size: 1.02rem;
-          font-weight: 800;
+          font-size: 0.96rem;
+          font-weight: 600;
+          transition: background-color 140ms ease, transform 140ms ease;
         }
+        .acquisition-store-link:active { transform: scale(0.97); }
 
         .acquisition-store-link > svg { flex: 0 0 auto; }
         .acquisition-store-link > span:last-child { display: grid; line-height: 1.15; }
@@ -247,16 +249,13 @@ export default function AcquisitionLanding({
           background: var(--acq-panel);
         }
         .acquisition-card span {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          width: 36px;
-          height: 36px;
-          margin-bottom: 16px;
-          border-radius: 8px;
-          color: #050507;
-          background: var(--acq-gold);
-          font-weight: 850;
+          display: inline-block;
+          margin-bottom: 12px;
+          font-family: var(--font-mono), ui-monospace, monospace;
+          font-size: 0.76rem;
+          font-weight: 600;
+          color: var(--acq-gold);
+          letter-spacing: 0.06em;
         }
         .acquisition-card h3 { margin: 0; font-size: 1.16rem; line-height: 1.25; }
         .acquisition-card p { margin: 10px 0 0; color: var(--acq-muted); line-height: 1.62; }
@@ -302,7 +301,22 @@ export default function AcquisitionLanding({
         .acquisition-faq p { margin: 12px 0 0; color: var(--acq-muted); }
 
         .acquisition-related { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
-        .acquisition-related a { padding: 9px 14px; border: 1px solid var(--acq-line); background: var(--acq-panel); border-radius: 999px; color: var(--acq-gold); text-decoration: none; font-size: 0.88rem; font-weight: 700; }
+        .acquisition-related a {
+          padding: 8px 14px;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          background: var(--ink, #0f1116);
+          border-radius: 999px;
+          color: var(--fog, #9da6b5);
+          text-decoration: none;
+          font-size: 0.84rem;
+          font-weight: 500;
+          transition: border-color 140ms ease, color 140ms ease;
+        }
+        .acquisition-related a:hover,
+        .acquisition-related a:focus-visible {
+          border-color: rgba(255, 255, 255, 0.28);
+          color: var(--bone, #f4f6f9);
+        }
 
         .acquisition-final { padding: 84px 0; text-align: center; background: #050507; }
         .acquisition-final h2 { max-width: 760px; margin: 0 auto; font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1.04; letter-spacing: -0.025em; }

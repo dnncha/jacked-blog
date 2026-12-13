@@ -422,7 +422,7 @@ export default async function BlogPost({ params }) {
   }))
 
   return (
-    <div style={{ maxWidth: '760px', margin: '0 auto', padding: '2rem 1rem', background: '#050507', minHeight: '100vh', color: '#F2F4F8' }}>
+    <div style={{ maxWidth: '760px', margin: '0 auto', padding: '2.25rem 1rem 4rem', background: 'var(--void, #08090c)', minHeight: '100vh', color: 'var(--bone, #f4f6f9)' }}>
       {slug !== canonicalSlug ? (
         <>
           <meta httpEquiv="refresh" content={`0;url=/blog/${canonicalSlug}/`} />
@@ -436,7 +436,7 @@ export default async function BlogPost({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <style>{`
-        body { background: #050507 !important; }
+        body { background: var(--void, #08090c) !important; }
         .diagram {
           margin: 2rem 0;
           padding: 1.2rem 1.35rem;
@@ -543,82 +543,101 @@ export default async function BlogPost({ params }) {
           margin-top: 1rem;
         }
         .article-meta span {
-          border: 1px solid #2A2E38;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
           border-radius: 999px;
-          color: #A8B3C2;
-          background: #12141A;
-          padding: 0.28rem 0.7rem;
-          font-size: 0.8rem;
-          font-weight: 650;
+          color: var(--fog, #9da6b5);
+          background: var(--ink, #0f1116);
+          padding: 0.28rem 0.72rem;
+          font-size: 0.78rem;
+          font-weight: 500;
         }
         .article-tools {
-          margin: 0 0 2rem;
-          padding: 1.1rem;
-          border: 1px solid #2A2E38;
-          border-radius: 12px;
-          background: #12141A;
+          margin: 0 0 1.75rem;
+          padding: 1.15rem 1.25rem;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 14px;
+          background: var(--ink, #0f1116);
         }
         .article-tools h2 {
           margin: 0 0 0.35rem;
-          color: #F2F4F8;
-          font-size: 1rem;
-          font-weight: 720;
+          color: var(--bone, #f4f6f9);
+          font-size: 0.96rem;
+          font-weight: 600;
         }
         .article-tools p {
           margin: 0 0 0.85rem;
-          color: #A8B3C2;
-          font-size: 0.9rem;
+          color: var(--fog, #9da6b5);
+          font-size: 0.88rem;
           line-height: 1.5;
         }
         .article-tool-links {
           display: flex;
-          gap: 0.55rem;
+          gap: 0.5rem;
           flex-wrap: wrap;
         }
         .article-tool-links a {
-          color: #050507;
-          background: #FFD60A;
-          border-radius: 8px;
-          padding: 0.48rem 0.75rem;
-          font-size: 0.84rem;
-          font-weight: 750;
+          color: var(--bone, #f4f6f9);
+          background: var(--graphite, #151820);
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 999px;
+          padding: 0.44rem 0.85rem;
+          font-size: 0.82rem;
+          font-weight: 500;
           text-decoration: none;
+          transition: border-color 140ms ease, color 140ms ease;
+        }
+        .article-tool-links a:hover,
+        .article-tool-links a:focus-visible {
+          border-color: var(--signal, #ffd60a);
+          color: var(--signal, #ffd60a);
+        }
+        .article-toc-link {
+          color: var(--fog, #9da6b5);
+          text-decoration: none;
+          transition: color 140ms ease;
+        }
+        .article-toc-link:hover,
+        .article-toc-link:focus-visible {
+          color: var(--signal, #ffd60a);
         }
         .article-inline-cta {
           margin: 2.25rem 0;
-          padding: 1.35rem 1.45rem 1.5rem;
-          border: 1px solid #2A2E38;
-          border-radius: 14px;
-          background: #12141A;
+          padding: 1.45rem 1.55rem;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 16px;
+          background: var(--ink, #0f1116);
         }
         .article-inline-cta-eyebrow {
           margin: 0 0 0.45rem !important;
-          color: #FFD60A !important;
-          font-size: 0.8rem;
-          font-weight: 750;
+          color: var(--signal, #ffd60a) !important;
+          font-family: var(--font-mono), ui-monospace, monospace;
+          font-size: 0.74rem;
+          font-weight: 500;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
         }
         article .article-inline-cta h2 {
           margin: 0 0 0.55rem;
           padding-left: 0;
           border-left: 0;
-          color: #F2F4F8;
-          font-size: clamp(1.25rem, 3vw, 1.65rem);
+          color: var(--bone, #f4f6f9);
+          font-size: clamp(1.25rem, 3vw, 1.6rem);
         }
         .article-inline-cta p:not(.article-inline-cta-eyebrow) {
           max-width: 39rem;
-          margin: 0 0 1rem !important;
-          color: #A8B3C2 !important;
+          margin: 0 0 1.1rem !important;
+          color: var(--fog, #9da6b5) !important;
           line-height: 1.6;
         }
         .article-inline-cta a {
           display: inline-flex;
           align-items: center;
           min-height: 44px;
-          padding: 0.65rem 0.95rem;
-          border-radius: 9px;
-          background: #FFD60A;
-          color: #050507;
-          font-weight: 800;
+          padding: 0 1.25rem;
+          border-radius: 999px;
+          background: var(--signal, #ffd60a);
+          color: #0b0c0e;
+          font-weight: 600;
           text-decoration: none;
         }
       `}</style>
@@ -651,14 +670,14 @@ export default async function BlogPost({ params }) {
           rel="noopener noreferrer"
           data-global-cta={`${acquisition.campaign}_header`}
           data-copy-version={ARTICLE_COPY_VERSION}
-          style={{ display: 'inline-block', marginTop: '1rem', padding: '0.68rem 1rem', borderRadius: '10px', textDecoration: 'none', fontWeight: '800', background: '#FFD60A', color: '#050507' }}
+          style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', marginTop: '1.15rem', padding: '0 1.25rem', borderRadius: '999px', textDecoration: 'none', fontWeight: 600, fontSize: '0.9rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e' }}
         >
           {acquisition.label}
         </a>
       </header>
 
-      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '1px solid #2A2E38' }}>
-        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.5rem 0.9rem', background: '#12141A', color: '#FFD60A', borderRadius: '8px', textDecoration: 'none', fontSize: '0.84rem', fontWeight: '650', border: '1px solid #2A2E38' }}>Share on X</a>
+      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.75rem', paddingBottom: '1.25rem', borderBottom: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
+        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.45rem 0.9rem', background: 'var(--ink, #0f1116)', color: 'var(--fog, #9da6b5)', borderRadius: '999px', textDecoration: 'none', fontSize: '0.82rem', fontWeight: 500, border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))' }}>Share on X</a>
       </div>
 
       {articleTools.length > 0 && (
@@ -674,17 +693,21 @@ export default async function BlogPost({ params }) {
       )}
 
       {headings.length > 2 && (
-        <nav aria-label="Table of contents" style={{ margin: '0 0 2rem', padding: '1rem 1.15rem', border: '1px solid #2A2E38', borderRadius: '12px', background: '#12141A' }}>
-          <h2 style={{ margin: '0 0 0.75rem', color: '#F2F4F8', fontSize: '1rem', fontWeight: 760 }}>Contents</h2>
-          <ol style={{ margin: 0, paddingLeft: '1.25rem', color: '#A8B3C2' }}>
+        <nav aria-label="Table of contents" style={{ margin: '0 0 2rem', padding: '1.15rem 1.25rem', border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))', borderRadius: '14px', background: 'var(--ink, #0f1116)' }}>
+          <h2 style={{ margin: '0 0 0.75rem', color: 'var(--muted, #6e7787)', fontFamily: 'var(--font-mono), ui-monospace, monospace', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.07em', textTransform: 'uppercase' }}>Contents</h2>
+          <ul style={{ margin: 0, padding: 0, listStyle: 'none', display: 'grid', gap: '0.38rem' }}>
             {headings.map(heading => (
-              <li key={heading.id} style={{ margin: '0.3rem 0', paddingLeft: heading.depth === 3 ? '0.7rem' : 0 }}>
-                <a href={`#${heading.id}`} style={{ color: heading.depth === 3 ? '#A8B3C2' : '#FFD60A', textDecoration: 'none', fontSize: heading.depth === 3 ? '0.9rem' : '0.95rem', fontWeight: heading.depth === 3 ? 600 : 720 }}>
+              <li key={heading.id} style={{ paddingLeft: heading.depth === 3 ? '0.9rem' : 0 }}>
+                <a
+                  href={`#${heading.id}`}
+                  className="article-toc-link"
+                  style={{ color: heading.depth === 3 ? 'var(--muted, #6e7787)' : 'var(--bone, #f4f6f9)', fontSize: heading.depth === 3 ? '0.86rem' : '0.92rem', fontWeight: heading.depth === 3 ? 400 : 500 }}
+                >
                   {heading.text}
                 </a>
               </li>
             ))}
-          </ol>
+          </ul>
         </nav>
       )}
 
@@ -693,23 +716,23 @@ export default async function BlogPost({ params }) {
       </article>
 
       {allPosts.length > 0 && (
-        <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid #2A2E38' }}>
-          <h2 style={{ fontSize: '1.4rem', marginBottom: '1rem', fontWeight: '750', color: '#F2F4F8' }}>Related Articles</h2>
+        <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
+          <h2 style={{ fontSize: '1.35rem', marginBottom: '1rem', fontWeight: 700, color: 'var(--bone, #f4f6f9)' }}>Related Articles</h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
             {allPosts.map(related => (
-              <Link key={related.slug} href={`/blog/${related.slug}`} style={{ display: 'block', padding: '1rem', background: '#12141A', borderRadius: '12px', textDecoration: 'none', color: 'inherit', border: '1px solid #2A2E38' }}>
-                <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: '700', color: '#FFD60A' }}>{related.title}</h3>
-                {related.excerpt && <p style={{ margin: '0.35rem 0 0', color: '#A8B3C2', fontSize: '0.9rem', lineHeight: 1.5 }}>{related.excerpt}</p>}
+              <Link key={related.slug} href={`/blog/${related.slug}`} style={{ display: 'block', padding: '1rem 1.15rem', background: 'var(--ink, #0f1116)', borderRadius: '14px', textDecoration: 'none', color: 'inherit', border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))' }}>
+                <h3 style={{ margin: 0, fontSize: '0.98rem', fontWeight: 600, color: 'var(--bone, #f4f6f9)' }}>{related.title}</h3>
+                {related.excerpt && <p style={{ margin: '0.35rem 0 0', color: 'var(--fog, #9da6b5)', fontSize: '0.88rem', lineHeight: 1.55 }}>{related.excerpt}</p>}
               </Link>
             ))}
           </div>
         </section>
       )}
 
-      <section style={{ marginTop: '3rem', padding: '1.75rem', background: '#12141A', border: '1px solid #2A2E38', borderRadius: '16px', color: '#F2F4F8', textAlign: 'center' }}>
-        <h2 style={{ marginTop: 0, fontSize: '1.35rem', fontWeight: '800', letterSpacing: '-0.02em', color: '#F2F4F8' }}>{acquisition.headline}</h2>
-        <p style={{ marginBottom: '1.35rem', fontSize: '1rem', color: '#A8B3C2' }}>{acquisition.copy}</p>
-        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-block', padding: '0.8rem 1.35rem', background: '#FFD60A', color: '#050507', borderRadius: '10px', textDecoration: 'none', fontWeight: '800' }}>
+      <section style={{ marginTop: '3rem', padding: '1.85rem', background: 'var(--ink, #0f1116)', border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))', borderRadius: '18px', color: 'var(--bone, #f4f6f9)', textAlign: 'center' }}>
+        <h2 style={{ marginTop: 0, fontSize: '1.35rem', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--bone, #f4f6f9)' }}>{acquisition.headline}</h2>
+        <p style={{ marginBottom: '1.35rem', fontSize: '0.98rem', color: 'var(--fog, #9da6b5)' }}>{acquisition.copy}</p>
+        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 1.45rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e', borderRadius: '999px', textDecoration: 'none', fontWeight: 600 }}>
           Start free on iPhone
         </a>
       </section>
