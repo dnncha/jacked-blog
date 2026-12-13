@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:T5c80,
+2:T5d16,
       .lib-sr-only {
         position: absolute;
         width: 1px;
@@ -12,10 +12,10 @@
         border: 0;
       }
       .lib-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
-        padding-bottom: 32px;
+        padding-bottom: 40px;
       }
       .lib-page [hidden] {
         display: none !important;
@@ -63,28 +63,29 @@
       .lib-hero h1,
       .lib-exercise-hero h1 {
         margin: 0 0 14px;
-        color: #F2F4F8;
-        font-size: clamp(2.15rem, 4.5vw, 3.45rem);
-        line-height: 1.03;
-        letter-spacing: -0.028em;
-        font-weight: 850;
+        color: var(--bone, #f4f6f9);
+        font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+        line-height: 1.08;
+        letter-spacing: -0.032em;
+        font-weight: 700;
         text-wrap: balance;
       }
       .lib-hero p:not(.lib-eyebrow),
       .lib-lead {
         margin: 0;
-        color: #A8B3C2;
-        font-size: clamp(1.01rem, 1.4vw, 1.12rem);
-        line-height: 1.65;
-        max-width: 62ch;
+        color: var(--fog, #9da6b5);
+        font-size: clamp(1rem, 1.35vw, 1.08rem);
+        line-height: 1.62;
+        max-width: 60ch;
         text-wrap: pretty;
       }
       .lib-eyebrow {
-        margin: 0 0 12px;
-        color: #FFD60A;
-        font-size: 0.8rem;
-        font-weight: 800;
-        letter-spacing: 0.08em;
+        margin: 0 0 10px;
+        color: var(--signal, #ffd60a);
+        font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.74rem;
+        font-weight: 500;
+        letter-spacing: 0.07em;
         text-transform: uppercase;
       }
       .lib-meta-pills {
@@ -928,7 +929,7 @@
     f:X
 14:X
 14:C
-0:{"buildId":"2Es5AW48xvrG_iaWy0yBP","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"lib-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb","$Lc"]}],null,"$Ld"]}],"isPartial":"$@e","staleTime":"$f","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$f","varyParams":null},{"rsc":"$L12","isPartial":"$@13","staleTime":"$f","varyParams":"$14"},{"rsc":"$L15","isPartial":"$@16","staleTime":"$f","varyParams":"$14"}],"isUpgradeableISRFallback":false,"a":"$@17","rootVaryParams":null,"needsRuntimeRequest":"$@18"}
+0:{"buildId":"PC89LspsUt3TfQfNV2LL3","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"lib-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb","$Lc"]}],null,"$Ld"]}],"isPartial":"$@e","staleTime":"$f","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$f","varyParams":null},{"rsc":"$L12","isPartial":"$@13","staleTime":"$f","varyParams":"$14"},{"rsc":"$L15","isPartial":"$@16","staleTime":"$f","varyParams":"$14"}],"isUpgradeableISRFallback":false,"a":"$@17","rootVaryParams":null,"needsRuntimeRequest":"$@18"}
 19:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
 20:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
 21:"$Sreact.suspense"
@@ -947,7 +948,7 @@ a:["$","section",null,{"className":"lib-wrap lib-section","children":[["$","div"
 b:["$","section",null,{"className":"lib-wrap lib-section","children":["$","div",null,{"children":[["$","h2",null,{"children":"Calculators"}],["$","div",null,{"className":"lib-tools-grid","children":[["$","$L19","one-rep-max-calculator",{"className":"lib-link-card","href":"/tools/one-rep-max-calculator","children":[["$","strong",null,{"children":"1RM Calculator"}],["$","span",null,{"children":"Estimate your max, then get a useful training target."}]]}],["$","$L19","next-set-calculator",{"className":"lib-link-card","href":"/tools/next-set-calculator","children":[["$","strong",null,{"children":"Next Set Calculator"}],["$","span",null,{"children":"Enter your last set. Get your next target."}]]}],["$","$L19","plate-calculator",{"className":"lib-link-card","href":"/tools/plate-calculator","children":[["$","strong",null,{"children":"Plate Calculator"}],["$","span",null,{"children":"Enter a target weight and load the bar fast."}]]}]]}]]}]}]
 c:["$","section",null,{"className":"lib-wrap lib-section","children":[["$","h2",null,{"children":"Questions"}],["$","div",null,{"className":"lib-faq-grid","children":[["$","article","Is the close grip row good for lats?",{"className":"lib-faq-card","children":[["$","h3",null,{"children":"Is the close grip row good for lats?"}],["$","p",null,{"children":"Yes. Keeping the elbows tight to your body emphasizes the lats."}]]}],["$","article","How many sets of rows should I do?",{"className":"lib-faq-card","children":[["$","h3",null,{"children":"How many sets of rows should I do?"}],["$","p",null,{"children":"Three to four sets per session is common, depending on your total weekly back volume."}]]}]]}]]}]
 d:["$","$L20",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
-10:["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L24",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Close Grip Cable Row: Form, Muscles & Swaps | Surpass"}],["$","meta","1",{"name":"description","content":"How to do the close grip cable row with good form: setup, cues, common mistakes, the muscles it works (back), sets and reps, and the best alternatives."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","link","6",{"rel":"canonical","href":"https://jacked.coach/exercises/close-grip-cable-row/"}],["$","meta","7",{"property":"og:title","content":"Close Grip Cable Row: Form, Muscles & Swaps"}],["$","meta","8",{"property":"og:description","content":"How to do the close grip cable row with good form: setup, cues, common mistakes, the muscles it works (back), sets and reps, and the best alternatives."}],["$","meta","9",{"property":"og:url","content":"https://jacked.coach/exercises/close-grip-cable-row/"}],["$","meta","10",{"property":"og:type","content":"article"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Surpass — Get stronger. Every session."}],["$","meta","13",{"name":"twitter:description","content":"Every set adapts to beat your last. Free unlimited iPhone strength logging with zero account wall, live bar plate math, muscle map, and 5-app CSV import."}],["$","meta","14",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+10:["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L24",null,{"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Close Grip Cable Row: Form, Muscles & Swaps | Surpass"}],["$","meta","1",{"name":"description","content":"How to do the close grip cable row: setup, form cues, common mistakes, muscles worked (back), sets and reps, and best alternatives."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","link","6",{"rel":"canonical","href":"https://jacked.coach/exercises/close-grip-cable-row/"}],["$","meta","7",{"property":"og:title","content":"Close Grip Cable Row: Form, Muscles & Swaps"}],["$","meta","8",{"property":"og:description","content":"How to do the close grip cable row: setup, form cues, common mistakes, muscles worked (back), sets and reps, and best alternatives."}],["$","meta","9",{"property":"og:url","content":"https://jacked.coach/exercises/close-grip-cable-row/"}],["$","meta","10",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Close Grip Cable Row exercise guide | Surpass"}],["$","meta","14",{"property":"og:type","content":"article"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Close Grip Cable Row: Form, Muscles & Swaps"}],["$","meta","17",{"name":"twitter:description","content":"How to do the close grip cable row: setup, form cues, common mistakes, muscles worked (back), sets and reps, and best alternatives."}],["$","meta","18",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
 12:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
 15:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
 18:true

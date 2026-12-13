@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:T5c80,
+2:T5d16,
       .lib-sr-only {
         position: absolute;
         width: 1px;
@@ -12,10 +12,10 @@
         border: 0;
       }
       .lib-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
-        padding-bottom: 32px;
+        padding-bottom: 40px;
       }
       .lib-page [hidden] {
         display: none !important;
@@ -63,28 +63,29 @@
       .lib-hero h1,
       .lib-exercise-hero h1 {
         margin: 0 0 14px;
-        color: #F2F4F8;
-        font-size: clamp(2.15rem, 4.5vw, 3.45rem);
-        line-height: 1.03;
-        letter-spacing: -0.028em;
-        font-weight: 850;
+        color: var(--bone, #f4f6f9);
+        font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+        line-height: 1.08;
+        letter-spacing: -0.032em;
+        font-weight: 700;
         text-wrap: balance;
       }
       .lib-hero p:not(.lib-eyebrow),
       .lib-lead {
         margin: 0;
-        color: #A8B3C2;
-        font-size: clamp(1.01rem, 1.4vw, 1.12rem);
-        line-height: 1.65;
-        max-width: 62ch;
+        color: var(--fog, #9da6b5);
+        font-size: clamp(1rem, 1.35vw, 1.08rem);
+        line-height: 1.62;
+        max-width: 60ch;
         text-wrap: pretty;
       }
       .lib-eyebrow {
-        margin: 0 0 12px;
-        color: #FFD60A;
-        font-size: 0.8rem;
-        font-weight: 800;
-        letter-spacing: 0.08em;
+        margin: 0 0 10px;
+        color: var(--signal, #ffd60a);
+        font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.74rem;
+        font-weight: 500;
+        letter-spacing: 0.07em;
         text-transform: uppercase;
       }
       .lib-meta-pills {
@@ -928,7 +929,7 @@
     f:X
 14:X
 14:C
-0:{"buildId":"2Es5AW48xvrG_iaWy0yBP","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"lib-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb"]}],["$Lc"],"$Ld"]}],"isPartial":"$@e","staleTime":"$f","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$f","varyParams":null},{"rsc":"$L12","isPartial":"$@13","staleTime":"$f","varyParams":"$14"},{"rsc":"$L15","isPartial":"$@16","staleTime":"$f","varyParams":"$14"}],"isUpgradeableISRFallback":false,"a":"$@17","rootVaryParams":null,"needsRuntimeRequest":"$@18"}
+0:{"buildId":"PC89LspsUt3TfQfNV2LL3","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"lib-page","children":[["$","style",null,{"children":"$2"}],"$L3","$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb"]}],["$Lc"],"$Ld"]}],"isPartial":"$@e","staleTime":"$f","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$f","varyParams":null},{"rsc":"$L12","isPartial":"$@13","staleTime":"$f","varyParams":"$14"},{"rsc":"$L15","isPartial":"$@16","staleTime":"$f","varyParams":"$14"}],"isUpgradeableISRFallback":false,"a":"$@17","rootVaryParams":null,"needsRuntimeRequest":"$@18"}
 19:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js","/_next/static/chunks/2gs-bf-76zrip.js"],""]
 20:I[2104,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js","/_next/static/chunks/2gs-bf-76zrip.js"],"default"]
 23:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
@@ -948,7 +949,7 @@
 b:["$","section",null,{"className":"lib-wrap lib-section","children":[["$","h2",null,{"children":"Other free programs"}],["$","div",null,{"className":"lib-grid","children":[["$","$L19","12-week-physique-plan",{"className":"lib-link-card","href":"/programs/12-week-physique-plan","children":[["$","strong",null,{"children":"12-Week Physique Plan"}],["$","span",null,{"children":[4," days a week · ","Intermediate"]}]]}],["$","$L19","push-pull-legs",{"className":"lib-link-card","href":"/programs/push-pull-legs","children":[["$","strong",null,{"children":"Push Pull Legs (6-Day PPL)"}],["$","span",null,{"children":[6," days a week · ","Intermediate"]}]]}],["$","$L19","upper-lower-split",{"className":"lib-link-card","href":"/programs/upper-lower-split","children":[["$","strong",null,{"children":"Upper/Lower Split (4 Days)"}],["$","span",null,{"children":[4," days a week · ","Beginner"]}]]}],["$","$L19","full-body-workout-3-days",{"className":"lib-link-card","href":"/programs/full-body-workout-3-days","children":[["$","strong",null,{"children":"3-Day Full Body Workout"}],["$","span",null,{"children":[3," days a week · ","Beginner"]}]]}],["$","$L19","bro-split",{"className":"lib-link-card","href":"/programs/bro-split","children":[["$","strong",null,{"children":"5-Day Bro Split"}],["$","span",null,{"children":[5," days a week · ","Intermediate"]}]]}],["$","$L19","ppl-upper-lower-hybrid",{"className":"lib-link-card","href":"/programs/ppl-upper-lower-hybrid","children":[["$","strong",null,{"children":"PPL + Upper/Lower Hybrid (5 Days)"}],["$","span",null,{"children":[5," days a week · ","Intermediate"]}]]}]]}]]}]
 c:["$","script","script-0",{"src":"/_next/static/chunks/2gs-bf-76zrip.js","async":true}]
 d:["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-10:["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L27",null,{"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Arnold Split Workout Plan (6-Day Bodybuilding) | Surpass"}],["$","meta","1",{"name":"description","content":"A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/programs/arnold-split/"}],["$","meta","8",{"property":"og:title","content":"Arnold Split Workout Plan (6-Day Bodybuilding)"}],["$","meta","9",{"property":"og:description","content":"A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/programs/arnold-split/"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Surpass — Get stronger. Every session."}],["$","meta","14",{"name":"twitter:description","content":"Every set adapts to beat your last. Free unlimited iPhone strength logging with zero account wall, live bar plate math, muscle map, and 5-app CSV import."}],["$","meta","15",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+10:["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L27",null,{"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Arnold Split Workout Plan (6-Day Bodybuilding) | Surpass"}],["$","meta","1",{"name":"description","content":"A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","link","7",{"rel":"canonical","href":"https://jacked.coach/programs/arnold-split/"}],["$","meta","8",{"property":"og:title","content":"Arnold Split Workout Plan (6-Day Bodybuilding)"}],["$","meta","9",{"property":"og:description","content":"A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise."}],["$","meta","10",{"property":"og:url","content":"https://jacked.coach/programs/arnold-split/"}],["$","meta","11",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Arnold Split Workout Plan (6-Day Bodybuilding) | Surpass"}],["$","meta","15",{"property":"og:type","content":"article"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Arnold Split Workout Plan (6-Day Bodybuilding)"}],["$","meta","18",{"name":"twitter:description","content":"A free 6-day Arnold split: chest and back, shoulders and arms, legs, twice a week. Sets, reps, RIR, and rest for every exercise."}],["$","meta","19",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
 12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
 15:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
 18:true
