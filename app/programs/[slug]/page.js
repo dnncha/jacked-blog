@@ -25,7 +25,19 @@ export async function generateMetadata({ params }) {
     title: program.title,
     description: program.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: program.title, description: program.metaDescription, url, type: 'article' },
+    openGraph: {
+      title: program.title,
+      description: program.metaDescription,
+      url,
+      type: 'article',
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${program.title} | Surpass` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: program.title,
+      description: program.metaDescription,
+      images: ['/og-image.png'],
+    },
   }
 }
 

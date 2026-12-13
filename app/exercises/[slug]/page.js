@@ -42,16 +42,18 @@ export function generateStaticParams() {
 
 function pageTitle(exercise) {
   const full = `${exercise.name}: Form, Muscles & Swaps`
-  if (full.length <= 55) return full
+  if (full.length <= 49) return full
   const compact = `${exercise.name}: Form & Muscles`
-  if (compact.length <= 55) return compact
+  if (compact.length <= 49) return compact
   const guide = `${exercise.name} Guide`
-  return guide.length <= 55 ? guide : exercise.name
+  return guide.length <= 49 ? guide : exercise.name
 }
 
 function pageDescription(exercise) {
   const primary = exercise.primary.map(muscleName).join(' and ').toLowerCase()
-  return `How to do the ${exercise.name.toLowerCase()} with good form: setup, cues, common mistakes, the muscles it works (${primary}), sets and reps, and the best alternatives.`
+  const full = `How to do the ${exercise.name.toLowerCase()}: setup, form cues, common mistakes, muscles worked (${primary}), sets and reps, and best alternatives.`
+  if (full.length <= 158) return full
+  return `How to do the ${exercise.name.toLowerCase()}: setup, form cues, mistakes to avoid, muscles worked (${primary}), and best swaps.`
 }
 
 export async function generateMetadata({ params }) {
@@ -59,12 +61,26 @@ export async function generateMetadata({ params }) {
   const exercise = exerciseBySlug[slug]
   if (!exercise) return {}
   const url = `${SITE}/exercises/${exercise.slug}/`
+  const title = pageTitle(exercise)
+  const description = pageDescription(exercise)
   return {
-    title: pageTitle(exercise),
-    description: pageDescription(exercise),
+    title,
+    description,
     alternates: { canonical: url },
     robots: exercise.guide ? undefined : { index: false, follow: true },
-    openGraph: { title: pageTitle(exercise), description: pageDescription(exercise), url, type: 'article' },
+    openGraph: {
+      title,
+      description,
+      url,
+      type: 'article',
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${exercise.name} exercise guide | Surpass` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og-image.png'],
+    },
   }
 }
 

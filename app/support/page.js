@@ -60,14 +60,14 @@ const faqs = [
 ]
 
 export const metadata = {
-  title: 'Support',
-  description: 'Get help with Surpass for iPhone: next-set targets, Lock Screen logging, multi-gym profiles, PRs, importing from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, subscriptions, privacy and data export.',
+  title: 'Surpass Support & FAQ',
+  description: 'Help with Surpass on iPhone: next-set targets, Lock Screen logging, gym profiles, PRs, 5-app CSV imports, subscriptions, privacy, and data export.',
   alternates: {
     canonical: 'https://jacked.coach/support/',
   },
   openGraph: {
-    title: 'Support | Surpass',
-    description: 'Get help with Surpass for iPhone: next-set targets, Lock Screen logging, multi-gym profiles, PRs, importing from Hevy, Strong, FitNotes, JEFIT, or Boostcamp, subscriptions, privacy and data export.',
+    title: 'Surpass Support & FAQ',
+    description: 'Help with Surpass on iPhone: next-set targets, Lock Screen logging, gym profiles, PRs, 5-app CSV imports, subscriptions, privacy, and data export.',
     url: 'https://jacked.coach/support/',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass support' }],
   },

@@ -23,8 +23,10 @@ function titleFor(page) {
 }
 
 function descriptionFor(page) {
-  const names = page.primary.slice(0, 3).map((exercise) => exercise.name.toLowerCase()).join(', ')
-  return `The best ${page.plural} for size and strength, including ${names}. How to do each one, rep ranges, and how many weekly sets to aim for.`
+  const names = page.primary.slice(0, 2).map((exercise) => exercise.name.toLowerCase()).join(' and ')
+  const full = `The ${page.primary.length} best ${page.plural} for size and strength, including ${names}. Form cues, rep ranges, and weekly set targets.`
+  if (full.length <= 158) return full
+  return `The ${page.primary.length} best ${page.plural} for size and strength. Form cues, rep ranges, and weekly set targets.`
 }
 
 export async function generateMetadata({ params }) {
@@ -32,11 +34,24 @@ export async function generateMetadata({ params }) {
   const page = musclePageBySlug[slug]
   if (!page) return {}
   const url = `${SITE}/muscles/${page.slug}/`
+  const title = titleFor(page)
+  const description = descriptionFor(page)
   return {
-    title: titleFor(page),
-    description: descriptionFor(page),
+    title,
+    description,
     alternates: { canonical: url },
-    openGraph: { title: titleFor(page), description: descriptionFor(page), url },
+    openGraph: {
+      title,
+      description,
+      url,
+      images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${title} | Surpass` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og-image.png'],
+    },
   }
 }
 

@@ -4,13 +4,24 @@ import { SITE, equipmentLabel, exercises, musclePages, muscleName, programs } fr
 import ExerciseFilterBar from './ExerciseFilterBar'
 
 const title = 'Exercise Library: How to Do 110+ Gym Exercises'
-const description = 'Free gym exercise library with form cues, common mistakes, muscles worked, rep ranges, and alternatives for over 110 barbell, dumbbell, cable, and machine exercises.'
+const description = 'Free gym exercise library with form cues, mistakes to avoid, muscles worked, rep ranges, and swaps for 110+ barbell, dumbbell, cable, and machine lifts.'
 
 export const metadata = {
   title,
   description,
   alternates: { canonical: `${SITE}/exercises/` },
-  openGraph: { title, description, url: `${SITE}/exercises/` },
+  openGraph: {
+    title,
+    description,
+    url: `${SITE}/exercises/`,
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${title} | Surpass` }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    images: ['/og-image.png'],
+  },
 }
 
 const hubKeys = new Set(musclePages.map((page) => page.key))

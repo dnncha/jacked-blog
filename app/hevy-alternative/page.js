@@ -4,7 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Hevy Alternative for iPhone',
-  description: 'Import Hevy, Strong, FitNotes, JEFIT, or Boostcamp CSV workout history into Surpass on iPhone. Free unlimited routines, zero account wall, and clear next-set targets.',
+  description: 'Switch from Hevy, Strong, FitNotes, JEFIT, or Boostcamp via CSV import on iPhone. Unlimited free routines, zero account wall, and adaptive targets.',
   alternates: { canonical: 'https://jacked.coach/hevy-alternative/' },
   openGraph: {
     title: 'Bring Your Workout History to Surpass',

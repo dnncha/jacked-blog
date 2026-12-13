@@ -3,9 +3,9 @@ import Link from 'next/link'
 const pageUrl = 'https://jacked.coach/about/'
 
 export const metadata = {
-  title: 'About',
+  title: 'About Surpass & Donncha O’Toole',
   description:
-    'Surpass is an adaptive hypertrophy tracker for iPhone built by Donncha O’Toole. Fast set logging, next-set targets, weekly muscle coverage, and local-first privacy.',
+    'Surpass is an adaptive strength and hypertrophy tracker for iPhone built by Donncha O’Toole. Fast logging, next-set targets, and local-first privacy.',
   alternates: {
     canonical: pageUrl,
   },

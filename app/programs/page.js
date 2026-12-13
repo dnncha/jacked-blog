@@ -3,13 +3,24 @@ import LibraryStyles from '../library/LibraryStyles'
 import { SITE, programs } from '../library/libraryData.mjs'
 
 const title = 'Free Workout Programs: PPL, Upper/Lower & More'
-const description = 'Free gym workout programs with every set, rep range, RIR target, and rest time listed. Push/pull/legs, upper/lower, full body, Arnold split, bro split, and a 12-week physique plan.'
+const description = 'Free gym programs with every set, rep range, RIR target, and rest time: PPL, upper/lower, full body, Arnold split, and a 12-week physique plan.'
 
 export const metadata = {
   title,
   description,
   alternates: { canonical: `${SITE}/programs/` },
-  openGraph: { title, description, url: `${SITE}/programs/` },
+  openGraph: {
+    title,
+    description,
+    url: `${SITE}/programs/`,
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${title} | Surpass` }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    images: ['/og-image.png'],
+  },
 }
 
 const DIFFICULTY = { beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced' }

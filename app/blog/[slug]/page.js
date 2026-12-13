@@ -276,6 +276,7 @@ export async function generateMetadata({ params }) {
   return {
     title: seoTitle(post.title),
     description,
+    ...(slug !== canonicalSlug ? { robots: { index: false, follow: true } } : {}),
     ...(post.keywords.length ? { keywords: post.keywords } : {}),
     alternates: {
       canonical: `https://jacked.coach/blog/${canonicalSlug}/`,

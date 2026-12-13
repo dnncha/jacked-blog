@@ -4,7 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Workout Tracker for iPhone',
-  description: 'Log sets fast on iPhone with live plate math, rest timers that never stop music, weekly hard-set tracking, and 5-app CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+  description: 'Fast iPhone gym log with live plate math, Lock Screen rest timers, weekly muscle set tracking, and 5-app CSV import from Hevy, Strong, and FitNotes.',
   alternates: { canonical: 'https://jacked.coach/workout-tracker/' },
   openGraph: {
     title: 'Workout Tracker for iPhone That Guides Your Next Set',

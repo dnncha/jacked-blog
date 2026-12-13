@@ -4,7 +4,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: { absolute: 'Surpass vs Fitbod (2026): Structured Blocks | Surpass' },
-  description: 'Fitbod’s algorithm picks each workout from recovery estimates. Surpass keeps structured hypertrophy blocks, adaptive next-set targets, and weekly muscle coverage on iPhone.',
+  description: 'Fitbod rotates workouts by recovery estimates. Surpass runs structured hypertrophy blocks with adaptive next-set targets and weekly muscle coverage.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-fitbod/' },
   openGraph: {
     title: 'Surpass vs Fitbod: you pick the muscle, or the algorithm does',

@@ -3,7 +3,7 @@ import { appStoreUrl } from '../tools/toolData.mjs'
 
 const pageUrl = 'https://jacked.coach/methodology/'
 const pageTitle = 'Training Calculator Methodology'
-const pageDescription = 'How Surpass turns reps, RIR, rep ranges, recent performance, and weekly hard-set targets into clear next-set guidance with explicit assumptions and privacy limits.'
+const pageDescription = 'How Surpass turns reps, RIR, rep ranges, recent performance, and weekly hard-set targets into next-set guidance with explicit assumptions and limits.'
 
 const principles = [
   {

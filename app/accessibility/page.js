@@ -11,6 +11,13 @@ export const metadata = {
     title: 'Accessibility | Surpass',
     description: 'Verified accessibility support and current evaluation status for Surpass on iPhone and iPad.',
     url: 'https://jacked.coach/accessibility/',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass accessibility information' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Accessibility | Surpass',
+    description: 'Verified accessibility support and current evaluation status for Surpass on iPhone and iPad.',
+    images: ['/og-image.png'],
   },
 }
 

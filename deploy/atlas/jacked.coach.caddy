@@ -50,6 +50,14 @@ jacked.coach {
 	redir @legacy4 /blog/concurrent-training-interference-effect-2026/ 301
 	@legacy5 path /blog/recovery-technologies-muscle-growth-2026 /blog/recovery-technologies-muscle-growth-2026/
 	redir @legacy5 /blog/recovery-technologies-muscle-building-science/ 301
+	@legacy6 path /blog/creatine-science-2025 /blog/creatine-science-2025/
+	redir @legacy6 /blog/creatine-monohydrate-science-2026/ 301
+	@legacy7 path /blog/mind-muscle-connection-science-gains /blog/mind-muscle-connection-science-gains/
+	redir @legacy7 /blog/mind-muscle-connection-science/ 301
+	@legacy8 path /blog/muscle-memory-detraining-science-2026 /blog/muscle-memory-detraining-science-2026/
+	redir @legacy8 /blog/muscle-memory-myonuclei-retention-science/ 301
+	@legacy9 path /blog/psychology-muscle-building-habits /blog/psychology-muscle-building-habits/
+	redir @legacy9 /blog/psychology-muscle-building-mindset-habits/ 301
 	@pruned6 path /blog/air-pollution-muscle-building-outdoor-training /blog/air-pollution-muscle-building-outdoor-training/
 	redir @pruned6 /blog/ 301
 	@pruned7 path /blog/alcohol-muscle-growth-mtor-pathway-science /blog/alcohol-muscle-growth-mtor-pathway-science/

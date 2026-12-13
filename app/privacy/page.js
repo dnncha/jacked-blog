@@ -1,6 +1,6 @@
 import LegalPage from '../components/LegalPage'
 
-const description = 'How Surpass handles your data: no account, workouts and photos stay on your iPhone, analytics is off unless you turn it on, and no ads or tracking. Every service that receives data is named.'
+const description = 'How Surpass handles your data: no account, workouts stay on your iPhone, analytics is opt-in, and zero ads or tracking. Every third-party service is named.'
 
 export const metadata = {
   title: 'Privacy Policy',

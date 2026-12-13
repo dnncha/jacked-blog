@@ -4,11 +4,11 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log | Surpass' },
-  description: 'Hevy is a free, social workout log. Surpass gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account. An honest comparison, with prices.',
+  description: 'Hevy is a social workout log. Surpass gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-hevy/' },
   openGraph: {
     title: 'Surpass vs Hevy: physique plan or workout log?',
-    description: 'An honest comparison of Surpass and Hevy for lifters who want to look bigger, not just log more.',
+    description: 'An honest comparison of Surpass and Hevy for lifters who want measurable progression and muscle growth.',
     url: 'https://jacked.coach/surpass-vs-hevy/',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass compared with Hevy' }],
   },

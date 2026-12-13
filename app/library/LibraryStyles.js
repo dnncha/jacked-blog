@@ -13,10 +13,10 @@ export default function LibraryStyles() {
         border: 0;
       }
       .lib-page {
-        background: #050507;
-        color: #F2F4F8;
+        background: var(--void, #08090c);
+        color: var(--bone, #f4f6f9);
         min-height: 100vh;
-        padding-bottom: 32px;
+        padding-bottom: 40px;
       }
       .lib-page [hidden] {
         display: none !important;
@@ -64,28 +64,29 @@ export default function LibraryStyles() {
       .lib-hero h1,
       .lib-exercise-hero h1 {
         margin: 0 0 14px;
-        color: #F2F4F8;
-        font-size: clamp(2.15rem, 4.5vw, 3.45rem);
-        line-height: 1.03;
-        letter-spacing: -0.028em;
-        font-weight: 850;
+        color: var(--bone, #f4f6f9);
+        font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+        line-height: 1.08;
+        letter-spacing: -0.032em;
+        font-weight: 700;
         text-wrap: balance;
       }
       .lib-hero p:not(.lib-eyebrow),
       .lib-lead {
         margin: 0;
-        color: #A8B3C2;
-        font-size: clamp(1.01rem, 1.4vw, 1.12rem);
-        line-height: 1.65;
-        max-width: 62ch;
+        color: var(--fog, #9da6b5);
+        font-size: clamp(1rem, 1.35vw, 1.08rem);
+        line-height: 1.62;
+        max-width: 60ch;
         text-wrap: pretty;
       }
       .lib-eyebrow {
-        margin: 0 0 12px;
-        color: #FFD60A;
-        font-size: 0.8rem;
-        font-weight: 800;
-        letter-spacing: 0.08em;
+        margin: 0 0 10px;
+        color: var(--signal, #ffd60a);
+        font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.74rem;
+        font-weight: 500;
+        letter-spacing: 0.07em;
         text-transform: uppercase;
       }
       .lib-meta-pills {

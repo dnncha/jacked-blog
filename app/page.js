@@ -13,7 +13,7 @@ export const metadata = {
     absolute: 'Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone',
   },
   description:
-    'Get stronger. Every session. The fast gym log that tells you the exact weight to beat — and why. Adaptive next-set targets, live plate math, muscle map, and 5-app CSV import.',
+    'Get stronger. Every session. Fast iPhone gym log with adaptive next-set targets, live plate math, 14-muscle coverage, and 5-app CSV import.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },
