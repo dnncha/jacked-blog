@@ -2,7 +2,7 @@ const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=12
 
 export const metadata = {
   title: 'Press and Creator Kit',
-  description: 'Surpass product facts, 5.3.0 screenshots, pricing, and CSV import details for editorial and creator coverage.',
+  description: 'Surpass product facts, 6.0 screenshots, brand marks, pricing, and CSV import details for editorial and creator coverage.',
   alternates: { canonical: 'https://jacked.coach/press/' },
   openGraph: {
     title: 'Surpass Press and Creator Kit',
@@ -27,47 +27,47 @@ const facts = [
   ['Platform', 'Native iPhone and iPad app (iOS 17+)'],
   ['Pricing', 'Free unlimited logging & routines; Surpass Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
   ['Account & privacy', 'No account required; workout history is stored locally on the iPhone with private iCloud sync'],
-  ['Progression', '9 progression models including Adaptive, Double Progression, RIR-Based, and Wave Loading'],
+  ['Progression', '10 progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, 5/3/1, GZCLP, and Doggcrapp'],
   ['Workout flow', 'Inline plate math, optional RIR, Lock Screen timer (music-safe), Gym Profiles, and Time-Crunch'],
   ['Imports', 'On-device CSV import with preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp'],
 ]
 
 const screens = [
   {
-    title: 'Exact weight to beat',
-    copy: 'Previous set and today’s adaptive target sit side-by-side with plain-English rationale.',
+    title: 'Strength plans that adapt every set',
+    copy: '17 structured plans calibrated on real lifts, with previous set and today’s adaptive target side-by-side.',
     image: '/marketing/screens/surpass-01-960.webp',
-    imageAlt: 'Surpass App Store screenshot showing next-set targets beside last time',
+    imageAlt: 'Surpass 6.0 App Store screenshot showing adaptive strength plans and active workout logger',
   },
   {
-    title: 'Built for gym speed',
-    copy: 'Custom keypad with inline per-side bar plates, +5/-5 bumps, and kg/lb switching.',
+    title: 'Zero bar math',
+    copy: 'Color-coded Olympic barbell sleeve inline on every set with custom gym plate inventory.',
     image: '/marketing/screens/surpass-02-960.webp',
-    imageAlt: 'Surpass App Store screenshot showing the fast set keypad with live plate calculator',
+    imageAlt: 'Surpass 6.0 App Store screenshot showing the color-coded Olympic plate loader',
   },
   {
-    title: 'Weekly muscle coverage',
-    copy: 'Front and back weekly muscle map with priority hard-set tracking and one-tap deloads.',
+    title: 'Adapts to your biology',
+    copy: 'Front and back weekly muscle coverage map with priority hard-set tracking across 14 muscles.',
     image: '/marketing/screens/surpass-03-960.webp',
-    imageAlt: 'Surpass App Store screenshot showing the weekly muscle coverage map',
+    imageAlt: 'Surpass 6.0 App Store screenshot showing the weekly muscle coverage map',
   },
   {
-    title: 'Today & Gym Profiles',
-    copy: 'Walk into the gym with Today organized by equipment profile and available time.',
+    title: 'Performance telemetry cockpit',
+    copy: 'Calibrated Strength Score, ACWR workload corridor, weekly tonnage, density, and RIR zone.',
     image: '/marketing/screens/surpass-04-960.webp',
-    imageAlt: 'Surpass App Store screenshot of the Today screen with Gym Profile and Push A split',
+    imageAlt: 'Surpass 6.0 App Store screenshot of the Performance Telemetry cockpit with ACWR workload ratio',
   },
   {
-    title: 'Strength progression',
-    copy: 'Estimated 1RM trends and Rep & Load Ladders over multi-week training blocks.',
+    title: 'Watch your 1RM climb',
+    copy: 'Personal 1RM–12RM load matrix, smooth estimated 1RM curves, and per-lift progression breakdowns.',
     image: '/marketing/screens/surpass-05-960.webp',
-    imageAlt: 'Surpass App Store screenshot showing Estimated 1RM chart and Rep & Load Ladder',
+    imageAlt: 'Surpass 6.0 App Store screenshot showing Estimated 1RM chart and Rep-Max Load Matrix',
   },
   {
-    title: 'Switch in 60 seconds',
-    copy: 'Local CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+    title: 'Judge the numbers',
+    copy: 'Today screen organized by Gym Profile and Short on Time scaling, with 60-second 5-app CSV import.',
     image: '/marketing/screens/surpass-06-960.webp',
-    imageAlt: 'Surpass App Store screenshot of 5-app CSV import',
+    imageAlt: 'Surpass 6.0 App Store screenshot of the Today screen with Gym Profile and Push A split',
   },
 ]
 
@@ -118,15 +118,24 @@ export default function PressPage() {
             <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Hero product screen</p>
             <h2 id="product-footage" style={{ margin: '0 0 14px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>High-resolution captures, ready to share.</h2>
             <p style={{ margin: '0 0 24px', color: '#A8B3C2', lineHeight: 1.68 }}>
-              These captures come directly from the Surpass 5.3.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and 5-app CSV import.
+              These captures come directly from the Surpass 6.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and the Performance Telemetry cockpit.
             </p>
-            <a
-              href="/marketing/screens/surpass-01-960.webp"
-              download
-              style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}
-            >
-              Download hero screen
-            </a>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
+              <a
+                href="/marketing/screens/surpass-01-960.webp"
+                download
+                style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}
+              >
+                Download hero screen
+              </a>
+              <a
+                href="/surpass-app-icon.svg"
+                download
+                style={{ ...buttonStyle, color: '#F2F4F8', background: '#12141A', border: '1px solid #2A2E38' }}
+              >
+                Download SVG icon
+              </a>
+            </div>
           </div>
           <img
             src="/marketing/screens/surpass-web-01-640.webp"
@@ -150,9 +159,9 @@ export default function PressPage() {
 
         <section id="clips" aria-labelledby="short-clips" style={{ marginBottom: '72px', scrollMarginTop: '90px' }}>
           <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Share-ready screens</p>
-          <h2 id="short-clips" style={{ margin: '0 0 12px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Six 5.3.0 App Store screens.</h2>
+          <h2 id="short-clips" style={{ margin: '0 0 12px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Six Surpass 6.0 App Store screens.</h2>
           <p style={{ maxWidth: '68ch', margin: '0 0 26px', color: '#A8B3C2', lineHeight: 1.68 }}>
-            Every product screen is a 5.3.0 capture ready for editorial or creator review.
+            Every product screen is a Surpass 6.0 capture ready for editorial or creator review.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '16px' }}>
             {screens.map((screen) => (

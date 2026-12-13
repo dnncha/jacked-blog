@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Surpass App Icon Rounded">
+  <defs>
+    <clipPath id="ios-squircle">
+      <rect width="1024" height="1024" rx="228" ry="228"/>
+    </clipPath>
+    <linearGradient id="surpass-gold" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#FFE029"/>
+      <stop offset="48%" stop-color="#FFD60A"/>
+      <stop offset="100%" stop-color="#F0BC00"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ios-squircle)">
+    <rect width="1024" height="1024" fill="url(#surpass-gold)"/>
+    <g transform="translate(163.84 163.84) scale(2.72)" fill="#0A0C10">
+      <path d="M 218 34 H 101 A 57 57 0 0 0 101 148 H 107 L 130 108 H 101 A 17 17 0 0 1 101 74 H 195 Z"/>
+      <path d="M 38 222 H 155 A 57 57 0 0 0 155 108 H 149 L 126 148 H 155 A 17 17 0 0 1 155 182 H 61 Z"/>
+    </g>
+  </g>
+</svg>

@@ -25,7 +25,7 @@ export const metadata = {
     template: '%s | Surpass',
   },
   description:
-    'Get stronger. Every session. Every set adapts to beat your last with 9 deterministic progression models, live plate math, muscle coverage, and 5-app CSV import.',
+    'Get stronger. Every session. Every set adapts to beat your last with 10 deterministic progression models, live plate math, muscle coverage, and 5-app CSV import.',
   authors: [{ name: "Donncha O'Toole", url: 'https://jacked.coach/about/' }],
   creator: "Donncha O'Toole",
   publisher: 'Surpass',
@@ -72,6 +72,7 @@ export default function RootLayout({ children }) {
     >
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/surpass-app-icon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
         <link rel="manifest" href="/manifest.json" />

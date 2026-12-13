@@ -17,7 +17,7 @@ const HOMEPAGE_HERO_EXPERIMENT = Object.freeze({
   storageKey: 'surpass:experiment:homepage-hero-cta:v1',
 })
 
-const HOMEPAGE_COPY_VERSION = 'home_promise_v4_racked'
+const HOMEPAGE_COPY_VERSION = 'home_promise_v5_surpass'
 
 const homepageHeroVariants = Object.freeze({
   control: Object.freeze({
@@ -280,11 +280,11 @@ const WALKTHROUGH_STEPS = [
     index: '05',
     step: 'Prove the trend',
     screen: 5,
-    metric: '1000 score · Apex',
-    title: 'Strength tier, streak, and moving-forward receipts',
-    copy: 'Watch every lift climbing (+5 lb, +10 lb, +1 rep), track 12-week volume benchmarks, and see concrete proof of progress.',
-    highlights: ['Per-lift moving-forward receipts', '12-week cadence & volume tracking'],
-    alt: 'Surpass History screen showing 1000 Apex strength score ring, 9-week streak, 17 lifts moving forward, and per-lift gains',
+    metric: '1000 Strength · 1.06× ACWR',
+    title: 'Performance telemetry, workload corridor, and real receipts',
+    copy: 'Track your Apex strength score, acute-to-chronic workload ratio, weekly tonnage, density, and RIR zone in one cockpit—zero readiness surveys.',
+    highlights: ['ACWR optimal build corridor (0.8×–1.3×)', 'Weekly tonnage, density, hard sets & 9-week streak'],
+    alt: 'Surpass History Performance Telemetry cockpit showing 1000 Apex strength score, 1.06x ACWR workload corridor, 100% RIR zone, weekly tonnage, and muscle volume zones',
   },
 ]
 

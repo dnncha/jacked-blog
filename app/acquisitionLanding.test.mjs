@@ -47,7 +47,7 @@ for (const campaign of ['seo_workout_tracker', 'seo_gym_workout_planner', 'seo_p
 }
 
 assert.ok(all.match(/\/og-image\.png/g)?.length >= 4, 'acquisition pages should use the current Surpass social image')
-assert.ok(all.includes('/marketing/screens/surpass-web-01-480.webp'), 'the acquisition pages should use the clean 5.3.0 web app screen')
+assert.ok(all.includes('/marketing/screens/surpass-web-01-480.webp'), 'the acquisition pages should use the clean Surpass 6.0 web app screen')
 assert.ok(!sources['./components/AcquisitionLanding.js'].includes("'@type': 'FAQPage'"), 'landing pages must not emit spammed FAQ schema')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes("'@type': 'WebPage'"), 'landing pages should expose page-level WebPage schema')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes("'@type': 'BreadcrumbList'"), 'landing pages should expose breadcrumb schema')
@@ -88,9 +88,9 @@ for (const page of [
   assert.ok(sources[page].includes('Start free on iPhone'), `${page} should use the outcome-led final handoff copy`)
 }
 assert.ok(sources['./workout-tracker/page.js'].includes('heroPresentation="screen"'), 'workout tracker should use product-screen hero proof')
-assert.ok(sources['./workout-tracker/page.js'].includes('/marketing/screens/surpass-web-04-480.webp'), 'workout tracker should use the 5.3.0 Today screen')
+assert.ok(sources['./workout-tracker/page.js'].includes('/marketing/screens/surpass-web-04-480.webp'), 'workout tracker should use the Surpass 6.0 Today screen')
 assert.ok(sources['./progressive-overload/page.js'].includes('heroPresentation="screen"'), 'progressive overload should use product-screen hero proof')
-assert.ok(sources['./progressive-overload/page.js'].includes('/marketing/screens/surpass-web-01-480.webp'), 'progressive overload should use the 5.3.0 active log screen')
+assert.ok(sources['./progressive-overload/page.js'].includes('/marketing/screens/surpass-web-01-480.webp'), 'progressive overload should use the Surpass 6.0 active log screen')
 assert.ok(sources['./components/AcquisitionLanding.js'].includes('center calc(100% - 18px) / auto 35% no-repeat'), 'mobile product-screen heroes should keep the proof image below the trust note')
 for (const [path, canonicalPath] of [
   ['./workout-tracker/page.js', '/workout-tracker'],

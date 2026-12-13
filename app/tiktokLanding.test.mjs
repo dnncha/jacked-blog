@@ -27,7 +27,7 @@ for (const phrase of [
 }
 
 assert.match(client, /<img[\s\S]*surpass-web-01-480\.webp[\s\S]*alt=/, 'TikTok landing path should show a clean Surpass product screen')
-assert.ok(client.includes('/marketing/screens/surpass-web-01-480.webp'), 'TikTok landing path should use the clean 5.3.0 Surpass web app screen')
+assert.ok(client.includes('/marketing/screens/surpass-web-01-480.webp'), 'TikTok landing path should use the clean Surpass 6.0 web app screen')
 assert.ok(client.includes('tiktok_landing_view'), 'TikTok landing path should measure visits')
 assert.ok(client.includes('tiktok_landing_cta'), 'TikTok landing path should measure App Store intent')
 assert.ok(client.includes('WEB_ANALYTICS_SCHEMA_VERSION'), 'TikTok diagnostics should carry the shared web analytics schema version')

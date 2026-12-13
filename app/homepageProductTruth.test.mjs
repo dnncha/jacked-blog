@@ -47,7 +47,7 @@ for (const phrase of [
   assert.ok(publicCopy.includes(phrase), `current public conversion surfaces should contain: ${phrase}`)
 }
 
-assert.match(homepageClientSource, /<AppScreenshot[\s\S]*index=\{1\}[\s\S]*variant="web"[\s\S]*alt=/, 'homepage should show the clean 5.3.0 web preview with descriptive alt text')
+assert.match(homepageClientSource, /<AppScreenshot[\s\S]*index=\{1\}[\s\S]*variant="web"[\s\S]*alt=/, 'homepage should show the clean Surpass 6.0 web preview with descriptive alt text')
 assert.match(publicCopy, /surpass-\$\{id\}-\$\{width\}\.webp|prefix\}-\$\{id\}-\$\{width\}\.webp/, 'app screenshots should ship responsive WebP srcsets')
 assert.match(publicCopy, /prefix\}-\$\{id\}-\$\{width\}\.avif \$\{width\}w/, 'app screenshots should ship responsive AVIF srcsets')
 assert.match(layoutSource, /data-app-store-placement="header"\s+data-copy-version="header_promise_v1"\s*>\s*Start free\s*<\/a>/, 'desktop header CTA should use the current free-start promise')
