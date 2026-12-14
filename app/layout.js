@@ -239,6 +239,9 @@ export default function RootLayout({ children }) {
               <Link href="/doggcrapp-training" className="site-footer-link">
                 Doggcrapp guide
               </Link>
+              <Link href="/most-attractive-male-muscles" className="site-footer-link">
+                Attractive muscles study
+              </Link>
               <Link href="/exercises" className="site-footer-link">
                 Exercises
               </Link>

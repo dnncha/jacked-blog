@@ -336,6 +336,12 @@ export default function ResearchLabPage() {
             Want the plain math behind next-set targets, e1RM, and weekly sets?{' '}
             <Link href="/methodology" className="research-inline-link">Read the methodology</Link>.
           </p>
+          <p className="research-proof-line" style={{ marginTop: 10 }}>
+            New published meta-analysis:{' '}
+            <Link href="/most-attractive-male-muscles" className="research-inline-link">
+              What Muscle Groups Women Find Most Sexually Attractive on Men (19 studies, N &gt; 180,000)
+            </Link>.
+          </p>
         </section>
 
         <section id="privacy-spec" className="research-band">
