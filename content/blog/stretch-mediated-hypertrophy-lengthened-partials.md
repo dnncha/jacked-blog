@@ -46,6 +46,7 @@ Long-muscle-length training is a promising programming option, not a settled hyp
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: Extreme Stretching & 15-Second Calf Protocol](/doggcrapp-training/#extreme-stretching)
 - [Load and tempo equivalence](/blog/load-tempo-equivalence-2025-research)
 - [Exercise biomechanics, grip, and leverage](/blog/exercise-biomechanics-grip-stance-leverage)
 - [Isometric training and muscle growth](/blog/isometric-training-muscle-growth-science)

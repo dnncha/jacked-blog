@@ -6,6 +6,7 @@ import {
   SLOT_LIBRARY,
   SPLITS,
   evaluateLogbook,
+  formatRotationCsv,
   formatRotationText,
   getDefaultSelections,
   planNutrition,
@@ -84,6 +85,11 @@ test('default 2-way and 3-way splits cover all 10 slots with 3 exercises each', 
     assert.match(text, /ROTATION 1/)
     assert.match(text, /ROTATION 3/)
     assert.match(text, /jacked\.coach\/doggcrapp-training\//)
+
+    const csv = formatRotationCsv(key, selections)
+    const lines = csv.trim().split('\n')
+    assert.equal(lines[0].startsWith('Blast Cycle,Session,Workout,Order,Muscle Slot,Exercise'), true)
+    assert.equal(lines.length, 1 + 4 * 3 * 10)
   }
 })
 
@@ -126,10 +132,19 @@ test('guide source meets anti-slop, brand, SEO, and design-engineering contracts
   assert.ok(!page.includes("'@type': 'FAQPage'"), 'page must not emit FAQPage schema')
   assert.ok(!page.includes("'@type': 'HowTo'"), 'page must not emit HowTo schema')
   assert.ok(page.includes("'@type': 'Article'"), 'page must emit Article structured data')
+  assert.ok(page.includes('/doggcrapp-training/social.png'), 'page must use dedicated OG social image')
   assert.ok(page.includes('https://jacked.coach/doggcrapp-training/'), 'page must declare canonical URL')
+  assert.ok(page.includes('id="dc-training-results"'), 'page must include Doggcrapp training results section')
+  assert.ok(page.includes('id="faq"'), 'page must include FAQ section for PAA queries')
+  const descMatch = page.match(/const PAGE_DESCRIPTION =\s*\n?\s*'([^']+)'/)
+  assert.ok(descMatch && descMatch[1].length <= 160, 'meta description must fit within 160 chars without SERP truncation')
   assert.ok(page.includes('pubmed.ncbi.nlm.nih.gov/28617715/'), 'page must cite Prestes 2019 rest-pause trial')
   assert.ok(page.includes('pubmed.ncbi.nlm.nih.gov/38970765/'), 'page must cite Robinson 2024 failure meta-regression')
   assert.ok(page.includes('pubmed.ncbi.nlm.nih.gov/41343037/'), 'page must cite Pelland 2026 volume meta-regression')
+
+  const logbookPage = await readFile(new URL('../doggcrapp-logbook/page.js', import.meta.url), 'utf8')
+  assert.ok(logbookPage.includes("'@type': 'WebApplication'"), 'logbook spoke must emit WebApplication JSON-LD')
+  assert.ok(logbookPage.includes('/doggcrapp-training/'), 'logbook spoke must link back to Doggcrapp pillar')
 
   const css = await readFile(new URL('./guide.module.css', import.meta.url), 'utf8')
   assert.ok(!/outline:\s*none/i.test(css), 'stylesheet must not remove focus outlines')

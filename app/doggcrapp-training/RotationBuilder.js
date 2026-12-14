@@ -1,7 +1,13 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { SLOT_LIBRARY, SPLITS, formatRotationText, getDefaultSelections } from './dcData.mjs'
+import {
+  SLOT_LIBRARY,
+  SPLITS,
+  formatRotationCsv,
+  formatRotationText,
+  getDefaultSelections,
+} from './dcData.mjs'
 import s from './guide.module.css'
 
 export default function RotationBuilder() {
@@ -57,6 +63,26 @@ export default function RotationBuilder() {
       setCopyState('blocked')
     }
     resetTimerRef.current = window.setTimeout(() => setCopyState('idle'), 2600)
+  }
+
+  function downloadCsv() {
+    const csv = formatRotationCsv(splitKey, currentSelections)
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
+    const url = URL.createObjectURL(blob)
+    const link = document.createElement('a')
+    link.href = url
+    link.download = `doggcrapp-${splitKey === 'threeWay' ? '3-way' : '2-way'}-8-week-blast-logbook.csv`
+    document.body.appendChild(link)
+    link.click()
+    document.body.removeChild(link)
+    URL.revokeObjectURL(url)
+    if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current)
+    setCopyState('downloaded')
+    resetTimerRef.current = window.setTimeout(() => setCopyState('idle'), 2600)
+  }
+
+  function printGuide() {
+    window.print()
   }
 
   return (
@@ -166,29 +192,45 @@ export default function RotationBuilder() {
         ))}
       </div>
 
-      <div className={s.widgetFooter}>
+      <div className={s.widgetFooter} id="spreadsheet-pdf">
         <div className={s.widgetActions}>
           <button
             type="button"
-            className={copyState === 'copied' ? s.btnSuccess : s.btnPrimary}
+            className={copyState === 'downloaded' ? s.btnSuccess : s.btnPrimary}
+            onClick={downloadCsv}
+          >
+            {copyState === 'downloaded' ? 'CSV logbook downloaded' : 'Download 8-week CSV spreadsheet'}
+          </button>
+          <button
+            type="button"
+            className={copyState === 'copied' ? s.btnSuccess : s.btnGhost}
             onClick={copySheet}
           >
             {copyState === 'copied'
               ? 'Copied 3-rotation sheet'
               : copyState === 'blocked'
                 ? 'Clipboard blocked'
-                : 'Copy 3-rotation sheet'}
+                : 'Copy text sheet'}
+          </button>
+          <button type="button" className={s.btnGhost} onClick={printGuide}>
+            Print / Save PDF
           </button>
           <button type="button" className={s.btnGhost} onClick={resetDefaults}>
             Reset defaults
           </button>
         </div>
+        <p className={s.widgetFootNoteSpaced}>
+          Opens cleanly in Google Sheets, Excel, and Apple Numbers with all 4 Blast cycles (8 weeks)
+          pre-filled from your selected exercises. Zero email gate.
+        </p>
         <span className={s.srOnly} role="status" aria-live="polite">
           {copyState === 'copied'
             ? 'Full 3-rotation Blast sheet copied to clipboard.'
-            : copyState === 'blocked'
-              ? 'Clipboard access is blocked in this browser.'
-              : ''}
+            : copyState === 'downloaded'
+              ? '8-week Doggcrapp CSV logbook spreadsheet downloaded.'
+              : copyState === 'blocked'
+                ? 'Clipboard access is blocked in this browser.'
+                : ''}
         </span>
       </div>
     </div>

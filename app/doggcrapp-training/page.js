@@ -7,9 +7,9 @@ import NutritionCompare from './NutritionCompare'
 import s from './guide.module.css'
 
 const PAGE_URL = 'https://jacked.coach/doggcrapp-training/'
-const PAGE_TITLE = 'Doggcrapp (DC) Training: Complete Guide'
+const PAGE_TITLE = 'Doggcrapp (DC) Training: Complete Program & Split'
 const PAGE_DESCRIPTION =
-  'Complete guide to Dante Trudel’s Doggcrapp (DC) training system: rest-pause rules, 2-way and 3-way splits, 3-exercise rotation, Widowmakers, extreme stretching, blast-and-cruise periodization, and sports science.'
+  'Complete guide to Dante Trudel’s Doggcrapp (DC) training program: 2-way & 3-way splits, rest-pause rules, Widowmakers, extreme stretching, and free CSV logbook.'
 
 const APP_STORE_HERO =
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_hero&mt=8'
@@ -21,13 +21,20 @@ export const metadata = {
   description: PAGE_DESCRIPTION,
   keywords: [
     'doggcrapp training',
+    'doggcrapp training program',
+    'doggcrapp training split',
+    'doggcrapp training spreadsheet',
+    'doggcrapp training results',
+    'doggcrapp rest pause',
     'dc training',
+    'dc training program',
+    'dc training split',
+    'dc training 2 way split',
+    'dc training 3 way split',
     'dante trudel',
-    'rest-pause training',
     'widowmaker squat',
     'extreme stretching',
     'blast and cruise training',
-    'high intensity training bodybuilding',
   ],
   alternates: {
     canonical: PAGE_URL,
@@ -38,13 +45,13 @@ export const metadata = {
     type: 'article',
     url: PAGE_URL,
     publishedTime: '2026-12-13',
-    modifiedTime: '2026-12-13',
+    modifiedTime: '2026-12-14',
     images: [
       {
-        url: '/og-image.png',
+        url: '/doggcrapp-training/social.png',
         width: 1200,
         height: 630,
-        alt: 'Doggcrapp (DC) Training complete guide on Surpass',
+        alt: 'Doggcrapp (DC) Training complete program, splits, rest-pause rules, and free CSV logbook',
       },
     ],
   },
@@ -52,7 +59,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: ['/og-image.png'],
+    images: ['/doggcrapp-training/social.png'],
   },
 }
 
@@ -68,8 +75,45 @@ const CHAPTERS = [
   { id: 'nutrition-and-cardio', num: '09', title: 'Nutrition, carb cutoffs & cardio' },
   { id: 'sports-science-audit', num: '10', title: 'Modern sports science audit' },
   { id: 'mistakes-troubleshooting', num: '11', title: '10 mistakes that ruin DC' },
-  { id: 'running-dc-logbook', num: '12', title: 'Running DC day to day' },
-  { id: 'references', num: '13', title: 'Peer-reviewed references' },
+  { id: 'dc-training-results', num: '12', title: 'Doggcrapp training results' },
+  { id: 'running-dc-logbook', num: '13', title: 'Running DC day to day' },
+  { id: 'faq', num: '14', title: 'Frequently asked questions' },
+  { id: 'references', num: '15', title: 'Peer-reviewed references' },
+]
+
+const FAQ_ITEMS = [
+  {
+    q: 'Why is it called Doggcrapp training?',
+    a: 'Coach Dante Trudel posted the original method in the early 2000s under the throwaway forum handle "Doggcrapp" on Animal’s board and IntenseMuscle.com. The nickname stuck once the thread went viral, though Trudel and most experienced lifters simply call it DC Training.',
+  },
+  {
+    q: 'How many days a week is Doggcrapp (DC) training?',
+    a: 'The classic 2-way DC split runs three non-consecutive days per week (typically Monday, Wednesday, and Friday), alternating Workout A and Workout B. That hits every muscle group three times every 14 days (roughly once every 4.7 days). Advanced lifters on a 3-way split train four days per week (such as Mon, Tue, Thu, Fri).',
+  },
+  {
+    q: 'Can you run a 3-way or 4-day DC training split?',
+    a: 'Yes. Dante Trudel endorsed a 3-way split (A: Push + Arms, B: Back Width + Back Thickness, C: Calves + Hamstrings + Quads) rotated across four training days per week for very strong lifters whose 2-way sessions exceed 75 minutes or whose heavy back work limits lower-body recovery.',
+  },
+  {
+    q: 'Is Doggcrapp training good for natural lifters?',
+    a: 'Yes, provided you have at least 2 to 3 years of solid lifting technique and make three adjustments: keep Blasts to 6 to 8 weeks before Cruising, eat 1.6 to 2.2 g/kg of protein with a modest 250 to 450 kcal surplus, and favor stable machines or Smith setups on rest-pause sets.',
+  },
+  {
+    q: 'Can you do Doggcrapp training on a cut?',
+    a: 'A full DC Blast is designed for maintenance or a calorie surplus because repeated rest-pause failure and Widowmakers demand heavy recovery resources. During an aggressive fat-loss phase, keep the same 2-way split and exercise rotation, drop rest-pause mini-sets and Widowmakers, and run 1 to 2 heavy straight sets at 1 to 2 RIR.',
+  },
+  {
+    q: 'How long should a DC Blast and Cruise last?',
+    a: 'Run a Blast for 6 to 10 weeks (most drug-free lifters peak around weeks 6 to 8) and follow it with a 10 to 14 day Cruise. End the Blast early if three or more lifts stall in one week, joints ache past warm-ups, or sleep quality drops.',
+  },
+  {
+    q: 'What is a Widowmaker set in DC training?',
+    a: 'A Widowmaker is a single continuous 20-rep breathing quad set performed 3 to 5 minutes after your heavy straight set (4-8 or 6-10 reps) on squats, hack squats, or leg press. You pick a load you could normally lift for 12 to 14 smooth reps and take 2 to 4 deep breaths at the top between single reps until rep 20 locks out.',
+  },
+  {
+    q: 'Is there a free Doggcrapp training spreadsheet or PDF?',
+    a: 'Yes. Use the interactive split builder in Chapter 03 above to pick a 2-way or 3-way split, customize all three exercise slots per muscle group, and click "Download 8-week CSV spreadsheet" (opens directly in Google Sheets, Excel, or Numbers) or "Print / Save PDF" with no email signup.',
+  },
 ]
 
 const EXERCISE_TABLE = [
@@ -212,16 +256,31 @@ export default function DoggcrappTrainingGuide() {
         headline: PAGE_TITLE,
         description: PAGE_DESCRIPTION,
         datePublished: '2026-12-13',
-        dateModified: '2026-12-13',
+        dateModified: '2026-12-14',
         isAccessibleForFree: true,
+        wordCount: 5400,
         articleSection: 'Training Systems',
         about: [
           'Doggcrapp training',
           'DC training',
+          'Doggcrapp training program',
           'Dante Trudel',
           'rest-pause training',
           'progressive overload',
           'hypertrophy training',
+        ],
+        mentions: [
+          {
+            '@type': 'WebApplication',
+            name: 'Doggcrapp Logbook & Rest-Pause Calculator',
+            url: 'https://jacked.coach/doggcrapp-logbook/',
+            applicationCategory: 'HealthApplication',
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          },
+          { '@type': 'Person', name: 'Dante Trudel' },
+          { '@type': 'Thing', name: 'Rest-pause training' },
+          { '@type': 'Thing', name: 'Widowmaker squat' },
+          { '@type': 'Thing', name: 'Extreme stretching' },
         ],
         author: {
           '@type': 'Person',
@@ -236,7 +295,7 @@ export default function DoggcrappTrainingGuide() {
             url: 'https://jacked.coach/icon-512.png',
           },
         },
-        image: 'https://jacked.coach/og-image.png',
+        image: 'https://jacked.coach/doggcrapp-training/social.png',
       },
       {
         '@type': 'BreadcrumbList',
@@ -282,7 +341,8 @@ export default function DoggcrappTrainingGuide() {
           </p>
 
           <div className={s.heroMeta}>
-            <span>13 chapters</span>
+            <span>15 chapters</span>
+            <span>Free CSV / PDF logbook</span>
             <span>4 interactive tools</span>
             <span>9 PubMed citations</span>
             <span>
@@ -292,7 +352,7 @@ export default function DoggcrappTrainingGuide() {
 
           <div className={s.heroActions}>
             <a href="#split-architecture" className={s.heroPrimary}>
-              Build your DC rotation
+              Build split &amp; download CSV
             </a>
             <Link href="/doggcrapp-logbook/" className={s.heroSecondary}>
               Open Rest-Pause Logbook
@@ -339,7 +399,7 @@ export default function DoggcrappTrainingGuide() {
 
         <article id="dc-guide-article" className={s.article}>
           <details className={s.mobileToc}>
-            <summary>Jump to a chapter (13 sections)</summary>
+            <summary>Jump to a chapter (15 sections)</summary>
             <ol>
               {CHAPTERS.map((ch) => (
                 <li key={ch.id}>
@@ -1255,8 +1315,52 @@ export default function DoggcrappTrainingGuide() {
             </ol>
           </section>
 
-          <section id="running-dc-logbook" className={s.chapter}>
+          <section id="dc-training-results" className={s.chapter}>
             <p className={s.chapterNum}>Chapter 12</p>
+            <h2>Doggcrapp Training Results: What to Expect Across 1, 2, and 3 Blasts</h2>
+            <p>
+              Most lifters searching for Doggcrapp training results want to know two things: how
+              fast logbook strength moves, and how much visible muscle mass an intermediate or
+              advanced lifter can add across a full year of Blasts and Cruises.
+            </p>
+            <div className={s.tableWrap}>
+              <table className={s.table}>
+                <thead>
+                  <tr>
+                    <th>Timeline</th>
+                    <th>Logbook Performance</th>
+                    <th>Physique &amp; Recovery Reality</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className={s.monoCell}>Blast 1 (Weeks 1-8)</td>
+                    <td>+5 to +15 lb on upper compounds, +10 to +25 lb on leg press / hack squat, +2 to +4 RP reps on isolation slots</td>
+                    <td>Early weeks feel deceptive because volume is low; by week 5 neural efficiency jumps and soreness sharpens. Expect 2 to 4 lb of scale gain in a lean surplus.</td>
+                  </tr>
+                  <tr>
+                    <td className={s.monoCell}>Blast 2 (Months 3-5)</td>
+                    <td>Slower per-rotation jumps (+1 to +2 reps or +5 lb every 4 weeks), first 1 to 2 stalled lifts rotated out cleanly</td>
+                    <td>Visible thickness in upper back, chest, and quads if bodyweight is climbing slowly (~0.5 lb/week). Joint tolerance to extreme stretches improves markedly.</td>
+                  </tr>
+                  <tr>
+                    <td className={s.monoCell}>Blasts 3-4 (6-12 Months)</td>
+                    <td>+20 to +45 lb on major pressing/rowing movements and +40 to +80 lb on quad compounds across the year for intermediate lifters</td>
+                    <td>Drug-free lifters who stay consistent with food, Cruises, and strict negatives typically gain 6 to 12 lb of lean tissue over a full year while spending under 3.5 hours/week lifting.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Lifters who see disappointing DC training results almost always share one of three
+              patterns: they started the program as a beginner who could not reach true failure
+              safely, they ate at maintenance or a deficit during a Blast, or they let form loosen
+              so logbook numbers went up while target-muscle tension went down.
+            </p>
+          </section>
+
+          <section id="running-dc-logbook" className={s.chapter}>
+            <p className={s.chapterNum}>Chapter 13</p>
             <h2>Running DC Training Day to Day: Your Logbook Workflow</h2>
             <p>
               Most workout apps break down on Doggcrapp Training because they assume you repeat the
@@ -1286,8 +1390,25 @@ export default function DoggcrappTrainingGuide() {
             </ul>
           </section>
 
+          <section id="faq" className={s.chapter}>
+            <p className={s.chapterNum}>Chapter 14</p>
+            <h2>Doggcrapp (DC) Training FAQ</h2>
+            <p>
+              Direct answers to the most common questions about running Dante Trudel’s DC Training
+              program, splits, spreadsheets, and recovery.
+            </p>
+            <div className={s.faqList}>
+              {FAQ_ITEMS.map((item) => (
+                <div key={item.q} className={s.faqItem}>
+                  <h3>{item.q}</h3>
+                  <p>{item.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
           <section id="references" className={s.chapter}>
-            <p className={s.chapterNum}>Chapter 13</p>
+            <p className={s.chapterNum}>Chapter 15</p>
             <h2>Peer-Reviewed References &amp; Further Reading</h2>
             <p>
               Every scientific claim in this guide is anchored to primary peer-reviewed literature

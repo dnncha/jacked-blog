@@ -394,6 +394,65 @@ export function formatRotationText(splitKey, selections) {
   return lines.join('\n')
 }
 
+function csvCell(value) {
+  const str = String(value ?? '')
+  return /[",\n]/.test(str) ? `"${str.replace(/"/g, '""')}"` : str
+}
+
+export function formatRotationCsv(splitKey, selections) {
+  const split = SPLITS[splitKey] || SPLITS.twoWay
+  const header = [
+    'Blast Cycle',
+    'Session',
+    'Workout',
+    'Order',
+    'Muscle Slot',
+    'Exercise',
+    'Protocol',
+    'Target',
+    'Prior Weight',
+    'Prior Total',
+    'Today Weight',
+    'Part 1',
+    'Part 2',
+    'Part 3',
+    'Today Total',
+    'Next Rotation Rule',
+  ]
+  const rows = [header.map(csvCell).join(',')]
+  for (let cycle = 1; cycle <= 4; cycle += 1) {
+    for (let rot = 0; rot < 3; rot += 1) {
+      for (const workout of split.workouts) {
+        workout.slots.forEach((slotKey, index) => {
+          const slot = SLOT_LIBRARY[slotKey]
+          const lift = selections?.[slotKey]?.[rot] || slot.defaults[rot]
+          rows.push(
+            [
+              `Cycle ${cycle} (Weeks ${cycle * 2 - 1}-${cycle * 2})`,
+              `${workout.key}${rot + 1}`,
+              workout.label,
+              index + 1,
+              slot.slot,
+              lift,
+              slot.protocol,
+              slot.repTarget,
+              '',
+              '',
+              '',
+              '',
+              '',
+              '',
+              '',
+              '',
+            ].map(csvCell).join(','),
+          )
+        })
+      }
+    }
+  }
+  return `${rows.join('\n')}\n`
+}
+
 function parsePositiveInt(value, max = 999) {
   const clean = String(value ?? '').trim()
   if (!/^\d+$/.test(clean)) return null

@@ -81,6 +81,13 @@ export default function ProgramsIndex() {
                   <td>~{program.minutes} min</td>
                 </tr>
               ))}
+              <tr>
+                <td><Link href="/doggcrapp-training">Doggcrapp (DC) Training (2-Way &amp; 3-Way)</Link></td>
+                <td>3–4</td>
+                <td>Advanced</td>
+                <td>Every 4.7 days</td>
+                <td>~55 min</td>
+              </tr>
             </tbody>
           </table>
         </div>

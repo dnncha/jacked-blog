@@ -43,6 +43,7 @@ You do not need to reach momentary failure on every set to build muscle or stren
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: Complete Program & Split](/doggcrapp-training/)
 - [Load and proximity to failure](/blog/training-to-failure-proximity/)
 - [RPE versus RIR](/blog/rpe-vs-rir-autoregulation-2025)
 - [Rest-pause and Myo-reps](/blog/myo-reps-rest-pause-training-efficiency)

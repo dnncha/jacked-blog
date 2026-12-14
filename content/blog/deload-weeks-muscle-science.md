@@ -53,6 +53,7 @@ Deloads are reasonable tools for managing accumulated fatigue or a temporary cha
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: Blast and Cruise Periodization](/doggcrapp-training/#blast-and-cruise)
 - [Autoregulation and traditional training](/blog/autoregulation-vs-traditional-training)
 - [Training load management and recovery metrics](/blog/training-load-management-recovery-metrics)
 - [Training while sick](/blog/training-while-sick-when-to-push-rest)

@@ -76,6 +76,7 @@ Make one adjustment, keep the rest of the plan stable for a few weeks, and revie
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: 3-Exercise Rotation and Beat-the-Logbook Rule](/doggcrapp-training/#three-exercise-rotation)
 - [The Psychology of Consistency: Building Training Habits](/blog/psychology-muscle-building-habits)
 - [Wave Loading for Hypertrophy: A Practical Guide to Breaking Plateaus](/blog/wave-loading-hypertrophy-practical-guide)
 

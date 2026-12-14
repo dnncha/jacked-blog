@@ -52,6 +52,7 @@ There is no universal best split. Full-body, upper/lower, push-pull-legs, and bo
 
 ## Related reading
 
+- [Doggcrapp (DC) Training: 2-Way and 3-Way Split Guide](/doggcrapp-training/#split-architecture)
 - [How Often Should You Train Each Muscle Group?](/blog/muscle-group-training-frequency-optimal)
 - [Training Volume Per Session](/blog/training-volume-sets-muscle-growth-2026/)
 
