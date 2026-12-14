@@ -56,7 +56,7 @@ Specific neck resistance training can improve strength and may increase circumfe
 
 ## Applying this article
 
-If you are symptom-free and choose to train the neck, record a low-load baseline and use a two-week tolerance trial. Keep the rest of the programme stable and stop if symptoms appear.
+If you are symptom-free and choose to train the neck, record a low-load baseline and use a two-week tolerance trial. Keep the rest of the programme stable and stop if symptoms appear. Note also that oversized upper traps ranked dead last (14th of 14, 3.04/7) in our [meta-analysis of what muscles women find most attractive](/most-attractive-male-muscles/), so prioritize lateral shoulder width over heavy shrugs when training for aesthetics.
 
 ## Limits of the evidence
 

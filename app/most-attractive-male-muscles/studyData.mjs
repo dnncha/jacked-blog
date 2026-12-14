@@ -1,8 +1,8 @@
 export const STUDY_METADATA = {
   url: 'https://jacked.coach/most-attractive-male-muscles/',
-  title: 'Most Attractive Male Muscles: Meta-Analysis of What Women Prefer',
+  title: 'What Muscles Do Women Find Most Attractive? (Meta-Analysis)',
   description:
-    'Quantitative meta-analysis of 19 peer-reviewed studies (N > 180,000) ranking all 14 male muscle groups, eye-tracking fixation patterns, V-taper ratios, and ideal body fat.',
+    'Meta-analysis of 19 peer-reviewed studies (N > 180,000) ranking all 14 male muscle groups women find most attractive, eye-tracking data, and V-taper ratios.',
   publishedDate: '2026-12-14',
   modifiedDate: '2026-12-14',
 }

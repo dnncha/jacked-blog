@@ -142,7 +142,7 @@ The best part? You don't need heavy weights. You need consistent effort and prop
 
 ## Applying this article
 
-Apply the idea to one training block rather than changing the whole program at once. Keep the exercise setup and effort reasonably consistent, record the work, and review the trend before adding volume, load, or complexity.
+Apply the idea to one training block rather than changing the whole program at once. Keep the exercise setup and effort reasonably consistent, record the work, and review the trend before adding volume, load, or complexity. For why shoulder breadth and deltoid width anchor up to 79.6% of controlled male bodily attractiveness variance, read our [meta-analysis of the most attractive male muscles](/most-attractive-male-muscles/).
 
 ## Limits of the evidence
 

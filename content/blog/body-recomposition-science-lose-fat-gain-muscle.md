@@ -95,7 +95,7 @@ Recomposition is real but not equally available to every lifter. It is most cred
 
 ## Applying this article
 
-Run the conservative block with a stable training log, a weekly average body weight, one waist measure, and consistent photos. Change calories or activity only after at least two weeks of trend data unless symptoms require earlier action.
+Run the conservative block with a stable training log, a weekly average body weight, one waist measure, and consistent photos. Change calories or activity only after at least two weeks of trend data unless symptoms require earlier action. To see how dropping toward 12-16% body fat transforms torso taper and attractiveness rankings across 19 peer-reviewed studies, check our [meta-analysis on what muscles women find most attractive](/most-attractive-male-muscles/).
 
 ## Limits of the evidence
 

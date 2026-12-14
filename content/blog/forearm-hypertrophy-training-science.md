@@ -103,6 +103,7 @@ Train them directly. Progressively overload. Don't neglect the extensors. Your p
 
 - [Blood Glucose Monitoring for Lifters: A Science-Based Guide](/blog/)
 - [Compound vs Isolation Exercises for Hypertrophy: What the Science Actually Says](/blog/compound-vs-isolation-hypertrophy-science)
+- [Most Attractive Male Muscles: 19-Study Meta-Analysis of What Women Prefer](/most-attractive-male-muscles/)
 
 ## Limits of the evidence
 

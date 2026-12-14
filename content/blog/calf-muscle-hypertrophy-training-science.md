@@ -54,7 +54,7 @@ Calves can grow with progressive resistance training, but the best volume is ind
 
 ## Applying this article
 
-Run a six- to eight-week calf block with a consistent exercise setup. Record each session and change one major variable at a time. Persistent Achilles, foot, or knee pain needs individual assessment.
+Run a six- to eight-week calf block with a consistent exercise setup. Record each session and change one major variable at a time. Persistent Achilles, foot, or knee pain needs individual assessment. For how calves (#7 among women and #2 in female self-perceived attractiveness correlation in Durkee et al., 2019) compare against upper-body groups, see our [19-study meta-analysis of the most attractive male muscles](/most-attractive-male-muscles/).
 
 ## Limits of the evidence
 

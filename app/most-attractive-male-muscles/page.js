@@ -6,6 +6,7 @@ import EyeTrackingChart from './EyeTrackingChart'
 import MaleVsFemaleGapChart from './MaleVsFemaleGapChart'
 import InvertedUCurveChart from './InvertedUCurveChart'
 import ProportionCalculator from './ProportionCalculator'
+import CitationBox from './CitationBox'
 import {
   CHAPTERS,
   computeRandomEffectsMeta,
@@ -88,17 +89,24 @@ export default function MostAttractiveMaleMusclesPage() {
         '@id': `${PAGE_URL}#article`,
         mainEntityOfPage: { '@id': `${PAGE_URL}#webpage` },
         headline: PAGE_TITLE,
+        alternativeHeadline: 'What Muscle Groups Do Women Find Most Sexually Attractive on Men? 19-Study Meta-Analysis',
         description: PAGE_DESCRIPTION,
         datePublished: STUDY_METADATA.publishedDate,
         dateModified: STUDY_METADATA.modifiedDate,
         isAccessibleForFree: true,
+        inLanguage: 'en-US',
         articleSection: 'Research Synthesis',
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '#direct-answer-summary'],
+        },
         about: [
+          'Most attractive male muscles',
           'Male bodily attractiveness',
           'Human mate selection',
           'Skeletal muscle hypertrophy',
           'Waist-to-chest ratio',
-          'Shoulder-to-hip ratio',
+          'Shoulder-to-waist ratio',
           'Eye-tracking visual attention',
         ],
         citation: REFERENCES.map((ref) => ref.citation),
@@ -118,17 +126,65 @@ export default function MostAttractiveMaleMusclesPage() {
         image: `https://jacked.coach${OG_IMAGE}`,
       },
       {
+        '@type': 'ItemList',
+        '@id': `${PAGE_URL}#muscle-ranking`,
+        name: '14 Male Muscle Groups Ranked by Female Sexual Attractiveness (Meta-Analysis)',
+        itemListOrder: 'https://schema.org/ItemListOrderDescending',
+        numberOfItems: RANKED_MUSCLES.length,
+        itemListElement: RANKED_MUSCLES.map((muscle, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: muscle.name,
+          description: `Composite score ${muscle.compositeScore}/100. Women's Durkee et al. (2019) rating: ${muscle.womenMean.toFixed(2)}/7 (#${muscle.womenRank}).`,
+          url: `https://jacked.coach${muscle.muscleGuideHref}`,
+        })),
+      },
+      {
         '@type': 'Dataset',
         '@id': `${PAGE_URL}#dataset`,
         name: 'Cross-Paradigm Meta-Analysis of Female Preferences for Male Muscle Groups and Proportions',
         description:
           'Synthesized dataset spanning 19 peer-reviewed studies across isolated 14-muscle ratings (Durkee et al., 2019), DerSimonian-Laird random-effects upper-torso attractiveness correlations (k = 5, N = 528, pooled r = 0.755), infrared eye-tracking fixation distributions (Garza et al., 2017), 3D body sculpting (Crossley et al., 2012), and real-world mating outcomes (Lidborg et al., 2022, N = 177,044).',
         url: PAGE_URL,
+        sameAs: 'https://jacked.coach/most-attractive-male-muscles-data.json',
+        keywords: [
+          'most attractive male muscles',
+          'male bodily attractiveness',
+          'waist-to-chest ratio',
+          'shoulder-to-waist ratio',
+          'eye tracking',
+        ],
         creator: {
           '@type': 'Person',
           name: "Donncha O'Toole",
+          url: 'https://jacked.coach/about/',
         },
         license: 'https://creativecommons.org/licenses/by/4.0/',
+        distribution: [
+          {
+            '@type': 'DataDownload',
+            encodingFormat: 'text/csv',
+            contentUrl: 'https://jacked.coach/most-attractive-male-muscles-data.csv',
+          },
+          {
+            '@type': 'DataDownload',
+            encodingFormat: 'application/json',
+            contentUrl: 'https://jacked.coach/most-attractive-male-muscles-data.json',
+          },
+        ],
+      },
+      {
+        '@type': 'WebApplication',
+        '@id': `${PAGE_URL}#proportion-calculator`,
+        name: 'Male V-Taper, Waist-to-Chest & Shoulder-to-Waist Ratio Calculator',
+        url: `${PAGE_URL}#proportion-lab`,
+        applicationCategory: 'HealthApplication',
+        operatingSystem: 'Any',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
       },
       {
         '@type': 'BreadcrumbList',
@@ -162,8 +218,8 @@ export default function MostAttractiveMaleMusclesPage() {
           <p className={s.kicker}>Surpass Research Synthesis · Meta-Analysis · December 2026</p>
 
           <h1 className={s.heroTitle}>
-            What Muscle Groups Women Find{' '}
-            <span className={s.heroTitleAccent}>Most Sexually Attractive</span> on Men
+            What Muscle Groups Do Women Find{' '}
+            <span className={s.heroTitleAccent}>Most Sexually Attractive</span> on Men?
           </h1>
 
           <p className={s.heroLead}>
@@ -252,7 +308,41 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="executive-findings" className={s.section}>
             <p className={s.sectionNum}>Section 01</p>
-            <h2 className={s.sectionTitle}>Executive Findings: What the Evidence Actually Shows</h2>
+            <h2 className={s.sectionTitle}>What Muscles Do Women Find Most Attractive on Men? (Ranked)</h2>
+
+            <div id="direct-answer-summary" className={s.callout}>
+              <p className={s.calloutTitle}>Quick Answer from 19 Peer-Reviewed Studies (N &gt; 180,000)</p>
+              <p style={{ marginBottom: 12 }}>
+                Across isolated muscle ratings, 3D torso regressions, and eye-tracking labs, the
+                most attractive male muscles to women are the <strong>obliques, abs, broad
+                shoulders (lateral delts), lean upper chest, glutes, biceps, and upper back
+                (lats)</strong>, anchored by a waist-to-chest ratio of <strong>0.72 to 0.77</strong>{' '}
+                and <strong>12% to 16% body fat</strong>. Upper traps rank dead last (3.04 / 7.00).
+              </p>
+              <ol className={s.quickRankList}>
+                <li>
+                  <strong>Obliques &amp; Waist Taper</strong> (Composite 86.3 · #1 in Durkee et al., 2019 at 4.88/7)
+                </li>
+                <li>
+                  <strong>Abdominals</strong> (Composite 84.4 · #1 total eye-tracking fixation count in Garza et al., 2017)
+                </li>
+                <li>
+                  <strong>Shoulders &amp; Lateral Delts</strong> (Composite 83.9 · drives 79.6% SHR attractiveness variance in Mautz et al., 2013)
+                </li>
+                <li>
+                  <strong>Upper Chest (Pectorals)</strong> (Composite 78.8 · #1 first eye fixation at 40.1% and 56% WCR variance in Maisey et al., 1999)
+                </li>
+                <li>
+                  <strong>Glutes</strong> (Composite 76.6 · #2 isolated female rating at 4.87/7, beating abs, biceps, and chest)
+                </li>
+                <li>
+                  <strong>Biceps &amp; Arms</strong> (Composite 75.8 · #4 isolated female rating at 4.67/7 with tightest agreement, SD = 1.17)
+                </li>
+                <li>
+                  <strong>Upper Back &amp; Lats</strong> (Composite 70.8 · essential width anchor for the V-taper from front and rear views)
+                </li>
+              </ol>
+            </div>
             <p className={s.prose}>
               Ask lifters which muscle groups women care about most and you hear two cliches: giant
               biceps and a thick bench-press chest. Ask evolutionary psychologists, eye-tracking
@@ -318,7 +408,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="muscle-heatmap" className={s.section}>
             <p className={s.sectionNum}>Section 02</p>
-            <h2 className={s.sectionTitle}>The 14-Muscle Attractiveness Map</h2>
+            <h2 className={s.sectionTitle}>14-Muscle Attractiveness Ranking &amp; Interactive Heatmap</h2>
             <p className={s.prose}>
               Single-method rankings mislead lifters because each experimental method measures a
               different slice of perception. Isolated muscle drawings (Durkee et al., 2019) capture
@@ -388,7 +478,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="meta-analysis" className={s.section}>
             <p className={s.sectionNum}>Section 03</p>
-            <h2 className={s.sectionTitle}>Random-Effects Meta-Analysis: Lab Ratings vs. Real Life</h2>
+            <h2 className={s.sectionTitle}>How Much Does Muscularity Matter? Random-Effects Meta-Analysis</h2>
             <p className={s.prose}>
               To quantify how strongly upper-body muscularity and torso taper predict male bodily
               attractiveness without cherry-picking a single headline number, we pooled the five
@@ -429,7 +519,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="five-paradoxes" className={s.section}>
             <p className={s.sectionNum}>Section 04</p>
-            <h2 className={s.sectionTitle}>The Five Paradoxes That Explain Male Aesthetics</h2>
+            <h2 className={s.sectionTitle}>Do Women Prefer Abs, Shoulders, Chest, Arms, or Glutes? (5 Paradoxes)</h2>
             <p className={s.prose}>
               Reading any one paper in isolation creates apparent contradictions. Put all 19 studies
               side by side and five deep structural patterns emerge that completely change how a
@@ -550,7 +640,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="eye-tracking" className={s.section}>
             <p className={s.sectionNum}>Section 05</p>
-            <h2 className={s.sectionTitle}>Eye-Tracking Evidence: Where Visual Attention Actually Lands</h2>
+            <h2 className={s.sectionTitle}>Where Do Women Look First on a Man&apos;s Body? (Eye-Tracking Data)</h2>
             <p className={s.prose}>
               Questionnaire studies suffer from social desirability bias: respondents sometimes report
               what sounds tasteful rather than what captures their attention in real time. Infrared
@@ -584,7 +674,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="male-misperception" className={s.section}>
             <p className={s.sectionNum}>Section 06</p>
-            <h2 className={s.sectionTitle}>The Male Misperception Gap: Lifting for Men vs. Women</h2>
+            <h2 className={s.sectionTitle}>What Men Think Women Want vs. What Women Actually Choose</h2>
             <p className={s.prose}>
               One of the most replicated findings in body-image science is that men systematically
               misread what women want. In Pope et al. (2000, PMID 10910794), college-aged men across
@@ -617,7 +707,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="muscularity-curve" className={s.section}>
             <p className={s.sectionNum}>Section 07</p>
-            <h2 className={s.sectionTitle}>The Inverted-U Curve &amp; Body Fat Sweet Spot</h2>
+            <h2 className={s.sectionTitle}>Ideal Male Body Fat Percentage &amp; Muscularity Sweet Spot</h2>
             <p className={s.prose}>
               Does attractiveness rise forever with extra muscle mass, or does it turn downward?
               Two landmark papers look superficially opposed until you compare their stimulus ranges:
@@ -665,7 +755,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="proportion-lab" className={s.section}>
             <p className={s.sectionNum}>Section 08</p>
-            <h2 className={s.sectionTitle}>Interactive V-Taper &amp; Proportion Benchmark</h2>
+            <h2 className={s.sectionTitle}>Ideal Shoulder-to-Waist &amp; Waist-to-Chest Ratio Calculator</h2>
             <p className={s.prose}>
               Numbers from academic papers only help once you map them onto your own frame. Use the
               sliders below to enter relaxed standing measurements and body fat estimate. The tool
@@ -737,7 +827,7 @@ export default function MostAttractiveMaleMusclesPage() {
 
           <section id="training-blueprint" className={s.section}>
             <p className={s.sectionNum}>Section 10</p>
-            <h2 className={s.sectionTitle}>Translating the Science into a Weekly Hypertrophy Blueprint</h2>
+            <h2 className={s.sectionTitle}>How to Train for the Most Attractive Male Physique (Weekly Volume)</h2>
             <p className={s.prose}>
               Most popular gym splits distribute weekly sets evenly across chest, quads, and arms
               while neglecting lateral delts, upper lats, glutes, and waistline control. Re-weighting
@@ -769,8 +859,12 @@ export default function MostAttractiveMaleMusclesPage() {
             <p className={s.prose}>
               Want to audit whether your current split hits these exact muscle priorities? Check your
               weekly hard-set distribution with the{' '}
-              <Link href="/tools/weekly-volume-checker/">Weekly Volume Checker</Link>, or inspect
-              dedicated frame-building protocols for{' '}
+              <Link href="/tools/weekly-volume-checker/">Weekly Volume Checker</Link>, read our deep
+              dive on the{' '}
+              <Link href="/blog/male-v-taper-waist-to-chest-ratio-science/">
+                science of the male V-taper and waist-to-chest ratio
+              </Link>
+              , or inspect dedicated frame-building protocols for{' '}
               <Link href="/wider-shoulders/">wider shoulders</Link>,{' '}
               <Link href="/wider-back/">a wider back</Link>,{' '}
               <Link href="/bigger-chest/">an upper-biased chest</Link>, and{' '}
@@ -850,6 +944,7 @@ export default function MostAttractiveMaleMusclesPage() {
           <section id="references" className={s.section}>
             <p className={s.sectionNum}>Section 13</p>
             <h2 className={s.sectionTitle}>Peer-Reviewed References ({REFERENCES.length} Studies)</h2>
+            <CitationBox />
             <p className={s.prose}>
               Every study cited in this synthesis is verifiable via PubMed or DOI below. Where open
               PMC full-text tables were available (Durkee 2019, Garza 2017, Crossley 2012, Brierley

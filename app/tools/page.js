@@ -107,6 +107,7 @@ export default function ToolsHub() {
       <section className="tools-wrap tool-section">
         <h2>Start with the live workout tools</h2>
         <p><Link href="/training-audit/">Analyse your Hevy or Strong history · Free 12-week report →</Link></p>
+        <p><Link href="/most-attractive-male-muscles/#proportion-lab">Male V-taper &amp; waist-to-chest ratio calculator · 19-study attractiveness benchmark →</Link></p>
         <p><Link href="/doggcrapp-logbook/">Doggcrapp logbook · Add your rest-pause reps →</Link></p>
         <p><Link href="/doggcrapp-training/">Doggcrapp (DC) Training · Complete guide &amp; interactive rotation builder →</Link></p>
         <div className="tools-grid">

@@ -13,6 +13,22 @@ import {
   programs,
   weeklySetsByMuscle,
 } from '../../library/libraryData.mjs'
+import { DURKEE_MUSCLES } from '../../most-attractive-male-muscles/studyData.mjs'
+
+const SLUG_TO_META_MUSCLE = {
+  chest: 'chest',
+  back: 'lats',
+  'front-delts': 'shoulders',
+  'side-delts': 'deltoids',
+  'rear-delts': 'shoulders',
+  traps: 'traps',
+  biceps: 'biceps',
+  triceps: 'triceps',
+  abs: 'abs',
+  quads: 'quads',
+  glutes: 'glutes',
+  calves: 'calves',
+}
 
 export function generateStaticParams() {
   return musclePages.map((page) => ({ slug: page.slug }))
@@ -186,6 +202,31 @@ export default async function MusclePage({ params }) {
           </div>
         </section>
       )}
+
+      {(() => {
+        const metaId = SLUG_TO_META_MUSCLE[page.slug]
+        const metaMuscle = DURKEE_MUSCLES.find((m) => m.id === metaId)
+        if (!metaMuscle) return null
+        return (
+          <section className="lib-wrap lib-section">
+            <h2>Where {page.name.toLowerCase()} rank in attractiveness research</h2>
+            <p>
+              In our 19-study meta-analysis on{' '}
+              <Link href="/most-attractive-male-muscles/" style={{ color: '#f4cb65' }}>
+                what muscles women find most attractive on men
+              </Link>
+              , {metaMuscle.name.toLowerCase()} scored <strong>{metaMuscle.womenMean.toFixed(2)} / 7.00</strong>{' '}
+              among women (rank #{metaMuscle.womenRank} of 14 in Durkee et al., 2019; male rating{' '}
+              {metaMuscle.menMean.toFixed(2)}). {metaMuscle.note}
+            </p>
+            <p style={{ marginTop: 10 }}>
+              <Link href="/most-attractive-male-muscles/#muscle-heatmap" style={{ color: '#f4cb65' }}>
+                Explore the full 14-muscle attractiveness heatmap &amp; V-taper calculator -&gt;
+              </Link>
+            </p>
+          </section>
+        )
+      })()}
 
       <section className="lib-wrap lib-section">
         <h2>Other muscle groups</h2>

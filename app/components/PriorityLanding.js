@@ -183,6 +183,7 @@ export function PriorityLandingPage({ slug }) {
     { question: 'What does Surpass cost?', answer: PRICE_ANSWER },
   ]
   const related = [
+    ['/most-attractive-male-muscles', 'Most attractive male muscles (19-study meta-analysis)'],
     ...PRIORITY_SLUGS.filter(other => other !== slug).map(other => [`/${other}`, PRIORITY_LANDINGS[other].choice]),
     ['/best-physique-tracker-apps', 'Best physique tracker apps'],
     ['/surpass-vs-hevy', 'Surpass vs Hevy'],

@@ -92,12 +92,25 @@ test('Proportion calculator identifies waist cut vs frame building bottlenecks a
 test('Study page passes SEO, schema, chapter anchor, and brand cleanliness checks', async () => {
   const pageSource = await readFile(new URL('./page.js', import.meta.url), 'utf8')
   const dataSource = await readFile(new URL('./studyData.mjs', import.meta.url), 'utf8')
+  const jsonDataset = await readFile(new URL('../../public/most-attractive-male-muscles-data.json', import.meta.url), 'utf8')
+  const csvDataset = await readFile(new URL('../../public/most-attractive-male-muscles-data.csv', import.meta.url), 'utf8')
+  const prioritySource = await readFile(new URL('../components/PriorityLanding.js', import.meta.url), 'utf8')
+  const musclePageSource = await readFile(new URL('../muscles/[slug]/page.js', import.meta.url), 'utf8')
+  const researchFeed = await readFile(new URL('../research/feed.xml/route.js', import.meta.url), 'utf8')
 
   assert.match(pageSource, /'@type': 'ScholarlyArticle'/)
+  assert.match(pageSource, /'@type': 'ItemList'/)
   assert.match(pageSource, /'@type': 'Dataset'/)
+  assert.match(pageSource, /'@type': 'WebApplication'/)
   assert.match(pageSource, /'@type': 'BreadcrumbList'/)
+  assert.match(pageSource, /id="direct-answer-summary"/)
   assert.ok(!pageSource.includes('| Surpass'), 'page title must not duplicate layout template suffix')
   assert.ok(STUDY_METADATA.url.endsWith('/most-attractive-male-muscles/'))
+  assert.ok(JSON.parse(jsonDataset).rankedMuscles.length === 14)
+  assert.ok(csvDataset.trim().split('\n').length === 15)
+  assert.ok(prioritySource.includes('/most-attractive-male-muscles'))
+  assert.ok(musclePageSource.includes('/most-attractive-male-muscles/'))
+  assert.ok(researchFeed.includes('/most-attractive-male-muscles/'))
 
   for (const chapter of CHAPTERS) {
     assert.ok(pageSource.includes(`id="${chapter.id}"`), `missing section anchor ${chapter.id}`)

@@ -73,7 +73,7 @@ Body-type labels are descriptive, not destiny. Individual genetics influence res
 
 ## Applying this article
 
-Ignore the body-type quiz for four weeks. Track weekly body mass, waist, protein, sessions, and performance, then change calories or training only from the trend.
+Ignore the body-type quiz for four weeks. Track weekly body mass, waist, protein, sessions, and performance, then change calories or training only from the trend. For empirical data on how somatotypes, V-taper ratios, and individual muscle groups affect female attractiveness ratings across 19 peer-reviewed studies, read our [meta-analysis of the most attractive male muscles](/most-attractive-male-muscles/).
 
 ## Limits of the evidence
 
