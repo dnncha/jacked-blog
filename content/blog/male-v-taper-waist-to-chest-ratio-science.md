@@ -12,6 +12,11 @@ Every discussion of male physique aesthetics eventually comes down to one geomet
 
 In our [19-study meta-analysis of the most attractive male muscles](/most-attractive-male-muscles/), controlled torso-proportion and upper-body strength studies pooled to **r = 0.755** (95% CI [0.590, 0.859]), explaining **57.0% of variance** in female ratings of male bodies. Here is how the exact ratios work, where the real empirical targets sit, and why chasing bulk past the sweet spot backfires.
 
+<figure style="margin: 28px 0; border-radius: 16px; overflow: hidden; border: 1px solid #2A2E38; background: #0F1115;">
+  <img src="/images/attractiveness-study/vtaper-geometry-blueprint.webp" alt="Front and back technical blueprint of the male V-taper showing shoulder breadth, chest span, narrow waist, and glute taper" width="1600" height="900" loading="eager" style="width: 100%; height: auto; display: block;" />
+  <figcaption style="padding: 12px 16px; font-size: 0.86rem; color: #AEB7C5; border-top: 1px solid #242A36;">Anterior and posterior V-taper landmarks: broad lateral delts and lats tapering into a narrow waist drive 56% to 79.6% of controlled male bodily attractiveness variance.</figcaption>
+</figure>
+
 ## Ideal Waist-to-Chest Ratio (WCR): 0.72 to 0.77
 
 Waist-to-chest ratio (WCR) divides relaxed waist circumference by chest circumference. Lower numbers indicate a sharper inverted triangle.
@@ -20,6 +25,11 @@ Waist-to-chest ratio (WCR) divides relaxed waist circumference by chest circumfe
 - **Crossley, Cornelissen & Tovee (2012)** (*PLOS ONE*) asked men and women to sculpt their ideal 3D male body in DAZ Studio. Actual average men measured a **0.88 WCR** (chest 97.7 cm, waist 86.1 cm, BMI 24.54). Women sculpted a **0.77 WCR** (chest 104.2 cm, waist 80.6 cm, BMI 24.46). Men sculpted a **0.74 WCR** (chest 111.3 cm, waist 82.0 cm, BMI 25.86), overshooting women's preferred chest circumference by +7.1 cm.
 - **Price et al. (2013)** (*PLOS ONE*) confirmed low WCR was the #1 predictor of male attractiveness in both short-term (beta = -0.532) and long-term (beta = -0.539) mating contexts.
 - **Garza, Heredia & Cieslicka (2017)** (*Evolutionary Psychology*) found men at **0.70 WCR** had **13.9x higher odds** of being rated attractive than men at 0.90 WCR, while **0.80 WCR** carried **7.07x higher odds**.
+
+<figure style="margin: 28px 0; border-radius: 16px; overflow: hidden; border: 1px solid #2A2E38; background: #0F1115;">
+  <img src="/images/attractiveness-study/eyetracking-gaze-plate.webp" alt="Infrared eye-tracking visualization showing female first fixations concentrating on the male chest and midriff" width="1600" height="900" loading="lazy" style="width: 100%; height: auto; display: block;" />
+  <figcaption style="padding: 12px 16px; font-size: 0.86rem; color: #AEB7C5; border-top: 1px solid #242A36;">In Garza et al. (2017), 95.3% of initial body-only female fixations landed on the chest (57.8%) and midriff (37.6%), scanning the exact waist-to-chest ratio within milliseconds.</figcaption>
+</figure>
 
 ## Ideal Shoulder-to-Waist (SWR) and Shoulder-to-Hip (SHR) Ratios
 
@@ -36,6 +46,11 @@ You can plug your own standing measurements into our [interactive V-taper and wa
 Adding 5 cm of chest and shoulder circumference can take 12 to 24 months of hard training. Removing 5 cm from a soft waist takes 8 to 14 weeks of a clean calorie deficit and changes WCR by nearly the same mathematical amount.
 
 In **Brierley et al. (2016)** (*PLOS ONE*), observers interactively adjusted independent fat and muscle continua on real male bodies and converged on **15.89% body fat** for peak attractiveness and **14.75%** for peak apparent health. Dropping into single-digit contest leanness is unnecessary; hovering in the sustainable 12% to 16% zone exposes [obliques and abs](/muscles/abs/) (ranked #1 and #3 among women in Durkee et al., 2019) while keeping facial fullness and training recovery intact.
+
+<figure style="margin: 28px 0; border-radius: 16px; overflow: hidden; border: 1px solid #2A2E38; background: #F5F4F0;">
+  <img src="/images/attractiveness-study/physique-spectrum-triptych.webp" alt="Editorial triptych comparing average straight torso, lean athletic V-taper peak, and hyper-muscular brawny build" width="1600" height="900" loading="lazy" style="width: 100%; height: auto; display: block;" />
+  <figcaption style="padding: 12px 16px; font-size: 0.86rem; color: #2B323E; border-top: 1px solid rgba(15,17,21,0.12); background: #FFFFFF;">Average straight torso (left, 4.28/9) vs. lean athletic V-taper peak (center, 6.97/9 at 12-16% fat) vs. hyper-muscular brawny bulk with sloping traps (right, 6.37/9; Frederick &amp; Haselton, 2007).</figcaption>
+</figure>
 
 ## How to Train Specifically for the V-Taper
 

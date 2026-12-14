@@ -215,46 +215,66 @@ export default function MostAttractiveMaleMusclesPage() {
             <span aria-current="page">Most Attractive Male Muscles</span>
           </nav>
 
-          <p className={s.kicker}>Surpass Research Synthesis · Meta-Analysis · December 2026</p>
+          <div className={s.heroTopGrid}>
+            <div className={s.heroCopy}>
+              <p className={s.kicker}>Surpass Research Synthesis · Meta-Analysis · December 2026</p>
 
-          <h1 className={s.heroTitle}>
-            What Muscle Groups Do Women Find{' '}
-            <span className={s.heroTitleAccent}>Most Sexually Attractive</span> on Men?
-          </h1>
+              <h1 className={s.heroTitle}>
+                What Muscle Groups Do Women Find{' '}
+                <span className={s.heroTitleAccent}>Most Sexually Attractive</span> on Men?
+              </h1>
 
-          <p className={s.heroLead}>
-            A quantitative meta-analysis and cross-paradigm review of 19 peer-reviewed studies
-            spanning isolated 14-muscle ratings, 3D body sculpting, infrared eye-tracking, and
-            real-world mating outcomes across more than 180,000 participants.
-          </p>
+              <p className={s.heroLead}>
+                A quantitative meta-analysis and cross-paradigm review of 19 peer-reviewed studies
+                spanning isolated 14-muscle ratings, 3D body sculpting, infrared eye-tracking, and
+                real-world mating outcomes across more than 180,000 participants.
+              </p>
 
-          <div className={s.heroMeta}>
-            <span>19 peer-reviewed studies</span>
-            <span>N &gt; 180,000 pooled participants</span>
-            <span>14 muscle groups ranked</span>
-            <span>6 interactive figures</span>
-            <span>
-              By <Link href="/about/">Donncha O&apos;Toole</Link>
-            </span>
-          </div>
+              <div className={s.heroMeta}>
+                <span>19 peer-reviewed studies</span>
+                <span>N &gt; 180,000 pooled participants</span>
+                <span>14 muscle groups ranked</span>
+                <span>6 interactive figures</span>
+                <span>
+                  By <Link href="/about/">Donncha O&apos;Toole</Link>
+                </span>
+              </div>
 
-          <div className={s.heroActions}>
-            <a href="#muscle-heatmap" className={s.heroPrimary}>
-              Explore the 14-muscle map
-            </a>
-            <a href="#proportion-lab" className={s.heroSecondary}>
-              Benchmark your V-taper
-            </a>
-            <a
-              href={APP_STORE_HERO}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={s.heroSecondary}
-              data-app-store-placement="attractiveness_study_hero"
-              data-app-store-campaign="attractiveness_study_hero"
-            >
-              Track aesthetic volume in Surpass
-            </a>
+              <div className={s.heroActions}>
+                <a href="#muscle-heatmap" className={s.heroPrimary}>
+                  Explore the 14-muscle map
+                </a>
+                <a href="#proportion-lab" className={s.heroSecondary}>
+                  Benchmark your V-taper
+                </a>
+                <a
+                  href={APP_STORE_HERO}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={s.heroSecondary}
+                  data-app-store-placement="attractiveness_study_hero"
+                  data-app-store-campaign="attractiveness_study_hero"
+                >
+                  Track aesthetic volume in Surpass
+                </a>
+              </div>
+            </div>
+
+            <figure className={s.heroVisual}>
+              <img
+                src="/images/attractiveness-study/hero-vtaper-anatomy.webp"
+                alt="Sculptural obsidian male torso anatomical study with gold V-taper geometry lines tracing shoulder width to a narrow waist"
+                width={1600}
+                height={900}
+                loading="eager"
+                fetchPriority="high"
+                className={s.heroImg}
+              />
+              <figcaption className={s.heroVisualCap}>
+                <strong>Plate 01 · V-Taper Geometry</strong>
+                <span>WCR 0.72-0.77 · SWR ~1.57</span>
+              </figcaption>
+            </figure>
           </div>
 
           <div className={s.kpiStrip}>
@@ -659,6 +679,28 @@ export default function MostAttractiveMaleMusclesPage() {
               midriff at t = 6.00 and thighs at t = 5.25).
             </p>
 
+            <figure className={s.plateDark}>
+              <img
+                src="/images/attractiveness-study/eyetracking-gaze-plate.webp"
+                alt="Editorial thermal eye-tracking map showing female visual fixation blooms concentrated across the male upper chest and midriff with cool unlit lower legs"
+                width={1600}
+                height={900}
+                loading="lazy"
+                className={s.plateImg}
+              />
+              <figcaption className={s.plateCaptionDark}>
+                <strong>Plate 02 · Infrared Gaze Concentration (Garza et al., 2017):</strong>{' '}
+                Initial female body fixations cluster overwhelmingly on the chest (57.8% of body-only
+                first glances) and midriff/obliques (37.6%), linked by rapid saccade sweeps that
+                measure upper-torso-to-waist taper while thighs and lower legs stay cool.
+                <div className={s.plateBadges}>
+                  <span className={s.plateBadge}>Chest: 40.1% first fixations</span>
+                  <span className={s.plateBadge}>Midriff: #1 total fixation count</span>
+                  <span className={s.plateBadge}>Thighs + Legs: 2.1% combined</span>
+                </div>
+              </figcaption>
+            </figure>
+
             <EyeTrackingChart />
 
             <p className={s.prose}>
@@ -723,6 +765,37 @@ export default function MostAttractiveMaleMusclesPage() {
               and spiked perceived volatility (+1.67 points, up to 6.04).
             </p>
 
+            <figure className={s.platePaper}>
+              <img
+                src="/images/attractiveness-study/physique-spectrum-triptych.webp"
+                alt="Three-panel editorial ink illustration comparing an average straight-torso male build, a highlighted golden-triangle lean Built V-taper build, and a hyper-muscular Brawny build with sloping traps"
+                width={1600}
+                height={900}
+                loading="lazy"
+                className={s.plateImg}
+              />
+              <div className={s.triptychLabels}>
+                <div className={s.triptychLabelItem}>
+                  <span className={s.triptychLabelTitle}>Straight-Torso Average</span>
+                  <span className={s.triptychLabelMeta}>Desirability 4.28 / 9 · WCR ~0.88</span>
+                </div>
+                <div className={s.triptychLabelItem}>
+                  <span className={s.triptychLabelPeak}>Lean Athletic V-Taper (Peak)</span>
+                  <span className={s.triptychLabelMeta}>Desirability 6.97 / 9 · 12-16% Fat</span>
+                </div>
+                <div className={s.triptychLabelItem}>
+                  <span className={s.triptychLabelTitle}>Hyper-Muscular Brawny</span>
+                  <span className={s.triptychLabelMeta}>Desirability 6.37 / 9 · Traps 3.04 / 7</span>
+                </div>
+              </div>
+              <figcaption className={s.plateCaptionPaper}>
+                <strong>Plate 03 · The Inverted-U Inflection:</strong> Female ratings climb sharply
+                from straight-torso builds to lean athletic V-taper frames, then dip when heavy
+                lower-pec bulk and oversized sloping traps erode shoulder-line crispness and spike
+                perceived volatility (Frederick &amp; Haselton, 2007; Durkee et al., 2019).
+              </figcaption>
+            </figure>
+
             <InvertedUCurveChart />
 
             <p className={s.prose}>
@@ -763,6 +836,22 @@ export default function MostAttractiveMaleMusclesPage() {
               directly against the empirical targets from Maisey (1999), Crossley (2012), Brierley
               (2016), Garza (2017), and Xia (2025), then flags your single highest-ROI lever.
             </p>
+
+            <figure className={s.plateDark}>
+              <img
+                src="/images/attractiveness-study/vtaper-geometry-blueprint.webp"
+                alt="Front and back Vitruvian technical blueprint of an athletic male physique with gold proportion lines across shoulders, chest, waist, and glutes"
+                width={1600}
+                height={900}
+                loading="lazy"
+                className={s.plateImg}
+              />
+              <figcaption className={s.plateCaptionDark}>
+                <strong>Plate 04 · Anterior &amp; Posterior Proportion Landmarks:</strong> Measure
+                shoulders around the widest lateral-delt span, chest across the nipple line, waist
+                relaxed at the navel, and hips across the fullest point of the glutes.
+              </figcaption>
+            </figure>
 
             <ProportionCalculator />
           </section>

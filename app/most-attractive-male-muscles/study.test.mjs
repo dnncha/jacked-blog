@@ -97,6 +97,20 @@ test('Study page passes SEO, schema, chapter anchor, and brand cleanliness check
   const prioritySource = await readFile(new URL('../components/PriorityLanding.js', import.meta.url), 'utf8')
   const musclePageSource = await readFile(new URL('../muscles/[slug]/page.js', import.meta.url), 'utf8')
   const researchFeed = await readFile(new URL('../research/feed.xml/route.js', import.meta.url), 'utf8')
+  const spokeSource = await readFile(new URL('../../content/blog/male-v-taper-waist-to-chest-ratio-science.md', import.meta.url), 'utf8')
+
+  const plates = [
+    'hero-vtaper-anatomy.webp',
+    'eyetracking-gaze-plate.webp',
+    'physique-spectrum-triptych.webp',
+    'vtaper-geometry-blueprint.webp',
+  ]
+  for (const plate of plates) {
+    const buf = await readFile(new URL(`../../public/images/attractiveness-study/${plate}`, import.meta.url))
+    assert.ok(buf.byteLength > 10000, `missing or empty visual plate ${plate}`)
+    assert.ok(pageSource.includes(`/images/attractiveness-study/${plate}`), `page missing plate ${plate}`)
+  }
+  assert.ok(spokeSource.includes('/images/attractiveness-study/vtaper-geometry-blueprint.webp'))
 
   assert.match(pageSource, /'@type': 'ScholarlyArticle'/)
   assert.match(pageSource, /'@type': 'ItemList'/)
