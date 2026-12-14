@@ -325,7 +325,7 @@ const MANIFESTO_PILLARS = [
 const FREE_CAPABILITIES = [
   'Unlimited workout logging & full history on device',
   'Unlimited custom routines (no 3-4 routine cap)',
-  'Built-in Macros tab with free unlimited barcode scanner & 3 daily AI meal scans',
+  'Built-in Macros tab with barcode scanning & 3 daily AI meal scans included',
   'Inline bar plate calculator & Lock Screen rest timers',
   '295+ exercises & private 5-app CSV import with preview',
   'Private iCloud sync with zero account required',
@@ -343,12 +343,12 @@ const FAQS = [
   {
     question: 'What is free vs Surpass Pro?',
     answer:
-      'Free includes unlimited logging, unlimited custom routines, free barcode macro scanning, 3 daily AI meal scans, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) replaces separate gym, macro, and HRV subscriptions with all 10 progression models, 12-week Strength Peak, unlimited AI meal scanning, HRV readiness (Camera PPG & Polar H10), GPS gym calibration, and full Telemetry Lab.',
+      'Free includes unlimited logging, unlimited custom routines, barcode macro scanning, 3 daily AI meal scans, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unifies all 10 progression models, 12-week Strength Peak, unlimited AI meal scanning, HRV readiness (Camera PPG & Polar H10), GPS gym calibration, and full Telemetry Lab in one instrument.',
   },
   {
     question: 'Does Surpass really replace separate macro and HRV apps?',
     answer:
-      'Yes. Surpass includes a dedicated Macros tab with free unlimited barcode scanning plus AI meal photo, nutrition label, and Fix with AI logging — and an HRV Command Center supporting iPhone Camera Finger PPG (no wearable required), Polar H10 BLE chest straps, Apple Health fusion, Poincaré plots, and resonance breathing.',
+      'Yes. Surpass includes a training-synced Macros tab with instant barcode scanning plus AI meal photo, nutrition label, and Fix with AI logging — and an HRV Command Center supporting iPhone Camera Finger PPG (no wearable required), Polar H10 BLE chest straps, Apple Health fusion, Poincaré plots, and resonance breathing.',
   },
   {
     question: 'Is this another AI workout generator?',
@@ -1057,9 +1057,9 @@ export default function HomeClient() {
           <div className="section-head">
             <p className="section-kicker">Pricing</p>
             <div className="section-head-row">
-              <h2 className="section-title">One app replaces a $250+/yr lifting stack.</h2>
+              <h2 className="section-title">One lifting instrument replaces a $250+/yr stack.</h2>
               <p className="section-lead">
-                Use Surpass Free forever with unlimited routines and free barcode macro scanning. Upgrade to Pro ($39.99/yr or $99.99 lifetime) for all 10 progression models, unlimited AI meal scanning, camera/Polar HRV readiness, and any-gym calibration.
+                Log unlimited routines and scan barcodes without a login wall. Upgrade to Pro ($39.99/yr or $99.99 lifetime) to unify all 10 progression models, unlimited AI meal scanning, camera/Polar HRV readiness, and any-gym calibration.
               </p>
             </div>
           </div>
