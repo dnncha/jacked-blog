@@ -117,6 +117,14 @@ export default function PressPage() {
           <h2 id="training-demo">Show 12 weeks of lifting in 20 seconds</h2>
           <p>Open the free training report and tap “Try example data”. Show the weekly bars, then select “Gains” to compare two sets at the same weight. Switch to “Repeated 3×” to show the bench press at 80 kg for eight reps three times in a row.</p>
           <p>Keep the example label visible when recording. With your own Hevy or Strong export, you can share just the card and keep lift names and weights private.</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '24px', alignItems: 'center', margin: '24px 0' }}>
+            <video controls playsInline preload="metadata" width="270" height="480" aria-label="Example training report showing weekly sets, rep gains and repeated results" style={{ maxWidth: '100%', height: 'auto', borderRadius: '12px' }} src="/marketing/surpass-training-report.mp4" />
+            <div style={{ flex: '1 1 240px' }}>
+              <p>Vertical MP4 · 1080 × 1920 · 20 seconds · Silent</p>
+              <p>The example shows 35 lifting days and 318 weighted sets. Three of nine lifts gained reps at the same weight.</p>
+              <a href="/marketing/surpass-training-report.mp4" download="surpass-training-report.mp4" style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}>Download the demo</a>
+            </div>
+          </div>
           <a style={{ color: '#FFD60A', fontWeight: 750 }} href="/training-audit/?utm_source=press&utm_medium=creator&utm_campaign=training_card">Open the training report →</a>
         </section>
 
