@@ -1,6 +1,7 @@
+import { cardStats } from './card.mjs'
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { audit, example } from './audit.mjs'
+import { audit, example, demoLog } from './audit.mjs'
 
 test('compares dated top sets at the same load, including three identical days', () => {
   const result = audit(example + '\n2026-01-19,Bench press,80,kg,5\n2024-01-01,Curl,15,kg,5')
@@ -20,4 +21,23 @@ test('requires missing units and never combines lb and kg or different loads', (
   assert.throws(() => audit('bad'))
   assert.throws(() => audit(data.replace('01-01','02-31')))
   assert.throws(() => audit(data+'"'))
+})
+
+test('card uses rolling weeks ending on the last lift and excludes personal fields', () => {
+  const data = ['Date,Exercise Name,Weight,Weight Unit,Reps',
+    ...[0,6,7,83,84].map(days => new Date(Date.UTC(2026,3,1-days)).toISOString().slice(0,10) + ',Private lift,1234,lb,' + (days ? 5 : 6))
+  ].join('\n')
+  assert.deepEqual(cardStats(audit(data)), {
+    weeks:[1,0,0,0,0,0,0,0,0,0,1,2],days:4,total:4,gains:1,comparable:1,sample:false
+  })
+  assert.equal(cardStats({...audit(example),sample:true}).sample,true)
+})
+
+test('creator example demonstrates both filters over twelve weeks', () => {
+  const report = audit(demoLog())
+  assert.equal(report.days,35)
+  assert.ok(report.weeks.every(n => n > 0))
+  assert.equal(report.weeks.reduce((sum,n) => sum+n,0), report.total)
+  assert.ok(report.results.some(lift => lift.delta > 0))
+  assert.ok(report.results.some(lift => lift.name === 'Bench press' && lift.repeated && lift.load === 80 && lift.count === 8))
 })
