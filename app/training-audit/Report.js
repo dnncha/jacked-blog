@@ -91,7 +91,7 @@ export default function Report() {
       <div className={s.next}>
         <h2>Know what to lift next.</h2>
         <p>Open Surpass on iPhone, choose Import and select your original file. Review your starting target and try a guided workout free.</p>
-        <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8`}>Get Surpass for iPhone ↗</a>
+        <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8&ppid=17c620c3-741d-4a4e-9cbb-67c365eec41c`}>Get Surpass for iPhone ↗</a>
       </div>
       <div className={s.actions}>
         {!report.sample && <button onClick={copy}>Copy summary without lift names</button>}

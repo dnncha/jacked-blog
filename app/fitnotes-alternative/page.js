@@ -1,6 +1,6 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_fitnotes_alternative&mt=8'
+const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_fitnotes_alternative&mt=8&ppid=17c620c3-741d-4a4e-9cbb-67c365eec41c'
 
 export const metadata = {
   title: 'FitNotes Alternative for iPhone',

@@ -1,6 +1,6 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_fitbod&mt=8'
+const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_fitbod&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
 
 export const metadata = {
   title: { absolute: 'Surpass vs Fitbod (2026): Structured Blocks | Surpass' },

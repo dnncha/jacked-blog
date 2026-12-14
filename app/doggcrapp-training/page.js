@@ -12,9 +12,9 @@ const PAGE_DESCRIPTION =
   'Complete guide to Dante Trudel’s Doggcrapp (DC) training program: 2-way & 3-way splits, rest-pause rules, Widowmakers, extreme stretching, and free CSV logbook.'
 
 const APP_STORE_HERO =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_hero&mt=8'
+  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_hero&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
 const APP_STORE_FINAL =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_final&mt=8'
+  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_final&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
 
 export const metadata = {
   title: PAGE_TITLE,

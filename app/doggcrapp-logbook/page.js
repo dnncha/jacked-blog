@@ -114,7 +114,7 @@ export default function Page() {
             className={s.primary}
             data-app-store-placement="dc_logbook"
             data-app-store-campaign="dc_logbook"
-            href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_logbook&mt=8"
+            href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_logbook&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db"
           >
             Get Surpass for iPhone ↗
           </a>

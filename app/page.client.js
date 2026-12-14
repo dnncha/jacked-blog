@@ -325,25 +325,30 @@ const MANIFESTO_PILLARS = [
 const FREE_CAPABILITIES = [
   'Unlimited workout logging & full history on device',
   'Unlimited custom routines (no 3-4 routine cap)',
+  'Built-in Macros tab with free unlimited barcode scanner & 3 daily AI meal scans',
   'Inline bar plate calculator & Lock Screen rest timers',
-  '250+ exercises & private 5-app CSV import with preview',
-  'Basic progression & guided preview of adaptive targets',
+  '295+ exercises & private 5-app CSV import with preview',
   'Private iCloud sync with zero account required',
 ]
 
 const PRO_CAPABILITIES = [
-  'Adaptive & 9 auto-progression models with plain-English rationale',
-  'Weekly muscle coverage map across 14 muscles & one-tap deloads',
-  'Gym Profiles (Commercial, Home, Travel) & Time-Crunch scaling',
-  'Full estimated 1RM curves, Rep & Load Ladders, and Apex strength tiers',
-  'On-device fatigue, readiness, and machine load-swap checks',
+  'Adaptive & 9 auto-progression models (Strength Peak, Doggcrapp, 5/3/1, GZCLP, RP Meso & more) with 1-line rationale',
+  'Unlimited AI meal photo, nutrition label, text logging & Fix with AI',
+  'HRV Command Center: iPhone Camera Finger PPG, Polar H10 BLE, Poincaré lab & resonance breathing (no $30/mo strap)',
+  'On-device GPS gym auto-detect, per-gym cable/stack calibration, guest travel quarantine & camera machine scanner',
+  'Weekly muscle coverage map across 14 muscles, Strength Telemetry Lab, 1RM–12RM matrix & one-tap deloads',
 ]
 
 const FAQS = [
   {
     question: 'What is free vs Surpass Pro?',
     answer:
-      'Free includes unlimited logging, unlimited custom routines, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) includes Adaptive & 9 auto-progression models with rationale, weekly muscle targets, one-tap deloads, Gym Profiles, and full progression analytics.',
+      'Free includes unlimited logging, unlimited custom routines, free barcode macro scanning, 3 daily AI meal scans, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) replaces separate gym, macro, and HRV subscriptions with all 10 progression models, 12-week Strength Peak, unlimited AI meal scanning, HRV readiness (Camera PPG & Polar H10), GPS gym calibration, and full Telemetry Lab.',
+  },
+  {
+    question: 'Does Surpass really replace separate macro and HRV apps?',
+    answer:
+      'Yes. Surpass includes a dedicated Macros tab with free unlimited barcode scanning plus AI meal photo, nutrition label, and Fix with AI logging — and an HRV Command Center supporting iPhone Camera Finger PPG (no wearable required), Polar H10 BLE chest straps, Apple Health fusion, Poincaré plots, and resonance breathing.',
   },
   {
     question: 'Is this another AI workout generator?',
@@ -1052,9 +1057,9 @@ export default function HomeClient() {
           <div className="section-head">
             <p className="section-kicker">Pricing</p>
             <div className="section-head-row">
-              <h2 className="section-title">Free forever to log. Pro for automatic targets.</h2>
+              <h2 className="section-title">One app replaces a $250+/yr lifting stack.</h2>
               <p className="section-lead">
-                Use Surpass Free for as long as you want with unlimited routines. Upgrade to Pro when you want automatic weight targets and all 10 progression models.
+                Use Surpass Free forever with unlimited routines and free barcode macro scanning. Upgrade to Pro ($39.99/yr or $99.99 lifetime) for all 10 progression models, unlimited AI meal scanning, camera/Polar HRV readiness, and any-gym calibration.
               </p>
             </div>
           </div>

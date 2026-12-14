@@ -1,6 +1,6 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_gym_workout_planner&mt=8'
+const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_gym_workout_planner&mt=8&ppid=0272684d-f87d-4283-941c-e7dea038e7cc'
 
 export const metadata = {
   title: 'Gym Workout Planner for iPhone',

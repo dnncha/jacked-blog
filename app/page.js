@@ -13,14 +13,14 @@ export const metadata = {
     absolute: 'Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone',
   },
   description:
-    'Get stronger. Every session. Fast iPhone gym log with adaptive next-set targets, live plate math, 14-muscle coverage, and 5-app CSV import.',
+    'Get stronger. Every session. Fast iPhone gym log with adaptive next-set targets, 10 progression systems, free barcode & AI macros, camera/Polar HRV readiness, and 5-app CSV import.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
     title: 'Surpass — Get stronger. Every session.',
     description:
-      'Every set adapts to beat your last. The fast gym log that tells you the exact weight to beat — and why. Free unlimited routines and 5-app CSV import.',
+      'Every set adapts to beat your last. Fast gym log with 10 progression systems, free barcode & AI meal macros, camera/Polar HRV readiness, and 5-app CSV import.',
     url: 'https://jacked.coach/',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Surpass adaptive strength and hypertrophy instrument for iPhone' }],
   },
@@ -28,7 +28,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Surpass — Get stronger. Every session.',
     description:
-      'Every set adapts to beat your last. Adaptive next-set targets, live plate math, weekly muscle coverage, and 5-app CSV import.',
+      'Every set adapts to beat your last. 10 progression systems, free barcode & AI macros, camera/Polar HRV readiness, and 5-app CSV import.',
     images: ['/og-image.png'],
   },
 }
@@ -73,7 +73,7 @@ const appSchema = {
   operatingSystem: 'iOS 17 or later',
   applicationCategory: 'HealthApplication',
   description:
-    'Get stronger. Every session. The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging with 9 deterministic progression models, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
+    'Get stronger. Every session. The fast gym log for iPhone that tells you the exact weight to beat — and why. Unlimited free logging and barcode macro scanning with 10 progression models, AI meal photos, camera/Polar HRV readiness, live plate math, weekly muscle map, and CSV import from Hevy, Strong, FitNotes, JEFIT, and Boostcamp.',
   url: 'https://jacked.coach/',
   image: 'https://jacked.coach/icon-512.png',
   downloadUrl: 'https://apps.apple.com/app/id6757132605',
@@ -118,11 +118,12 @@ const appSchema = {
   ],
   featureList: [
     'Adaptive next-set load and rep targets with plain-English rationale',
-    '9 deterministic progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, and Top/Backoff Sets',
-    'Custom keypad with live color-coded per-side bar plate calculator and kg/lb switching',
+    '10 progression models including Adaptive Strength Peak, Doggcrapp (DC), 5/3/1, GZCLP, RP-style Mesocycle, Double Progression, Wave Loading, Top/Backoff Sets, Rep Ladder, and RIR-Based',
+    'Built-in Macros & Protein tab with free unlimited barcode scanner, AI meal photo/label logging, and Fix with AI',
+    'Morning HRV & Autonomic Readiness via iPhone Camera Finger PPG, Polar H10 BLE, Apple Health fusion, Poincaré lab, and resonance breathing',
+    'Custom keypad with live color-coded per-side bar plate calculator, on-device GPS gym calibration, and camera machine scanner',
     'Weekly muscle coverage map with priority targets and one-tap deloads',
-    'Gym Profiles and Time-Crunch workout adjustments',
-    'Unlimited free routines and workout history stored locally with iCloud sync',
+    'Unlimited free routines, free barcode scanning, and workout history stored locally with private iCloud sync',
     'CSV import with full preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp',
     'Lock Screen and Dynamic Island rest timer that never interrupts music',
   ],

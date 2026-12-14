@@ -1,6 +1,6 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_hypertrophy_app&mt=8'
+const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_hypertrophy_app&mt=8&ppid=c4fbbea9-d083-44a4-bb75-dbd7ddd5fda0'
 
 export const metadata = {
   title: { absolute: 'Hypertrophy App for iPhone | Surpass' },
