@@ -1,0 +1,299 @@
+1:"$Sreact.fragment"
+2:I[30101,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+3:I[79520,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
+4:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],""]
+12:I[68027,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default",1]
+:HL["/_next/static/chunks/3_4jpj79lqfpc.css","style"]
+:HL["/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/23b7a97ae3b5c134-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/99e609270109b47d-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/effe91970fc4db64-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/surpass-icon.png","image"]
+10:X
+0:{"P":null,"c":["","blog","male-v-taper-waist-to-chest-ratio-science",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","male-v-taper-waist-to-chest-ratio-science","d",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3_4jpj79lqfpc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0tf7m5w3n1x9v.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"space_grotesk_79b569d-module__6NL4Za__variable plus_jakarta_sans_c7e4602b-module__UUk3iG__variable ibm_plex_mono_330900ed-module__WdA9pq__variable","children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/surpass-app-icon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"icon","href":"/favicon-32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","link",null,{"rel":"alternate","type":"application/rss+xml","title":"Surpass training library RSS feed","href":"/feed.xml"}],["$","meta",null,{"name":"apple-itunes-app","content":"app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8"}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Skip to main content"}],["$","$L2",null,{}],["$","$L3",null,{"src":"/surpass-analytics.js","strategy":"lazyOnload"}],["$","header",null,{"className":"site-header","children":["$","nav",null,{"className":"site-header-nav","aria-label":"Primary navigation","children":[["$","$L4",null,{"href":"/","className":"site-header-logo","aria-label":"Surpass home","children":[["$","img",null,{"src":"/surpass-icon.png","alt":"","width":"24","height":"24","className":"site-header-mark"}],["$","span",null,{"children":"SURPASS"}]]}],["$","div",null,{"className":"site-header-links site-header-desktop-links","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}],["$","$L4",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}],["$","$L4",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Library"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-desktop","data-global-cta":"header","data-app-store-placement":"header","data-copy-version":"header_promise_v1","children":"Start free"}]]}],["$","div",null,{"className":"site-header-mobile-actions","children":[["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8","target":"_blank","rel":"noopener noreferrer","aria-label":"Download Surpass on iPhone","className":"site-header-cta site-header-cta-mobile","data-global-cta":"header_mobile","data-app-store-placement":"header_mobile","data-copy-version":"header_promise_v1","children":"Start free"}],["$","details",null,{"className":"site-header-menu","children":[["$","summary",null,{"className":"site-header-menu-toggle","aria-label":"Open navigation","children":"Menu"}],["$","div",null,{"className":"site-header-menu-panel","children":[["$","$L4",null,{"href":"/#hiw","className":"site-header-link","data-nav-section":"how_it_works","children":"How it works"}],["$","$L4",null,{"href":"/research","className":"site-header-link site-header-link-lab","data-nav-section":"research_lab","children":[["$","span",null,{"className":"site-header-lab-dot","aria-hidden":"true"}],"Research Lab"]}],["$","$L4",null,{"href":"/programs","className":"site-header-link","data-nav-section":"programs","children":"Programs"}],"$L5","$L6","$L7","$L8","$L9","$La"]}]]}]]}]]}]}],"$Lb","$Lc"]}]]}]]}],{"children":["$Ld",{"children":["$Le",{"children":["$Lf",{},null,false,null]},null,false,"$10"]},null,false,"$10"]},null,false,null],"$L11",false]],"m":"$undefined","G":["$12",["$L13"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"rm3XIsdB5JmqpAJsrcM_O"}
+14:I[39756,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+15:I[37457,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"default"]
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"ViewportBoundary"]
+1c:I[97367,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/0tf7m5w3n1x9v.js"],"MetadataBoundary"]
+5:["$","$L4",null,{"href":"/exercises","className":"site-header-link","data-nav-section":"exercises","children":"Exercises"}]
+6:["$","$L4",null,{"href":"/muscles","className":"site-header-link","children":"Muscles"}]
+7:["$","$L4",null,{"href":"/tools","className":"site-header-link","data-nav-section":"tools","children":"Tools"}]
+8:["$","$L4",null,{"href":"/blog","className":"site-header-link","data-nav-section":"training_library","children":"Training Library"}]
+9:["$","$L4",null,{"href":"/about","className":"site-header-link","data-nav-section":"about","children":"About"}]
+a:["$","$L4",null,{"href":"/support","className":"site-header-link","data-nav-section":"support","children":"Support"}]
+b:["$","main",null,{"id":"main-content","tabIndex":-1,"className":"site-main","children":["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"style":{"width":"min(920px, calc(100% - 32px))","minHeight":"62vh","margin":"0 auto","padding":"clamp(72px, 13vw, 150px) 0 90px","color":"#F2F4F8"},"children":[["$","p",null,{"style":{"margin":0,"color":"#FFD60A","fontSize":"0.84rem","fontWeight":700,"fontFamily":"var(--font-mono), monospace"},"children":"Surpass / 404"}],["$","h1",null,{"style":{"maxWidth":"700px","margin":"14px 0 18px","fontSize":"clamp(2.8rem, 6.5vw, 5.2rem)","lineHeight":0.94,"letterSpacing":"-0.02em"},"children":"That page missed the set."}],["$","p",null,{"style":{"maxWidth":"600px","margin":0,"color":"#A8B3C2","fontSize":"1.08rem","lineHeight":1.65},"children":"The link may be old or incomplete. Start at the workout tracker, use a training tool, or open Surpass on iPhone."}],["$","div",null,{"style":{"display":"flex","flexWrap":"wrap","gap":12,"marginTop":30},"children":[["$","$L4",null,{"href":"/","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 22px","borderRadius":999,"background":"#FFD60A","color":"#050507","fontWeight":700,"textDecoration":"none"},"children":"Back to Surpass"}],["$","$L4",null,{"href":"/tools","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 22px","border":"1px solid #2A2E38","background":"#12141A","borderRadius":999,"color":"#F2F4F8","fontWeight":600,"textDecoration":"none"},"children":"Browse training tools"}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_404&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"404_store","data-app-store-placement":"not_found","style":{"display":"inline-flex","alignItems":"center","minHeight":50,"padding":"0 22px","border":"1px solid #2A2E38","background":"#12141A","borderRadius":999,"color":"#FFD60A","fontWeight":600,"textDecoration":"none"},"children":"Get the iPhone app"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+c:["$","footer",null,{"className":"site-footer","style":{"color":"#808A99"},"children":["$","div",null,{"className":"site-footer-inner","children":[["$","div",null,{"className":"site-footer-top","children":[["$","$L4",null,{"href":"/","className":"site-footer-brand","children":[["$","img",null,{"src":"/surpass-icon.png","alt":"","width":"22","height":"22","className":"site-header-mark"}],["$","span",null,{"children":"SURPASS"}]]}],["$","p",null,{"className":"site-footer-tagline","children":"Get stronger. Every session. Every set adapts to beat your last."}]]}],["$","div",null,{"className":"site-footer-links","children":[["$","$L4",null,{"href":"/research","className":"site-footer-link","children":"Research Lab"}],["$","$L4",null,{"href":"/methodology","className":"site-footer-link","children":"Methodology"}],["$","$L4",null,{"href":"/workout-tracker","className":"site-footer-link","children":"Workout tracker"}],["$","$L4",null,{"href":"/progressive-overload","className":"site-footer-link","children":"Progressive overload"}],["$","$L4",null,{"href":"/hypertrophy-app","className":"site-footer-link","children":"Hypertrophy app"}],["$","$L4",null,{"href":"/import-workout-history","className":"site-footer-link","children":"Import CSV"}],["$","$L4",null,{"href":"/surpass-vs-hevy","className":"site-footer-link","children":"Surpass vs Hevy"}],["$","$L4",null,{"href":"/hevy-alternative","className":"site-footer-link","children":"Hevy alternative"}],["$","$L4",null,{"href":"/strong-alternative","className":"site-footer-link","children":"Strong alternative"}],["$","$L4",null,{"href":"/programs","className":"site-footer-link","children":"Programs"}],["$","$L4",null,{"href":"/doggcrapp-training","className":"site-footer-link","children":"Doggcrapp guide"}],["$","$L4",null,{"href":"/most-attractive-male-muscles","className":"site-footer-link","children":"Attractive muscles study"}],["$","$L4",null,{"href":"/exercises","className":"site-footer-link","children":"Exercises"}],["$","$L4",null,{"href":"/muscles","className":"site-footer-link","children":"Muscles"}],["$","$L4",null,{"href":"/tools","className":"site-footer-link","children":"Tools"}],["$","$L4",null,{"href":"/blog","className":"site-footer-link","children":"Training Library"}],["$","$L4",null,{"href":"/about","className":"site-footer-link","children":"About"}],["$","$L4",null,{"href":"/press","className":"site-footer-link","children":"Press Kit"}],["$","$L4",null,{"href":"/support","className":"site-footer-link","children":"Support"}],["$","$L4",null,{"href":"/privacy","className":"site-footer-link","children":"Privacy"}],["$","$L4",null,{"href":"/terms","className":"site-footer-link","children":"Terms"}]]}],["$","p",null,{"className":"site-footer-copy","children":"© 2026 Surpass. Adaptive strength & hypertrophy instrument for iPhone."}]]}]}]
+d:["$","$1","c",{"children":[null,["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":[null,["$","$L14",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":["$L16",null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}]
+11:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","div",null,{"hidden":true,"children":["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1d"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+13:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3_4jpj79lqfpc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+10:C
+1e:T7b1,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/#webpage","url":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/","name":"The Ideal Male V-Taper","description":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%).","breadcrumb":{"@id":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/#breadcrumb"}},{"@type":"BlogPosting","@id":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/#article","mainEntityOfPage":{"@id":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/#webpage"},"headline":"The Ideal Male V-Taper","description":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%).","datePublished":"2026-12-14","dateModified":"2026-12-14","isAccessibleForFree":true,"wordCount":1007,"articleSection":"Hypertrophy & Aesthetics","about":["hypertrophy training","progressive overload","workout tracking","Hypertrophy & Aesthetics"],"author":{"@type":"Person","name":"Donncha O'Toole","url":"https://jacked.coach/about/"},"publisher":{"@type":"Organization","name":"Surpass","logo":{"@type":"ImageObject","url":"https://jacked.coach/icon-512.png"}},"image":"https://jacked.coach/og-image.png","mentions":[]},{"@type":"BreadcrumbList","@id":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacked.coach/"},{"@type":"ListItem","position":2,"name":"Training Library","item":"https://jacked.coach/blog/"},{"@type":"ListItem","position":3,"name":"The Ideal Male V-Taper: Waist-to-Chest & Shoulder-to-Waist Ratio Science","item":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/"}]}]}1f:T1750,
+        body { background: var(--void, #08090c) !important; }
+        .diagram {
+          margin: 2rem 0;
+          padding: 1.2rem 1.35rem;
+          background: #12141A;
+          border-radius: 12px;
+          border: 1px solid #2A2E38;
+        }
+        .diagram h4 {
+          margin: 0 0 0.5rem 0;
+          font-size: 1.05rem;
+          color: #FFD60A;
+          font-weight: 700;
+        }
+        .diagram p {
+          margin: 0;
+          color: #A8B3C2;
+          line-height: 1.65;
+        }
+        .mermaid-diagram {
+          max-width: 100%;
+          height: auto;
+          display: block;
+          margin: 2rem auto;
+          border-radius: 8px;
+        }
+        article h2 {
+          color: #F2F4F8;
+          font-weight: 750;
+          margin-top: 2.75rem;
+          border-left: 3px solid #FFD60A;
+          padding-left: 1rem;
+          line-height: 1.25;
+        }
+        article h3 {
+          color: #F2F4F8;
+          font-weight: 700;
+          margin-top: 2rem;
+        }
+        article p {
+          color: #A8B3C2 !important;
+          line-height: 1.82;
+        }
+        article a {
+          color: #FFD60A;
+          text-decoration: underline;
+          text-underline-offset: 3px;
+        }
+        article strong {
+          color: #F2F4F8;
+        }
+        article ul, article ol {
+          color: #A8B3C2;
+          padding-left: 1.5rem;
+          margin: 1.1rem 0;
+        }
+        article li {
+          color: #A8B3C2;
+          margin-bottom: 0.55rem;
+          line-height: 1.65;
+        }
+        article blockquote {
+          border-left: 3px solid #FFD60A;
+          padding-left: 1rem;
+          margin-left: 0;
+          color: #A8B3C2;
+          font-style: italic;
+        }
+        article code {
+          background: #1A1D24;
+          padding: 0.2rem 0.4rem;
+          border-radius: 4px;
+          font-size: 0.9em;
+        }
+        article pre {
+          background: #12141A;
+          border: 1px solid #2A2E38;
+          padding: 1rem;
+          border-radius: 8px;
+          overflow-x: auto;
+        }
+        article table {
+          width: 100%;
+          border-collapse: collapse;
+          margin: 1.5rem 0;
+        }
+        article th, article td {
+          border: 1px solid #2A2E38;
+          padding: 0.75rem;
+          text-align: left;
+        }
+        article th {
+          background: #1A1D24;
+          font-weight: 650;
+        }
+        article img {
+          max-width: 100%;
+          border-radius: 8px;
+          margin: 1rem 0;
+        }
+        .article-meta {
+          display: flex;
+          gap: 0.5rem;
+          flex-wrap: wrap;
+          margin-top: 1rem;
+        }
+        .article-meta span {
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 999px;
+          color: var(--fog, #9da6b5);
+          background: var(--ink, #0f1116);
+          padding: 0.28rem 0.72rem;
+          font-size: 0.78rem;
+          font-weight: 500;
+        }
+        .article-tools {
+          margin: 0 0 1.75rem;
+          padding: 1.15rem 1.25rem;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 14px;
+          background: var(--ink, #0f1116);
+        }
+        .article-tools h2 {
+          margin: 0 0 0.35rem;
+          color: var(--bone, #f4f6f9);
+          font-size: 0.96rem;
+          font-weight: 600;
+        }
+        .article-tools p {
+          margin: 0 0 0.85rem;
+          color: var(--fog, #9da6b5);
+          font-size: 0.88rem;
+          line-height: 1.5;
+        }
+        .article-tool-links {
+          display: flex;
+          gap: 0.5rem;
+          flex-wrap: wrap;
+        }
+        .article-tool-links a {
+          color: var(--bone, #f4f6f9);
+          background: var(--graphite, #151820);
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 999px;
+          padding: 0.44rem 0.85rem;
+          font-size: 0.82rem;
+          font-weight: 500;
+          text-decoration: none;
+          transition: border-color 140ms ease, color 140ms ease;
+        }
+        .article-tool-links a:hover,
+        .article-tool-links a:focus-visible {
+          border-color: var(--signal, #ffd60a);
+          color: var(--signal, #ffd60a);
+        }
+        .article-toc-link {
+          color: var(--fog, #9da6b5);
+          text-decoration: none;
+          transition: color 140ms ease;
+        }
+        .article-toc-link:hover,
+        .article-toc-link:focus-visible {
+          color: var(--signal, #ffd60a);
+        }
+        .article-inline-cta {
+          margin: 2.25rem 0;
+          padding: 1.45rem 1.55rem;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 16px;
+          background: var(--ink, #0f1116);
+        }
+        .article-inline-cta-eyebrow {
+          margin: 0 0 0.45rem !important;
+          color: var(--signal, #ffd60a) !important;
+          font-family: var(--font-mono), ui-monospace, monospace;
+          font-size: 0.74rem;
+          font-weight: 500;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+        }
+        article .article-inline-cta h2 {
+          margin: 0 0 0.55rem;
+          padding-left: 0;
+          border-left: 0;
+          color: var(--bone, #f4f6f9);
+          font-size: clamp(1.25rem, 3vw, 1.6rem);
+        }
+        .article-inline-cta p:not(.article-inline-cta-eyebrow) {
+          max-width: 39rem;
+          margin: 0 0 1.1rem !important;
+          color: var(--fog, #9da6b5) !important;
+          line-height: 1.6;
+        }
+        .article-inline-cta a {
+          display: inline-flex;
+          align-items: center;
+          min-height: 44px;
+          padding: 0 1.25rem;
+          border-radius: 999px;
+          background: var(--signal, #ffd60a);
+          color: #0b0c0e;
+          font-weight: 600;
+          text-decoration: none;
+        }
+      16:["$","div",null,{"style":{"maxWidth":"760px","margin":"0 auto","padding":"2.25rem 1rem 4rem","background":"var(--void, #08090c)","minHeight":"100vh","color":"var(--bone, #f4f6f9)"},"children":[null,["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$1e"}}],["$","style",null,{"children":"$1f"}],"$L20","$L21","$L22",false,"$L23","$L24","$L25","$L26"]}]
+20:["$","nav",null,{"aria-label":"Breadcrumb","style":{"display":"flex","gap":"0.45rem","flexWrap":"wrap","color":"#808A99","fontSize":"0.86rem","fontWeight":650},"children":[["$","$L4",null,{"href":"/","style":{"color":"#FFD60A","textDecoration":"none"},"children":"Home"}],["$","span",null,{"children":"/"}],["$","$L4",null,{"href":"/blog","style":{"color":"#FFD60A","textDecoration":"none"},"children":"Training Library"}],["$","span",null,{"children":"/"}],["$","span",null,{"aria-current":"page","children":"Hypertrophy & Aesthetics"}]]}]
+21:["$","header",null,{"style":{"marginTop":"1.5rem","marginBottom":"2rem"},"children":[["$","h1",null,{"style":{"fontSize":"clamp(2rem, 5.4vw, 2.9rem)","fontWeight":"800","marginBottom":"0.75rem","lineHeight":"1.1","color":"#F2F4F8","letterSpacing":"-0.025em"},"children":"The Ideal Male V-Taper: Waist-to-Chest & Shoulder-to-Waist Ratio Science"}],["$","p",null,{"style":{"margin":"0 0 1rem","color":"#A8B3C2","fontSize":"1.06rem","lineHeight":1.65},"children":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%)."}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":"Hypertrophy & Aesthetics"}],["$","span",null,{"children":["Published ","December 14, 2026"]}],["$","span",null,{"children":["Updated ","December 14, 2026"]}],["$","span",null,{"children":[5," min read"]}],["$","span",null,{"children":["By ",["$","$L4",null,{"href":"/about","style":{"color":"#FFD60A","textDecoration":"none"},"children":"Donncha O'Toole"}]]}]]}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=blog_programming&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"blog_programming_header","data-copy-version":"article_intent_promise_v1","style":{"display":"inline-flex","alignItems":"center","minHeight":"44px","marginTop":"1.15rem","padding":"0 1.25rem","borderRadius":"999px","textDecoration":"none","fontWeight":600,"fontSize":"0.9rem","background":"var(--signal, #ffd60a)","color":"#0b0c0e"},"children":"Track weekly targets"}]]}]
+22:["$","div",null,{"style":{"display":"flex","gap":"0.5rem","marginBottom":"1.75rem","paddingBottom":"1.25rem","borderBottom":"1px solid var(--hairline, rgba(255,255,255,0.08))"},"children":["$","a",null,{"href":"https://twitter.com/intent/tweet?text=The%20Ideal%20Male%20V-Taper%3A%20Waist-to-Chest%20%26%20Shoulder-to-Waist%20Ratio%20Science&url=https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/","target":"_blank","rel":"noopener noreferrer","style":{"padding":"0.45rem 0.9rem","background":"var(--ink, #0f1116)","color":"var(--fog, #9da6b5)","borderRadius":"999px","textDecoration":"none","fontSize":"0.82rem","fontWeight":500,"border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))"},"children":"Share on X"}]}]
+23:["$","nav",null,{"aria-label":"Table of contents","style":{"margin":"0 0 2rem","padding":"1.15rem 1.25rem","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))","borderRadius":"14px","background":"var(--ink, #0f1116)"},"children":[["$","h2",null,{"style":{"margin":"0 0 0.75rem","color":"var(--muted, #6e7787)","fontFamily":"var(--font-mono), ui-monospace, monospace","fontSize":"0.72rem","fontWeight":500,"letterSpacing":"0.07em","textTransform":"uppercase"},"children":"Contents"}],["$","ul",null,{"style":{"margin":0,"padding":0,"listStyle":"none","display":"grid","gap":"0.38rem"},"children":[["$","li","ideal-waist-to-chest-ratio-wcr-0-72-to-0-77",{"style":{"paddingLeft":0},"children":["$","a",null,{"href":"#ideal-waist-to-chest-ratio-wcr-0-72-to-0-77","className":"article-toc-link","style":{"color":"var(--bone, #f4f6f9)","fontSize":"0.92rem","fontWeight":500},"children":"Ideal Waist-to-Chest Ratio (WCR): 0.72 to 0.77"}]}],["$","li","ideal-shoulder-to-waist-swr-and-shoulder-to-hip-shr-ratios",{"style":{"paddingLeft":0},"children":["$","a",null,{"href":"#ideal-shoulder-to-waist-swr-and-shoulder-to-hip-shr-ratios","className":"article-toc-link","style":{"color":"var(--bone, #f4f6f9)","fontSize":"0.92rem","fontWeight":500},"children":"Ideal Shoulder-to-Waist (SWR) and Shoulder-to-Hip (SHR) Ratios"}]}],["$","li","why-12-to-16-body-fat-multiplies-every-muscle-group",{"style":{"paddingLeft":0},"children":["$","a",null,{"href":"#why-12-to-16-body-fat-multiplies-every-muscle-group","className":"article-toc-link","style":{"color":"var(--bone, #f4f6f9)","fontSize":"0.92rem","fontWeight":500},"children":"Why 12% to 16% Body Fat Multiplies Every Muscle Group"}]}],["$","li","how-to-train-specifically-for-the-v-taper",{"style":{"paddingLeft":0},"children":["$","a",null,{"href":"#how-to-train-specifically-for-the-v-taper","className":"article-toc-link","style":{"color":"var(--bone, #f4f6f9)","fontSize":"0.92rem","fontWeight":500},"children":"How to Train Specifically for the V-Taper"}]}],["$","li","limits-of-the-evidence",{"style":{"paddingLeft":0},"children":["$","a",null,{"href":"#limits-of-the-evidence","className":"article-toc-link","style":{"color":"var(--bone, #f4f6f9)","fontSize":"0.92rem","fontWeight":500},"children":"Limits of the evidence"}]}],["$","li","sources",{"style":{"paddingLeft":"0.9rem"},"children":["$","a",null,{"href":"#sources","className":"article-toc-link","style":{"color":"var(--muted, #6e7787)","fontSize":"0.86rem","fontWeight":400},"children":"Sources"}]}]]}]]}]
+27:T239b,<p>Every discussion of male physique aesthetics eventually comes down to one geometric shape: the V-taper. Broad shoulders and a full upper back tapering smoothly into a narrow waist explain more variance in female bodily attractiveness ratings than height, body weight, or any single isolated muscle.</p>
+<p>In our <a href="/most-attractive-male-muscles/">19-study meta-analysis of the most attractive male muscles</a>, controlled torso-proportion and upper-body strength studies pooled to <strong>r = 0.755</strong> (95% CI [0.590, 0.859]), explaining <strong>57.0% of variance</strong> in female ratings of male bodies. Here is how the exact ratios work, where the real empirical targets sit, and why chasing bulk past the sweet spot backfires.</p>
+<h2 id="ideal-waist-to-chest-ratio-wcr-0-72-to-0-77">Ideal Waist-to-Chest Ratio (WCR): 0.72 to 0.77</h2>
+<p>Waist-to-chest ratio (WCR) divides relaxed waist circumference by chest circumference. Lower numbers indicate a sharper inverted triangle.</p>
+<ul>
+<li><strong>Maisey et al. (1999)</strong> (<em>The Lancet</em>) found WCR was the single strongest predictor of female ratings of real male photographs, accounting for <strong>56.0% of variance</strong> (BMI explained 12.7%; waist-to-hip ratio was non-significant).</li>
+<li><strong>Crossley, Cornelissen &#x26; Tovee (2012)</strong> (<em>PLOS ONE</em>) asked men and women to sculpt their ideal 3D male body in DAZ Studio. Actual average men measured a <strong>0.88 WCR</strong> (chest 97.7 cm, waist 86.1 cm, BMI 24.54). Women sculpted a <strong>0.77 WCR</strong> (chest 104.2 cm, waist 80.6 cm, BMI 24.46). Men sculpted a <strong>0.74 WCR</strong> (chest 111.3 cm, waist 82.0 cm, BMI 25.86), overshooting women's preferred chest circumference by +7.1 cm.</li>
+<li><strong>Price et al. (2013)</strong> (<em>PLOS ONE</em>) confirmed low WCR was the #1 predictor of male attractiveness in both short-term (beta = -0.532) and long-term (beta = -0.539) mating contexts.</li>
+<li><strong>Garza, Heredia &#x26; Cieslicka (2017)</strong> (<em>Evolutionary Psychology</em>) found men at <strong>0.70 WCR</strong> had <strong>13.9x higher odds</strong> of being rated attractive than men at 0.90 WCR, while <strong>0.80 WCR</strong> carried <strong>7.07x higher odds</strong>.</li>
+</ul>
+<h2 id="ideal-shoulder-to-waist-swr-and-shoulder-to-hip-shr-ratios">Ideal Shoulder-to-Waist (SWR) and Shoulder-to-Hip (SHR) Ratios</h2>
+<p>Fitness lore often cites the 1.618 golden ratio for shoulder circumference divided by waist circumference. Peer-reviewed anthropometry lands close to that neighborhood, with one critical caveat about leanness:</p>
+<ul>
+<li><strong>Mautz et al. (2013)</strong> (<em>PNAS</em>) tested rotating life-size 3D male figures across 105 women and found <strong>shoulder-to-hip ratio (SHR)</strong> explained <strong>79.6% of attractiveness variance</strong>, eclipsing height (5.1%) and genital size (6.1%).</li>
+<li><strong>Pazhoohi, Garza &#x26; Kingstone (2023)</strong> (<em>Archives of Sexual Behavior</em>, N = 659 women) confirmed significant main and interactive effects of SHR and height on perceived attractiveness, masculinity, and fighting ability.</li>
+<li><strong>Xia et al. (2025)</strong> (<em>Personality and Individual Differences</em>) tested DXA-scanned male bodies across China, Lithuania, and the UK. An average SWR around <strong>1.57</strong> correlated positively with attractiveness, but adiposity (body fat percentage and BMI, optimal <strong>23.2 to 24.8 kg/m2</strong>) acted as the primary gatekeeper: broad shoulders could not rescue excess abdominal fat.</li>
+</ul>
+<p>You can plug your own standing measurements into our <a href="/most-attractive-male-muscles/#proportion-lab">interactive V-taper and waist-to-chest ratio calculator</a> to see whether trimming waist fat or adding upper-frame width is your faster lever.</p>
+<h2 id="why-12-to-16-body-fat-multiplies-every-muscle-group">Why 12% to 16% Body Fat Multiplies Every Muscle Group</h2>
+<p>Adding 5 cm of chest and shoulder circumference can take 12 to 24 months of hard training. Removing 5 cm from a soft waist takes 8 to 14 weeks of a clean calorie deficit and changes WCR by nearly the same mathematical amount.</p>
+<p>In <strong>Brierley et al. (2016)</strong> (<em>PLOS ONE</em>), observers interactively adjusted independent fat and muscle continua on real male bodies and converged on <strong>15.89% body fat</strong> for peak attractiveness and <strong>14.75%</strong> for peak apparent health. Dropping into single-digit contest leanness is unnecessary; hovering in the sustainable 12% to 16% zone exposes <a href="/muscles/abs/">obliques and abs</a> (ranked #1 and #3 among women in Durkee et al., 2019) while keeping facial fullness and training recovery intact.</p>
+<h2 id="how-to-train-specifically-for-the-v-taper">How to Train Specifically for the V-Taper</h2>
+<p>Four training priorities move WCR and SWR fastest without wasting recovery on muscles women penalize (such as oversized upper traps, which ranked #14 of 14 at 3.04/7 in Durkee et al., 2019):</p>
+<ol>
+<li><strong>Prioritize lateral and rear delts (12-18 sets/week).</strong> Medial deltoid thickness widens your shoulder silhouette directly in both shirts and swimwear. See our <a href="/wider-shoulders/">wider shoulders protocol</a>.</li>
+<li><strong>Build upper-lat width (12-16 sets/week).</strong> Weighted pull-ups, neutral-grip pulldowns, and chest-supported rows expand torso breadth from front and back views. See our <a href="/wider-back/">wider back blueprint</a>.</li>
+<li><strong>Bias chest volume toward the clavicular upper pecs (10-14 sets/week).</strong> Incline pressing builds upper-torso shelf without adding the heavy lower-pec bulk men systematically overestimate. See our <a href="/bigger-chest/">bigger chest guide</a>.</li>
+<li><strong>Keep waist girth tight.</strong> Avoid heavy weighted side bends that thicken the obliques laterally, and monitor your weekly set distribution with our <a href="/tools/weekly-volume-checker/">Weekly Volume Checker</a>.</li>
+</ol>
+<p>For the complete 14-muscle anatomical heatmap, eye-tracking breakdown, and full random-effects forest plot across all 19 studies, read the full <a href="/most-attractive-male-muscles/">meta-analysis on what muscles women find most attractive on men</a>.</p>
+<h2 id="limits-of-the-evidence">Limits of the evidence</h2>
+<p>Most ratio experiments evaluate static shirtless photographs or 3D avatars rated by university-aged women. In clothed daily life, shoulder width, posture, and overall leanness carry even greater relative weight, and in resource-scarce rural samples higher BMI can outrank inverted-triangle taper (Swami &#x26; Tovee, 2005).</p>
+<h3 id="sources">Sources</h3>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/10232328/">Characteristics of male attractiveness for women (Maisey et al., 1999)</a>. <em>The Lancet</em> regression showing WCR explained 56.0% of variance.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/23209791/">What is an attractive body? 3D interactive sculpting (Crossley et al., 2012)</a>. <em>PLOS ONE</em> female ideal WCR 0.77 vs male ideal WCR 0.74.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/23569234/">Penis size interacts with body shape and height (Mautz et al., 2013)</a>. <em>PNAS</em> finding SHR accounted for 79.6% of attractiveness variance.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/23300976/">Body shape preferences in 3D scans (Price et al., 2013)</a>. <em>PLOS ONE</em> WCR slopes across short- and long-term mating.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27257677/">The Body and the Beautiful (Brierley et al., 2016)</a>. <em>PLOS ONE</em> optimal male attractiveness body fat at 15.89%.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/28147709/">Eye-tracking examination of men's attractiveness (Garza et al., 2017)</a>. <em>Evolutionary Psychology</em> WCR 0.70 odds ratio 13.90x vs 0.90.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31167552/">Men's bodily attractiveness: muscles as fitness indicators (Durkee et al., 2019)</a>. <em>Evolutionary Psychology</em> 14-muscle rankings across 1,445 adults.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36074312/">Interacting effects of height and shoulder-to-hip ratio (Pazhoohi et al., 2023)</a>. <em>Archives of Sexual Behavior</em> N = 659 women across four experiments.</li>
+</ul>
+<div class="article-inline-cta">
+  <p class="article-inline-cta-eyebrow">Track weekly targets</p>
+  <h2 id="see-the-week-then-run-the-workout">See the week, then run the workout.</h2>
+  <p>Surpass connects weekly hard-set targets with the exercises, rep ranges, and next-set guidance in today’s session.</p>
+  <a href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=blog_programming&mt=8" target="_blank" rel="noopener noreferrer" data-global-cta="blog_programming_inline" data-app-store-placement="blog_programming_inline" data-experiment="article_inline_cta" data-experiment-variant="outcome_v1" data-copy-version="article_intent_promise_v1">Start free on iPhone</a>
+</div>
+24:["$","article",null,{"style":{"lineHeight":"1.82","fontSize":"1.06rem","color":"#A8B3C2"},"children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$27"}}]}]
+25:["$","section",null,{"style":{"marginTop":"3rem","paddingTop":"2rem","borderTop":"1px solid var(--hairline, rgba(255,255,255,0.08))"},"children":[["$","h2",null,{"style":{"fontSize":"1.35rem","marginBottom":"1rem","fontWeight":700,"color":"var(--bone, #f4f6f9)"},"children":"Related Articles"}],["$","div",null,{"style":{"display":"flex","flexDirection":"column","gap":"0.75rem"},"children":[["$","$L4","bench-press-grip-width-chest-science",{"href":"/blog/bench-press-grip-width-chest-science","style":{"display":"block","padding":"1rem 1.15rem","background":"var(--ink, #0f1116)","borderRadius":"14px","textDecoration":"none","color":"inherit","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))"},"children":[["$","h3",null,{"style":{"margin":0,"fontSize":"0.98rem","fontWeight":600,"color":"var(--bone, #f4f6f9)"},"children":"Bench-Press Grip Width: Strength, Comfort, and Trade-offs"}],["$","p",null,{"style":{"margin":"0.35rem 0 0","color":"var(--fog, #9da6b5)","fontSize":"0.88rem","lineHeight":1.55},"children":"Grip width changes range of motion, leverage, and shoulder loading. Here is what the biomechanics can tell you, and what it cannot prove about chest growth or injury."}]]}],["$","$L4","jeff-nippard-muscle-lab-fitness-research-facility-2026",{"href":"/blog/jeff-nippard-muscle-lab-fitness-research-facility-2026","style":{"display":"block","padding":"1rem 1.15rem","background":"var(--ink, #0f1116)","borderRadius":"14px","textDecoration":"none","color":"inherit","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))"},"children":[["$","h3",null,{"style":{"margin":0,"fontSize":"0.98rem","fontWeight":600,"color":"var(--bone, #f4f6f9)"},"children":"Jeff Nippard's Muscle Lab: What a Private Fitness Facility Can and Cannot Prove"}],["$","p",null,{"style":{"margin":"0.35rem 0 0","color":"var(--fog, #9da6b5)","fontSize":"0.88rem","lineHeight":1.55},"children":"Jeff Nippard's Muscle Lab combines training, measurement, and content production. Here is how to evaluate its potential without confusing equipment with peer-reviewed research."}]]}],["$","$L4","training-partners-spotters-strength-science",{"href":"/blog/training-partners-spotters-strength-science","style":{"display":"block","padding":"1rem 1.15rem","background":"var(--ink, #0f1116)","borderRadius":"14px","textDecoration":"none","color":"inherit","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))"},"children":[["$","h3",null,{"style":{"margin":0,"fontSize":"0.98rem","fontWeight":600,"color":"var(--bone, #f4f6f9)"},"children":"The Science of Training Partners: How Spotters Unlock Greater Strength Gains"}],["$","p",null,{"style":{"margin":"0.35rem 0 0","color":"var(--fog, #9da6b5)","fontSize":"0.88rem","lineHeight":1.55},"children":"Research shows having a spotter doesn't just provide safety, it literally makes you stronger through social facilitation and psychological mechanisms."}]]}],["$","$L4","body-recomposition-science-lose-fat-gain-muscle",{"href":"/blog/body-recomposition-science-lose-fat-gain-muscle","style":{"display":"block","padding":"1rem 1.15rem","background":"var(--ink, #0f1116)","borderRadius":"14px","textDecoration":"none","color":"inherit","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))"},"children":[["$","h3",null,{"style":{"margin":0,"fontSize":"0.98rem","fontWeight":600,"color":"var(--bone, #f4f6f9)"},"children":"Body Recomposition: Losing Fat While Building or Preserving Muscle"}],["$","p",null,{"style":{"margin":"0.35rem 0 0","color":"var(--fog, #9da6b5)","fontSize":"0.88rem","lineHeight":1.55},"children":"What body recomposition can realistically mean, who is most likely to see it, and how to combine resistance training, protein, and a manageable calorie deficit."}]]}]]}]]}]
+26:["$","section",null,{"style":{"marginTop":"3rem","padding":"1.85rem","background":"var(--ink, #0f1116)","border":"1px solid var(--hairline-strong, rgba(255,255,255,0.14))","borderRadius":"18px","color":"var(--bone, #f4f6f9)","textAlign":"center"},"children":[["$","h2",null,{"style":{"marginTop":0,"fontSize":"1.35rem","fontWeight":700,"letterSpacing":"-0.02em","color":"var(--bone, #f4f6f9)"},"children":"See the week, then run the workout."}],["$","p",null,{"style":{"marginBottom":"1.35rem","fontSize":"0.98rem","color":"var(--fog, #9da6b5)"},"children":"Surpass connects weekly hard-set targets with the exercises, rep ranges, and next-set guidance in today’s session."}],["$","a",null,{"href":"https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=blog_programming&mt=8","target":"_blank","rel":"noopener noreferrer","data-global-cta":"blog_programming_final","data-app-store-placement":"blog_programming_final","data-copy-version":"article_intent_promise_v1","style":{"display":"inline-flex","alignItems":"center","minHeight":"46px","padding":"0 1.45rem","background":"var(--signal, #ffd60a)","color":"#0b0c0e","borderRadius":"999px","textDecoration":"none","fontWeight":600},"children":"Start free on iPhone"}]]}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:null
+1d:[["$","title","0",{"children":"The Ideal Male V-Taper | Surpass"}],["$","meta","1",{"name":"description","content":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%)."}],["$","link","2",{"rel":"author","href":"https://jacked.coach/about/"}],["$","meta","3",{"name":"author","content":"Donncha O'Toole"}],["$","meta","4",{"name":"creator","content":"Donncha O'Toole"}],["$","meta","5",{"name":"publisher","content":"Surpass"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"article:section","content":"Hypertrophy & Aesthetics"}],["$","link","8",{"rel":"canonical","href":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/"}],["$","meta","9",{"property":"og:title","content":"The Ideal Male V-Taper"}],["$","meta","10",{"property":"og:description","content":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%)."}],["$","meta","11",{"property":"og:url","content":"https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/"}],["$","meta","12",{"property":"og:image","content":"https://jacked.coach/og-image.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"The Ideal Male V-Taper: Waist-to-Chest & Shoulder-to-Waist Ratio Science | Surpass"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"property":"article:published_time","content":"2026-12-14"}],["$","meta","18",{"property":"article:modified_time","content":"2026-12-14"}],["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","20",{"name":"twitter:title","content":"The Ideal Male V-Taper"}],["$","meta","21",{"name":"twitter:description","content":"Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%)."}],["$","meta","22",{"name":"twitter:image","content":"https://jacked.coach/og-image.png"}]]

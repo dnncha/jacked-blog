@@ -5,9 +5,17 @@
     <link>https://jacked.coach</link>
     <description>Hypertrophy, progressive overload, workout tracking, recovery, and supplement articles from Surpass.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:15:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:28:40 GMT</lastBuildDate>
     <atom:link href="https://jacked.coach/feed.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[The Ideal Male V-Taper: Waist-to-Chest & Shoulder-to-Waist Ratio Science]]></title>
+      <link>https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/</link>
+      <guid>https://jacked.coach/blog/male-v-taper-waist-to-chest-ratio-science/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Peer-reviewed benchmarks for the ideal male waist-to-chest ratio (0.72-0.77), shoulder-to-waist ratio (~1.57-1.62), and body fat sweet spot (12-16%).]]></description>
+      <category>Hypertrophy &amp; Aesthetics</category>
+    </item>
     <item>
       <title><![CDATA[Alternatives to RP Hypertrophy App (2026): Best Options for Serious Lifters]]></title>
       <link>https://jacked.coach/blog/alternatives-to-rp-hypertrophy-app/</link>
@@ -398,14 +406,6 @@
       <guid>https://jacked.coach/blog/training-volume-sets-muscle-growth-2026/</guid>
       
       <description><![CDATA[More weekly resistance-training volume can support more hypertrophy with diminishing returns, but research does not identify one optimal set count for every muscle or lifter.]]></description>
-      <category>General</category>
-    </item>
-    <item>
-      <title><![CDATA[Velocity-Based Training: What the Measurement Can Add]]></title>
-      <link>https://jacked.coach/blog/velocity-based-training-science-2026/</link>
-      <guid>https://jacked.coach/blog/velocity-based-training-science-2026/</guid>
-      
-      <description><![CDATA[Bar speed can help manage load and fatigue for some exercises, but velocity zones are device- and movement-specific and do not replace good programming or judgment.]]></description>
       <category>General</category>
     </item>
   </channel>
