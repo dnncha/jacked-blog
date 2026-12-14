@@ -49,9 +49,11 @@ export function audit(text, defaultUnit = '') {
   if (!sets.length) throw new Error('No dated sets with a positive weight and rep count found. Try a full workout export in kg or lb.')
   const days = new Set()
   const lifts = new Map()
+  const weeks = Array(12).fill(0)
   let total = 0
   for (const set of sets) {
     if (latest - set.time >= 84 * 86400000) continue
+    weeks[11 - Math.floor((latest - set.time) / (7 * 86400000))]++
     days.add(set.time)
     total++
     const key = JSON.stringify([set.name, set.label])
@@ -68,9 +70,30 @@ export function audit(text, defaultUnit = '') {
     const repeated = matches.length >= 3 && matches.slice(0,3).every(set => set.count === current.count)
     return { ...current, delta, repeated, previous: matches[1], days: ordered.length }
   }).sort((a,b) => b.time - a.time || b.days - a.days || a.name.localeCompare(b.name))
-  return { days: days.size, total, latest, results, excluded: rows.length - total }
+  return { days: days.size, total, latest, weeks, results, excluded: rows.length - total }
 }
 
 export const example = ['Date,Exercise Name,Weight,Weight Unit,Reps',
   '2026-01-05,Bench press,80,kg,8','2026-01-12,Bench press,80,kg,8','2026-01-19,Bench press,80,kg,8',
   '2026-01-12,Seated row,55,kg,9','2026-01-19,Seated row,55,kg,11','2026-01-19,Incline curl,12,kg,10'].join('\n')
+
+export function demoLog() {
+  const rows = ['Date,Exercise Name,Weight,Weight Unit,Reps']
+  const lifts = [
+    [['Bench press',80],['Seated row',55],['Incline curl',12]],
+    [['Squat',100],['Leg curl',45],['Calf raise',60]],
+    [['Overhead press',40],['Cable row',50],['Lateral raise',8]]
+  ]
+  for (let week=0; week<12; week++) {
+    for (const [day, exercises] of lifts.entries()) {
+      if (week === 5 && day === 2) continue
+      const date = new Date(Date.UTC(2026,0,5 + week*7 + day*2)).toISOString().slice(0,10)
+      for (const [index,[name,weight]] of exercises.entries()) {
+        const reps = index === 0 ? Math.min(8,5+Math.floor(week/2)) : 8 + (week+index)%4
+        const sets = week === 5 ? 2 : 3 + Number(week%3 === 2 && index === 0)
+        for (let set=0; set<sets; set++) rows.push([date,name,weight,'kg',reps-set].join(','))
+      }
+    }
+  }
+  return rows.join('\n')
+}

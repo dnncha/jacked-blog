@@ -1,7 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { audit, example } from './audit.mjs'
+import { audit, demoLog } from './audit.mjs'
+import ShareCard from './ShareCard'
 import s from './audit.module.css'
 
 const day = value => new Date(value).toISOString().slice(0,10)
@@ -27,11 +28,13 @@ export default function Report() {
   const [busy, setBusy] = useState(false)
   const [limit, setLimit] = useState(6)
   const [copied, setCopied] = useState('')
+  const [filter, setFilter] = useState('All')
   function reset() {
     setPending(null)
     setReport(null)
     setError('')
     setCopied('')
+    setFilter('All')
     setLimit(6)
   }
   async function run(file, unit) {
@@ -41,7 +44,7 @@ export default function Report() {
     if (!unit) event('started', sample)
     try {
       if (file && file.size > 5000000) throw new Error('Choose a CSV smaller than 5 MB.')
-      const result = audit(file ? await file.text() : example, unit)
+      const result = audit(file ? await file.text() : demoLog(), unit)
       if (result.needsUnit) { setPending(file); return }
       setReport({ ...result, sample })
       event('completed', sample)
@@ -52,6 +55,7 @@ export default function Report() {
   }
   const gains = report?.results.filter(r => r.delta > 0).length
   const repeats = report?.results.filter(r => r.repeated).length
+  const visible = report?.results.filter(lift => filter === 'All' || (filter === 'Gains' ? lift.delta > 0 : lift.repeated))
   const campaign = report?.sample ? 'audit_demo' : 'audit_report'
   async function copy() {
     const text = `My training audit · ${report.days} lifting ${report.days === 1 ? 'day' : 'days'} · ${report.total} weighted ${report.total === 1 ? 'set' : 'sets'} · ${gains} ${gains === 1 ? 'lift' : 'lifts'} with rep gains at the same weight. https://jacked.coach/training-audit/`
@@ -80,17 +84,26 @@ export default function Report() {
         <h2>{report.days} lifting {report.days === 1 ? 'day' : 'days'} · {report.total} weighted {report.total === 1 ? 'set' : 'sets'}</h2>
         <p>{gains} {gains === 1 ? 'lift' : 'lifts'} gained reps · {repeats} repeated three times · {report.excluded} {report.excluded === 1 ? 'row' : 'rows'} excluded</p>
       </div>
-      {report.results.slice(0,limit).map(lift => <article key={lift.name + ':' + lift.label}>
+      <ShareCard report={report} track={event} />
+      <div className={s.filters} role="group" aria-label="Filter lifts">
+        {Object.entries({All:report.results.length,Gains:gains,'Repeated 3×':repeats}).map(([name,count]) =>
+          count > 0 && <button key={name} aria-pressed={filter === name} onClick={() => {
+            setFilter(name)
+            setLimit(6)
+          }}>{name} ({count})</button>
+        )}
+      </div>
+      {visible.slice(0,limit).map(lift => <article key={lift.name + ':' + lift.label}>
         <strong>{lift.name}</strong>
         <div className={s.line}><b>{lift.load} {lift.label} × {lift.count}</b>
           {lift.previous && <span>{lift.delta > 0 ? '+' : ''}{lift.delta} {Math.abs(lift.delta) === 1 ? 'rep' : 'reps'}</span>}</div>
         <small>{day(lift.time)}{lift.previous && ` · Previously ${lift.previous.count} reps on ${day(lift.previous.time)}`}</small>
         <p>{insight(lift)}</p>
       </article>)}
-      {limit < report.results.length && <button onClick={() => setLimit(limit + 10)}>Show more lifts</button>}
+      {limit < visible.length && <button onClick={() => setLimit(limit + 10)}>Show more lifts</button>}
       <div className={s.next}>
         <h2>Know what to lift next.</h2>
-        <p>Open Surpass on iPhone, choose Import and select your original file. Review your starting target and try a guided workout free.</p>
+        <p>{report.sample ? 'Try your own file above or start with a routine in Surpass.' : 'Open Surpass on iPhone, choose Import and select your original file.'} Review your starting target and try a guided workout free.</p>
         <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8&ppid=17c620c3-741d-4a4e-9cbb-67c365eec41c`}>Get Surpass for iPhone ↗</a>
       </div>
       <div className={s.actions}>

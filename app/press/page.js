@@ -27,7 +27,7 @@ const facts = [
   ['Platform', 'Native iPhone and iPad app (iOS 17+)'],
   ['Pricing', 'Free unlimited logging & routines; Surpass Pro $7.99/mo, $39.99/yr, or $99.99 lifetime'],
   ['Account & privacy', 'No account required; workout history is stored locally on the iPhone with private iCloud sync'],
-  ['Progression', '10 progression models including Adaptive, Double Progression, RIR-Based, Wave Loading, 5/3/1, GZCLP, and Doggcrapp'],
+  ['Progression', 'Progression options include Double Progression, RIR-Based, Wave Loading, 5/3/1, GZCLP, and Doggcrapp'],
   ['Workout flow', 'Inline plate math, optional RIR, Lock Screen timer (music-safe), Gym Profiles, and Time-Crunch'],
   ['Imports', 'On-device CSV import with preview from Hevy, Strong, FitNotes, JEFIT, and Boostcamp'],
 ]
@@ -37,37 +37,37 @@ const screens = [
     title: 'Strength plans that adapt every set',
     copy: '17 structured plans calibrated on real lifts, with previous set and today’s adaptive target side-by-side.',
     image: '/marketing/screens/surpass-01-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot showing adaptive strength plans and active workout logger',
+    imageAlt: 'Surpass 6.0 preview showing adaptive strength plans and active workout logger',
   },
   {
     title: 'Zero bar math',
     copy: 'Color-coded Olympic barbell sleeve inline on every set with custom gym plate inventory.',
     image: '/marketing/screens/surpass-02-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot showing the color-coded Olympic plate loader',
+    imageAlt: 'Surpass 6.0 preview showing the color-coded Olympic plate loader',
   },
   {
     title: 'Adapts to your biology',
     copy: 'Front and back weekly muscle coverage map with priority hard-set tracking across 14 muscles.',
     image: '/marketing/screens/surpass-03-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot showing the weekly muscle coverage map',
+    imageAlt: 'Surpass 6.0 preview showing the weekly muscle coverage map',
   },
   {
     title: 'Performance telemetry cockpit',
     copy: 'Calibrated Strength Score, ACWR workload corridor, weekly tonnage, density, and RIR zone.',
     image: '/marketing/screens/surpass-04-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot of the Performance Telemetry cockpit with ACWR workload ratio',
+    imageAlt: 'Surpass 6.0 preview of the Performance Telemetry cockpit with ACWR workload ratio',
   },
   {
     title: 'Watch your 1RM climb',
     copy: 'Personal 1RM–12RM load matrix, smooth estimated 1RM curves, and per-lift progression breakdowns.',
     image: '/marketing/screens/surpass-05-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot showing Estimated 1RM chart and Rep-Max Load Matrix',
+    imageAlt: 'Surpass 6.0 preview showing Estimated 1RM chart and Rep-Max Load Matrix',
   },
   {
     title: 'Judge the numbers',
     copy: 'Today screen organized by Gym Profile and Short on Time scaling, with 60-second 5-app CSV import.',
     image: '/marketing/screens/surpass-06-960.webp',
-    imageAlt: 'Surpass 6.0 App Store screenshot of the Today screen with Gym Profile and Push A split',
+    imageAlt: 'Surpass 6.0 preview of the Today screen with Gym Profile and Push A split',
   },
 ]
 
@@ -113,12 +113,19 @@ export default function PressPage() {
           </a>
         </div>
 
+        <section aria-labelledby="training-demo" style={{ maxWidth: '740px', marginBottom: '56px', lineHeight: 1.65 }}>
+          <h2 id="training-demo">Show 12 weeks of lifting in 20 seconds</h2>
+          <p>Open the free training report and tap “Try example data”. Show the weekly bars, then select “Gains” to compare two sets at the same weight. Switch to “Repeated 3×” to show the bench press at 80 kg for eight reps three times in a row.</p>
+          <p>Keep the example label visible when recording. With your own Hevy or Strong export, you can share just the card and keep lift names and weights private.</p>
+          <a style={{ color: '#FFD60A', fontWeight: 750 }} href="/training-audit/?utm_source=press&utm_medium=creator&utm_campaign=training_card">Open the training report →</a>
+        </section>
+
         <section aria-labelledby="product-footage" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: 'clamp(28px, 5vw, 64px)', alignItems: 'center', marginBottom: '72px' }}>
           <div>
             <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Hero product screen</p>
             <h2 id="product-footage" style={{ margin: '0 0 14px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>High-resolution captures, ready to share.</h2>
             <p style={{ margin: '0 0 24px', color: '#A8B3C2', lineHeight: 1.68 }}>
-              These captures come directly from the Surpass 6.0 App Store set with prepared demo data: live adaptive targets, inline plate math, weekly muscle coverage, and the Performance Telemetry cockpit.
+              These Surpass 6.0 previews use prepared demo data. Check the current App Store listing for features available today.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
               <a
@@ -159,7 +166,7 @@ export default function PressPage() {
 
         <section id="clips" aria-labelledby="short-clips" style={{ marginBottom: '72px', scrollMarginTop: '90px' }}>
           <p style={{ color: '#FFD60A', fontWeight: 700, fontSize: '0.84rem', margin: '0 0 10px' }}>Share-ready screens</p>
-          <h2 id="short-clips" style={{ margin: '0 0 12px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Six Surpass 6.0 App Store screens.</h2>
+          <h2 id="short-clips" style={{ margin: '0 0 12px', fontSize: 'clamp(1.85rem, 3.6vw, 2.8rem)', lineHeight: 1.04, letterSpacing: '-0.025em' }}>Six Surpass 6.0 preview screens.</h2>
           <p style={{ maxWidth: '68ch', margin: '0 0 26px', color: '#A8B3C2', lineHeight: 1.68 }}>
             Every product screen is a Surpass 6.0 capture ready for editorial or creator review.
           </p>
