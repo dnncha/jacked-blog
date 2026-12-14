@@ -12,8 +12,8 @@ export default function StretchGuide() {
     <div className={s.widget} aria-label="Interactive Doggcrapp extreme stretching reference">
       <div className={s.widgetHeader}>
         <div>
-          <p className={s.widgetEyebrow}>Interactive Extreme Stretching Manual</p>
-          <h3 className={s.widgetTitle}>Exact setup, load, and joint safety for all 8 stretches</h3>
+          <p className={s.widgetEyebrow}>Extreme Stretching Reference</p>
+          <h3 className={s.widgetTitle}>Setup, load, and joint boundaries for all 8 stretches</h3>
         </div>
       </div>
 
@@ -32,7 +32,7 @@ export default function StretchGuide() {
         ))}
       </div>
 
-      <div className={s.stretchPanel} role="tabpanel">
+      <div key={stretch.id} className={`${s.stretchPanel} ${s.panelEnter}`} role="tabpanel">
         <div className={s.stretchHead}>
           <h4>{stretch.muscle} Extreme Stretch</h4>
           <span className={s.slotBadge}>{stretch.duration}</span>

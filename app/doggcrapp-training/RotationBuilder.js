@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { SLOT_LIBRARY, SPLITS, formatRotationText, getDefaultSelections } from './dcData.mjs'
 import s from './guide.module.css'
 
@@ -11,13 +11,25 @@ export default function RotationBuilder() {
     twoWay: getDefaultSelections('twoWay'),
     threeWay: getDefaultSelections('threeWay'),
   }))
-  const [copied, setCopied] = useState('')
+  const [copyState, setCopyState] = useState('idle')
+  const resetTimerRef = useRef(0)
 
   const split = SPLITS[splitKey]
   const currentSelections = selections[splitKey]
 
+  useEffect(() => {
+    return () => {
+      if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current)
+    }
+  }, [])
+
+  function clearCopyState() {
+    if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current)
+    setCopyState('idle')
+  }
+
   function updateExercise(slotKey, value) {
-    setCopied('')
+    clearCopyState()
     setSelections((prev) => ({
       ...prev,
       [splitKey]: {
@@ -28,7 +40,7 @@ export default function RotationBuilder() {
   }
 
   function resetDefaults() {
-    setCopied('')
+    clearCopyState()
     setSelections((prev) => ({
       ...prev,
       [splitKey]: getDefaultSelections(splitKey),
@@ -37,20 +49,22 @@ export default function RotationBuilder() {
 
   async function copySheet() {
     const text = formatRotationText(splitKey, currentSelections)
+    if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current)
     try {
       await navigator.clipboard.writeText(text)
-      setCopied('Full 3-rotation Blast sheet copied to clipboard.')
+      setCopyState('copied')
     } catch {
-      setCopied('Clipboard blocked in this browser. Select any exercises above to note your plan.')
+      setCopyState('blocked')
     }
+    resetTimerRef.current = window.setTimeout(() => setCopyState('idle'), 2600)
   }
 
   return (
     <div className={s.widget} aria-label="Interactive Doggcrapp split and rotation builder">
       <div className={s.widgetHeader}>
         <div>
-          <p className={s.widgetEyebrow}>Interactive Blast Blueprint</p>
-          <h3 className={s.widgetTitle}>Build your 3-exercise DC rotation</h3>
+          <p className={s.widgetEyebrow}>Interactive Split Builder</p>
+          <h3 className={s.widgetTitle}>Configure your 3-exercise DC rotation</h3>
         </div>
         <div className={s.segmented} role="group" aria-label="Choose split type">
           {Object.values(SPLITS).map((item) => (
@@ -61,7 +75,7 @@ export default function RotationBuilder() {
               aria-pressed={splitKey === item.id}
               onClick={() => {
                 setSplitKey(item.id)
-                setCopied('')
+                clearCopyState()
               }}
             >
               {item.name}
@@ -113,7 +127,7 @@ export default function RotationBuilder() {
         ))}
       </div>
 
-      <div className={s.workoutGrid}>
+      <div key={`${splitKey}-${rotationIndex}`} className={`${s.workoutGrid} ${s.panelEnter}`}>
         {split.workouts.map((workout) => (
           <div key={workout.key} className={s.workoutCard}>
             <div className={s.workoutCardHead}>
@@ -154,14 +168,28 @@ export default function RotationBuilder() {
 
       <div className={s.widgetFooter}>
         <div className={s.widgetActions}>
-          <button type="button" className={s.btnPrimary} onClick={copySheet}>
-            Copy complete 3-rotation sheet
+          <button
+            type="button"
+            className={copyState === 'copied' ? s.btnSuccess : s.btnPrimary}
+            onClick={copySheet}
+          >
+            {copyState === 'copied'
+              ? 'Copied 3-rotation sheet'
+              : copyState === 'blocked'
+                ? 'Clipboard blocked'
+                : 'Copy 3-rotation sheet'}
           </button>
           <button type="button" className={s.btnGhost} onClick={resetDefaults}>
-            Reset Dante defaults
+            Reset defaults
           </button>
         </div>
-        {copied && <p className={s.statusMsg} role="status">{copied}</p>}
+        <span className={s.srOnly} role="status" aria-live="polite">
+          {copyState === 'copied'
+            ? 'Full 3-rotation Blast sheet copied to clipboard.'
+            : copyState === 'blocked'
+              ? 'Clipboard access is blocked in this browser.'
+              : ''}
+        </span>
       </div>
     </div>
   )

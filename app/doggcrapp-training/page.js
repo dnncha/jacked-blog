@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import ChapterRail from './ChapterRail'
 import RotationBuilder from './RotationBuilder'
 import RestPauseLab from './RestPauseLab'
 import StretchGuide from './StretchGuide'
@@ -6,9 +7,9 @@ import NutritionCompare from './NutritionCompare'
 import s from './guide.module.css'
 
 const PAGE_URL = 'https://jacked.coach/doggcrapp-training/'
-const PAGE_TITLE = 'Doggcrapp (DC) Training: Complete Guide & Blueprint'
+const PAGE_TITLE = 'Doggcrapp (DC) Training: Complete Guide'
 const PAGE_DESCRIPTION =
-  'The definitive guide to Dante Trudel’s Doggcrapp (DC) training system: rest-pause rules, 2-way and 3-way splits, 3-exercise rotation, Widowmakers, extreme stretching, blast-and-cruise periodization, and modern sports science.'
+  'Complete guide to Dante Trudel’s Doggcrapp (DC) training system: rest-pause rules, 2-way and 3-way splits, 3-exercise rotation, Widowmakers, extreme stretching, blast-and-cruise periodization, and sports science.'
 
 const APP_STORE_HERO =
   'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=dc_guide_hero&mt=8'
@@ -266,22 +267,22 @@ export default function DoggcrappTrainingGuide() {
             <span aria-current="page">Doggcrapp (DC) Training</span>
           </nav>
 
-          <p className={s.kicker}>Complete Training Manual · Updated December 2026</p>
+          <p className={s.kicker}>Training Manual · Updated December 2026</p>
 
           <h1 className={s.heroTitle}>
             Doggcrapp (DC) Training:{' '}
-            <span className={s.heroTitleAccent}>The Complete Blueprint.</span>
+            <span className={s.heroTitleAccent}>The Complete Guide</span>
           </h1>
 
           <p className={s.heroLead}>
-            Everything you need to run Dante Trudel’s high-intensity bodybuilding system without
-            guesswork, forum folklore, or blown-out elbows. Exact split order, rest-pause rules,
-            Widowmakers, extreme stretching, Blast-and-Cruise timing, interactive planning tools,
-            and an honest audit against modern peer-reviewed sports science.
+            Dante Trudel’s high-intensity bodybuilding system laid out in full: exact 2-way and
+            3-way split order, rest-pause execution, Widowmakers, extreme stretching,
+            Blast-and-Cruise timing, interactive logbook tools, and how each rule holds up against
+            peer-reviewed research.
           </p>
 
           <div className={s.heroMeta}>
-            <span>25 min read</span>
+            <span>13 chapters</span>
             <span>4 interactive tools</span>
             <span>9 PubMed citations</span>
             <span>
@@ -334,31 +335,9 @@ export default function DoggcrappTrainingGuide() {
       </header>
 
       <div className={s.bodyWrap}>
-        <aside className={s.rail} aria-label="Guide chapters">
-          <p className={s.railTitle}>Contents</p>
-          <ol className={s.railList}>
-            {CHAPTERS.map((ch) => (
-              <li key={ch.id}>
-                <a href={`#${ch.id}`} className={s.railLink}>
-                  <span className={s.railNum}>{ch.num}</span>
-                  <span>{ch.title}</span>
-                </a>
-              </li>
-            ))}
-          </ol>
+        <ChapterRail chapters={CHAPTERS} />
 
-          <div className={s.railToolBox}>
-            <p>
-              Training right now? Use the fast gym-floor rest-pause counter to check if you beat
-              your last total.
-            </p>
-            <Link href="/doggcrapp-logbook/" className={s.railToolLink}>
-              Open DC Logbook -&gt;
-            </Link>
-          </div>
-        </aside>
-
-        <article className={s.article}>
+        <article id="dc-guide-article" className={s.article}>
           <details className={s.mobileToc}>
             <summary>Jump to a chapter (13 sections)</summary>
             <ol>
@@ -387,20 +366,19 @@ export default function DoggcrappTrainingGuide() {
               once-a-week body-part splits: 16 to 20 sets of chest every Monday, chasing pumps with
               moderate weights and rarely tracking exact loads from month to month. Trudel looked at
               the biggest lifters in real gyms and noticed a simpler pattern. The men carrying the
-              most muscle mass were almost always moving brutal weights for 8 to 15 controlled reps
+              most muscle mass were almost always moving heavy weights for 8 to 15 controlled reps
               on basic compound lifts, eating consistently, and beating their logbook year after
               year.
             </p>
             <p>
-              DC Training strips bodybuilding down to a machine for creating progressive overload at
-              higher frequency while keeping joint and nervous-system fatigue contained. Every
-              detail of the program serves six linked pillars:
+              DC Training trims bodybuilding down to progressive overload at higher frequency while
+              keeping joint and recovery fatigue manageable. The system rests on six rules:
             </p>
             <ul>
               <li>
-                <strong>Relentless progressive overload:</strong> Every working set is recorded in
-                a logbook. When an exercise returns in your rotation roughly two weeks later, you
-                add weight or add reps with identical technique.
+                <strong>Strict progressive overload:</strong> Every working set is recorded in a
+                logbook. When an exercise returns in your rotation roughly two weeks later, you add
+                weight or add reps with identical technique.
               </li>
               <li>
                 <strong>One all-out working set per muscle group:</strong> After thorough low-rep
@@ -430,12 +408,13 @@ export default function DoggcrappTrainingGuide() {
               </li>
             </ul>
             <div className={s.callout}>
-              <p className={s.calloutLabel}>Core Mental Model</p>
+              <p className={s.calloutLabel}>How the pieces fit</p>
               <p>
-                DC Training works as a tightly coupled system where every rule balances the others.
-                Pasting rest-pause sets onto a 16-set chest day breaks the recovery math inside
-                three weeks. The low volume makes the frequency possible; the rotation makes the
-                progression possible; the Cruise makes the Blast sustainable.
+                DC Training works as a coupled system where each rule offsets another. Pasting
+                rest-pause sets onto a 16-set chest day breaks the recovery math inside three weeks.
+                Low volume lets you train each muscle every 4 to 5 days, rotating three lifts keeps
+                joints healthy while loads climb, and scheduled Cruises clear accumulated fatigue
+                before something tears.
               </p>
             </div>
 
@@ -542,10 +521,9 @@ export default function DoggcrappTrainingGuide() {
 
             <h3>Natural Lifters vs. Enhanced Bodybuilders</h3>
             <p>
-              DC Training was forged in competitive bodybuilding circles where many athletes used
-              performance-enhancing drugs. Pretending otherwise wastes the reader’s time. That said,
-              natural lifters have run DC productively for two decades by adjusting three dials
-              without breaking the underlying architecture:
+              DC Training started in competitive bodybuilding circles where many athletes used
+              performance-enhancing drugs. Drug-free lifters have still run DC productively for
+              twenty years by making three practical adjustments:
             </p>
             <ol>
               <li>
@@ -588,20 +566,19 @@ export default function DoggcrappTrainingGuide() {
               </li>
             </ul>
             <p>
-              Pay close attention to the <strong>internal exercise order</strong> inside Workout A
-              and Workout B. Dante did not throw muscle groups into a hat. Every slot sits in a
-              deliberate sequence to protect output on the hardest lifts of the day:
+              The <strong>internal exercise order</strong> inside Workout A and Workout B protects
+              performance on the heaviest lifts of the day:
             </p>
             <ul>
               <li>
-                <strong>Workout A (Chest -&gt; Shoulders -&gt; Triceps -&gt; Back Width -&gt; Back Thickness):</strong>{' '}
+                <strong>Workout A (Chest → Shoulders → Triceps → Back Width → Back Thickness):</strong>{' '}
                 Pressing runs first while shoulder stabilizers are fresh. Vertical pulling (Back
                 Width) precedes rows and deadlifts (Back Thickness) because heavy spinal loading and
                 grip fatigue at the end of a deadlift set would ruin your weighted pull-ups or rack
                 chins.
               </li>
               <li>
-                <strong>Workout B (Biceps -&gt; Forearms -&gt; Calves -&gt; Hamstrings -&gt; Quads):</strong>{' '}
+                <strong>Workout B (Biceps → Forearms → Calves → Hamstrings → Quads):</strong>{' '}
                 Newcomers constantly ask why biceps come before squats. The answer takes one workout
                 to learn: after a heavy quad straight set and a 20-rep breathing Widowmaker, your
                 legs are shaking, your heart rate is pinned, and your systemic drive is empty. If
@@ -652,9 +629,9 @@ export default function DoggcrappTrainingGuide() {
 
             <h3>The Exact Progression and Exercise-Swap Rules</h3>
             <p>
-              Your logbook is the only scoreboard that matters. Every time A1, B1, A2, B2, A3, or B3
-              returns on the calendar, open the prior entry and look at two numbers: working weight
-              and total reps (for rest-pause, the sum of all three mini-sets).
+              Every time A1, B1, A2, B2, A3, or B3 comes back around on the calendar, open the prior
+              entry and check two numbers: working weight and total reps (for rest-pause, the sum of
+              all three mini-sets).
             </p>
             <ol className={s.stepSequence}>
               <li className={s.stepItem}>
@@ -696,11 +673,10 @@ export default function DoggcrappTrainingGuide() {
                 <div>
                   <h4>Miss twice in a row? Rotate the lift out</h4>
                   <p>
-                    This is Dante’s signature anti-plateau rule: <strong>beat the logbook or lose
-                    the lift</strong>. If an exercise fails to progress across two consecutive
-                    rotations (roughly four weeks), remove it from that slot and substitute a fresh
-                    movement. You immediately restart progression instead of grinding your gears
-                    against a stalled groove.
+                    Dante’s plateau rule is blunt: <strong>beat the logbook or lose the lift</strong>.
+                    If an exercise fails to progress across two consecutive rotations (roughly four
+                    weeks), remove it from that slot and substitute a fresh movement. You restart
+                    progression right away instead of grinding against a stalled groove.
                   </p>
                 </div>
               </li>
@@ -765,9 +741,9 @@ export default function DoggcrappTrainingGuide() {
             <p className={s.chapterNum}>Chapter 05</p>
             <h2>Rest-Pause Mechanics, Straight Sets, Calves &amp; the Widowmaker</h2>
             <p>
-              DC Training does not apply rest-pause blindly to every muscle group. Knowing which
-              slots use rest-pause, which use straight sets, how calves are paced, and how quads are
-              paired with a Widowmaker separates authentic DC from generic internet summaries.
+              Rest-pause only applies to stable upper-body lifts and leg curls. Back thickness,
+              forearms, calves, and quads each use their own set structure to protect the spine and
+              keep output high.
             </p>
 
             <h3>1. How to Warm Up Without Stealing From the Working Set</h3>
@@ -868,9 +844,8 @@ export default function DoggcrappTrainingGuide() {
 
             <h3>5. Quads: Heavy Straight Set + The 20-Rep Widowmaker</h3>
             <p>
-              Rest-pausing a heavy barbell squat is asking to get stapled under the pins. Instead,
-              quads follow a two-part protocol that has built some of the thickest legs in
-              bodybuilding:
+              Rest-pausing a heavy barbell squat is unsafe once trunk stabilizers fatigue. Quads use
+              two separate working sets instead:
             </p>
             <ol>
               <li>
@@ -956,15 +931,13 @@ export default function DoggcrappTrainingGuide() {
             </p>
             <p>
               In the original IntenseMuscle posts, Dante described extreme stretching as a way to
-              stretch the muscle fascia and trigger hyperplasia or expanded growth room. Modern
-              exercise physiology gives us a cleaner explanation: connective tissue fascia does not
-              permanently balloon open from a 60-second dumbbell fly hold, yet heavy static tension
-              at long muscle lengths still provides a distinct lengthened-position mechanical signal,
-              improves active end-range mobility, and helps you own deeper ranges of motion on your
-              primary lifts.
+              expand muscle fascia. Human physiology points to a different mechanism: connective
+              tissue fascia does not permanently open up from a 60-second dumbbell fly hold, yet
+              heavy static tension at long muscle lengths still builds end-range mobility and helps
+              you control deeper positions on your primary lifts.
             </p>
             <p>
-              The golden safety rule is simple: <strong>stretch the muscle belly, never the joint
+              Keep one strict safety boundary: <strong>stretch the muscle belly, never the joint
               capsule or tendon insertion</strong>. A deep, shaking burn across the middle of the
               pec, lat, or quad is productive. A sharp pinch in the front of the shoulder, elbow
               crease, or kneecap is a stop sign. Drop the weight or adjust angle immediately.
@@ -1021,7 +994,7 @@ export default function DoggcrappTrainingGuide() {
               </div>
             </div>
 
-            <h3>Five Signals Your Blast Is Over (Start the Cruise Early)</h3>
+            <h3>Five Signs to Start the Cruise Early</h3>
             <p>
               Do not wait for a torn pec or tendonitis to declare a Cruise. End the Blast early if
               two or more of these markers show up in the same week:
@@ -1073,37 +1046,36 @@ export default function DoggcrappTrainingGuide() {
               </li>
             </ul>
 
-            <h3>What Holds Up Under Modern Sports Nutrition?</h3>
+            <h3>What Holds Up Under Current Sports Nutrition Research?</h3>
             <p>
-              Separating timeless principles from 2003 bodybuilding folklore makes DC far easier to
-              live with and sustain:
+              Looking at those four rules alongside human trial data makes DC easier to follow
+              without guesswork:
             </p>
             <ul>
               <li>
-                <strong>Protein:</strong> A landmark meta-analysis by{' '}
+                <strong>Protein:</strong> A 2018 meta-analysis of 49 randomized trials by{' '}
                 <a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener noreferrer">
                   Morton et al. (2018)
                 </a>{' '}
-                across 49 randomized trials found that protein-driven gains in fat-free mass
-                plateaued at roughly <strong>1.6 g/kg/day</strong>, with an upper 95% confidence
-                interval around <strong>2.2 g/kg/day</strong> (~0.73 to 1.0 g/lb). Eating 1.5 to 2.0
-                g/lb will not hurt healthy kidneys, yet for natural lifters it mainly displaces
-                carbohydrates that fuel hard rest-pause sets and 20-rep Widowmakers. Hitting 1.8 to
-                2.2 g/kg (0.8 to 1.0 g/lb) daily captures essentially all hypertrophy benefit while
-                leaving generous room for carbs around training.
+                found that protein-driven gains in fat-free mass plateaued around{' '}
+                <strong>1.6 g/kg/day</strong>, with an upper 95% confidence interval near{' '}
+                <strong>2.2 g/kg/day</strong> (~0.73 to 1.0 g/lb). Eating 1.5 to 2.0 g/lb will not
+                hurt healthy kidneys, yet for drug-free lifters it mainly crowds out carbohydrates
+                that fuel hard rest-pause sets and 20-rep Widowmakers. Hitting 1.8 to 2.2 g/kg (0.8
+                to 1.0 g/lb) daily covers hypertrophy needs while leaving room for carbs around
+                training.
               </li>
               <li>
                 <strong>Carb cutoffs:</strong> There is no metabolic cliff at 6:00 PM where
-                carbohydrates magically turn into body fat. Carb cutoffs worked in practice because
-                they prevented late-night mindless snacking and kept total calories disciplined. If
-                you train in the evening, eat carbohydrates after your session so glycogen refills
+                carbohydrates automatically turn into body fat. Carb cutoffs worked in practice
+                because they prevented late-night snacking and kept daily calories steady. If you
+                train in the evening, eat carbohydrates after your session so glycogen refills
                 before your next workout.
               </li>
               <li>
-                <strong>Low-intensity cardio:</strong> This piece aged brilliantly. Walking 30 to 40
-                minutes three or four times a week improves recovery between rest-pause mini-sets,
-                keeps resting heart rate down, and burns enough daily energy to keep a Blast lean
-                without interfering with lower-body strength.
+                <strong>Low-intensity cardio:</strong> Walking 30 to 40 minutes three or four times
+                a week improves recovery between rest-pause mini-sets, keeps resting heart rate down,
+                and burns steady energy during a Blast without interfering with lower-body strength.
               </li>
             </ul>
 
@@ -1114,11 +1086,9 @@ export default function DoggcrappTrainingGuide() {
             <p className={s.chapterNum}>Chapter 10</p>
             <h2>What Modern Sports Science Says About Doggcrapp Training</h2>
             <p>
-              Twenty years after Dante Trudel posted his blueprint on bodybuilding forums, exercise
-              scientists have directly tested almost every mechanism inside DC Training. The
-              verdict is remarkably clear: DC works because it accidentally nailed several core
-              drivers of hypertrophy, while a few of its older mechanistic explanations have been
-              updated by data.
+              Twenty years after Dante Trudel posted DC on bodybuilding forums, exercise scientists
+              have tested most of its training variables directly. The data support the core
+              structure while updating several of its original mechanistic claims.
             </p>
 
             <h3>1. Rest-Pause Sets vs. Traditional Straight Sets</h3>
@@ -1146,15 +1116,15 @@ export default function DoggcrappTrainingGuide() {
 
             <h3>2. Proximity to Failure (RIR 0)</h3>
             <p>
-              A comprehensive 2024 dose-response meta-regression by{' '}
+              A 2024 dose-response meta-regression by{' '}
               <a href="https://pubmed.ncbi.nlm.nih.gov/38970765/" target="_blank" rel="noopener noreferrer">
                 Robinson et al. (2024)
               </a>{' '}
               examined how Reps in Reserve (RIR) influence hypertrophy and strength. Muscle growth
               increased steadily as sets approached momentary failure (0 RIR), whereas strength gains
-              showed a much flatter relationship with failure. That directly validates why DC pushes
-              isolation and machine rest-pause sets to concentric failure while keeping high-skill
-              spinal lifts like deadlifts and heavy squats as controlled straight sets.
+              showed a flatter relationship with failure. That aligns with pushing isolation and
+              machine rest-pause sets to concentric failure while keeping high-skill spinal lifts
+              like deadlifts and heavy squats as controlled straight sets.
             </p>
 
             <h3>3. Low Volume, Diminishing Returns, and Frequency</h3>
@@ -1166,14 +1136,14 @@ export default function DoggcrappTrainingGuide() {
               </a>{' '}
               adds nuance to both sides. Weekly volume shows a positive dose-response relationship
               with hypertrophy, yet the curve bends sharply with diminishing returns: the earliest
-              hard sets per week produce by far the largest share of muscle growth. Moreover, a single
-              DC rest-pause set taken to failure across three mini-sets delivers roughly two to three
+              hard sets per week produce the largest share of muscle growth. Moreover, a single DC
+              rest-pause set taken to failure across three mini-sets delivers roughly two to three
               straight sets worth of high-tension, near-failure reps. Across 1.5 sessions per week
-              (plus indirect pressing/pulling overlap), each muscle accumulates a surprisingly
-              potent weekly dose of stimulating reps. Where Pelland et al. matter practically: if an
-              advanced natural lifter has one stubborn lagging muscle (such as side delts or biceps)
-              after two full Blasts, adding one targeted straight set or an extra rotation slot on
-              that specific muscle is reasonable once recovery is proven.
+              (plus indirect pressing and pulling overlap), each muscle accumulates a solid weekly
+              dose of stimulating reps. Where Pelland et al. matter practically: if an advanced
+              natural lifter has one lagging muscle (such as side delts or biceps) after two full
+              Blasts, adding one targeted straight set on that muscle is reasonable once recovery is
+              proven.
             </p>
 
             <h3>4. Extreme Stretching &amp; Lengthened-Position Tension</h3>
@@ -1209,13 +1179,13 @@ export default function DoggcrappTrainingGuide() {
             </p>
 
             <div className={s.calloutDark}>
-              <p className={s.calloutLabel}>Science Verdict in One Paragraph</p>
+              <p className={s.calloutLabel}>Summary of the evidence</p>
               <p>
-                Doggcrapp Training succeeds because it forces three evidence-backed behaviors that
-                most lifters skip: <strong>verified progressive overload</strong> (via the
+                Doggcrapp Training works because it enforces three evidence-backed habits that many
+                programs leave optional: <strong>verified progressive overload</strong> (via the
                 logbook), <strong>genuine proximity to failure</strong> (via rest-pause and
                 Widowmakers), and <strong>multi-times-per-week muscle frequency</strong> without
-                junk volume. Its biggest weakness is zero margin for sloppy form or skipped deloads.
+                junk volume. Its tradeoff is zero margin for sloppy form or skipped deloads.
               </p>
             </div>
           </section>
@@ -1232,8 +1202,8 @@ export default function DoggcrappTrainingGuide() {
               <li>
                 <strong>Adding &ldquo;just a couple extra exercises&rdquo; (volume creep):</strong>{' '}
                 Tacking on 3 sets of cable flyes, 4 sets of lateral raises, and extra curls turns a
-                focused 50-minute Blast into an unrecoverable fatigue sink. Run the system as written
-                for one full Blast before modifying anything.
+                focused 50-minute session into more fatigue than a 3x/week rotation can clear. Run
+                the system as written for one full Blast before modifying anything.
               </li>
               <li>
                 <strong>Faking logbook progress with worse technique:</strong> Turning a controlled
@@ -1246,9 +1216,9 @@ export default function DoggcrappTrainingGuide() {
                 rest-pause set into three broken straight sets and breaks logbook comparability.
               </li>
               <li>
-                <strong>Rest-pausing squats, deadlifts, or heavy barbell rows:</strong> Keep spinal
-                compression lifts strictly as straight sets (or heavy set + 20-rep Widowmaker for
-                quads). Your lumbar spine will thank you in week 7.
+                <strong>Rest-pausing squats, deadlifts, or heavy barbell rows:</strong> Keep heavy
+                spinal-loading lifts strictly as straight sets (or heavy set plus 20-rep Widowmaker
+                for quads) so lumbar fatigue stays manageable across the Blast.
               </li>
               <li>
                 <strong>Choosing bad exercises for rest-pause:</strong> Free-weight barbell bench
@@ -1327,7 +1297,7 @@ export default function DoggcrappTrainingGuide() {
             <ol className={s.refList}>
               {REFERENCES.map((ref) => (
                 <li key={ref.pmid} className={s.refItem}>
-                  <p style={{ margin: '0 0 6px', fontSize: '0.93rem', lineHeight: 1.55 }}>
+                  <p className={s.refCitation}>
                     <strong>{ref.citation}</strong>{' '}
                     <a
                       href={`https://pubmed.ncbi.nlm.nih.gov/${ref.pmid}/`}
@@ -1337,9 +1307,7 @@ export default function DoggcrappTrainingGuide() {
                       PubMed PMID {ref.pmid}
                     </a>
                   </p>
-                  <p style={{ margin: 0, fontSize: '0.88rem', color: '#4b5260', lineHeight: 1.5 }}>
-                    {ref.takeaway}
-                  </p>
+                  <p className={s.refTakeaway}>{ref.takeaway}</p>
                 </li>
               ))}
             </ol>

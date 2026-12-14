@@ -15,8 +15,8 @@ export default function NutritionCompare() {
     <div className={s.widget} aria-label="Doggcrapp nutrition versus modern evidence calculator">
       <div className={s.widgetHeader}>
         <div>
-          <p className={s.widgetEyebrow}>Classic DC vs. Evidence-Based Targets</p>
-          <h3 className={s.widgetTitle}>Compare Dante’s classic numbers with modern protein research</h3>
+          <p className={s.widgetEyebrow}>Classic DC vs. Current Research</p>
+          <h3 className={s.widgetTitle}>Compare Dante’s classic numbers with evidence-based targets</h3>
         </div>
         <div className={s.segmented} role="group" aria-label="Training phase">
           <button
@@ -45,6 +45,7 @@ export default function NutritionCompare() {
             className={s.input}
             inputMode="decimal"
             value={bodyweight}
+            onFocus={(e) => e.target.select()}
             onChange={(e) => setBodyweight(e.target.value)}
             placeholder={unit === 'lb' ? '190' : '86'}
           />
@@ -80,22 +81,22 @@ export default function NutritionCompare() {
           <div className={s.nutriCard}>
             <span className={s.metaLabel}>Classic DC Lore (1.5-2.0 g/lb)</span>
             <strong className={s.nutriBig}>{plan.classicProteinLow}-{plan.classicProteinHigh} g/day</strong>
-            <p>Originally written for enhanced competitive bodybuilders pushing massive surpluses. Safe for healthy kidneys, though expensive and unnecessary for most natural lifters.</p>
+            <p>Written originally for enhanced competitive bodybuilders in heavy surpluses. Safe for healthy kidneys, yet expensive and unnecessary for most drug-free lifters.</p>
           </div>
           <div className={s.nutriCardAccent}>
-            <span className={s.metaLabel}>Modern Evidence Range (1.6-2.2 g/kg)</span>
+            <span className={s.metaLabel}>Evidence Range (1.6-2.2 g/kg)</span>
             <strong className={s.nutriBig}>{plan.evidenceProteinLow}-{plan.evidenceProteinHigh} g/day</strong>
             <p>Covers the upper confidence boundary of Morton et al. (2018) for resistance-trained adults while leaving room for carbohydrates to fuel rest-pause and Widowmaker output.</p>
           </div>
           <div className={s.nutriCard}>
             <span className={s.metaLabel}>{plan.targetKcal.label}</span>
             <strong className={s.nutriBig}>{plan.targetKcal.low.toLocaleString()}-{plan.targetKcal.high.toLocaleString()} kcal</strong>
-            <p>Rough starting estimate for a {plan.bwLb} lb ({plan.bwKg} kg) lifter. Adjust weekly based on 14-day scale trend and logbook performance.</p>
+            <p>Starting estimate for a {plan.bwLb} lb ({plan.bwKg} kg) lifter. Adjust weekly from your 14-day scale trend and logbook performance.</p>
           </div>
           <div className={s.nutriCard}>
             <span className={s.metaLabel}>DC Cardio Baseline</span>
             <strong className={s.nutriBig}>{plan.cardioSessions}</strong>
-            <p>Low-impact walking or incline treadmill work to keep resting heart rate low, appetite steady, and work capacity high between rest-pause mini-sets.</p>
+            <p>Low-impact walking or incline treadmill work to keep resting heart rate low, appetite steady, and recovery crisp between rest-pause mini-sets.</p>
           </div>
         </div>
       ) : (

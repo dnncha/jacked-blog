@@ -105,18 +105,24 @@ test('extreme stretches cover all 8 body parts with safety guidance', () => {
   }
 })
 
-test('guide source meets anti-slop, brand, SEO, and accessibility contracts', async () => {
-  const files = ['page.js', 'dcData.mjs', 'RotationBuilder.js', 'RestPauseLab.js', 'StretchGuide.js', 'NutritionCompare.js']
+test('guide source meets anti-slop, brand, SEO, and design-engineering contracts', async () => {
+  const files = ['page.js', 'dcData.mjs', 'ChapterRail.js', 'RotationBuilder.js', 'RestPauseLab.js', 'StretchGuide.js', 'NutritionCompare.js']
+  const bannedCopy = [/\bdelve\b/i, /\bunlock\b/i, /\bgame-changer\b/i, /\btestament\b/i, /\btapestry\b/i, /\btimeless\b/i, /\blandmark\b/i, /\bremarkably\b/i, /\bthat said\b/i, /\bpillars\b/i]
   for (const name of files) {
     const content = await readFile(new URL(`./${name}`, import.meta.url), 'utf8')
     assert.ok(!content.includes('—'), `${name} must not contain em dashes`)
     assert.ok(!content.includes('–'), `${name} must not contain en dashes`)
+    assert.ok(!content.includes('-&gt;'), `${name} must not render ASCII arrows`)
     const withoutDomain = content.replace(/jacked\.coach/gi, '')
     assert.ok(!/\bjacked\b/i.test(withoutDomain), `${name} must not expose stale Jacked brand text`)
+    for (const pattern of bannedCopy) {
+      assert.ok(!pattern.test(content), `${name} must not contain slop phrase ${pattern}`)
+    }
   }
 
   const page = await readFile(new URL('./page.js', import.meta.url), 'utf8')
   assert.ok(!/<main\b/i.test(page), 'page must not render a nested main element')
+  assert.ok(!/style=\{\{/.test(page), 'page must use stylesheet classes rather than inline style props')
   assert.ok(!page.includes("'@type': 'FAQPage'"), 'page must not emit FAQPage schema')
   assert.ok(!page.includes("'@type': 'HowTo'"), 'page must not emit HowTo schema')
   assert.ok(page.includes("'@type': 'Article'"), 'page must emit Article structured data')
@@ -127,4 +133,12 @@ test('guide source meets anti-slop, brand, SEO, and accessibility contracts', as
 
   const css = await readFile(new URL('./guide.module.css', import.meta.url), 'utf8')
   assert.ok(!/outline:\s*none/i.test(css), 'stylesheet must not remove focus outlines')
+  assert.ok(!/transition:\s*all\b/i.test(css), 'stylesheet must transition specific properties only')
+  assert.ok(css.includes('@media (hover: hover) and (pointer: fine)'), 'hover states must be gated behind fine pointer media query')
+  assert.ok(css.includes('@media (prefers-reduced-motion: reduce)'), 'stylesheet must respect reduced motion')
+  assert.ok(css.includes('transform: scale(0.97)'), 'interactive controls must have tactile press scale')
+  assert.ok(css.includes('font-variant-numeric: tabular-nums'), 'numeric outputs must lock width with tabular-nums')
+
+  const outsideHoverGuard = css.split('@media (hover: hover) and (pointer: fine)')[0]
+  assert.ok(!/:hover\b/.test(outsideHoverGuard), 'all :hover rules must live inside the hover media query')
 })

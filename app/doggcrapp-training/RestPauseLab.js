@@ -12,6 +12,7 @@ export default function RestPauseLab() {
   const [lastTotal, setLastTotal] = useState('13')
   const [parts, setParts] = useState(['9', '4', '2'])
   const [misses, setMisses] = useState('1')
+  const [activeScenario, setActiveScenario] = useState('ceiling')
 
   const preset = REP_PRESETS.find((item) => item.id === presetId) || REP_PRESETS[0]
   const outcome = evaluateLogbook({
@@ -25,6 +26,7 @@ export default function RestPauseLab() {
   })
 
   function loadScenario(scenario) {
+    setActiveScenario(scenario)
     if (scenario === 'ceiling') {
       setPresetId('rp-11-15')
       setUnit('lb')
@@ -49,11 +51,19 @@ export default function RestPauseLab() {
     }
   }
 
+  function clearInputs() {
+    setActiveScenario('')
+    setLastWeight('')
+    setLastTotal('')
+    setParts(['', '', ''])
+    setMisses('1')
+  }
+
   return (
     <div className={s.widget} aria-label="Interactive Doggcrapp rest-pause progression calculator">
       <div className={s.widgetHeader}>
         <div>
-          <p className={s.widgetEyebrow}>Interactive Logbook Decision Engine</p>
+          <p className={s.widgetEyebrow}>Rest-Pause Decision Engine</p>
           <h3 className={s.widgetTitle}>Score your rest-pause set and get next rotation’s rule</h3>
         </div>
         <div className={s.segmented} role="group" aria-label="Weight unit">
@@ -63,7 +73,10 @@ export default function RestPauseLab() {
               type="button"
               className={unit === u ? s.segBtnActive : s.segBtn}
               aria-pressed={unit === u}
-              onClick={() => setUnit(u)}
+              onClick={() => {
+                setUnit(u)
+                setActiveScenario('')
+              }}
             >
               {u.toUpperCase()}
             </button>
@@ -72,10 +85,36 @@ export default function RestPauseLab() {
       </div>
 
       <div className={s.scenarioRow}>
-        <span className={s.scenarioLabel}>Quick examples:</span>
-        <button type="button" className={s.chipBtn} onClick={() => loadScenario('ceiling')}>Hit ceiling (9+4+2)</button>
-        <button type="button" className={s.chipBtn} onClick={() => loadScenario('beat')}>Beat logbook (8+4+2)</button>
-        <button type="button" className={s.chipBtn} onClick={() => loadScenario('swap')}>2nd miss (swap lift)</button>
+        <span className={s.scenarioLabel}>Examples:</span>
+        <button
+          type="button"
+          className={activeScenario === 'ceiling' ? s.chipBtnActive : s.chipBtn}
+          aria-pressed={activeScenario === 'ceiling'}
+          onClick={() => loadScenario('ceiling')}
+        >
+          Hit ceiling (9+4+2)
+        </button>
+        <button
+          type="button"
+          className={activeScenario === 'beat' ? s.chipBtnActive : s.chipBtn}
+          aria-pressed={activeScenario === 'beat'}
+          onClick={() => loadScenario('beat')}
+        >
+          Beat logbook (8+4+2)
+        </button>
+        <button
+          type="button"
+          className={activeScenario === 'swap' ? s.chipBtnActive : s.chipBtn}
+          aria-pressed={activeScenario === 'swap'}
+          onClick={() => loadScenario('swap')}
+        >
+          2nd miss (swap lift)
+        </button>
+        {(parts.some(Boolean) || lastWeight || lastTotal) && (
+          <button type="button" className={s.chipBtn} onClick={clearInputs}>
+            Clear
+          </button>
+        )}
       </div>
 
       <div className={s.labGrid}>
@@ -84,7 +123,10 @@ export default function RestPauseLab() {
           <select
             className={s.slotSelect}
             value={presetId}
-            onChange={(e) => setPresetId(e.target.value)}
+            onChange={(e) => {
+              setPresetId(e.target.value)
+              setActiveScenario('')
+            }}
           >
             {REP_PRESETS.map((item) => (
               <option key={item.id} value={item.id}>{item.label}</option>
@@ -99,7 +141,11 @@ export default function RestPauseLab() {
             inputMode="decimal"
             value={lastWeight}
             placeholder="e.g. 225"
-            onChange={(e) => setLastWeight(e.target.value)}
+            onFocus={(e) => e.target.select()}
+            onChange={(e) => {
+              setLastWeight(e.target.value)
+              setActiveScenario('')
+            }}
           />
         </label>
 
@@ -111,7 +157,11 @@ export default function RestPauseLab() {
             maxLength={3}
             value={lastTotal}
             placeholder="e.g. 13"
-            onChange={(e) => setLastTotal(e.target.value)}
+            onFocus={(e) => e.target.select()}
+            onChange={(e) => {
+              setLastTotal(e.target.value)
+              setActiveScenario('')
+            }}
           />
         </label>
 
@@ -120,7 +170,10 @@ export default function RestPauseLab() {
           <select
             className={s.slotSelect}
             value={misses}
-            onChange={(e) => setMisses(e.target.value)}
+            onChange={(e) => {
+              setMisses(e.target.value)
+              setActiveScenario('')
+            }}
           >
             <option value="1">1st time short</option>
             <option value="2">2nd rotation short in a row</option>
@@ -138,9 +191,13 @@ export default function RestPauseLab() {
               maxLength={2}
               placeholder="-"
               value={parts[idx]}
-              onChange={(e) => setParts(parts.map((val, j) => (j === idx ? e.target.value : val)))}
+              onFocus={(e) => e.target.select()}
+              onChange={(e) => {
+                setActiveScenario('')
+                setParts(parts.map((val, j) => (j === idx ? e.target.value : val)))
+              }}
             />
-            <small>{idx === 0 ? 'To concentric failure' : 'After 10-15 deep breaths'}</small>
+            <small>{idx === 0 ? 'To failure' : 'After 10-15 breaths'}</small>
           </label>
         ))}
       </div>
@@ -156,6 +213,7 @@ export default function RestPauseLab() {
                 : s.verdictNeutral
         }`}
         role="status"
+        aria-live="polite"
       >
         {outcome.status === 'empty' && (
           <p className={s.verdictLead}>Enter your three rest-pause mini-sets above to compute total reps and next-session progression.</p>
@@ -169,7 +227,7 @@ export default function RestPauseLab() {
               <div className={s.verdictScore}>
                 <span className={s.verdictTotal}>{outcome.total} RP</span>
                 {outcome.delta !== null && (
-                  <span className={s.verdictDelta}>
+                  <span className={outcome.delta < 0 ? s.verdictDeltaNeg : s.verdictDelta}>
                     {outcome.delta > 0 ? `+${outcome.delta}` : outcome.delta === 0 ? '0' : outcome.delta} vs last
                   </span>
                 )}
@@ -184,8 +242,8 @@ export default function RestPauseLab() {
 
       <div className={s.widgetFooter}>
         <p className={s.widgetFootNote}>
-          Want the fast gym-floor counter without the full guide? Open the standalone{' '}
-          <Link href="/doggcrapp-logbook/" className={s.widgetLink}>Doggcrapp Rest-Pause Calculator</Link>.
+          Want the minimal gym-floor counter by itself? Open the standalone{' '}
+          <Link href="/doggcrapp-logbook/" className={s.widgetLink}>Doggcrapp Rest-Pause Calculator →</Link>
         </p>
       </div>
     </div>

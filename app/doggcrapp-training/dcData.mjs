@@ -494,7 +494,7 @@ export function evaluateLogbook({
       hitCeiling: true,
       tone: 'advance',
       nextWeight,
-      verdict: nextWeight ? `Add weight next rotation -> ${nextWeight} ${unit}` : 'Add weight next rotation',
+      verdict: nextWeight ? `Add weight next rotation: ${nextWeight} ${unit}` : 'Add weight next rotation',
       action: delta !== null
         ? `Beat your previous total by +${delta} rep${delta === 1 ? '' : 's'} and crossed the ${repMax}-rep ceiling.`
         : `Crossed the ${repMax}-rep ceiling for a ${repMin}-${repMax} RP slot.`,
