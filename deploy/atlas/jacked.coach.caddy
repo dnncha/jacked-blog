@@ -1,6 +1,3 @@
-# Atlas origin for the Surpass static site (jacked.coach).
-# Releases: /opt/jacked/releases/<stamp>-<sha>; live = /opt/jacked/current symlink.
-# Do not add blocks for Tankful, Bronora, StatementCSV, or Super Time.
 http://www.jacked.coach {
 	redir https://jacked.coach{uri} 301
 }
@@ -37,7 +34,6 @@ jacked.coach {
 	@html path / *.html */
 	header @html Cache-Control "public, max-age=300, must-revalidate"
 
-	# Legacy slug redirects (1-hop 301s)
 	@legacy0 path /blog/creatine-loading-phase-necessary /blog/creatine-loading-phase-necessary/
 	redir @legacy0 /blog/creatine-loading-phase-necessary-research/ 301
 	@legacy1 path /blog/muscle-memory-hypertrophy-detraining-science /blog/muscle-memory-hypertrophy-detraining-science/
@@ -256,10 +252,13 @@ jacked.coach {
 	redir @pruned103 /workout-tracker/ 301
 	@pruned104 path /blog/zinc-muscle-building-testosterone-science /blog/zinc-muscle-building-testosterone-science/
 	redir @pruned104 /blog/best-supplements-strength-athletes/ 301
+	@missingSupplements path /blog/beta-ecdysterone-strength-athletes /blog/beta-ecdysterone-strength-athletes/ /blog/vitamin-d-strength-athletes /blog/vitamin-d-strength-athletes/ /blog/vitamin-e-strength-athletes /blog/vitamin-e-strength-athletes/
+	redir @missingSupplements /blog/best-supplements-strength-athletes/ 301
+	@missingCreatine path /blog/creatine-for-strength-athletes /blog/creatine-for-strength-athletes/
+	redir @missingCreatine /blog/creatine-monohydrate-science-2026/ 301
 	@legacy_feed path /api/feed /api/feed/
 	redir @legacy_feed /feed.xml 301
 
-	# Static export serves HTML at trailing-slash directories. Leave files and Next assets alone.
 	@noslash {
 		not path */
 		not path /_next/*
