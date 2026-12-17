@@ -77,6 +77,22 @@ const absoluteFiles = await walk(exportDirectory).catch((error) => {
 })
 const files = new Set(absoluteFiles.map(relativePath))
 const failures = []
+const sitemap = await readFile(path.join(exportDirectory, 'sitemap.xml'), 'utf8')
+const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
+if (!urls.length || new Set(urls).size !== urls.length) failures.push('Expected a nonempty sitemap with unique URLs')
+for (const url of urls) {
+  const { origin, pathname } = new URL(url)
+  const file = pathname.slice(1) + 'index.html'
+  if (origin !== 'https://jacked.coach' || !files.has(file)) {
+    failures.push(`${url}: missing local sitemap destination`)
+    continue
+  }
+  const html = await readFile(path.join(exportDirectory, file), 'utf8')
+  if (!html.includes(`rel="canonical" href="${url}"`) || /<meta name="(?:robots|googlebot)" content="[^"]*noindex/i.test(html)) {
+    failures.push(`${url}: sitemap entry must be self-canonical and indexable`)
+  }
+}
+
 const assetReferences = new Set()
 const htmlFiles = absoluteFiles.filter((file) => file.endsWith('.html'))
 const textFiles = absoluteFiles.filter((file) => file.endsWith('.txt'))
@@ -86,8 +102,6 @@ for (const absolutePath of [...htmlFiles, ...textFiles]) {
   const content = await readFile(absolutePath, 'utf8')
 
   for (const rawReference of nextAssetReferences(content)) {
-    // React Flight JSON escapes the quote after a URL as `\\"`; that escape
-    // is part of the payload, not part of the asset path.
     const reference = rawReference.replace(/\\+$/, '')
     assetReferences.add(reference)
     const assetPath = reference.split(/[?#]/, 1)[0].slice(1)

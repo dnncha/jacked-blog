@@ -75,6 +75,7 @@ export default function ImportHevyPage() {
     ]}
     sourcesNote="Hevy’s public help center returned HTTP 403 on 5 October 2026, so the export steps follow the Settings path already documented for Surpass’s Hevy import."
     related={[
+      ['/training-audit/', 'Analyse your last 12 weeks of workouts for free'],
       ['/hevy-alternative', 'Hevy alternative'],
       ['/import-strong', 'Import Strong workouts'],
       ['/import-workout-history', 'Import workout history'],

@@ -200,7 +200,8 @@ async function parseContent(content, inlineCta = '') {
     return `<img src="https://mermaid.ink/img/${encoded}" alt="Training concept diagram for this article" class="mermaid-diagram" loading="lazy" />`
   })
 
-  return addHeadingIds(String(await remark().use(remarkHtml, { sanitize: false }).process(withDiagrams)))
+  const html = String(await remark().use(remarkHtml, { sanitize: false }).process(withDiagrams))
+  return addHeadingIds(html.replace(/href="\/blog\/([a-z0-9-]+)\/?(?=["?#])/g, (_, slug) => `href="/blog/${canonicalBlogSlug(slug)}/`))
 }
 
 function getPost(slug) {

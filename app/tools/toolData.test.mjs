@@ -5,6 +5,7 @@ import {
   APP_STORE_PROVIDER_TOKEN,
   appStoreUrl,
   exerciseSpecificTools,
+  isIndexableTool,
   toolMap,
   tools,
 } from './toolData.mjs'
@@ -53,6 +54,10 @@ for (const slug of strengthLevelSlugs) {
   assert.ok(tool.related.includes('strength-level-calculator'))
   assert.ok(tool.related.some((relatedSlug) => relatedSlug.endsWith('next-set-calculator')))
   assert.ok(tool.related.every((relatedSlug) => toolMap[relatedSlug]), `${slug} should not link to missing related tools`)
+}
+
+for (const tool of tools) {
+  assert.equal(isIndexableTool(tool), !tool.exerciseSpecific || tool.type === 'strength-level', tool.slug)
 }
 
 const exerciseStrengthTools = exerciseSpecificTools.filter((tool) => tool.type === 'strength-level')

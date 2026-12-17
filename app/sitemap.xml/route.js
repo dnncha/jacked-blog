@@ -1,4 +1,4 @@
-import { tools } from '../tools/toolData.mjs'
+import { isIndexableTool, tools } from '../tools/toolData.mjs'
 import { canonicalBlogPosts } from '../blog/posts'
 import { exercises, musclePages, programs } from '../library/libraryData.mjs'
 
@@ -37,10 +37,10 @@ function staticUrl(loc, lastmod = SITE_LASTMOD) {
 
 export async function GET() {
   const posts = getPosts()
-  const indexableTools = tools.filter(tool => !tool.exerciseSpecific)
+  const indexableTools = tools.filter(isIndexableTool)
 
   const urls = [
-    staticUrl('/'),
+    staticUrl('/', '2026-12-17'),
     staticUrl('/blog'),
     staticUrl('/tools'),
     staticUrl('/exercises'),
@@ -56,7 +56,7 @@ export async function GET() {
     staticUrl('/hevy-alternative'),
     staticUrl('/strong-alternative'),
     staticUrl('/fitnotes-alternative'),
-    staticUrl('/training-audit'),
+    staticUrl('/training-audit', '2026-12-17'),
     staticUrl('/doggcrapp-training', '2026-12-14'),
     staticUrl('/most-attractive-male-muscles', '2026-12-14'),
     staticUrl('/doggcrapp-logbook', '2026-12-14'),
@@ -81,7 +81,7 @@ export async function GET() {
     ...programs.map(program => staticUrl(`/programs/${program.slug}`)),
     ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`)),
     ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`)),
-    ...indexableTools.map(tool => staticUrl(`/tools/${tool.slug}`)),
+    ...indexableTools.map(tool => staticUrl(`/tools/${tool.slug}`, tool.exerciseSpecific ? '2026-12-17' : SITE_LASTMOD)),
     ...posts.map(post => ({
       loc: `https://jacked.coach/blog/${post.slug}/`,
       lastmod: post.updatedAt || post.date || SITE_LASTMOD,

@@ -75,6 +75,7 @@ export default function ImportStrongPage() {
     ]}
     sourcesNote="The iPhone path is Settings and Export Strong Data. Strong’s site, checked 5 October 2026, also says you can export your data and lists CSV export."
     related={[
+      ['/training-audit/', 'Analyse your last 12 weeks of workouts for free'],
       ['/strong-alternative', 'Strong alternative'],
       ['/import-hevy', 'Import Hevy workouts'],
       ['/import-workout-history', 'Import workout history'],

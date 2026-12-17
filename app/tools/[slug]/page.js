@@ -2,7 +2,8 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import ToolCalculator from '../ToolCalculator'
 import ToolStyles from '../ToolStyles'
-import { appStoreUrl, toolMap, tools } from '../toolData.mjs'
+import { calculateStrengthLevel } from '../calculators.mjs'
+import { appStoreUrl, isIndexableTool, toolMap, tools } from '../toolData.mjs'
 import { toolQualityNotes } from '../toolSeo.mjs'
 import { toolSocialImageUrl } from '../toolSocial.mjs'
 
@@ -23,13 +24,13 @@ export async function generateMetadata({ params }) {
   const tool = toolMap[slug]
   if (!tool) return {}
 
-  const parentSlug = tool.exerciseSpecific ? CORE_PARENT_BY_TYPE[tool.type] || tool.slug : tool.slug
+  const parentSlug = !isIndexableTool(tool) ? CORE_PARENT_BY_TYPE[tool.type] || tool.slug : tool.slug
   const canonicalUrl = `https://jacked.coach/tools/${parentSlug}/`
 
   return {
     title: tool.title,
     description: tool.metaDescription,
-    ...(tool.exerciseSpecific ? { robots: { index: false, follow: true } } : {}),
+    ...(!isIndexableTool(tool) ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -53,6 +54,26 @@ export async function generateMetadata({ params }) {
       images: [toolSocialImageUrl(tool.slug)],
     },
   }
+}
+
+function StrengthStandards({ tool }) {
+  const male = calculateStrengthLevel({ ...tool.defaults, sex: 'male' }).standards
+  const female = calculateStrengthLevel({ ...tool.defaults, sex: 'female' }).standards
+  return (
+    <section className="tools-wrap tool-section">
+      <h2>{tool.defaults.exercise} strength standards by bodyweight</h2>
+      <p>Divide your estimated one-rep max by your bodyweight in the same units. These are Surpass training benchmarks, not population percentiles.</p>
+      <table style={{ width: '100%', maxWidth: '36rem', textAlign: 'left', lineHeight: 2 }}>
+        <thead><tr><th scope="col">Level</th><th scope="col">Men</th><th scope="col">Women</th></tr></thead>
+        <tbody>{male.map(({ level, ratio }, i) => (
+          <tr key={level}><th scope="row">{level}</th><td>{ratio}×</td><td>{female[i].ratio}×</td></tr>
+        ))}</tbody>
+      </table>
+      <p>For example, at 80 kg bodyweight the intermediate benchmark is {Number((80 * male[2].ratio).toFixed(1))} kg for men and {Number((80 * female[2].ratio).toFixed(1))} kg for women.</p>
+      {tool.defaults.exercise === 'Leg press' && <p>Use the same machine, seat angle and depth each time. A sled loaded with plates and a cable machine can feel different at the same displayed weight. Record whether you included the empty sled.</p>}
+      {tool.defaults.exercise === 'Romanian deadlift' && <p>Count the bar and plates together. Compare sets with the same bottom position and strap use. A conventional deadlift from the floor uses a different starting position and has its own benchmarks.</p>}
+    </section>
+  )
 }
 
 export default async function ToolPage({ params }) {
@@ -109,6 +130,8 @@ export default async function ToolPage({ params }) {
       <section className="tools-wrap">
         <ToolCalculator tool={tool} />
       </section>
+
+      {tool.exerciseSpecific && tool.type === 'strength-level' && <StrengthStandards tool={tool} />}
 
       <section className="tools-wrap tool-section">
         <div className="copy-blocks">

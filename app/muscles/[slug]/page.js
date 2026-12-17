@@ -35,7 +35,7 @@ export function generateStaticParams() {
 }
 
 function titleFor(page) {
-  return `${page.primary.length} Best ${page.name} Exercises`
+  return `${page.primary.length} Best ${page.plural.replace(/\b[a-z]/g, letter => letter.toUpperCase())}`
 }
 
 function descriptionFor(page) {
@@ -71,7 +71,6 @@ export async function generateMetadata({ params }) {
   }
 }
 
-// Compounds first: they let you load the muscle heaviest, then isolations.
 function ordered(list) {
   return [...list].sort((a, b) => Number(b.isCompound) - Number(a.isCompound) || a.name.localeCompare(b.name))
 }

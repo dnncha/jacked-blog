@@ -10,10 +10,10 @@ const HOME_CSS_VERSION = createHash('sha256')
 
 export const metadata = {
   title: {
-    absolute: 'Surpass — Adaptive Strength & Hypertrophy Instrument for iPhone',
+    absolute: 'Surpass | Strength Training & Workout Tracker for iPhone',
   },
   description:
-    'Get stronger. Every session. Fast iPhone lifting instrument with adaptive next-set targets, 10 progression systems, training-synced AI macros & barcode scan, camera/Polar HRV readiness, and 5-app CSV import.',
+    'Log workouts, track progressive overload and see what weight and reps to aim for next. Import your Hevy or Strong history and start free on iPhone.',
   alternates: {
     canonical: 'https://jacked.coach/',
   },

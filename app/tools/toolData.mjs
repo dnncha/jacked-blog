@@ -958,7 +958,7 @@ function exerciseTool(seed, kind) {
       type: 'strength-level',
       name: `${seed.name} Strength Level Calculator`,
       title: `${seed.name} Strength Level Calculator`,
-      metaDescription: `Compare your ${seed.name.toLowerCase()} strength level by bodyweight from weight, reps, and RIR, then see the next benchmark to chase.`,
+      metaDescription: `See ${seed.name.toLowerCase()} strength standards by bodyweight for men and women. Enter your weight, reps and reps in reserve to estimate your one-rep max and next target.`,
       h1: `${seed.name} Strength Level Calculator`,
       promise: `Compare your ${seed.name.toLowerCase()} by bodyweight and get the next benchmark.`,
       intro: `${seed.progression} This page estimates your strength tier, then shows the practical gap to the next level.`,
@@ -1044,6 +1044,10 @@ export const exerciseSpecificTools = [
   ...strengthLevelExerciseSlugs.map((slug) => exerciseTool(exerciseSeedMap[slug], 'strength-level')),
   ...alternativeExerciseSlugs.map((slug) => exerciseTool(exerciseSeedMap[slug], 'alternatives')),
 ]
+
+export function isIndexableTool(tool) {
+  return !tool.exerciseSpecific || tool.type === 'strength-level'
+}
 
 export const tools = [...coreTools, ...exerciseSpecificTools]
 

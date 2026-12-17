@@ -58,7 +58,7 @@ assert.ok(methodology.includes('privacy-safe web analytics'), 'methodology page 
 assert.ok(sitemap.includes("staticUrl('/methodology')"), 'methodology page should be included in the XML sitemap')
 assert.ok(sitemap.includes("staticUrl('/muscles')"), 'muscles hub should be included in the XML sitemap')
 assert.ok(apiSitemap.includes('../../sitemap.xml/route'), 'API sitemap should share the canonical sitemap route')
-assert.ok(sitemap.includes('!tool.exerciseSpecific'), 'XML sitemap should omit noindexed exercise-specific tool clones')
+assert.ok(sitemap.includes('tools.filter(isIndexableTool)') && toolPage.includes('!isIndexableTool(tool)'), 'sitemap and metadata must share calculator indexing rules')
 assert.ok(sitemap.includes('<lastmod>'), 'sitemap entries should emit lastmod')
 assert.ok(hypertrophyApp.includes('Hypertrophy App for iPhone'), 'hypertrophy acquisition page should target its commercial search intent')
 assert.ok(hypertrophyApp.includes('seo_hypertrophy_app'), 'hypertrophy acquisition page should use a dedicated App Store campaign')

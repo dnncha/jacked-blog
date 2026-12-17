@@ -12,9 +12,12 @@ export default function Page() {
   return <main className={styles.page}>
     <div className={styles.inner}>
       <a href="/" className={styles.brand}>SURPASS <span> / TRAINING AUDIT</span></a>
-      <h1>Which lifts are <em>moving?</em></h1>
+      <h1>Analyse your <em>Hevy or Strong</em> workouts</h1>
       <p>See where you gained reps and where you keep hitting the same number. Turn a Hevy or Strong CSV into a shareable 12-week progress card. Your file stays in this browser.</p>
       <Report />
+      <h2>How to read your 12-week report</h2>
+      <p>If you benched 70 kg for 8 reps and later managed 10 at the same weight, that counts as a two-rep gain. If you moved up to 75 kg for the first time, there’s no earlier set at that weight to compare yet.</p>
+      <p>To keep logging on iPhone, follow the <a href="/import-hevy/">Hevy import guide</a> or the <a href="/import-strong/">Strong import guide</a>.</p>
       <details>
         <summary>How to get your workout CSV</summary>
         <p>In Hevy, open Profile → Settings → Export &amp; Import Data and export your workouts. In Strong, open Settings and choose Export Workout Data. Save the original CSV to Files, then select it here.</p>

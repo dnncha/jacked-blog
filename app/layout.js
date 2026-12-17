@@ -263,6 +263,9 @@ export default function RootLayout({ children }) {
               <Link href="/support" className="site-footer-link">
                 Support
               </Link>
+              <Link href="/accessibility/" className="site-footer-link">
+                Accessibility
+              </Link>
               <Link href="/privacy" className="site-footer-link">
                 Privacy
               </Link>

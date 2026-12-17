@@ -20,7 +20,6 @@ import {
 } from '../../library/libraryData.mjs'
 import { tools } from '../../tools/toolData.mjs'
 
-// Exercise ids that already have lift-specific calculators under /tools.
 const TOOL_SEEDS = {
   barbell_bench_press: 'bench-press',
   barbell_squat: 'squat',
@@ -41,7 +40,7 @@ export function generateStaticParams() {
 }
 
 function pageTitle(exercise) {
-  const full = `${exercise.name}: Form, Muscles & Swaps`
+  const full = `${exercise.name}: Muscles Worked & Form`
   if (full.length <= 49) return full
   const compact = `${exercise.name}: Form & Muscles`
   if (compact.length <= 49) return compact
