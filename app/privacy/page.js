@@ -49,7 +49,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      updated="Last updated: December 10, 2026"
+      updated="Last updated: December 18, 2026"
       intro="Surpass is an iPhone gym log. You don't need an account, and your training history lives on your phone. This page sets out what the app keeps, what leaves your device, who receives it, and how to remove it."
     >
       <section className="static-note" aria-labelledby="short-version">
@@ -66,7 +66,7 @@ export default function PrivacyPage() {
 
       <h2>Who we are</h2>
       <p>
-        Surpass is made and published on the App Store by Donncha O&apos;Toole, an independent developer based in Ireland. Under EU and UK data-protection law, he is the controller of the limited personal data described here. Contact: <a href="mailto:support@jacked.coach">support@jacked.coach</a>.
+        Surpass is made and published on the App Store by Donncha O&apos;Toole, an independent developer trading as North Atlantic Works in Ireland. Under EU and UK data-protection law, he is the controller of the limited personal data described here. Contact: <a href="mailto:support@jacked.coach">support@jacked.coach</a>.
       </p>
 
       <h2>What stays on your iPhone</h2>

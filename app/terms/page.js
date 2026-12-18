@@ -12,10 +12,11 @@ export default function TermsPage() {
   return (
     <LegalPage
       title="Terms of Service"
-      updated="Last updated: December 10, 2026"
+      updated="Last updated: December 18, 2026"
       intro="By downloading, installing, or using Surpass, you agree to these terms. If you do not agree, do not use the app."
     >
       <h2>Description of service</h2>
+      <p>Surpass is provided by Donncha O’Toole, trading as North Atlantic Works in Ireland.</p>
       <p>
         Surpass is a strength and hypertrophy training app that helps you plan workouts, log sets, track progression, review progress, and manage training volume.
       </p>
