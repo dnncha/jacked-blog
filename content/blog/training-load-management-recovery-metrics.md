@@ -89,11 +89,11 @@ Use the hierarchy for a short, reversible trial. Keep measurement conditions con
 
 HRV-guided trials use different devices, protocols, athletes, and outcomes. Autoregulation evidence is stronger for some strength decisions than for hypertrophy, and a consumer readiness score is not the same as either. No metric can diagnose an individual reader.
 
-### Sources
+## Sources
 
-- [Heart-rate variability-guided training](https://pubmed.ncbi.nlm.nih.gov/31584549/). Systematic review and meta-analysis; supports cautious use, not a universal cutoff.
+- [Heart-rate variability-guided training](https://pubmed.ncbi.nlm.nih.gov/34639599/). Systematic review and meta-analysis; supports cautious use, not a universal cutoff.
 - [Autoregulated resistance training for strength](https://pubmed.ncbi.nlm.nih.gov/40791980/). Recent review of autoregulation; outcomes and protocols vary.
-- [Wearable sleep and recovery metrics in athletes](https://pubmed.ncbi.nlm.nih.gov/33957203/). Device and interpretation context; measurement is not diagnosis.
+- [Seven sleep trackers compared with polysomnography](https://pubmed.ncbi.nlm.nih.gov/33378539/). Device and interpretation context; measurement is not diagnosis.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Training-dose context; no single recovery rule fits every lifter.
 
 {{surpass-inline-cta}}

@@ -35,9 +35,7 @@ It does not show that full range of motion is obsolete, that stretch-induced dam
 
 Long-muscle-length training is a promising programming option, not a settled hypertrophy law. Keep full range of motion as the dependable baseline, use lengthened partials selectively where the exercise and the person tolerate them, and judge the method by repeatable progression rather than by a dramatic stretch sensation.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Wolf et al., lengthened partials versus full range of motion](https://pubmed.ncbi.nlm.nih.gov/39959841/): eight-week within-participant study in 30 resistance-trained adults.
 - [Varović et al., muscle length and regional hypertrophy systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40570881/): broader evidence with exercise- and outcome-dependent findings.

@@ -10,13 +10,13 @@ Progressive overload means gradually asking a muscle or movement to do more usef
 
 A 2024 trial compared different overload-progression approaches during 10 weeks of unilateral leg-extension training in untrained adults. Both approaches improved strength and muscle size, with no clear evidence that one progression method was superior ([trial](https://pubmed.ncbi.nlm.nih.gov/38286426/)). The study is useful, but its narrow exercise, short duration, and untrained sample mean it should not be treated as proof that load and repetitions are identical in every program.
 
-The broader resistance-training literature also supports a range of loads for hypertrophy when sets are hard enough and volume is appropriate. Heavier loads usually remain more specific to maximal strength, while moderate or lighter loads can build muscle but may be more uncomfortable or time-consuming ([load and hypertrophy meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33776802/)).
+The broader resistance-training literature also supports a range of loads for hypertrophy when sets are hard enough and volume is appropriate. Heavier loads usually remain more specific to maximal strength, while moderate or lighter loads can build muscle but may be more uncomfortable or time-consuming ([load and hypertrophy meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 
 ## Where autoregulation fits
 
 The same prescribed percentage of 1RM can feel different from one day to the next. RPE or RIR can help a lifter adjust a planned load to the actual session. Velocity measures can provide another signal, especially when the goal is to limit fatigue or preserve power.
 
-Autoregulation is not magic and it is not a guarantee of superiority. Evidence comparing autoregulated and fixed programs is mixed, with meaningful differences in the protocol, participants, and outcome. Use it when the signal is reliable enough to improve decision-making, not because a ranking or a probability of being “best” promises a particular result ([autoregulation and proximity-to-failure review](https://pubmed.ncbi.nlm.nih.gov/40791980/)).
+Autoregulation is not magic and it is not a guarantee of superiority. Evidence comparing autoregulated and fixed programs is mixed, with meaningful differences in the protocol, participants, and outcome. Use it when the signal is reliable enough to improve decision-making, not because a ranking or a probability of being “best” promises a particular result ([Proximity to failure and training adaptations](https://pubmed.ncbi.nlm.nih.gov/38970765/)).
 
 ## Practical progression options
 
@@ -44,11 +44,11 @@ Do not use autoregulation to justify repeatedly training through pain, nor use a
 
 Adding weight is one useful form of overload, not the only one. Load-led progression, double progression, and carefully applied autoregulation can all fit a strong program. Choose the method that preserves good repetitions, matches the goal, and produces a record you can interpret over time.
 
-### Sources
+## Sources
 
 - [Overload-progression trial in resistance training](https://pubmed.ncbi.nlm.nih.gov/38286426/)
-- [Load and hypertrophy: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33776802/)
-- [Autoregulation and proximity to failure](https://pubmed.ncbi.nlm.nih.gov/40791980/)
+- [Load and hypertrophy: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28834797/)
+- [Proximity to failure and training adaptations](https://pubmed.ncbi.nlm.nih.gov/38970765/)
 
 ## Related reading
 

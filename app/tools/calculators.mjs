@@ -267,21 +267,16 @@ const strengthStandardRatios = {
   },
 }
 
-function normalizedExerciseName(exercise) {
-  const value = String(exercise || '').trim().toLowerCase()
-  if (value.includes('bench') && value.includes('dumbbell')) return 'dumbbell bench press'
-  if (value.includes('incline')) return 'incline dumbbell press'
-  if (value.includes('bench')) return 'bench press'
-  if (value.includes('squat')) return 'squat'
-  if (value.includes('romanian') || value === 'rdl') return 'romanian deadlift'
-  if (value.includes('deadlift')) return 'deadlift'
-  if (value.includes('overhead') || value.includes('shoulder press')) return 'overhead press'
-  if (value.includes('row')) return 'barbell row'
-  if (value.includes('leg press')) return 'leg press'
-  if (value.includes('pulldown') || value.includes('pull down')) return 'lat pulldown'
-  if (value.includes('curl')) return 'barbell curl'
-  if (value.includes('lateral raise')) return 'lateral raise'
-  return 'bench press'
+export const strengthExercises = Object.keys(strengthStandardRatios.male)
+
+export function normalizedExerciseName(exercise) {
+  const value = String(exercise || '').trim().toLowerCase().replace(/[-_ ]+/g, ' ')
+  const aliases = new Map([
+    ['bench', 'bench press'], ['barbell bench press', 'bench press'], ['back squat', 'squat'],
+    ['barbell back squat', 'squat'], ['barbell squat', 'squat'], ['rdl', 'romanian deadlift'],
+    ['ohp', 'overhead press'], ['lat pull down', 'lat pulldown'], ['conventional deadlift', 'deadlift'],
+  ])
+  return strengthExercises.includes(value) ? value : aliases.get(value)
 }
 
 function ageContext(age) {
@@ -306,16 +301,24 @@ export function calculateStrengthLevel({
 }) {
   const sexKey = String(sex).toLowerCase() === 'female' ? 'female' : 'male'
   const exerciseKey = normalizedExerciseName(exercise)
-  const bodyMass = Math.max(numeric(bodyweight), 1)
+  if (!exerciseKey) return { error: 'Choose a supported lift to see benchmarks.' }
+  if (!(numeric(bodyweight) > 0 && numeric(liftWeight) > 0 && Number.isInteger(Number(reps)) && Number(reps) > 0 && rir !== '' && numeric(rir, -1) >= 0 && Number(rir) <= 5 && Number(reps) + Number(rir) <= 15 && numeric(increment) > 0)) {
+    return { error: 'Enter positive weights and a load increment. Use whole reps, 0–5 reps left and at most 15 total reps including those left.' }
+  }
+  const bodyMass = Number(bodyweight)
   const e1rm = estimateE1RM({ weight: liftWeight, reps, rir, increment })
   const ratio = e1rm.raw / bodyMass
-  const ratios = strengthStandardRatios[sexKey][exerciseKey] || strengthStandardRatios[sexKey]['bench press']
+  if (e1rm.repsToFailure === 1) {
+    e1rm.raw = Number(liftWeight)
+    e1rm.rounded = roundToIncrement(e1rm.raw, increment)
+  }
+  const ratios = strengthStandardRatios[sexKey][exerciseKey]
   const standards = ratios.map((standardRatio, index) => ({
     level: strengthLevelLabels[index],
     ratio: Number(standardRatio.toFixed(2)),
     target: roundToIncrement(bodyMass * standardRatio, increment),
   }))
-  let levelIndex = 0
+  let levelIndex = -1
 
   for (let index = 0; index < ratios.length; index++) {
     if (ratio >= ratios[index]) levelIndex = index
@@ -328,13 +331,15 @@ export function calculateStrengthLevel({
   const liftName = exerciseKey.split(' ').map((word) => `${word.charAt(0).toUpperCase()}${word.slice(1)}`).join(' ')
   const actionTarget = isTopLevel
     ? `Keep building ${liftName.toLowerCase()} with repeatable sets and watch e1RM trend over several weeks.`
+    : gap === 0
+      ? 'The rounded targets match. Your unrounded estimate is still below the next benchmark.'
     : gap <= numeric(increment, DEFAULT_INCREMENT) * 2
-      ? `Add ${gap} ${units} to reach ${nextLevel.level}, using small jumps and clean reps.`
+      ? `Add ${gap} ${units} to your estimated max to reach ${nextLevel.level}, using small jumps and clean reps.`
       : `Build toward ${nextLevel.level} by closing a ${gap} ${units} e1RM gap with steady rep and load progression.`
 
   return {
     exercise: liftName,
-    level: standards[levelIndex].level,
+    level: standards[levelIndex]?.level || 'Below first benchmark',
     nextLevel: isTopLevel ? 'Maintain Elite' : nextLevel.level,
     estimated1RM: e1rm.rounded,
     bodyweightRatio: Number(ratio.toFixed(2)),
@@ -1119,12 +1124,13 @@ function csvShape(csvText) {
 }
 
 function csvImportStats(csvText) {
-  const { dataRows, indexOf } = csvShape(csvText)
-  const dateIndex = indexOf(['date', 'start time', 'created'])
-  const workoutIndex = indexOf(['workout'])
-  const exerciseIndex = indexOf(['exercise'])
+  const { dataRows, headers, indexOf } = csvShape(csvText)
+  const column = (...keys) => headers.findIndex(header => keys.includes(header.replaceAll('_', ' ')))
+  const dateIndex = column('date', 'start time', 'created', 'created at', 'workout date')
+  const workoutIndex = column('workout', 'workout name', 'title')
+  const exerciseIndex = column('exercise', 'exercise name', 'exercise title')
   const setIndex = indexOf(['set'])
-  const weightIndex = indexOf(['weight'])
+  const weightIndex = column('weight', 'weight kg', 'weight lb', 'weight lbs', 'weight (kg)', 'weight (lbs)')
   const repsIndex = indexOf(['reps'])
   const unitIndex = indexOf(['unit'])
   const rpeIndex = indexOf(['rpe', 'rir'])
@@ -1153,7 +1159,7 @@ function csvImportStats(csvText) {
     if (repsIndex >= 0 && !reps) missingReps++
     if (unit) units.add(unit)
     if (exercise) exercises.add(exercise.toLowerCase())
-    if (exercise || setIndex >= 0) sets++
+    if (exercise) sets++
     if (date || workoutName) workouts.add(`${date || `row-${index + 1}`}|${workoutName || 'workout'}`)
   }
 
@@ -1217,20 +1223,8 @@ export function calculateWorkoutCsvValidation(csvText) {
 
 export function calculateStrongImportPreview(csvText) {
   const validation = calculateWorkoutCsvValidation(csvText)
-  const stats = csvImportStats(csvText)
-  let matchConfidence = 62
-  if (stats.dateIndex >= 0) matchConfidence += 8
-  if (stats.workoutIndex >= 0) matchConfidence += 5
-  if (stats.exerciseIndex >= 0) matchConfidence += 10
-  if (stats.setIndex >= 0) matchConfidence += 5
-  if (stats.weightIndex >= 0 && stats.repsIndex >= 0) matchConfidence += 7
-  if (stats.rpeIndex >= 0) matchConfidence += 3
-  if (stats.noteIndex >= 0) matchConfidence += 3
-  if (validation.issues.some((issue) => issue.severity === 'blocker')) matchConfidence -= 25
-
   return {
     ...validation,
-    matchConfidence: Math.max(0, Math.min(95, matchConfidence)),
     ready: validation.status !== 'Fix before import' && validation.sets > 0,
     nextAction: validation.status === 'Fix before import'
       ? validation.nextAction
@@ -1427,57 +1421,8 @@ export function parseCsvRows(text, delimiter = ',', strict = false) {
 }
 
 export function calculateHevyImportPreview(csvText) {
-  const rows = parseCsvRows(csvText)
-  if (rows.length < 2) {
-    return {
-      workouts: 0,
-      sets: 0,
-      exercises: 0,
-      measurements: 0,
-      matchConfidence: 0,
-      ready: false,
-      privacy: 'The CSV is parsed in your browser. Nothing is uploaded.',
-    }
-  }
-
-  const headers = rows[0].map((header) => header.trim().toLowerCase())
-  const indexOf = (candidates) => headers.findIndex((header) => candidates.some((candidate) => header.includes(candidate)))
-  const dateIndex = indexOf(['date', 'start time', 'created'])
-  const exerciseIndex = indexOf(['exercise'])
-  const setIndex = indexOf(['set'])
-  const measurementIndex = indexOf(['measurement', 'body weight', 'weight unit'])
-  const dataRows = rows.slice(1)
-  const workouts = new Set()
-  const exercises = new Set()
-  let sets = 0
-  let measurements = 0
-
-  for (const row of dataRows) {
-    const date = row[dateIndex] || ''
-    const workoutKey = date.slice(0, 10) || `row-${workouts.size + 1}`
-    if (dateIndex >= 0) workouts.add(workoutKey)
-    const exercise = row[exerciseIndex] || ''
-    if (exercise.trim()) exercises.add(exercise.trim().toLowerCase())
-    if (setIndex >= 0 || exercise.trim()) sets++
-    if (measurementIndex >= 0 && row[measurementIndex]) measurements++
-  }
-
-  let matchConfidence = 70
-  if (dateIndex >= 0) matchConfidence += 7
-  if (exerciseIndex >= 0) matchConfidence += 8
-  if (setIndex >= 0) matchConfidence += 6
-  if (dataRows.length >= 20) matchConfidence += 4
-  matchConfidence = Math.min(matchConfidence, 95)
-
-  return {
-    workouts: workouts.size || Math.max(1, dataRows.length ? 1 : 0),
-    sets,
-    exercises: exercises.size,
-    measurements,
-    matchConfidence,
-    ready: sets > 0 && exercises.size > 0,
-    privacy: 'The CSV is parsed in your browser. Nothing is uploaded. No account required. No server storage.',
-  }
+  const validation = calculateWorkoutCsvValidation(csvText)
+  return { ...validation, ready: validation.status !== 'Fix before import' && validation.sets > 0 }
 }
 
 export function planProgressiveOverload({

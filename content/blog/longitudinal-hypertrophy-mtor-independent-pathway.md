@@ -60,10 +60,10 @@ When a new mechanism claim appears, ask: was the evidence acute or long-term, hu
 
 Mechanistic papers often use biopsies, cell systems, animal models, or short interventions. These methods are valuable for hypothesis generation but do not establish a fixed dose, product, pathway manipulation, or hypertrophy outcome for an individual lifter.
 
-### Sources
+## Sources
 
 - [Evidence-based narrative review of resistance-exercise hypertrophy mechanisms](https://pubmed.ncbi.nlm.nih.gov/35389932/). Integrates mechanical loading, signalling, protein turnover, and satellite cells.
-- [Mechanisms of skeletal-muscle hypertrophy and their application](https://pubmed.ncbi.nlm.nih.gov/30335577/). Review of muscle-growth mechanisms and practical limits.
+- [Mechanisms of skeletal-muscle hypertrophy and their application](https://pubmed.ncbi.nlm.nih.gov/20847704/). Review of muscle-growth mechanisms and practical limits.
 - [Do metabolites produced during resistance exercise enhance hypertrophy?](https://pubmed.ncbi.nlm.nih.gov/28776271/). Review of lactate, metabolic stress, and uncertainty about direct anabolism.
 - [Load-induced human skeletal muscle hypertrophy: mechanisms, myths, and misconceptions](https://pubmed.ncbi.nlm.nih.gov/41276164/). Recent review connecting mechanisms to realistic training interpretation.
 

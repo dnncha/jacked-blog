@@ -17,7 +17,7 @@ Use the same metric, device, position, and approximate time when possible. A mor
 
 ## What the training evidence says
 
-A systematic review and meta-analysis of HRV-guided training found that the approach can help in some settings, but the studies varied in participants, sports, intervention length, and outcomes. The result is not a licence to treat HRV as a diagnostic readiness test. [The review is available here.](https://pubmed.ncbi.nlm.nih.gov/31584549/)
+A systematic review and meta-analysis of HRV-guided training found that the approach can help in some settings, but the studies varied in participants, sports, intervention length, and outcomes. The result is not a licence to treat HRV as a diagnostic readiness test. [The review is available here.](https://pubmed.ncbi.nlm.nih.gov/34639599/)
 
 For resistance training, autoregulation has a broader evidence base than HRV alone. Recent work on autoregulated resistance training is relevant to adjusting load or effort, but it does not show that a wearable’s HRV score can prescribe hypertrophy precisely. [See the resistance-training review.](https://pubmed.ncbi.nlm.nih.gov/40791980/)
 
@@ -85,10 +85,10 @@ HRV is a personal, noisy signal that can make a training log more informative. M
 
 HRV-guided studies differ in measurement method, sport, participant experience, and training outcome. The evidence is more developed for some endurance settings than for hypertrophy-specific resistance training. This article is educational and does not diagnose illness or overtraining.
 
-### Sources
+## Sources
 
-- [Heart-rate variability-guided training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31584549/). Evidence on HRV-guided training and its limits.
+- [Heart-rate variability-guided training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34639599/). Evidence on HRV-guided training and its limits.
 - [Autoregulated resistance training for maximal strength enhancement](https://pubmed.ncbi.nlm.nih.gov/40791980/). Resistance-training autoregulation context; not proof that HRV prescribes hypertrophy.
-- [Consumer sleep technologies and measurement limitations](https://pubmed.ncbi.nlm.nih.gov/33957203/). Relevant context for wearable measurement uncertainty.
+- [Seven sleep trackers compared with polysomnography](https://pubmed.ncbi.nlm.nih.gov/33378539/). Relevant context for wearable measurement uncertainty.
 
 {{surpass-inline-cta}}

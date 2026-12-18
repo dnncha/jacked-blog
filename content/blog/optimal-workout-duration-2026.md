@@ -17,7 +17,7 @@ Five variables usually matter more than the clock:
 - whether the session includes warm-up sets, skill work, or conditioning;
 - whether the dose is recoverable and repeatable.
 
-Resistance-training research supports muscle growth across different loads and programme designs when work is sufficiently challenging and progressed. It does not identify a universal minute target or prove that shorter sessions are superior. [Read the load review.](https://pubmed.ncbi.nlm.nih.gov/31191347/) [Read the resistance-training prescription overview.](https://pubmed.ncbi.nlm.nih.gov/41843416/)
+Resistance-training research supports muscle growth across different loads and programme designs when work is sufficiently challenging and progressed. It does not identify a universal minute target or prove that shorter sessions are superior. [Read the load review.](https://pubmed.ncbi.nlm.nih.gov/28834797/) [Read the resistance-training prescription overview.](https://pubmed.ncbi.nlm.nih.gov/41843416/)
 
 ## Why longer is not automatically better
 
@@ -81,9 +81,9 @@ Time one normal week without trying to make sessions shorter. Note when performa
 
 Most resistance-training trials compare sets, loads, frequency, and exercises rather than total minutes. Session duration also includes personal warm-ups, equipment access, rest preferences, and interruptions, so study protocols cannot provide a universal clock target.
 
-### Sources
+## Sources
 
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Meta-analysis of load and effort, not a session-duration trial.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Meta-analysis of load and effort, not a session-duration trial.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Review of programme variables and practical prescription.
 - [ACSM resistance-training prescription overview](https://pubmed.ncbi.nlm.nih.gov/41843416/). Current overview for healthy adults; individualisation remains necessary.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Supports thinking about weekly volume rather than a universal workout clock.

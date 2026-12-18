@@ -9,7 +9,7 @@ Muscle-building advice often turns a useful average into a rigid rule. The evide
 
 ## Myth 1: Light weights cannot build muscle
 
-Low- and high-load resistance training can produce similar hypertrophy when the sets are sufficiently hard and the programme is appropriate. A 2021 systematic review found similar muscle hypertrophy across higher- and lower-load training, while higher loads produced greater 1RM strength gains ([Lopez et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)).
+Low- and high-load resistance training can produce similar hypertrophy when the sets are sufficiently hard and the programme is appropriate. A 2021 systematic review found similar muscle hypertrophy across higher- and lower-load training, while higher loads produced greater 1RM strength gains ([Refalo et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)).
 
 That does not make every light set effective. Low loads can be uncomfortable, require more repetitions, and make it harder to maintain technique. Use the load that lets you train the target muscle, repeat the movement, and recover from the week.
 
@@ -65,7 +65,7 @@ Hypertrophy is more robust than internet rules suggest. Loads, tempos, exercise 
 
 Meta-analyses combine different participants, exercises, loads, volumes, follow-up periods, and measurement methods. A group average cannot identify the exact best programme for one lifter.
 
-### Sources
+## Sources
 
 - [Resistance-training load effects on hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/33874848/). Systematic review and meta-analysis.
 - [Nutrient timing and exercise](https://pubmed.ncbi.nlm.nih.gov/28150472/). Review of timing evidence.

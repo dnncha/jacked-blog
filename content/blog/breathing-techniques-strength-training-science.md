@@ -31,7 +31,7 @@ Those results explain why a controlled brace can make a heavy movement feel more
 
 Powerlifters and other strength athletes sometimes use a brief Valsalva (straining against a closed glottis) during a heavy effort. It may help maintain trunk stiffness, but it produces an acute cardiovascular response.
 
-An older study in novice lifters found the highest blood-pressure response with Valsalva breathing ([Sawai et al.](https://pubmed.ncbi.nlm.nih.gov/1623367/)). A newer study in healthy, resistance-untrained adults found that combining Valsalva with resistance exercise increased mean arterial pressure more than paced breathing ([Perry et al.](https://pubmed.ncbi.nlm.nih.gov/42213131/)). These findings support caution, not a blanket ban or a blanket safety claim.
+An older study in novice lifters found the highest blood-pressure response with Valsalva breathing ([Linsenbardt et al.](https://pubmed.ncbi.nlm.nih.gov/1623367/)). A newer study in healthy, resistance-untrained adults found that combining Valsalva with resistance exercise increased mean arterial pressure more than paced breathing ([Perry et al.](https://pubmed.ncbi.nlm.nih.gov/42213131/)). These findings support caution, not a blanket ban or a blanket safety claim.
 
 Do not deliberately practise maximal straining without medical advice if you have uncontrolled hypertension, cardiovascular or cerebrovascular disease, glaucoma, a history of fainting, pregnancy-related concerns, or a recent operation. Stop for lightheadedness, visual changes, chest pain, unusual breathlessness, or loss of coordination.
 
@@ -79,7 +79,6 @@ Use breathing to support a stable, repeatable lift, not to chase a breath-hold r
 ## Related reading
 
 - [Bracing and Intra-Abdominal Pressure for Strength Training](/blog/bracing-intra-abdominal-pressure-strength-science)
-- [CO2 Tolerance and Strength Training](/blog/breathing-techniques-strength-training-science/)
 - [Blood Pressure and Resistance Training](/blog/blood-flow-restriction-training-science/)
 
 ## Applying this article
@@ -90,7 +89,7 @@ Choose one exercise and practise breath timing on warm-up sets for two weeks. Ke
 
 Breathing studies often measure acute pressure or cardiovascular responses in small samples. Laboratory findings do not establish one correct pattern for all lifts, nor do they prove long-term injury prevention or hypertrophy effects.
 
-### Sources
+## Sources
 
 - [Intra-abdominal pressure during bracing and hollowing](https://pubmed.ncbi.nlm.nih.gov/26509386/). Small laboratory comparison of bracing and hollowing.
 - [Lumbar spine stability, abdominal belt, and increased IAP](https://pubmed.ncbi.nlm.nih.gov/10552322/). Biomechanical trunk-stiffness study.

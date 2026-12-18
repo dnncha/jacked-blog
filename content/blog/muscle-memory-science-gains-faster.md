@@ -83,14 +83,9 @@ Muscle memory is one of the most powerful allies in your muscle-building journey
 - [Muscle Memory After Detraining: What the Science Shows](/blog/muscle-memory-hypertrophy-detraining-science)
 - [Muscle Memory: The Science of Losing Gains (And Getting Them Back Faster)](/blog/muscle-memory-detraining-science-2026)
 
-## Limits of the evidence
-
-The evidence may combine mechanistic work, observational studies, trials, and expert interpretation. Those sources can inform a decision, but they do not establish an exact outcome for every reader.
-
-
-### Sources
+## Sources
 
 - [Muscle memory after detraining and retraining](https://pubmed.ncbi.nlm.nih.gov/41346689/). Recent human evidence; exact response depends on prior training and detraining.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). General adaptation context.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). General adaptation context.
 
 {{surpass-inline-cta}}

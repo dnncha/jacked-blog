@@ -58,7 +58,7 @@ The narrow anabolic-window story is overstated. Muscle remains responsive after 
 
 Protein-timing trials differ in the amount of protein participants already eat, the timing of the previous meal, the training program, and the duration of follow-up. Acute muscle-protein-synthesis results do not always predict long-term changes in muscle size. The ranges here are practical starting points, not medical nutrition advice.
 
-### Sources
+## Sources
 
 - [Casuso and Goossens, protein ingestion timing and exercise adaptations](https://pubmed.ncbi.nlm.nih.gov/40647175/): 2025 systematic review and meta-analysis of direct pre- versus post-exercise comparisons.
 - [Schoenfeld and Aragon, the post-workout anabolic window](https://pubmed.ncbi.nlm.nih.gov/30702982/): review explaining why a narrow window is not established.
@@ -71,10 +71,5 @@ Protein-timing trials differ in the amount of protein participants already eat, 
 
 - [Protein Optimization: What the 2024-2025 Research Says About Maximizing Muscle Growth](/blog/protein-muscle-growth-guide/)
 - [Protein Quality: Why Your Body Doesn't Care About the Label](/blog/protein-quality-pdcaas-diaas-muscle-growth)
-
-## Limits of the evidence
-
-Nutrition studies vary in diet quality, energy intake, training status, and adherence. Group averages are useful for planning, but they cannot predict the exact response of one person or replace advice for a medical condition.
-
 
 {{surpass-inline-cta}}

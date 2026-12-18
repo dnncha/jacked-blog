@@ -80,7 +80,6 @@ For the detailed creatine evidence, read [Creatine Monohydrate](/blog/creatine-m
 ## Related reading
 
 - [Creatine Monohydrate: The Science Behind the Most Researched Supplement](/blog/creatine-monohydrate-science-2026)
-- [Beta-Ecdysterone for Muscle Growth: Research Review](/blog/best-supplements-strength-athletes/)
 
 ## Applying this article
 
@@ -90,7 +89,7 @@ Choose one product for one defined goal, keep a training and sleep log, and revi
 
 Supplement evidence varies by formulation, population, outcome, and study quality. Acute performance results do not establish long-term hypertrophy, and a ranking is not medical advice.
 
-### Sources
+## Sources
 
 - [International Society of Sports Nutrition position stand: creatine supplementation](https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z). Broad creatine efficacy and safety context.
 - [Protein supplementation and resistance training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28698222/). Protein and fat-free-mass evidence.

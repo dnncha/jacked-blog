@@ -33,18 +33,15 @@ A heavy strength set may be limited by skill, bracing, or the ability to express
 
 You do not need to reach momentary failure on every set to build muscle or strength. Training close enough to make the set challenging is often sensible, and occasional controlled failure can help calibrate effort. Choose the margin that preserves technique, progression, and recovery for the exercise and the person.
 
-## Evidence
+## Sources
 
-### Sources
-
-- [Proximity-to-failure meta-regression](https://pubmed.ncbi.nlm.nih.gov/40791980/): estimated dose-response relationships and their uncertainty.
+- [Proximity to failure and training adaptations](https://pubmed.ncbi.nlm.nih.gov/38970765/): estimated dose-response relationships and their uncertainty.
 - [Failure versus non-failure resistance training](https://pubmed.ncbi.nlm.nih.gov/38970765/): review context for strength and hypertrophy outcomes.
 - [RIR-based resistance training adaptations](https://pubmed.ncbi.nlm.nih.gov/38393985/): example of direct human training evidence comparing effort prescriptions.
 
 ## Related reading
 
 - [Doggcrapp (DC) Training: Complete Program & Split](/doggcrapp-training/)
-- [Load and proximity to failure](/blog/training-to-failure-proximity/)
 - [RPE versus RIR](/blog/rpe-vs-rir-autoregulation-2025)
 - [Rest-pause and Myo-reps](/blog/myo-reps-rest-pause-training-efficiency)
 

@@ -85,11 +85,11 @@ Use the audit as a written checklist. Keep the rest of the programme stable, cha
 
 Plateau definitions, training histories, measurement tools, and goals differ. Population-level training evidence cannot identify the cause of one person’s stalled progress.
 
-### Sources
+## Sources
 
 - [Resistance-training prescription for muscle function and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/41843416/). 2026 overview of reviews; many prescriptions can work.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis of load, sets, and frequency.
-- [Heart-rate variability-guided training](https://pubmed.ncbi.nlm.nih.gov/31584549/). Recovery-metric context; no universal fatigue cutoff.
+- [Heart-rate variability-guided training](https://pubmed.ncbi.nlm.nih.gov/34639599/). Recovery-metric context; no universal fatigue cutoff.
 - [Sleep duration and athletic performance](https://pubmed.ncbi.nlm.nih.gov/29944513/). Review of sleep manipulations and performance outcomes.
 
 {{surpass-inline-cta}}

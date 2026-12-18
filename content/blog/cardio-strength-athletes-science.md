@@ -37,12 +37,9 @@ An 80/20 distribution, a fixed weekly number of intervals, and a claim that two 
 
 Cardio can coexist with muscle and strength training, and it is valuable for health. Very high, intense, or poorly timed endurance work can make strength training harder and may reduce some adaptations. Start conservatively, protect the primary goal, and adjust from actual performance and recovery rather than from gym folklore.
 
-## Evidence
+## Sources
 
-### Sources
-
-- [Apro and Blomstrand, concurrent endurance and strength training](https://pubmed.ncbi.nlm.nih.gov/26631177/): human concurrent-training context.
-- [Murach and Bagley, low-volume aerobic training and interference](https://pubmed.ncbi.nlm.nih.gov/27224863/): review of why interference is dose- and context-dependent.
+- [Concurrent aerobic and strength training and muscle size](https://pubmed.ncbi.nlm.nih.gov/34757594/): human concurrent-training context.
 - [Interference effect of concurrent training meta-analysis](https://pubmed.ncbi.nlm.nih.gov/22002517/): broader evidence on combined endurance and resistance training.
 - [WHO physical-activity guidelines](https://www.who.int/publications/i/item/9789240015128): population health guidance, not an individual hypertrophy prescription.
 

@@ -81,15 +81,10 @@ The best recovery protocol in the world matters less than showing up to train.
 - [Photobiomodulation: Does Low-Level Laser Therapy Actually Work for Muscle Building?](/blog/)
 - [Red Light Therapy for Muscle Growth: What Science Actually Says](/blog/)
 
-## Limits of the evidence
+## Sources
 
-The evidence may combine mechanistic work, observational studies, trials, and expert interpretation. Those sources can inform a decision, but they do not establish an exact outcome for every reader.
-
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

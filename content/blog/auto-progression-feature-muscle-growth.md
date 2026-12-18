@@ -1,5 +1,5 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "Auto-Progression: Turn Workout History Into a Next-Set Plan"
 date: "2026-03-04"
 excerpt: "Auto-progression turns recent workout performance into a practical next-set plan, helping you train with less guesswork and a clearer progression path."
@@ -65,20 +65,11 @@ training on iPhone](/hypertrophy-app).
 
 Download Surpass and start free on iPhone. Bring your workout history, build with clear targets, and judge the system by what your own training record shows.
 
-## Related reading
+## How to check the recommendation
 
-- [Foam Rolling for Muscle Growth: What the 2024-2025 Research Actually Says](/blog/foam-rolling-recovery-science-2025)
-- [Inter-Set Stretching for Muscle Growth: What Science Says](/blog/inter-set-stretching-muscle-growth-science)
+A deliberately slow tempo or an assisted rep can change the meaning of a set. That is a limitation of any suggestion that uses only weight, reps and effort. Enter your last set in the [next set calculator](/tools/next-set-calculator/). Keep the weight and reps fixed and vary how many reps you had left. Compare both recommendations with the [weekly progression planner](/tools/progressive-overload-planner/), which follows a fixed rep range.
 
-## Applying this article
-
-Use the article as a framework for a small, reversible decision. Keep the rest of your routine stable, record the outcome you care about, and review the trend rather than treating one session or one study as a verdict.
-
-## Limits of the evidence
-
-The evidence may combine mechanistic work, observational studies, trials, and expert interpretation. Those sources can inform a decision, but they do not establish an exact outcome for every reader.
-
-### Sources
+## Sources
 
 - [Autoregulated resistance training for maximal strength enhancement](https://pubmed.ncbi.nlm.nih.gov/40791980/). Network meta-analysis of APRE, RPE, velocity-based, and percentage-based approaches.
 - [Auto-regulation method versus fixed-loading method in maximum-strength training](https://pubmed.ncbi.nlm.nih.gov/33776802/). Earlier systematic review and meta-analysis; study methods vary.

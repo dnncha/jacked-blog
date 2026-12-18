@@ -76,12 +76,12 @@ When a creator makes a recommendation, write down the outcome, population, inter
 
 This is an analysis of public educational and commercial content, not an independent audit of every programme or experiment. Public facility, audience, and product details can change, so verify current information at the linked official site.
 
-### Sources
+## Sources
 
 - [Jeff Nippard Fitness](https://jeffnippard.com/). Official programme and educational positioning; commercial context matters.
 - [Resistance training prescription for muscle strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis of varied prescriptions.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Loading evidence and population limits.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Review of hypertrophy mechanisms and practical interpretation.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Loading evidence and population limits.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Review of hypertrophy mechanisms and practical interpretation.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
 
 {{surpass-inline-cta}}

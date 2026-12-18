@@ -73,10 +73,10 @@ Choose one exercise, one progression variable, and one outcome. Run the rule for
 
 Studies compare different loads, sets, repetitions, exercises, and training statuses. A change in an external variable does not guarantee a change in muscle size, and a group average does not determine an individual’s best progression rule.
 
-### Sources
+## Sources
 
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume and diminishing-returns context.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Load, sets, frequency, and hypertrophy evidence.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence.
 
 {{surpass-inline-cta}}

@@ -55,11 +55,11 @@ Neural adaptations are a real part of strength training, especially when a perso
 
 Motor-unit studies often use small samples, specific muscles, isometric tasks, and specialised electromyography methods. Their findings help explain mechanisms but do not provide a universal rep range, timeline, or hypertrophy prescription.
 
-### Sources
+## Sources
 
 - [The increase in muscle force after four weeks of strength training](https://pubmed.ncbi.nlm.nih.gov/30727028/). Human motor-unit study; specific isometric task and small sample.
 - [Strength and hypertrophy adaptations between low- and high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). Meta-analysis finding similar hypertrophy across loading ranges but greater maximal-strength gains with high loads.
 - [Resistance training prescription for muscle strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis of varied resistance-training prescriptions.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for interpreting neural and muscular adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for interpreting neural and muscular adaptations.
 
 {{surpass-inline-cta}}

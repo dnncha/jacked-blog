@@ -31,7 +31,7 @@ If you use these measures, keep the conditions reasonably consistent and compare
 
 ## Treat sleep-stage estimates as estimates
 
-Consumer sleep technologies are not equivalent to a clinical sleep study. They can often identify sleep versus wake reasonably well, but stage classification is an algorithmic estimate and accuracy varies by device, person, and night. The validation literature describes meaningful limitations, particularly when a user tries to interpret individual stages as if they were laboratory measurements. [See the consumer-sleep-technology review.](https://pubmed.ncbi.nlm.nih.gov/33957203/)
+Consumer sleep technologies are not equivalent to a clinical sleep study. They can often identify sleep versus wake reasonably well, but stage classification is an algorithmic estimate and accuracy varies by device, person, and night. The validation literature describes meaningful limitations, particularly when a user tries to interpret individual stages as if they were laboratory measurements. [Seven sleep trackers compared with polysomnography](https://pubmed.ncbi.nlm.nih.gov/33378539/)
 
 Deep and REM sleep are biologically meaningful, but that does not make a device’s nightly percentage a reliable target. Avoid rules such as:
 
@@ -87,10 +87,10 @@ Use sleep wearables as trend trackers. Prioritize sleep opportunity, regularity,
 
 Sleep studies differ in age, health, training status, sleep manipulation, and outcome. Wearable validation studies also depend on the device and comparison method. This article is educational and does not diagnose a sleep disorder or replace medical advice.
 
-### Sources
+## Sources
 
 - [Sleep and muscle protein synthesis after sleep restriction](https://pubmed.ncbi.nlm.nih.gov/21550729/). Controlled evidence on sleep loss and an acute muscle-protein-synthesis outcome.
-- [Consumer sleep technologies and measurement limitations](https://pubmed.ncbi.nlm.nih.gov/33957203/). Review of consumer-device measurement and validation issues.
+- [Seven sleep trackers compared with polysomnography](https://pubmed.ncbi.nlm.nih.gov/33378539/). Review of consumer-device measurement and validation issues.
 - [Sleep interventions in athletes: systematic review](https://pubmed.ncbi.nlm.nih.gov/37462808/). Context for sleep extension, naps, and the limits of the intervention literature.
 
 {{surpass-inline-cta}}

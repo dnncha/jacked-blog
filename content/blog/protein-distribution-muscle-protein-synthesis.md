@@ -1,22 +1,20 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "Protein Distribution: How to Spread Intake Without Chasing a Timer"
 excerpt: "Distributing enough daily protein across several meals is practical, but human trials do not justify a universal 25–30 g rule or a guaranteed percentage improvement in muscle growth."
 ---
 
 Protein distribution asks how the day’s total protein is divided between meals. It matters because a meal supplies amino acids for protein turnover, but the popular “muscle full” story turns a complex response into a fixed timer and a single meal ceiling.
 
-## What MPS studies actually measure
+## Compare two ways to divide the same total
 
-Muscle protein synthesis (MPS) can rise after protein and resistance exercise, then return toward baseline while longer-term remodeling continues. The size and time course vary with age, training status, exercise, protein source, meal size, and the preceding meal. An acute MPS pulse is not a direct measurement of how much muscle a person gains over months ([MPS systematic review](https://pubmed.ncbi.nlm.nih.gov/38716482/)).
+Suppose a day already contains 90 g of protein. Moving 15 g from dinner to breakfast changes 10 / 25 / 55 g to 25 / 25 / 40 g. The total stays at 90 g. This example illustrates distribution, without prescribing a daily amount.
 
-A feeding study comparing moderate and large servings of beef found a greater acute response to the moderate serving in its young and older participants, but that protocol does not establish a universal upper limit for all foods or body sizes ([feeding study](https://pubmed.ncbi.nlm.nih.gov/19699838/)). A 2023 review found no single blood-leucine variable that reliably predicted post-exercise MPS across younger and older adults ([leucine review](https://pubmed.ncbi.nlm.nih.gov/37537134/)).
+A [16-week study](https://pubmed.ncbi.nlm.nih.gov/28903957/) compared 30 / 30 / 30 g with 10 / 20 / 60 g during weight loss and resistance training. The groups had similar changes in body composition. The finding applies to that intervention. It does not settle the question for every age or training goal.
 
-## What longer studies show
+A [smaller trial in young men](https://pubmed.ncbi.nlm.nih.gov/32321161/) reported a larger average lean tissue gain with more protein at breakfast. The difference between groups was uncertain. For a practical decision, look at which meal you can change consistently and whether that change helps you get enough protein over the day.
 
-In a 12-week trial of 26 young men performing supervised resistance training, a pattern with a larger breakfast protein serving produced a numerically greater lean-tissue increase than a dinner-skewed pattern, but the between-group comparison did not meet conventional statistical significance ([trial](https://pubmed.ncbi.nlm.nih.gov/32321161/)).
-
-In a 16-week weight-loss and resistance-training trial, distributing the same 90 g daily protein evenly versus skewing it toward dinner did not differentially change body composition ([trial](https://pubmed.ncbi.nlm.nih.gov/28903957/)). These studies do not say distribution is irrelevant; they show that total intake, energy balance, training, and population can change the result.
+For the separate question of how soon another meal can stimulate protein synthesis, see [what the refractory period studies measured](/blog/muscle-protein-synthesis-refractory-period/).
 
 ## A practical approach
 
@@ -36,11 +34,8 @@ Do not call 25–30 g a universal maximum, assume amino acids above a threshold 
 
 Distributing enough protein across several meals is a reasonable, flexible habit. Current human evidence does not establish a universal meal dose, exact spacing rule, or guaranteed hypertrophy advantage. Start with total daily intake, then choose a pattern you can sustain.
 
-### Sources
+## Sources
 
-- [MPS response to resistance exercise in healthy adults](https://pubmed.ncbi.nlm.nih.gov/38716482/)
-- [Moderate versus large protein serving and MPS](https://pubmed.ncbi.nlm.nih.gov/19699838/)
-- [Post-exercise leucine and MPS systematic review](https://pubmed.ncbi.nlm.nih.gov/37537134/)
 - [Evenly distributed protein intake and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/32321161/)
 - [Protein distribution during weight loss and resistance training](https://pubmed.ncbi.nlm.nih.gov/28903957/)
 

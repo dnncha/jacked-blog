@@ -74,6 +74,11 @@ export default function Report() {
       }} /></label>
       <button disabled={busy} onClick={() => run(null)}>Try example data</button>
     </div>
+    <details>
+      <summary>Check the analyser with two sample logs</summary>
+      <p>Download the <a href="/samples/hevy-example.csv" download>Hevy example</a> or <a href="/samples/strong-example.csv" download>Strong example</a> and open it above. Choose kg for Strong. Both contain the same five fictional rows on two dates. One warm-up is excluded. Bench press improves from 8 to 9 at 80 kg and the row stays at 9 at 55 kg.</p>
+      <p>The report compares your heaviest set per day, breaking ties by reps. It looks back for the same load and unit. A heavier set on a different day can hide a lighter set at the same weight.</p>
+    </details>
     {busy && <p role="status">Reading sets…</p>}
     {error && <p role="alert">{error}</p>}
     {pending && <section><h2>Which unit is missing?</h2><p>Choose the unit for all unlabelled weights in this file.</p>

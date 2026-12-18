@@ -39,7 +39,7 @@ Do not treat sauna or hot-water exposure as a substitute for progressive resista
 
 Heat is a real physiological stressor and a legitimate area of research. Current human evidence supports thermoregulatory effects and plausible mechanisms, but it does not support marketing sauna or heated lifting as a reliable hypertrophy accelerator. Treat it as optional context, not as a missing piece of muscle growth.
 
-### Sources
+## Sources
 
 - [Resistance training in the heat: mechanisms and performance](https://pubmed.ncbi.nlm.nih.gov/38775794/)
 - [Heat shock proteins and skeletal muscle hypertrophy or atrophy](https://pubmed.ncbi.nlm.nih.gov/35536704/)
@@ -48,7 +48,6 @@ Heat is a real physiological stressor and a legitimate area of research. Current
 
 ## Related reading
 
-- [Heat Shock Proteins and Muscle Growth](/blog/heat-training-muscle-growth-science-2026/)
 - [Cold Water Immersion and Muscle Growth](/blog/cold-water-immersion-muscle-growth-science-2026)
 
 ## Limits of the evidence

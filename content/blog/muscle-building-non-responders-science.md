@@ -11,7 +11,7 @@ excerpt: "Apparent non-response to hypertrophy training can reflect measurement 
 
 Muscle growth is measured with ultrasound, DXA, MRI, circumference, photographs, strength, or a combination. Each captures a different outcome and has different noise. A person can gain strength through skill and neural adaptation before size is obvious; a person can gain size in a region that one measurement misses.
 
-A review of high- and low-hypertrophy responders discusses possible differences in ribosome biogenesis, protein synthesis, satellite-cell behaviour, and tissue characteristics, but it also emphasizes that the mechanisms remain incompletely validated ([Roberts et al.](https://pubmed.ncbi.nlm.nih.gov/30022953/)). A newer review of exercise-response heterogeneity warns that observed “responder” categories are often influenced by measurement error and within-person variability ([Paravlic et al.](https://pubmed.ncbi.nlm.nih.gov/41465870/)).
+A review of high- and low-hypertrophy responders discusses possible differences in ribosome biogenesis, protein synthesis, satellite-cell behaviour, and tissue characteristics, but it also emphasizes that the mechanisms remain incompletely validated ([Roberts et al.](https://pubmed.ncbi.nlm.nih.gov/30022953/)). A newer review of exercise-response heterogeneity warns that observed “responder” categories are often influenced by measurement error and within-person variability ([Xiao et al.](https://pubmed.ncbi.nlm.nih.gov/41465870/)).
 
 The practical lesson is not that genetics do not matter. It is that a single poor measurement cannot distinguish biology from noise.
 
@@ -57,7 +57,7 @@ Before calling yourself a non-responder, improve measurement, verify progressive
 
 Responder research often uses small samples, different measurement tools, and cluster definitions that are sensitive to error. Mechanistic findings and population averages cannot predict one person's exact future hypertrophy.
 
-### Sources
+## Sources
 
 - [Physiological differences between low and high hypertrophy responders](https://pubmed.ncbi.nlm.nih.gov/30022953/). Review of candidate mechanisms and uncertainties.
 - [Inter-individual heterogeneity in exercise adaptations](https://pubmed.ncbi.nlm.nih.gov/41465870/). Review of measurement error and responder classification.

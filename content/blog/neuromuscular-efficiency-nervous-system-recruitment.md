@@ -39,12 +39,10 @@ The broad training principle remains progressive, recoverable practice. Neural i
 
 Resistance training changes how the nervous system and muscles work together, and those changes can support early strength gains. The current human evidence does not justify precise timelines, elite-versus-recreational guarantees, or claims that neural efficiency is more important than muscle growth for every lifter. Train the skill, progress the work, and interpret neural measures in context.
 
-## Evidence
+## Sources
 
-### Sources
-
-- [Buckthorpe et al., motor-unit firing properties systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35295567/): seven trials, 167 participants, and heterogeneous evidence for neural changes.
-- [Erskine et al., strength and specific-force meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30357517/): context for strength gains that exceed measured hypertrophy.
+- [Elgueta-Cancino et al., motor-unit firing properties systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35295567/): seven trials, 167 participants, and heterogeneous evidence for neural changes.
+- [Dankel et al., strength and specific-force meta-analysis](https://pubmed.ncbi.nlm.nih.gov/30357517/): context for strength gains that exceed measured hypertrophy.
 - [Vigotsky et al., interpreting surface-EMG amplitudes](https://pubmed.ncbi.nlm.nih.gov/29354060/): why EMG comparisons should not be converted directly into growth claims.
 - [Low- versus high-load resistance-training systematic review](https://pubmed.ncbi.nlm.nih.gov/34769755/): context for separating strength and hypertrophy outcomes.
 

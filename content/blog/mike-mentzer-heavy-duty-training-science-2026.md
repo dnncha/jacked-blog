@@ -58,6 +58,10 @@ Heavy Duty-style training may be a good fit when:
 
 It is a weaker fit when every session becomes a maximal effort, when you need lots of practice to learn a movement, or when you use low volume to avoid recording what is actually happening.
 
+## How to test a shorter routine
+
+Write down the exercise, warm-up, working load and reps left before reducing the number of sets. Repeat the same movement under the same conditions. If the shorter session is easier to schedule but performance falls, a small increase in work is one option. A limitation of comparing historical routines is that the lifters, equipment and training histories differ.
+
 ## The 2026 verdict
 
 Mike Mentzer's useful contribution was to challenge the assumption that more gym time automatically means better training. The modern takeaway is more measured: use the smallest repeatable dose that produces progress, then adjust it from your own performance and recovery record.
@@ -66,21 +70,12 @@ That is the part an app can help with. Surpass keeps loads, reps, targets, and t
 
 ## Related reading
 
-- [Mike Mentzer's High Intensity Training: Does It Still Work in 2026?](/blog/mike-mentzer-heavy-duty-training-science-2026/)
 - [Jeff Nippard vs Mike Mentzer: The Training Philosophy Battle Explained](/blog/jeff-nippard-vs-mike-mentzer-training-philosophy)
 
-## Applying this article
+## Sources
 
-Apply the idea to one training block rather than changing the whole program at once. Keep the exercise setup and effort reasonably consistent, record the work, and review the trend before adding volume, load, or complexity.
-
-## Limits of the evidence
-
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

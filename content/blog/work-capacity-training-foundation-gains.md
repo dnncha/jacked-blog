@@ -63,10 +63,10 @@ Choose one measurable capacity (quality sets completed, rest needed, or an easy 
 
 “Work capacity” is not a standard outcome across resistance-training studies. Research often measures sets, repetitions, cardiorespiratory fitness, or recovery markers separately, so a general capacity claim cannot be treated as a direct hypertrophy result.
 
-### Sources
+## Sources
 
 - [Resistance-training prescription for muscle strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Evidence on load, sets, and weekly frequency.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume and diminishing-returns context.
-- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/31191347/). Effort and load context for useful resistance work.
+- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). Effort and load context for useful resistance work.
 
 {{surpass-inline-cta}}

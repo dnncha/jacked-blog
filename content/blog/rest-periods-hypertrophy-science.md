@@ -78,13 +78,12 @@ Rest-interval studies often compare short blocks of training, use different load
 ## Related reading
 
 - [Myo Reps & Rest-Pause Training: The Science of Efficient Hypertrophy](/blog/myo-reps-rest-pause-training-efficiency)
-- [The Science of Rest Intervals: What the 2025 Research Actually Shows](/blog/rest-periods-hypertrophy-science/)
 
 
-### Sources
+## Sources
 
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

@@ -17,7 +17,7 @@ Modern reviews place metabolic stress alongside mechanical loading, protein turn
 
 High-repetition work, short rests, and blood-flow-restriction training can create a strong pump and local fatigue. That can be useful when a person is trying to train with a light load or limit joint stress. It does not mean the most painful set is the most productive, and it does not justify taking every set to failure.
 
-Heavy, moderate, and lighter loads can all support hypertrophy when the set is sufficiently challenging and the programme is progressed. The right choice depends on the exercise, goal, joint tolerance, recovery, and the load that can be controlled. [Read the load review.](https://pubmed.ncbi.nlm.nih.gov/31191347/)
+Heavy, moderate, and lighter loads can all support hypertrophy when the set is sufficiently challenging and the programme is progressed. The right choice depends on the exercise, goal, joint tolerance, recovery, and the load that can be controlled. [Read the load review.](https://pubmed.ncbi.nlm.nih.gov/28834797/)
 
 ## Why chasing lactate can backfire
 
@@ -53,11 +53,11 @@ Choose one accessory exercise, keep the load and rest stable for two weeks, and 
 
 Metabolic-stress research includes mechanistic work, acute biomarkers, low-load protocols, and blood-flow-restriction studies. These outcomes do not identify an optimal lactate level, rest interval, rep range, or supplement for long-term hypertrophy.
 
-### Sources
+## Sources
 
 - [Do metabolites produced during resistance exercise enhance muscle hypertrophy?](https://pubmed.ncbi.nlm.nih.gov/28776271/). Review of lactate, fatigue, and metabolic stress.
 - [Evidence-based narrative review of resistance-exercise hypertrophy mechanisms](https://pubmed.ncbi.nlm.nih.gov/35389932/). Broader context for mechanical and cellular mechanisms.
 - [Load-induced human skeletal muscle hypertrophy: mechanisms, myths, and misconceptions](https://pubmed.ncbi.nlm.nih.gov/41276164/). Recent review of evidence translation.
-- [Low-load versus high-load resistance training for muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/31191347/). Meta-analysis of load and effort.
+- [Low-load versus high-load resistance training for muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/28834797/). Meta-analysis of load and effort.
 
 {{surpass-inline-cta}}

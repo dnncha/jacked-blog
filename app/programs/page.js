@@ -55,8 +55,7 @@ export default function ProgramsIndex() {
           <p className="lib-eyebrow">Free programs</p>
           <h1>Pick a plan. Then beat it every week.</h1>
           <p>
-            Complete gym programs with every exercise, set, rep range, effort target, and rest time written out. Read them here, or open
-            one in Surpass on your iPhone and start logging today.
+            Complete gym programs with every exercise, set, rep range, effort target, and rest time written out. Each of the seven programs includes a free CSV sheet to download, print or edit. You can also open a program in Surpass on iPhone.
           </p>
         </div>
         <div className="lib-cta">

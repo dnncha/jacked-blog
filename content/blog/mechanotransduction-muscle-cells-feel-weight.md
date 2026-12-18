@@ -61,11 +61,11 @@ Mechanical loading is translated into cellular signalling through a complex netw
 
 Mechanotransduction research includes cells, animals, biopsies, molecular markers, and human training studies with different outcomes. Mechanistic plausibility is not evidence for a supplement, device, or fixed training prescription.
 
-### Sources
+## Sources
 
 - [The emerging role of Piezo1 channels in skeletal-muscle physiology](https://pubmed.ncbi.nlm.nih.gov/37975010/). Review of Piezo1 biology, regeneration, and atrophy research.
 - [Resistance exercise and the molecular environment of skeletal muscle](https://pubmed.ncbi.nlm.nih.gov/37583075/). Review of signalling, repair, and adaptation mechanisms.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader review connecting mechanical loading to practical resistance training.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader review connecting mechanical loading to practical resistance training.
 - [Recent advances in human resistance-exercise hypertrophy](https://pubmed.ncbi.nlm.nih.gov/32148775/). Human evidence and limits of acute molecular interpretation.
 
 {{surpass-inline-cta}}

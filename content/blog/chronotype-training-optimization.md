@@ -38,7 +38,6 @@ Chronotype can change how a session feels and may affect acute performance. Long
 
 ## Related reading
 
-- [Training at Night Versus Morning: Circadian Rhythm and Muscle Growth](/blog/chronotype-training-optimization/)
 - [Sleep and Resistance Training Performance](/blog/sleep-recovery-muscle-growth)
 - [Training While Sleep-Deprived](/blog/sleep-recovery-muscle-growth/)
 
@@ -50,7 +49,7 @@ Pick a training time you can sustain for four weeks. If you need to change it, k
 
 Chronotype tools are imperfect, and studies use different sports, definitions, and testing times. Acute time-of-day differences do not establish a long-term hypertrophy advantage.
 
-### Sources
+## Sources
 
 - [Chronotype, physical activity, and sport performance](https://pubmed.ncbi.nlm.nih.gov/28493061/). Systematic review with heterogeneous results.
 - [Best time of day for training](https://pubmed.ncbi.nlm.nih.gov/37208462/). Systematic review and meta-analysis; little evidence for a universal best time.

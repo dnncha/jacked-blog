@@ -9,7 +9,7 @@ A deload is a planned or reactive reduction in training stress. That can mean fe
 
 ## What the direct trial found
 
-A 2024 randomized study assigned 39 resistance-trained young adults to either a nine-week lower-body programme with a one-week training cessation at the midpoint or continuous training. The deload group did not show superior muscle growth, power, or local muscular endurance, and some strength outcomes favoured continuous training ([Bell et al.](https://pubmed.ncbi.nlm.nih.gov/38274324/)).
+A 2024 randomized study assigned 39 resistance-trained young adults to either a nine-week lower-body programme with a one-week training cessation at the midpoint or continuous training. The deload group did not show superior muscle growth, power, or local muscular endurance, and some strength outcomes favoured continuous training ([Coleman et al.](https://pubmed.ncbi.nlm.nih.gov/38274324/)).
 
 The study was short, the sample was small, and its deload was complete cessation rather than a lighter training week. It answers one narrow question: a scheduled one-week stop did not improve the measured adaptations in that programme. It does not prove that every deload is useless or that a person who is fatigued should continue forcing the same workload.
 
@@ -17,7 +17,7 @@ The study was short, the sample was small, and its deload was complete cessation
 
 Training is only one source of stress. Sleep loss, work, travel, illness, dieting, pain, and life events can reduce what you can recover from. A short reduction may help you maintain movement and technique while lowering the cost of training. The benefit may be practical (better adherence, less irritation, restored motivation, or a clearer view of performance) rather than an extra hypertrophy signal.
 
-The evidence base for how coaches define and schedule deloads is limited. A 2023 international Delphi project describes common practices, but expert consensus is not the same as a randomized outcome trial ([Bell et al.](https://pubmed.ncbi.nlm.nih.gov/37814313/)).
+The evidence base for how coaches define and schedule deloads is limited. A 2023 international Delphi project describes common practices, but expert consensus is not the same as a randomized outcome trial ([Bell et al.](https://pubmed.ncbi.nlm.nih.gov/37730925/)).
 
 ## Signals worth reviewing
 
@@ -62,10 +62,10 @@ Deloads are reasonable tools for managing accumulated fatigue or a temporary cha
 
 Deload research is sparse and definitions vary. A short detraining experiment cannot estimate every person's response to a reduced-load week, and a subjective improvement does not prove a biological “reset.” Use clinical advice for pain or illness.
 
-### Sources
+## Sources
 
 - [The effects of a one-week deload period during supervised resistance training](https://pubmed.ncbi.nlm.nih.gov/38274324/). 2024 randomized study in resistance-trained adults.
-- [Integrating deloading into strength and physique sports training programmes](https://pubmed.ncbi.nlm.nih.gov/37814313/). International Delphi consensus; expert practice, not an efficacy trial.
+- [Integrating deloading into strength and physique sports training programmes](https://pubmed.ncbi.nlm.nih.gov/37730925/). International Delphi consensus; expert practice, not an efficacy trial.
 - [Periodization and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/35044672/). Context for programming structure and volume-equated comparisons.
 
 {{surpass-inline-cta}}

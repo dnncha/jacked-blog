@@ -20,7 +20,7 @@ Total daily protein, adequate energy, resistance training, and adherence dominat
 
 A 12-week randomized trial in 44 young untrained men compared a plant blend of soy and pea with a whey-based animal protein supplement during supervised resistance training. Both groups improved lean mass, muscle cross-sectional area, and leg-press strength, with no between-group differences in the measured adaptations ([trial](https://pubmed.ncbi.nlm.nih.gov/41059835/)). That study does not prove all plant and animal proteins are identical, but it is a useful warning against turning a score into a guaranteed outcome.
 
-Protein supplementation also has to be interpreted in the context of total intake. A large meta-analysis found that protein supplementation can modestly increase resistance-training gains, with diminishing returns as total daily protein rises ([meta-analysis](https://pubmed.ncbi.nlm.nih.gov/29330614/)). It did not establish that choosing the highest DIAAS food is more important than eating enough protein overall.
+Protein supplementation also has to be interpreted in the context of total intake. A large meta-analysis found that protein supplementation can modestly increase resistance-training gains, with diminishing returns as total daily protein rises ([meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28698222/)). It did not establish that choosing the highest DIAAS food is more important than eating enough protein overall.
 
 ## Practical choices
 
@@ -36,11 +36,11 @@ Older adults, people in an energy deficit, and people with kidney or other medic
 
 PDCAAS and DIAAS help describe protein composition and digestibility, but they are not muscle-growth leaderboards. Use them to build adequate, varied meals, then judge a diet by total protein, training progression, health, and adherence, not by a marketing table or a fabricated percentage advantage.
 
-### Sources
+## Sources
 
 - [FAO report on protein quality evaluation](https://www.fao.org/3/i3124e/i3124e.pdf)
 - [Plant- versus animal-protein blend during resistance training](https://pubmed.ncbi.nlm.nih.gov/41059835/)
-- [Protein supplementation and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/29330614/)
+- [Protein supplementation and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/28698222/)
 - [Protein source and muscle protein synthesis in older adults](https://pubmed.ncbi.nlm.nih.gov/40288581/)
 
 ## Related reading

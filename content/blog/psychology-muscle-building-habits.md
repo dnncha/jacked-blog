@@ -49,9 +49,7 @@ This is a personal experiment, not a validated universal protocol. The outcome t
 
 Habit research supports concrete cues, planning, manageable routines, and repeated exposure, but it does not identify a universal formation time or prove that identity language produces a fixed adherence increase. Build a training environment that fits real life, review the pattern honestly, and return after interruptions without turning one missed session into a lost month.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Singh et al., time to form a health-behaviour habit](https://pubmed.ncbi.nlm.nih.gov/39685110/): systematic review and meta-analysis with substantial individual variation and evidence-quality limitations.
 - [Habit-formation interventions and physical-activity habit strength](https://pubmed.ncbi.nlm.nih.gov/37700303/): meta-analysis of physical-activity habit interventions.

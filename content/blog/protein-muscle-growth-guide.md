@@ -64,11 +64,7 @@ When calories are restricted, preserving resistance training and keeping protein
 
 Track intake for three days, choose a sustainable range, and review body-mass trend, hunger, digestion, and training performance over several weeks. Change one nutrition variable at a time.
 
-## Limits of the evidence
-
-Nutrition studies vary in diet quality, energy intake, training status, and adherence. Group averages are useful for planning, but they cannot predict the exact response of one person or replace advice for a medical condition.
-
-### Sources
+## Sources
 
 - [Protein supplementation and resistance training](https://pubmed.ncbi.nlm.nih.gov/28698222/). Population-level dose-response evidence.
 - [Protein distribution and meal timing](https://pubmed.ncbi.nlm.nih.gov/28150472/). Review of nutrient timing; not a universal meal prescription.

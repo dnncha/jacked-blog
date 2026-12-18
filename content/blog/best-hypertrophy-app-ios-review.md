@@ -1,5 +1,5 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "Best Hypertrophy App for iOS: What Serious Lifters Should Look For"
 date: "2026-05-15"
 category: "Workout Apps"
@@ -126,22 +126,18 @@ The best hypertrophy app for iOS is the one that makes good training behavior re
 
 If you care about hypertrophy more than general habit tracking, choose the app that is built around the live workout and the training history behind it.
 
-## Editorial methodology
+## Method and limitations
 
 This is a workflow and feature evaluation, not an independent laboratory test, a paid ranking, or a claim that one app produces more muscle. The criteria are whether a product makes live logging, progression decisions, effort context, muscle-level volume, migration, and progress review easier to use. Features and pricing change; verify the current product before switching.
 
 Surpass-specific statements are based on the current first-party product workflow described in [Progressive Overload](/progressive-overload), [Workout Tracker](/workout-tracker), [Gym Workout Planner](/gym-workout-planner), and [Hevy import](/import-hevy/). Competitor descriptions should be checked against their current apps and terms.
 
-## Evidence
+## Sources
 
-### Sources
+We make Surpass. For a concrete free-tier comparison, check the [Hevy routine allowance](https://help.hevyapp.com/hc/en-us/articles/35119778922263-Hevy-Pro-Subscription-How-to-get-Pro-and-What-Does-It-Include) and [Strong template allowance](https://help.strongapp.io/article/105-about-routines). Four different weekly workouts fit Hevy’s four free slots. Strong’s three free slots require reusing a template or starting one workout manually. This difference matters less if you repeat the same full-body routine.
 
-- [Resistance-training volume and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/27433992/): why a useful app should make training dose visible without presenting a universal set target.
-- [Proximity to failure and adaptations](https://pubmed.ncbi.nlm.nih.gov/40791980/): why effort context is more informative than repetitions alone.
-- [Surface-EMG interpretation](https://pubmed.ncbi.nlm.nih.gov/29354060/): why an app should not turn one activation metric into a growth promise.
+## Before you switch
 
-## Limits of the evidence
-
-This article evaluates product workflows and decision support, not the causal effect of an app on hypertrophy. Training studies differ in exercises, loads, effort, duration, and participants, while app features can change between releases. Individual response, pain, recovery, and the quality of the comparison still matter.
+Export one week of your current log. Pick a movement where you used the same weight twice. Check the unit, exercise name and rep change in the [free training audit](/training-audit/). If the new app combines two different machines, keep their names distinct before comparing personal records.
 
 {{surpass-inline-cta}}

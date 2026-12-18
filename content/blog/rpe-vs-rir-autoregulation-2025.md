@@ -45,9 +45,7 @@ Do not use autoregulation as permission to turn every session into a maximal tes
 
 Autoregulation is a way to make a plan responsive to the person in front of the bar. RPE and RIR are accessible, percentages are simple, APRE is structured, and velocity tools can add objective feedback. The best method is the one you can apply consistently, interpret honestly, and connect to the outcome you are trying to improve.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Auto-regulation versus fixed loading for maximal strength](https://pubmed.ncbi.nlm.nih.gov/33776802/): 2021 systematic review and meta-analysis of APRE, RPE, and velocity-based approaches.
 - [Recent synthesis of autoregulated resistance training](https://pubmed.ncbi.nlm.nih.gov/40791980/): current evidence and uncertainty around method comparisons.

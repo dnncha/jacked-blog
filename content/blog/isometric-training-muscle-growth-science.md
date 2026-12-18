@@ -15,7 +15,7 @@ Isometric strength is also angle-specific. A hold near a bench-press sticking po
 
 ## Tendons are not muscles
 
-Mechanical loading can increase tendon stiffness, modulus, and cross-sectional area over time. A systematic review and meta-analysis found positive tendon adaptations across different loading protocols, with high local strain resistance training showing larger changes in some comparisons ([Mersmann et al.](https://pubmed.ncbi.nlm.nih.gov/35657492/)). That does not mean a hold prevents injury or that a stiff tendon is always healthier.
+Mechanical loading can increase tendon stiffness, modulus, and cross-sectional area over time. A systematic review and meta-analysis found positive tendon adaptations across different loading protocols, with high local strain resistance training showing larger changes in some comparisons ([Lazarczuk et al.](https://pubmed.ncbi.nlm.nih.gov/35657492/)). That does not mean a hold prevents injury or that a stiff tendon is always healthier.
 
 For tendinopathy, isometric exercise may be tolerable and may reduce pain for some people, but a 2026 systematic review found limited evidence for superiority over eccentric or isotonic exercise and inconsistent imaging outcomes ([Soliman et al.](https://pubmed.ncbi.nlm.nih.gov/42203537/)). Pain that persists, worsens, or changes function deserves assessment and a graded rehabilitation plan.
 
@@ -46,7 +46,7 @@ Isometrics are useful for angle-specific strength, controlled loading, and some 
 
 Isometric studies differ in joint angle, contraction type, intent, intensity, duration, supervision, and outcome. Changes in strength or tendon stiffness do not automatically transfer to a specific lift or reduce injury risk.
 
-### Sources
+## Sources
 
 - [Isometric training and long-term adaptations](https://pubmed.ncbi.nlm.nih.gov/30580468/). Systematic review of human adaptations.
 - [Mechanical and morphological tendon adaptations to loading](https://pubmed.ncbi.nlm.nih.gov/35657492/). Systematic review and meta-analysis.

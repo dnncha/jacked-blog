@@ -55,7 +55,7 @@ Use training quality as the feedback signal. If adding or moving carbohydrates i
 
 Studies of glycogen depletion and carbohydrate restoration often use endurance or exhaustive protocols rather than ordinary hypertrophy programs. Acute fuel changes also do not prove a long-term increase in muscle. Treat the recommendations here as practical starting points, not a prescription for a medical condition or a guarantee of results.
 
-### Sources
+## Sources
 
 - [Hamidvand et al., resistance exercise and skeletal-muscle glycogen](https://doi.org/10.14814/phy2.70683): context for glycogen use during resistance exercise.
 - [ISSN position stand: nutrient timing](https://pubmed.ncbi.nlm.nih.gov/28919842/): context for carbohydrate timing when rapid recovery or high-volume work is required.
@@ -67,10 +67,5 @@ Studies of glycogen depletion and carbohydrate restoration often use endurance o
 
 - [Fasted vs Fed Training: A Practical Guide to Meal Timing](/blog/fasted-vs-fed-training-muscle-growth-2026)
 - [Muscle Glycogen Supercompensation: The Science of Carb Loading for Lifters](/blog/muscle-glycogen-supercompensation-carb-loading)
-
-## Limits of the evidence
-
-Nutrition studies vary in diet quality, energy intake, training status, and adherence. Group averages are useful for planning, but they cannot predict the exact response of one person or replace advice for a medical condition.
-
 
 {{surpass-inline-cta}}

@@ -235,7 +235,7 @@ const hevy = calculateHevyImportPreview(`Date,Exercise Name,Set Order,Weight,Rep
 assert.equal(hevy.workouts, 2)
 assert.equal(hevy.sets, 3)
 assert.equal(hevy.exercises, 2)
-assert.equal(hevy.matchConfidence, 91)
+assert.equal(hevy.ready, true)
 
 const strongImport = calculateStrongImportPreview(`Date,Workout Name,Exercise Name,Set Order,Weight,Reps,Distance,Seconds,Notes
 2026-01-01,Upper,Bench Press,1,80,10,,,

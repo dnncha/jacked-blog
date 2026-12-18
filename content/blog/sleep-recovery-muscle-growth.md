@@ -21,7 +21,7 @@ That pattern supports taking sleep seriously without pretending that a wearable'
 
 Most adult guidance recommends a regular opportunity for roughly seven or more hours, while individual needs vary. Athletes may choose to allow more time in bed when training load, travel, or competition makes recovery difficult, but “8–10 hours” is not a universal prescription and more time in bed does not guarantee more hypertrophy.
 
-Use the [CDC sleep guidance](https://www.cdc.gov/sleep/about_sleep/how_much_sleep.html) and your own daytime function, training performance, and schedule as context. Persistent insomnia, loud snoring, witnessed breathing pauses, or severe daytime sleepiness warrant medical assessment rather than a supplement stack.
+Use the [CDC sleep guidance](https://www.cdc.gov/sleep/about/) and your own daytime function, training performance, and schedule as context. Persistent insomnia, loud snoring, witnessed breathing pauses, or severe daytime sleepiness warrant medical assessment rather than a supplement stack.
 
 ## Low-risk ways to protect sleep opportunity
 
@@ -41,14 +41,12 @@ An app can help you record sessions, effort, and subjective readiness so you can
 
 Protecting sleep is a sensible part of training because sleep loss can reduce performance and may blunt some acute anabolic measures. The evidence does not support fixed claims such as “six hours causes muscle loss” or “nine hours produces 25% more hypertrophy.” Aim for a regular, sufficient sleep opportunity and adjust training to the person, the day, and the actual trend.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Lamon et al., acute sleep deprivation and muscle-protein synthesis](https://pubmed.ncbi.nlm.nih.gov/33400856/): randomized crossover study in 13 healthy adults.
 - [Craven et al., acute sleep loss and physical performance](https://pubmed.ncbi.nlm.nih.gov/35708888/): systematic and meta-analytic review of 69 publications.
 - [Easow et al., sleep loss and muscle strength](https://pubmed.ncbi.nlm.nih.gov/40663194/): 2025 systematic review of 13 strength studies.
-- [CDC sleep-duration guidance](https://www.cdc.gov/sleep/about_sleep/how_much_sleep.html): general adult sleep guidance, not a hypertrophy prescription.
+- [CDC sleep-duration guidance](https://www.cdc.gov/sleep/about/): general adult sleep guidance, not a hypertrophy prescription.
 
 ## Related reading
 

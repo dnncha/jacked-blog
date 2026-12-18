@@ -9,13 +9,13 @@ It is tempting to reduce resistance training to two switches: heavy versus light
 
 ## Load: similar size, different strength
 
-Higher- and lower-load resistance training can produce similar hypertrophy when effort and training are appropriate. Higher loads generally provide an advantage for 1RM and isometric strength because they practise producing force in that task ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)). Low-load training is not a shortcut: the sets may need to approach fatigue, take longer, and become uncomfortable.
+Higher- and lower-load resistance training can produce similar hypertrophy when effort and training are appropriate. Higher loads generally provide an advantage for 1RM and isometric strength because they practise producing force in that task ([Refalo et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)). Low-load training is not a shortcut: the sets may need to approach fatigue, take longer, and become uncomfortable.
 
 Do not read a low-load result as permission to prescribe 30% 1RM to every lifter, or as proof that a person with pain can safely train any movement at a high repetition count. Load selection remains a practical and clinical decision.
 
 ## Tempo: a wide usable range
 
-A systematic review and meta-analysis found similar hypertrophic outcomes across repetition durations of approximately 0.5–8 seconds, with very slow repetitions above 10 seconds less supported and potentially less practical ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/25601394/)). A newer meta-analysis of eccentric duration found uncertain hypertrophy estimates, possible strength differences in trained subgroups, and a need for more research ([Wilk et al.](https://pubmed.ncbi.nlm.nih.gov/40692176/)).
+A systematic review and meta-analysis found similar hypertrophic outcomes across repetition durations of approximately 0.5–8 seconds, with very slow repetitions above 10 seconds less supported and potentially less practical ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/25601394/)). A newer meta-analysis of eccentric duration found uncertain hypertrophy estimates, possible strength differences in trained subgroups, and a need for more research ([Amdi et al.](https://pubmed.ncbi.nlm.nih.gov/40692176/)).
 
 The practical rule is simpler: use a speed you can control through the intended range, keep the eccentric from becoming a free fall, and push the concentric with the intent appropriate to the goal. A deliberate 2–4 second lowering may help a lifter learn a position; it is not a mandatory hypertrophy formula.
 
@@ -47,7 +47,7 @@ Load and tempo are flexible tools, not irrelevant variables. High and low loads 
 
 Tempo studies use different definitions of repetition duration, loads, failure rules, exercises, and measurement methods. Group averages do not identify one best tempo for every muscle or lifter.
 
-### Sources
+## Sources
 
 - [Resistance-training load effects on hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/33874848/). Systematic review and meta-analysis.
 - [Repetition duration and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/25601394/). Systematic review and meta-analysis.

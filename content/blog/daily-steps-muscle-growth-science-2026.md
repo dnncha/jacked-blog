@@ -11,7 +11,7 @@ That distinction matters because step count is often correlated with other behav
 
 ## What inactivity can do
 
-The best direct muscle evidence comes from step reduction, not a magic step target. In a study of older men, reducing daily steps to fewer than 1,500 for 14 days reduced leg fat-free mass and weakened the post-meal muscle-protein-synthesis response. Low-load resistance training during that step-reduction period attenuated those losses ([Breen et al.](https://pubmed.ncbi.nlm.nih.gov/26265753/)).
+The best direct muscle evidence comes from step reduction, not a magic step target. In a study of older men, reducing daily steps to fewer than 1,500 for 14 days reduced leg fat-free mass and weakened the post-meal muscle-protein-synthesis response. Low-load resistance training during that step-reduction period attenuated those losses ([Devries et al.](https://pubmed.ncbi.nlm.nih.gov/26265753/)).
 
 This is a short, extreme, older-adult model. It supports avoiding prolonged inactivity and preserving resistance training; it does not prove that a healthy lifter needs a particular daily step count for growth.
 
@@ -49,7 +49,7 @@ Avoiding severe inactivity and maintaining ordinary daily movement is sensible. 
 
 Step-count studies are often observational or use short inactivity interventions in older adults. They do not establish a dose-response curve for hypertrophy in trained lifters. Energy balance, training quality, health status, and individual preference still matter.
 
-### Sources
+## Sources
 
 - [Low-load resistance training during step reduction](https://pubmed.ncbi.nlm.nih.gov/26265753/). Controlled 14-day step-reduction model in older men.
 - [WHO guidelines on physical activity and sedentary behaviour](https://www.who.int/publications/i/item/9789240015128). General health guidance, not a hypertrophy prescription.

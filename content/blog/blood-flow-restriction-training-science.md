@@ -13,7 +13,7 @@ Low-load BFR can increase muscle size and strength in some settings. A 2025 rand
 
 That is a useful study of one protocol, not proof that the same pressure, load, exercise list, or result applies to every person. The outcomes included DXA lean mass and 1RM strength; they were not a direct guarantee of contractile-muscle hypertrophy or a prescription for unsupervised home use.
 
-A 2024 meta-analysis in untrained men found no significant difference in muscle-mass gains between low-load BFR and high-load resistance training, but low-load BFR produced lower strength gains on average. Individualized pressure and other protocol choices changed the comparison ([Liu et al.](https://pubmed.ncbi.nlm.nih.gov/39598240/)). This is why BFR is best described as an alternative tool for a specific constraint, not as a superior way to train.
+A 2024 meta-analysis in untrained men found no significant difference in muscle-mass gains between low-load BFR and high-load resistance training, but low-load BFR produced lower strength gains on average. Individualized pressure and other protocol choices changed the comparison ([Chang et al.](https://pubmed.ncbi.nlm.nih.gov/39598240/)). This is why BFR is best described as an alternative tool for a specific constraint, not as a superior way to train.
 
 ## Why light loads can work
 
@@ -46,7 +46,6 @@ BFR can produce meaningful adaptations with light loads, particularly when heavy
 
 ## Related reading
 
-- [Blood pressure and resistance training](/blog/blood-flow-restriction-training-science/)
 - [Training around pain and injury](/blog/training-around-injuries-keep-gains-banged-up)
 - [Training volume and muscle growth](/blog/training-volume-sets-muscle-growth-2026)
 
@@ -54,7 +53,7 @@ BFR can produce meaningful adaptations with light loads, particularly when heavy
 
 BFR trials vary in cuff type, pressure method, load, exercise, training status, supervision, and outcome measurement. Lean mass is not identical to contractile muscle, and short studies cannot establish long-term safety or superiority for every lifter.
 
-### Sources
+## Sources
 
 - [Impact of exercise with blood flow restriction on muscle hypertrophy and performance outcomes in men and women](https://pubmed.ncbi.nlm.nih.gov/39874353/). Six-week randomized study in 38 adults.
 - [Effects of BFR training on strength and hypertrophy in untrained males](https://pubmed.ncbi.nlm.nih.gov/39598240/). 2024 systematic review and meta-analysis against high-load training.

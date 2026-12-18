@@ -58,10 +58,10 @@ When progress slows, audit performance, training volume, effort, nutrition, slee
 
 Myostatin research combines rare genetic observations, mechanistic studies, animal models, biomarker studies, and clinical trials in different diseases. These categories cannot be treated as interchangeable, and none provides a personalised prescription for a healthy lifter.
 
-### Sources
+## Sources
 
 - [Therapeutic applications and challenges in myostatin inhibition](https://pubmed.ncbi.nlm.nih.gov/39340593/). Review of the pathway and the difficulties translating inhibition into clinical benefit.
 - [Effects of resistance training on myostatin and follistatin](https://pubmed.ncbi.nlm.nih.gov/37328021/). Systematic review of training-related biomarker findings; biomarker changes do not prove a supplement or hypertrophy effect.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for interpreting muscle-growth mechanisms and practical training evidence.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for interpreting muscle-growth mechanisms and practical training evidence.
 
 {{surpass-inline-cta}}

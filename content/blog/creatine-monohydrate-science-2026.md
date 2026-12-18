@@ -59,11 +59,11 @@ Choose loading or a smaller daily protocol, record the product and baseline outc
 
 Creatine studies differ in dose, loading, training status, age, diet, duration, and outcome. Store changes, acute power, strength tests, lean mass, and hypertrophy are related but not interchangeable. Clinical populations need individual interpretation.
 
-### Sources
+## Sources
 
 - [International Society of Sports Nutrition position stand on creatine](https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z). Broad efficacy, dosing, and safety context.
 - [Common questions and misconceptions about creatine supplementation](https://pubmed.ncbi.nlm.nih.gov/33557850/). Review of loading, timing, safety, and common claims.
 - [Creatine supplementation and resistance-training outcomes](https://pubmed.ncbi.nlm.nih.gov/12660409/). Controlled loading and maintenance protocol evidence.
-- [Creatine and muscle hypertrophy mechanisms](https://pubmed.ncbi.nlm.nih.gov/30335577/). General hypertrophy context; not a creatine-specific guarantee.
+- [How resistance exercise signals muscle growth](https://pubmed.ncbi.nlm.nih.gov/30335577/). General hypertrophy context; not a creatine-specific guarantee.
 
 {{surpass-inline-cta}}

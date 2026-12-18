@@ -62,9 +62,9 @@ Muscle memory is a useful description of faster-feeling retraining, not a single
 
 Retraining studies vary in prior training, age, sex, programme, detraining duration, measurement method, and outcome. Animal or molecular findings cannot be treated as a dose guide for human hypertrophy, and a previous injury or medical condition may change the safe return plan.
 
-### Sources
+## Sources
 
 - [Muscle memory after detraining and retraining](https://pubmed.ncbi.nlm.nih.gov/41346689/). Recent human evidence; the response depends on prior training and the detraining/retraining protocol.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). General adaptation context and limits of mechanistic inference.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). General adaptation context and limits of mechanistic inference.
 
 {{surpass-inline-cta}}

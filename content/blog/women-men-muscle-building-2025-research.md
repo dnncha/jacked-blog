@@ -45,7 +45,6 @@ Women and men both respond to progressive resistance training. Current evidence 
 
 ## Related reading
 
-- [Menstrual Cycle and Training: What to Individualise](/blog/women-men-muscle-building-2025-research/)
 - [Training Fundamentals for Muscle Growth](/blog/training-fundamentals-muscle-growth)
 - [Protein and Muscle Growth: A Practical Evidence Guide](/blog/protein-muscle-growth-guide)
 
@@ -57,10 +56,10 @@ Use the same evidence-based training principles, then individualise exercise, ef
 
 The 2025 meta-analysis included healthy adults aged 18–45 and relatively few highly trained participants. Sex, gender, age, health, hormones, training status, and measurement method are not interchangeable variables, and group averages do not predict an individual response.
 
-### Sources
+## Sources
 
 - [Sex differences in absolute and relative muscle-size changes after resistance training](https://pubmed.ncbi.nlm.nih.gov/40028215/). 2025 systematic review with Bayesian meta-analysis; open full text is linked above.
-- [Sex differences in resistance training](https://pubmed.ncbi.nlm.nih.gov/32064392/). Earlier systematic review and meta-analysis of strength and hypertrophy outcomes.
+- [Sex differences in resistance training](https://pubmed.ncbi.nlm.nih.gov/32218059/). Earlier systematic review and meta-analysis of strength and hypertrophy outcomes.
 - [ACSM resistance-training prescription overview](https://pubmed.ncbi.nlm.nih.gov/41843416/). General resistance-training evidence for healthy adults.
 
 {{surpass-inline-cta}}

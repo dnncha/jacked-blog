@@ -57,11 +57,11 @@ Use straps for one clearly defined pulling block, record whether grip or the tar
 
 Strap studies are often acute, small, and specific to deadlifting or pulling performance. They do not establish long-term hypertrophy, injury prevention, or the best strap strategy for every exercise.
 
-### Sources
+## Sources
 
 - [Ergogenic effects of lifting straps during deadlifts](https://pubmed.ncbi.nlm.nih.gov/33306977/). Acute study of grip fatigue, velocity, and perceived security in 16 men.
 - [Kinematics and kinetics of multiple sets using lifting straps](https://pubmed.ncbi.nlm.nih.gov/26595133/). Pulling-exercise context; not a hypertrophy or injury-prevention trial.
 - [Magnitude and reliability of velocity and power variables during deadlifts with and without straps](https://pubmed.ncbi.nlm.nih.gov/32341244/). Study of performance measurement and strap conditions.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for interpreting training stimulus and progression.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for interpreting training stimulus and progression.
 
 {{surpass-inline-cta}}

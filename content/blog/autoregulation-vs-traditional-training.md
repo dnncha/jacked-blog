@@ -27,7 +27,7 @@ A 2025 systematic review and network meta-analysis compared APRE, RPE-based trai
 - studies varied in exercise, supervision, participants, duration, and implementation;
 - the result concerns maximal strength, not automatic hypertrophy, injury prevention, or a commercial app.
 
-An earlier systematic review also found that autoregulated methods can be useful, while emphasizing variation in the underlying studies ([Helms et al.](https://pubmed.ncbi.nlm.nih.gov/33776802/)). The evidence supports autoregulation as a reasonable option, not as a mandate.
+An earlier systematic review also found that autoregulated methods can be useful, while emphasizing variation in the underlying studies ([Zhang et al.](https://pubmed.ncbi.nlm.nih.gov/33776802/)). The evidence supports autoregulation as a reasonable option, not as a mandate.
 
 ## Why it can be useful
 
@@ -73,7 +73,7 @@ Use one transparent adjustment rule for a four- to six-week block. Keep the exer
 
 Autoregulation trials are usually supervised interventions, not blinded tests of commercial algorithms. Results vary by exercise, outcome, training status, and the quality of effort ratings.
 
-### Sources
+## Sources
 
 - [Autoregulated resistance training for maximal strength enhancement](https://pubmed.ncbi.nlm.nih.gov/40791980/). Recent systematic review and network meta-analysis.
 - [Autoregulation method versus fixed loading](https://pubmed.ncbi.nlm.nih.gov/33776802/). Earlier systematic review and meta-analysis.

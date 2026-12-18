@@ -34,13 +34,13 @@ Likewise, mTOR is not the only relevant pathway. It interacts with energy sensin
 
 Leucine and resistance exercise are legitimate regulators of mTORC1 signaling and MPS. They do not create a universal switch, fixed meal threshold, or guaranteed hypertrophy outcome. Use the pathway to understand why adequate protein and training work together, then make decisions from total intake and long-term progression.
 
-### Sources
+## Sources
 
 - [Nutritional and contractile regulation of human mTORC1 signaling](https://pubmed.ncbi.nlm.nih.gov/19150856/)
 - [Leucine-enriched nutrients and human MPS](https://pubmed.ncbi.nlm.nih.gov/18403916/)
 - [Defining meal requirements for protein](https://pubmed.ncbi.nlm.nih.gov/25926513/)
 - [Post-exercise leucine and MPS systematic review](https://pubmed.ncbi.nlm.nih.gov/37537134/)
-- [Protein supplementation and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/29330614/)
+- [Protein supplementation and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/28698222/)
 
 ## Related reading
 

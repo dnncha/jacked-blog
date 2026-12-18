@@ -85,12 +85,11 @@ Use new creator-led findings to form a small, reversible hypothesis. Keep the re
 
 Public facility descriptions are not a substitute for published study protocols or results. Equipment capabilities, ownership, commercial relationships, and plans can change; check the linked primary material for current details.
 
-### Sources
+## Sources
 
 - [Jeff Nippard's Muscle Lab video](https://www.youtube.com/watch?v=U1zCyaQc91g). Creator's public description of the facility and equipment.
-- [Jeff Nippard unveils new Muscle Lab](https://www.muscleandfitness.com/athletes-celebrities/news/jeff-nippard-unveils-new-muscle-lab-fitness-research-facility/). Independent reporting on the facility opening.
 - [Jeff Nippard Fitness](https://jeffnippard.com/). Official commercial and educational context.
 - [Resistance training prescription for muscle strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis of varied resistance-training prescriptions.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for interpreting training outcomes.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for interpreting training outcomes.
 
 {{surpass-inline-cta}}

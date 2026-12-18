@@ -85,11 +85,11 @@ Use this as a screening and communication framework while working with a qualifi
 
 “Injury” covers many different tissues and diagnoses. General resistance-training and cross-education studies do not establish a safe programme for a specific injury, and symptoms cannot be diagnosed from text alone.
 
-### Sources
+## Sources
 
 - [Training load and injury-risk monitoring](https://pubmed.ncbi.nlm.nih.gov/26822969/). Review context; symptoms and load need individual interpretation.
 - [Resistance-training prescription for healthy adults](https://pubmed.ncbi.nlm.nih.gov/41843416/). General training evidence, not an injury-rehabilitation protocol.
-- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence in healthy adults.
+- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence in healthy adults.
 - [Cross-education during immobilisation](https://pubmed.ncbi.nlm.nih.gov/42141765/). Strength-preservation evidence with heterogeneous studies and clinical limits.
 - [Exercise therapy for patellofemoral pain](https://pubmed.ncbi.nlm.nih.gov/22135495/). Example of diagnosis-specific evidence; not transferable to every injury.
 

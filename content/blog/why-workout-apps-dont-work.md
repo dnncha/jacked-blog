@@ -1,5 +1,5 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "Why Most Workout Apps Don't Work: The Problem With Generic Programming"
 date: "2026-03-04"
 excerpt: "Why a workout app can become a passive log, which progression and review features matter, and how to compare an app with a simple spreadsheet."
@@ -10,22 +10,11 @@ That can be a problem when the app records a template but does not help you comp
 
 That same distinction matters when choosing from [RP Hypertrophy App alternatives](/blog/alternatives-to-rp-hypertrophy-app). Some apps are guided programming systems, while others are flexible logbooks that only work if progression is easy to manage.
 
-## The Generic App Problem
+## Which decision is missing?
 
-**1. Static Plans**
-You get a plan based on your goal. That's it. It doesn't adjust when you:
-- Hit a plateau
-- Have a bad week of sleep
-- Feel recovered and ready to push
+Imagine you train twice a week. On Tuesday you log 60 kg for three sets of eight. Friday brings seven, seven and six. Before changing the program, check whether you trained in the same order, used the same rest periods and stopped at a similar effort.
 
-**2. No Progression Built In**
-You're supposed to remember to increase weight. Most people don't. They plateau.
-
-**3. One-Size-Fits-All**
-Your genetics, training history, recovery capacity: none of it matters in the app's eyes.
-
-**4. No Fatigue Tracking**
-Training hard when you're under-recovered leads to burnout. Generic apps don't know you're exhausted.
+If the tracker only shows total tonnage, you have to reconstruct that comparison yourself. If it shows a suggested load, check whether you can see which previous set it used. A recommendation based on a warm-up or a different machine can be less useful than an empty box.
 
 ## What Actually Works
 
@@ -45,7 +34,7 @@ Look for apps that:
 
 ### Volume Tracking Per Muscle
 
-Muscle growth requires 10-20 sets per muscle per week. Generic apps can't tell you if you're hitting that. The good ones track it automatically.
+If your plan calls for a particular weekly set count, check what the app counts. A press involves both chest and triceps. Two trackers may give different totals for exactly the same log.
 
 ## The Surpass Difference
 
@@ -58,37 +47,21 @@ Surpass was built to solve these exact problems:
 
 These are workflow advantages, not proof that an app produces more muscle than every other method. A good comparison should ask whether the tool helps you make better decisions consistently.
 
-## The Real Cost
+## When a free log is enough
 
-Generic apps: Free or $5/month
-- No adaptation
-- Plateau within weeks
-- No support
-
-Surpass: a focused iPhone workflow
-- Progression suggestions
-- Training context and volume review
-- History you can use in the next session
-
-Start free on iPhone. See what actual programming looks like.
+Strong and Hevy both let you reuse workouts. If you like choosing your own progression, try the [same two-session check](/blog/progressive-overload-app-works/) before paying for recommendations. Surpass also offers free logging. Adaptive targets require Pro.
 
 ## Related reading
 
 - [Strong to Surpass Import Guide: Check Your CSV Before Switching Apps](/import-strong/)
 - [Best Workout App for Hypertrophy: Features That Actually Matter](/hypertrophy-app/)
 
-## Applying this article
+## Sources and limitations
 
-Use the article to choose a workflow, then judge it by your own record: how quickly you can log the session, see the next decision, and review progress. Product features and availability can change, so verify the current app experience before relying on a specific detail.
+[Strong documents three free templates](https://help.strongapp.io/article/105-about-routines) and [Hevy documents four](https://help.hevyapp.com/hc/en-us/articles/35119778922263-Hevy-Pro-Subscription-How-to-get-Pro-and-What-Does-It-Include). These limits tell you how many distinct workouts you can save. They say little about how a tracker handles a stalled lift.
 
-## Limits of the evidence
+## How to check your existing log
 
-Product comparisons describe a workflow at the time of writing, not a permanent guarantee of feature availability or results. Check the current product and make sure its data handling and capabilities fit your needs.
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
-- [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+Choose one lift and find the last three sessions at the same weight. If your tracker makes those sets easy to compare, you may already have the feature you need. The [training audit](/training-audit/) can run this check on a copy of a Hevy or Strong export.
 
 {{surpass-inline-cta}}

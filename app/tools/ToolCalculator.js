@@ -1,5 +1,7 @@
 'use client'
 
+import StrengthHistory from './StrengthHistory'
+import { strengthExercises, normalizedExerciseName } from './calculators.mjs'
 import WorkoutHandoff from '../plan/WorkoutHandoff'
 import { calculatorWorkout } from '../plan/workout.mjs'
 import { useEffect, useMemo, useState } from 'react'
@@ -270,6 +272,7 @@ export default function ToolCalculator({ tool }) {
   const resultPlacement = `${tool.campaign}_result`
 
   const complete = () => {
+    if (result.error) return
     const props = completionProps(tool, values, result)
     track('tool_completed', props)
     if (isImportChecker(tool)) track('import_checker_completed', props)
@@ -325,7 +328,8 @@ export default function ToolCalculator({ tool }) {
           <span>{tool.primaryKeyword}</span>
         </div>
 
-        {tool.type !== 'plates' && tool.type !== 'volume' && tool.type !== 'deload' && tool.type !== 'split' && tool.type !== 'swaps' && tool.type !== 'hevy' && tool.type !== 'strong-import' && tool.type !== 'fitnotes-import' && tool.type !== 'csv-validator' && tool.type !== 'rest-time' && tool.type !== 'backoff' && (
+        {tool.type === 'strength-level' && <SelectField label="Exercise" name="exercise" value={normalizedExerciseName(values.exercise) || ''} onChange={updateValue} options={[{ value: '', label: 'Choose a supported lift' }, ...strengthExercises.map(value => ({ value, label: value[0].toUpperCase() + value.slice(1) }))]} />}
+        {tool.type !== 'strength-level' && tool.type !== 'plates' && tool.type !== 'volume' && tool.type !== 'deload' && tool.type !== 'split' && tool.type !== 'swaps' && tool.type !== 'hevy' && tool.type !== 'strong-import' && tool.type !== 'fitnotes-import' && tool.type !== 'csv-validator' && tool.type !== 'rest-time' && tool.type !== 'backoff' && (
           <label className="tool-field tool-field-wide">
             <span>Exercise</span>
             <input type="text" name="exercise" value={values.exercise || ''} onChange={(event) => updateValue('exercise', event.target.value)} />
@@ -639,9 +643,12 @@ export default function ToolCalculator({ tool }) {
           </>
         )}
 
-        {tool.type === 'strength-level' && (
+        {tool.type === 'strength-level' && result.error && <p role="alert">{result.error}</p>}
+        {tool.type === 'strength-level' && !result.error && (
           <>
             <h2>{result.level}</h2>
+            <p>Surpass benchmark for {result.exercise}. This label describes a load ratio. It is not a population ranking.</p>
+            {Number(values.reps) + Number(values.rir) > 10 && <p>Above ten potential reps the estimate is less reliable. Compare actual reps at the same load first.</p>}
             <p><strong>Why:</strong> {result.why}</p>
             <ResultLine label="Estimated 1RM">{formatLoad(result.estimated1RM, units)}</ResultLine>
             <ResultLine label="Bodyweight ratio">{result.bodyweightRatio}x</ResultLine>
@@ -659,6 +666,7 @@ export default function ToolCalculator({ tool }) {
             </div>
             <ResultLine label="Confidence">{result.confidence.label}</ResultLine>
             <p className="tool-muted">{result.caveat}</p>
+            <StrengthHistory key={result.exercise + units} values={values} result={result} />
           </>
         )}
 
@@ -774,15 +782,13 @@ export default function ToolCalculator({ tool }) {
 
         {tool.type === 'hevy' && (
           <>
-            <h2>{result.ready ? 'Ready for Surpass' : 'Paste or upload a CSV'}</h2>
+            <h2>{result.ready ? 'Ready to preview in Surpass' : result.status}</h2>
             <div className="mini-grid">
               <ResultLine label="Workouts">{result.workouts}</ResultLine>
               <ResultLine label="Sets">{result.sets}</ResultLine>
               <ResultLine label="Exercises">{result.exercises}</ResultLine>
-              <ResultLine label="Measurements">{result.measurements}</ResultLine>
             </div>
-            <ResultLine label="Likely match confidence">{result.matchConfidence}%</ResultLine>
-            <p><strong>Why:</strong> This preview found dated set rows and exercise names that Surpass can use to make imported history useful.</p>
+            <p>{result.nextAction}</p>
             <p className="tool-muted">{result.privacy}</p>
           </>
         )}
@@ -796,7 +802,6 @@ export default function ToolCalculator({ tool }) {
               <ResultLine label="Exercises">{result.exercises}</ResultLine>
               <ResultLine label="Rows">{result.rows}</ResultLine>
             </div>
-            <ResultLine label="Likely match confidence">{result.matchConfidence}%</ResultLine>
             <p><strong>Next action:</strong> {result.nextAction}</p>
             {result.issues.length > 0 && (
               <div className="swap-list">
@@ -889,6 +894,7 @@ export default function ToolCalculator({ tool }) {
           'strength-level': 'Track this benchmark',
           'overload-plan': 'Save weekly targets',
         })[tool.type] || 'Save this set on iPhone'} />
+        {['strong-import', 'hevy'].includes(tool.type) && <p><a href="/training-audit/">Compare rep gains over 12 weeks with the free analyser →</a></p>}
         <div className="tool-result-actions">
           <button className="tool-secondary" type="button" onClick={share}>Share tool</button>
         </div>

@@ -15,7 +15,7 @@ That matters because two people with similar proportions can differ in activity,
 
 ## What modern evidence supports
 
-People do vary in their response to physical activity, and familial or genetic factors contribute to some of that variation. A twin and family systematic review found genetic and shared familial contributions to several body-composition and cardiorespiratory responses ([Sillanpää et al.](https://pubmed.ncbi.nlm.nih.gov/28074345/)). The review does not show that a visible somatotype predicts a lifter’s hypertrophy response, nor does it justify a “60–80% genetics” claim for strength gains.
+People do vary in their response to physical activity, and familial or genetic factors contribute to some of that variation. A twin and family systematic review found genetic and shared familial contributions to several body-composition and cardiorespiratory responses ([Zadro et al.](https://pubmed.ncbi.nlm.nih.gov/28074345/)). The review does not show that a visible somatotype predicts a lifter’s hypertrophy response, nor does it justify a “60–80% genetics” claim for strength gains.
 
 There is also no reliable body-type rule that says:
 
@@ -79,7 +79,7 @@ Ignore the body-type quiz for four weeks. Track weekly body mass, waist, protein
 
 Genetic and familial contributions to exercise response do not translate into a personal genetic forecast. Somatotype categories are not a validated clinical or programming tool.
 
-### Sources
+## Sources
 
 - [Familial and genetic contributions to physical-activity responses](https://pubmed.ncbi.nlm.nih.gov/28074345/). Population evidence for variation; not a somatotype prescription.
 

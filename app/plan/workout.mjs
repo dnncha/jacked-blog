@@ -1,6 +1,7 @@
 import { isValidPlan } from './planContract.mjs'
 
 const lifts = {
+  'barbell curl': 'barbell_curl',
   'bench press': 'barbell_bench_press', squat: 'barbell_squat', deadlift: 'deadlift',
   'leg press': 'leg_press', 'overhead press': 'overhead_press', 'lat pulldown': 'lat_pulldown',
   'incline dumbbell press': 'incline_dumbbell_press', 'barbell row': 'barbell_row',
@@ -13,8 +14,9 @@ const examples = {
 }
 
 export function calculatorWorkout(type, v, result) {
+  if (result.error) return null
   const timer = type === 'rest-time'
-  const name = timer ? examples[v.movementType] : v.exercise?.trim().toLowerCase()
+  const name = timer ? examples[v.movementType] : (type === 'strength-level' ? result.exercise : v.exercise)?.trim().toLowerCase()
   const i = lifts[name]
   if (typeof i !== 'string') return null
   let t, n = name, a, b, r = 2, rest = 120

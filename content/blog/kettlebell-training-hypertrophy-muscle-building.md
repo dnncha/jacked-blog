@@ -25,7 +25,7 @@ Single-arm presses, rows, split squats, carries, and get-ups can challenge coord
 
 ## What the hypertrophy evidence actually supports
 
-Direct long-term trials comparing kettlebell-only training with well-matched barbell, dumbbell, or machine programmes are limited. General resistance-training evidence supports muscle growth across a range of loads when sets are sufficiently challenging, while equipment type is not a universal winner. [See the load review.](https://pubmed.ncbi.nlm.nih.gov/31191347/) [See the ACSM overview.](https://pubmed.ncbi.nlm.nih.gov/41843416/)
+Direct long-term trials comparing kettlebell-only training with well-matched barbell, dumbbell, or machine programmes are limited. General resistance-training evidence supports muscle growth across a range of loads when sets are sufficiently challenging, while equipment type is not a universal winner. [See the load review.](https://pubmed.ncbi.nlm.nih.gov/28834797/) [See the ACSM overview.](https://pubmed.ncbi.nlm.nih.gov/41843416/)
 
 That means a kettlebell programme can build muscle, but no source justifies claims that an offset centre of mass, “functional” label, or ballistic eccentric produces superior hypertrophy. The best exercise is the one that lets you apply and progress the stimulus you need.
 
@@ -80,9 +80,9 @@ Choose a small set of exercises, train with repeatable technique, and log load, 
 
 Direct kettlebell hypertrophy trials are limited, and general resistance-training findings cannot identify an optimal bell size or exercise for every person. Ballistic training also carries technique and fatigue considerations that differ from slow strength work.
 
-### Sources
+## Sources
 
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). General load and effort evidence.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). General load and effort evidence.
 - [ACSM resistance-training prescription overview](https://pubmed.ncbi.nlm.nih.gov/41843416/). Overview of equipment and prescription evidence in healthy adults.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Multiple prescriptions can improve hypertrophy; rankings are not a kettlebell-specific mandate.
 

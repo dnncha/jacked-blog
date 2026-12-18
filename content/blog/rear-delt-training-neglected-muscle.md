@@ -1,5 +1,5 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "Rear Delt Training: The Neglected Muscle That's Holding Back Your Physique"
 excerpt: "A practical rear-delt plan covering exercise choice, technique, weekly frequency, progression, and the limits of what shoulder exercises can fix."
 ---
@@ -21,17 +21,11 @@ Rear delts do more than look good:
 
 From the side or behind, underdeveloped rear delts make your shoulders look flat. Well-developed posterior delts create the "capped" appearance visible from any angle: the three-dimensional look that photographers and judges notice immediately.
 
-## The Science of Rear Delt Development
+## What the reverse fly changes
 
-Research shows rear delts respond similarly to other muscles: they need mechanical tension through a full range of motion. However, they're at a mechanical disadvantage compared to pressing movements, which is why they lag behind.
+In a [comparison of three movements](https://pubmed.ncbi.nlm.nih.gov/24947920/), 12 trained men performed a reverse pec deck, a seated row and an inclined pulldown. The posterior deltoid showed greater electrical activity on the reverse pec deck. On a row, the elbow bends and several back muscles share the movement. On the reverse fly, the upper arm moves outward with much less elbow movement.
 
-### Muscle Architecture
-
-Rear delts can be trained with moderate and higher repetitions. The useful choice is the load and range of motion that let you feel the target muscle work without turning the movement into a heavy row.
-
-### The Stretch Advantage
-
-Use a comfortable range of motion and do not force a painful stretch. Evidence on lengthened-position training is developing; a controlled full range is a better default than chasing an extreme position.
+The study measured a session. It does not prove that the reverse pec deck produces more growth over months. If rows already fill your back day and you want to isolate the rear shoulder, try a reverse fly in the [rear delt workout](/muscles/rear-delts/). Keep the seat height and elbow angle consistent when comparing sets.
 
 ## A Practical Training Protocol
 
@@ -140,19 +134,10 @@ The best part? You don't need heavy weights. You need consistent effort and prop
 - [Training Fundamentals for Muscle Growth](/blog/training-fundamentals-muscle-growth)
 - [Wave Loading for Hypertrophy: A Practical Guide to Breaking Plateaus](/blog/wave-loading-hypertrophy-practical-guide)
 
-## Applying this article
+## Sources
 
-Apply the idea to one training block rather than changing the whole program at once. Keep the exercise setup and effort reasonably consistent, record the work, and review the trend before adding volume, load, or complexity. For why shoulder breadth and deltoid width anchor up to 79.6% of controlled male bodily attractiveness variance, read our [meta-analysis of the most attractive male muscles](/most-attractive-male-muscles/).
-
-## Limits of the evidence
-
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

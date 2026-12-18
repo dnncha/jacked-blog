@@ -11,7 +11,7 @@ Research can narrow the choices, but it cannot write a perfect programme for an 
 
 Resistance training exposes muscle to mechanical tension and fatigue. Metabolic by-products and muscle damage can accompany training, but they are not separate requirements that must be maximised. The practical goal is enough challenging work that you can recover from and repeat.
 
-The [hypertrophy mechanisms review by Schoenfeld](https://pubmed.ncbi.nlm.nih.gov/30335577/) is useful for separating plausible mechanisms from gym slogans. It does not justify chasing soreness, a pump, or a particular “effective reps” count as if each were a direct measurement of growth.
+The [hypertrophy mechanisms review by Schoenfeld](https://pubmed.ncbi.nlm.nih.gov/20847704/) is useful for separating plausible mechanisms from gym slogans. It does not justify chasing soreness, a pump, or a particular “effective reps” count as if each were a direct measurement of growth.
 
 ## Start with progression
 
@@ -48,7 +48,7 @@ Use a schedule that lets you perform the work well and recover before the next e
 
 ## Load and repetitions
 
-Muscle can grow across a broad range of loads when sets are sufficiently challenging. A meta-analysis comparing low- and high-load training found similar hypertrophy in several conditions, while heavier loads generally retained an advantage for strength ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/31191347/)).
+Muscle can grow across a broad range of loads when sets are sufficiently challenging. A meta-analysis comparing low- and high-load training found similar hypertrophy in several conditions, while heavier loads generally retained an advantage for strength ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 
 Use heavier work when strength is a priority and the exercise is technically appropriate. Use moderate or higher repetitions when they make the target muscle easier to train with stable technique. The 6–12 range is convenient, not biologically mandatory.
 
@@ -107,12 +107,12 @@ Write a four- to eight-week block with one volume starting point, one effort tar
 
 Hypertrophy studies vary in participants, exercises, loads, effort, measurement methods, and duration. Meta-analyses describe averages and uncertainty; they do not reveal an individual’s optimal dose.
 
-### Sources
+## Sources
 
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanistic review and practical interpretation.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanistic review and practical interpretation.
 - [Weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Dose-response meta-analysis; no universal set target.
 - [Training frequency and muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/27102172/). Frequency meta-analysis; volume distribution matters.
-- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort context.
+- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort context.
 - [Protein supplementation and resistance training](https://pubmed.ncbi.nlm.nih.gov/28698222/). Protein planning evidence.
 
 {{surpass-inline-cta}}

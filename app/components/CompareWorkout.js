@@ -24,6 +24,7 @@ export default function CompareWorkout({ source }) {
       <p>{stay}</p>
       <p><a href={reference} style={{ color: 'inherit', textDecoration: 'underline' }}>{name} paid plan</a> · {price}. Surpass logging and routines are free on iPhone. Adaptive targets require <a href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaignToken(source.startsWith('seo_') ? source : 'blog_' + source)}&mt=8&ppid=${productPage(source)}`} data-app-store-placement="comparison_price" style={{ color: 'inherit', textDecoration: 'underline' }}>Surpass Pro</a> at $39.99/year. Offers vary.</p>
       <p>{test}</p>
+      {source.startsWith('seo_') && <p><a style={{ color: 'inherit', textDecoration: 'underline' }} href="/blog/alternatives-to-rp-hypertrophy-app/">See our iPhone checks and reproduce the CSV comparison</a></p>}
       <a className={styles.button} href={url}>{label} →</a>
     </div>
     <img src="/marketing/screens/surpass-web-01-480.webp" alt="The Surpass workout screen on iPhone" width="172" loading="lazy" style={{ height: 'auto', margin: 'auto', maxWidth: '100%' }} />

@@ -100,12 +100,7 @@ Your muscles don't know the difference. Your bank account certainly will.
 
 Apply the idea by changing one nutrition variable at a time and tracking intake, training performance, body-mass trend, hunger, and recovery for several weeks. A sustainable plan is more informative than a short experiment built around a single headline number.
 
-## Limits of the evidence
-
-Nutrition studies vary in diet quality, energy intake, training status, and adherence. Group averages are useful for planning, but they cannot predict the exact response of one person or replace advice for a medical condition.
-
-
-### Sources
+## Sources
 
 - [Protein supplementation and resistance training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28698222/). Protein and fat-free-mass evidence; not a requirement for supplements.
 - [International Society of Sports Nutrition position stand: protein and exercise](https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z). General sports-nutrition context; recommendations are not medical prescriptions.

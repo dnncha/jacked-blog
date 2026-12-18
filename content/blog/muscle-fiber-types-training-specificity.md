@@ -52,11 +52,11 @@ Choose one or two loading ranges that fit the goal, keep technique and effort de
 
 Fibre-type studies often use small biopsy samples, different definitions, and short interventions. Fibre-specific changes are not interchangeable with whole-muscle hypertrophy, and group averages do not determine an individual's best programme.
 
-### Sources
+## Sources
 
 - [The effects of low-load versus high-load resistance training on muscle fiber hypertrophy](https://pubmed.ncbi.nlm.nih.gov/33312275/). Meta-analysis; no significant difference in type I or type II fibre hypertrophy, with wide uncertainty.
 - [Strength and hypertrophy adaptations between low- and high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). Meta-analysis; high-load advantage for maximal strength, similar whole-muscle hypertrophy.
 - [Fiber-type-specific hypertrophy with low-load blood-flow-restriction training](https://pubmed.ncbi.nlm.nih.gov/37218848/). Review of BFR-specific evidence; not a universal prescription for ordinary lifting.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for fibre adaptation and hypertrophy.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for fibre adaptation and hypertrophy.
 
 {{surpass-inline-cta}}

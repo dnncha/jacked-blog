@@ -41,7 +41,7 @@ Use a smaller brace and more continuous breathing for light, high-repetition, or
 
 The Valsalva maneuver is forceful straining against a closed glottis. It can accompany a brief brace during a heavy effort, but it also changes blood pressure and cardiovascular load.
 
-An older controlled study in novice lifters found higher blood-pressure responses during Valsalva breathing than during the other tested breathing conditions ([Sawai et al.](https://pubmed.ncbi.nlm.nih.gov/1623367/)). A 2026 study in healthy resistance-untrained adults found a larger acute mean arterial-pressure increase when Valsalva was combined with resistance exercise than with paced breathing ([Perry et al.](https://pubmed.ncbi.nlm.nih.gov/42213131/)). These are acute physiological findings, not proof that Valsalva is harmful for every healthy lifter or safe for every person.
+An older controlled study in novice lifters found higher blood-pressure responses during Valsalva breathing than during the other tested breathing conditions ([Linsenbardt et al.](https://pubmed.ncbi.nlm.nih.gov/1623367/)). A 2026 study in healthy resistance-untrained adults found a larger acute mean arterial-pressure increase when Valsalva was combined with resistance exercise than with paced breathing ([Perry et al.](https://pubmed.ncbi.nlm.nih.gov/42213131/)). These are acute physiological findings, not proof that Valsalva is harmful for every healthy lifter or safe for every person.
 
 Ask a clinician before deliberately using maximal straining if you have uncontrolled hypertension, cardiovascular or cerebrovascular disease, glaucoma, a history of fainting, are pregnant, or are recovering from surgery. Stop if you feel faint, have chest pain, develop visual changes, or lose coordination.
 
@@ -81,7 +81,7 @@ Practise the brace on warm-up sets at a load you can control. Record whether it 
 
 Bracing and IAP studies often use small samples and laboratory positions. They measure pressure, muscle activity, stiffness, or selected strength outcomes; they do not prove that a pressure number prevents injury or predicts long-term hypertrophy.
 
-### Sources
+## Sources
 
 - [Intra-abdominal pressure during bracing and hollowing](https://pubmed.ncbi.nlm.nih.gov/26509386/). Small laboratory study comparing the two manoeuvres.
 - [Lumbar spine stability, abdominal belt, and increased IAP](https://pubmed.ncbi.nlm.nih.gov/10552322/). Biomechanical trunk-stiffness study; not an injury-prevention trial.

@@ -1,13 +1,11 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "The Muscle Pump Myth: What Science Actually Says"
 excerpt: "That satisfying pump you feel after a workout might feel like growth, but 2025 research says it's not driving hypertrophy. Here's what the science actually shows."
 ---
-You've felt it: that swollen, full sensation after a hard set where your muscles look bigger, feel tighter, and you swear you added a centimeter to your arms. Bodybuilders have chased "the pump" for decades. Instagram is flooded with posts about chasing that feeling. Supplements are marketed specifically to enhance it.
+A pump is the temporary feeling of fullness during a workout. It can fade before you get home. Muscle growth is a change in tissue over a longer period. One cannot tell you how much of the other to expect.
 
-But what if I told you that satisfying pump (the cell swelling, the metabolic metabolite accumulation) might not actually be driving your muscle growth at all?
-
-A 2025 review in the *Journal of Sport and Health Science* examined popular claims about the pump. The review is useful context, but a pump is neither a guaranteed growth signal nor proof that it has no relevance to the work performed.
+A [2025 review of load-induced hypertrophy](https://pubmed.ncbi.nlm.nih.gov/41276164/) examined cell swelling, metabolic stress and mechanical tension. The authors found little support for treating the pump itself as a driver of growth. A set that produces a pump can still be productive.
 
 ## The Mechanic: What Causes Muscle Growth?
 
@@ -97,15 +95,10 @@ Chase mechanical tension. Eat enough protein. Sleep well. The pump will come as 
 - [Supersets for Hypertrophy: What the Science Actually Says in 2026](/blog/supersets-hypertrophy-science-2026)
 - [Sarcoplasmic vs Myofibrillar Hypertrophy: What Science Actually Says](/blog/sarcoplasmic-vs-myofibrillar-hypertrophy-science-2026)
 
-## Limits of the evidence
+## Sources
 
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

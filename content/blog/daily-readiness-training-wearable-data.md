@@ -13,7 +13,7 @@ That does not make the data useless. It means the data should support a decision
 
 Readiness tracking is most useful when it helps you notice a pattern you would otherwise miss. A persistent change in sleep, morning HRV, resting heart rate, mood, or warm-up performance may justify a closer look at recent workload and life stress.
 
-HRV-guided training research suggests that individualising training can be useful in some contexts, but the studies do not establish a universal percentage improvement, injury reduction, or hypertrophy advantage. The findings also cannot be transferred automatically from endurance athletes to every resistance-training programme. [See the systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/31584549/)
+HRV-guided training research suggests that individualising training can be useful in some contexts, but the studies do not establish a universal percentage improvement, injury reduction, or hypertrophy advantage. The findings also cannot be transferred automatically from endurance athletes to every resistance-training programme. [See the systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/34639599/)
 
 Resistance-training autoregulation offers a more direct practical model: adjust load or effort based on how the set is performing, using tools such as repetitions in reserve, perceived effort, or velocity when a valid sensor is available. That is different from treating a wearable score as a prescription. [See the resistance-training evidence.](https://pubmed.ncbi.nlm.nih.gov/40791980/)
 
@@ -83,10 +83,10 @@ Daily readiness can be a useful framework when it combines wearable trends with 
 
 Readiness studies use different sports, devices, baselines, and outcomes. Evidence for performance autoregulation should not be presented as proof of a fixed hypertrophy effect. This article is educational and does not diagnose illness, overtraining, or injury.
 
-### Sources
+## Sources
 
-- [Heart-rate variability-guided training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31584549/). HRV-guided training evidence and heterogeneity.
+- [Heart-rate variability-guided training: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34639599/). HRV-guided training evidence and heterogeneity.
 - [Autoregulated resistance training for maximal strength enhancement](https://pubmed.ncbi.nlm.nih.gov/40791980/). Load and effort autoregulation context.
-- [Consumer sleep technologies and measurement limitations](https://pubmed.ncbi.nlm.nih.gov/33957203/). Cautions for interpreting wearable-derived sleep data.
+- [Seven sleep trackers compared with polysomnography](https://pubmed.ncbi.nlm.nih.gov/33378539/). Cautions for interpreting wearable-derived sleep data.
 
 {{surpass-inline-cta}}

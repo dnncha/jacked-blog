@@ -41,11 +41,11 @@ VBT can complement an app that records loads, repetitions, and effort. Unless th
 
 Velocity is a useful signal when it is measured consistently and tied to a clear decision. It can help manage fatigue and practice high-quality repetitions, but it is exercise-specific, device-dependent, and not a guaranteed route to more muscle. Use it alongside, not instead of, sound progression and judgment.
 
-### Sources
+## Sources
 
 - [Velocity loss, failure, and hypertrophy: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36334240/)
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/)
-- [Autoregulation and proximity to failure](https://pubmed.ncbi.nlm.nih.gov/40791980/)
+- [Proximity to failure and training adaptations](https://pubmed.ncbi.nlm.nih.gov/38970765/)
 
 ## Related reading
 

@@ -90,14 +90,9 @@ So next time life forces you to take a break? Don't stress. Your muscles are wai
 - [Muscle Memory: The Science Behind Why Your Gains Stick](/blog/muscle-memory-science-gains)
 - [Muscle Memory and Myonuclei: What Training Retains](/blog/muscle-memory-myonuclei-retention-science)
 
-## Limits of the evidence
-
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-
-### Sources
+## Sources
 
 - [Muscle memory after detraining and retraining](https://pubmed.ncbi.nlm.nih.gov/41346689/). Recent human evidence; exact response depends on prior training and detraining.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). General adaptation context.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). General adaptation context.
 
 {{surpass-inline-cta}}

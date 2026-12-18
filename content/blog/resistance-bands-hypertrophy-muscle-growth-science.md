@@ -64,10 +64,10 @@ Run a band-based block with a consistent setup. Record band type, anchor, starti
 
 Elastic-resistance studies vary substantially in equipment, exercise, participant experience, and outcome. Similar average changes in one comparison do not prove identical results for every lifter or exercise.
 
-### Sources
+## Sources
 
 - [Elastic resistance training and muscle strength or hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30529477/). Systematic review; protocols and populations vary.
-- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/31191347/). General load and effort context in healthy adults.
+- [Low-load versus high-load resistance training](https://pubmed.ncbi.nlm.nih.gov/28834797/). General load and effort context in healthy adults.
 - [Resistance-training prescription for muscle function and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/41843416/). 2026 overview of reviews; supports variable progressive resistance training.
 
 {{surpass-inline-cta}}

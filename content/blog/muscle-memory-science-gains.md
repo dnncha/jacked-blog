@@ -84,14 +84,9 @@ So the next time life forces you to take a week or two (or even a month) off, re
 - [Muscle Memory: The Science of Losing Gains (And Getting Them Back Faster)](/blog/muscle-memory-detraining-science-2026)
 - [Muscle Memory After Detraining: What the Science Shows](/blog/muscle-memory-hypertrophy-detraining-science)
 
-## Limits of the evidence
-
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-
-### Sources
+## Sources
 
 - [Muscle memory after detraining and retraining](https://pubmed.ncbi.nlm.nih.gov/41346689/). Recent human evidence; exact response depends on prior training and detraining.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). General adaptation context.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). General adaptation context.
 
 {{surpass-inline-cta}}

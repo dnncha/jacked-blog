@@ -45,9 +45,7 @@ Supersets are not inherently unsafe, but fatigue can make technique less reliabl
 
 Supersets are a credible time-saving option and can support hypertrophy when they preserve enough quality work. They are not a secret growth mechanism, and they may be a poor fit for maximal-strength practice or highly interfering pairings. Choose the configuration that lets you finish the intended work well.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Zhang et al., superset versus traditional resistance-training meta-analysis](https://pubmed.ncbi.nlm.nih.gov/39903375/): 19 studies, chronic adaptations, time efficiency, and higher perceived effort.
 - [Iversen et al., whole-body multiple-joint superset randomized trial](https://pubmed.ncbi.nlm.nih.gov/39072654/): 10-week comparison of strength and body-composition outcomes.

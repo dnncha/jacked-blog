@@ -12,6 +12,15 @@ import {
   weeklySetsByMuscle,
 } from '../../library/libraryData.mjs'
 
+function programCsv(program) {
+  const rows = [['Day', 'Session', 'Exercise', 'Sets', 'Min reps', 'Max reps', 'RIR', 'Rest seconds', 'Notes', 'Load', 'Completed reps']]
+  program.days.forEach((day, i) => {
+    for (const item of day.exercises) rows.push([i + 1, day.name, item.label, item.sets, item.repMin, item.repMax, item.rir, item.rest, item.notes || '', '', ''])
+  })
+  const csv = rows.map(row => row.map(value => '"' + String(value).replaceAll('"', '""') + '"').join(',')).join('\r\n')
+  return 'data:text/csv;charset=utf-8,' + encodeURIComponent('\ufeff' + csv)
+}
+
 export function generateStaticParams() {
   return programs.map((program) => ({ slug: program.slug }))
 }
@@ -133,6 +142,7 @@ export default async function ProgramPage({ params }) {
             into an editable plan. Each set then shows what you lifted last time and a target to beat.
           </p>
           <AddToSurpass program={program} placement="top" />
+          <a className="lib-button lib-button-secondary" href={programCsv(program)} download={program.slug + '.csv'}>Download free workout sheet (CSV)</a>
         </div>
       </section>
 

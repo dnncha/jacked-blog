@@ -56,11 +56,11 @@ Wave loading is a reasonable programming format when it improves progression, fa
 
 Periodization studies use different definitions of volume, intensity, exercise selection, and adherence, and many include untrained or recreational participants. Evidence about linear versus undulating training does not validate every wave-loading template.
 
-### Sources
+## Sources
 
 - [Linear and daily undulating periodized resistance training and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/28848690/). Systematic review and meta-analysis; similar hypertrophy between models in the included studies.
 - [Periodization in volume-equated resistance-training programmes](https://pubmed.ncbi.nlm.nih.gov/35044672/). Systematic review and meta-analysis of strength and hypertrophy outcomes.
 - [Resistance training prescription for muscle strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis of multiple resistance-training prescriptions.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Broader context for progression and adaptation.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Broader context for progression and adaptation.
 
 {{surpass-inline-cta}}

@@ -37,9 +37,7 @@ For a maximal-strength attempt, the cost of an unnecessary heavy single may outw
 
 PAPE is a real but variable acute performance phenomenon. The current evidence supports individualized, task-specific experimentation and does not support fixed promises such as “a 90% single will make your work sets 5% stronger.” Warm up well, monitor the actual outcome, and keep the conditioning set only if it improves your session without adding unacceptable fatigue.
 
-## Evidence
-
-### Sources
+## Sources
 
 - [Xu et al., PAPE prescription variables and research methods](https://pubmed.ncbi.nlm.nih.gov/39853660/): 62 studies, low-certainty pooled evidence, and the importance of warm-up and recovery context.
 - [Finlay et al., upper-body PAPE systematic review](https://pubmed.ncbi.nlm.nih.gov/34826109/): movement-specific upper-body effects, including ballistic bench-throw testing.

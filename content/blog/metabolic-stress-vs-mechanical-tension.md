@@ -10,7 +10,7 @@ excerpt: "Mechanical tension is central to resistance-training adaptation, while
 
 Mechanical tension is the force experienced by active muscle fibres during a contraction and stretch. It is influenced by load, leverage, range of motion, technique, and how many fibres are recruited as fatigue develops. Resistance training works through a network of mechanical and cellular processes; it is not reducible to one laboratory marker.
 
-The best-supported practical implication is to use exercises and loads that allow repeated, technically sound hard sets and to progress them over time. Hypertrophy can occur across a range of loads when effort and volume are appropriate, while heavier loads are generally more specific to maximal strength ([load and hypertrophy meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33776802/)).
+The best-supported practical implication is to use exercises and loads that allow repeated, technically sound hard sets and to progress them over time. Hypertrophy can occur across a range of loads when effort and volume are appropriate, while heavier loads are generally more specific to maximal strength ([load and hypertrophy meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28834797/)).
 
 ## Metabolic stress
 
@@ -36,11 +36,11 @@ Mechanical tension and fatigue interact. A lighter load may recruit more high-th
 
 Mechanical tension is a central part of resistance-training adaptation, and metabolic stress is one feature of the exercise environment that may influence fatigue and signaling. Neither gives you an exact hypertrophy formula. Train hard with repeatable technique, progress the work, and judge the program by performance and longer-term measurements rather than the size of the pump.
 
-### Sources
+## Sources
 
-- [Mechanisms of muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20300012/)
+- [Mechanisms of muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/)
 - [Review of blood-flow-restriction hypertrophy mechanisms](https://pubmed.ncbi.nlm.nih.gov/25249278/)
-- [Load and hypertrophy: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33776802/)
+- [Load and hypertrophy: systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/28834797/)
 
 ## Related reading
 

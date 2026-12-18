@@ -72,11 +72,11 @@ If you test a higher workload, change one variable, define a stop rule, and revi
 
 Supercompensation is a simplified model. Studies of overreaching use different sports, timeframes, tests, and definitions, and they do not establish a universal growth window or a guaranteed rebound.
 
-### Sources
+## Sources
 
 - [Resistance-training prescription for muscle function and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/41843416/). 2026 overview of reviews; supports progressive, variable training rather than a single timing rule.
 - [Resistance-training prescription for strength and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis; training variables interact and no universal recovery clock follows.
 - [Continuous versus periodic resistance training](https://pubmed.ncbi.nlm.nih.gov/39364857/). Human comparison of a planned break and continuous training; not proof of a supercompensation peak.
-- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanistic context for adaptation and recovery.
+- [Mechanisms of skeletal-muscle hypertrophy](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanistic context for adaptation and recovery.
 
 {{surpass-inline-cta}}

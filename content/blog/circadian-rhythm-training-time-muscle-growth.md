@@ -31,13 +31,11 @@ The evidence also does not support using normal daily testosterone or cortisol v
 
 Circadian biology can influence acute performance, but there is no universal morning-versus-evening hypertrophy winner. The best training time is the one that supports sleep, attendance, preparation, and repeatable high-quality work. Treat clock-time experiments as personal programming questions, not as hormonal shortcuts.
 
-## Evidence
+## Sources
 
-### Sources
-
-- [Knaier et al., time of day for strength and endurance training](https://pubmed.ncbi.nlm.nih.gov/37208462/): systematic review and meta-analysis of training-time effects.
+- [Bruggisser et al., time of day for strength and endurance training](https://pubmed.ncbi.nlm.nih.gov/37208462/): systematic review and meta-analysis of training-time effects.
 - [Time-of-day-specific resistance training and adaptations](https://pubmed.ncbi.nlm.nih.gov/30704301/): direct context for strength and hypertrophy outcomes.
-- [Time-of-day differences in muscle strength](https://pubmed.ncbi.nlm.nih.gov/28493061/): evidence that acute strength expression and testing familiarity can vary.
+- [Chronotype and sport performance](https://pubmed.ncbi.nlm.nih.gov/28493061/): evidence that acute strength expression and testing familiarity can vary.
 - [Acute sleep loss and physical performance](https://pubmed.ncbi.nlm.nih.gov/35708888/): reminder that sleep timing and duration can confound morning/evening comparisons.
 
 ## Related reading

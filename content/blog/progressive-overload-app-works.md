@@ -1,11 +1,11 @@
 ---
-updatedAt: "2026-08-15"
-title: "Progressive Overload App: Why Most Apps Fail and What Works"
+updatedAt: "2026-12-18"
+title: "Progressive Overload App: How to Test Your Tracker in Two Workouts"
 date: "2026-05-15"
 category: "Workout Apps"
 excerpt: "A real progressive overload app does more than record sets. It helps choose the next load, reps, or volume change from your actual performance."
 ---
-# Progressive Overload App: Why Most Apps Fail and What Works
+# Progressive Overload App: How to Test Your Tracker in Two Workouts
 
 Progressive overload is simple in theory: do more useful work over time.
 
@@ -44,7 +44,7 @@ That can happen through:
 
 For hypertrophy, the goal is not to add weight at any cost. The goal is to accumulate high-quality, sufficiently hard work over weeks and months.
 
-## Why Most Workout Apps Fail at Progression
+## What a log can miss
 
 ### They Show History But Not a Decision
 
@@ -122,23 +122,14 @@ The best progressive overload app is not the one with the most charts. It is the
 
 If an app cannot turn your history into a better next set, it is not really doing progressive overload. It is just storing numbers.
 
-## Editorial methodology
+## Method and limitations
 
 This article evaluates what a progressive-overload app should do; it is not an independent trial of app users and it does not promise that automation produces gains. The criteria are transparent: preserve the history, show the next target, record effort and technique context, expose muscle-level workload, and make the decision reversible when the data are weak.
 
 Surpass-specific workflow statements are based on the current first-party [progressive-overload page](/progressive-overload), [workout tracker](/workout-tracker), [planner](/gym-workout-planner), and [Hevy import guide](/import-hevy/). Feature availability can change between releases.
 
-## Evidence
+## Try the same workout twice
 
-### Sources
-
-- [Progression models in resistance training](https://pubmed.ncbi.nlm.nih.gov/19204579/): context for progressive resistance training in healthy adults.
-- [Resistance-training volume and hypertrophy](https://pubmed.ncbi.nlm.nih.gov/27433992/): why overload should be interpreted alongside total training dose.
-- [Autoregulation versus fixed loading](https://pubmed.ncbi.nlm.nih.gov/33776802/): context for using current performance to adjust training.
-- [Proximity to failure](https://pubmed.ncbi.nlm.nih.gov/40791980/): context for recording effort instead of treating completed repetitions as sufficient information.
-
-## Limits of the evidence
-
-An app can organize information and make a decision easier; it cannot determine an individual's optimal load, diagnose fatigue, or guarantee hypertrophy. Training studies differ in exercise, load, effort, duration, and participants, while product features change over time.
+Use the [free progression planner](/tools/progressive-overload-planner/) to write down a target before you open your tracker. After session two, check whether you can find both sets, their effort ratings and the change in reps. If you already log in Hevy or Strong, the [workout history analyser](/training-audit/) can compare two sessions without an app switch.
 
 {{surpass-inline-cta}}

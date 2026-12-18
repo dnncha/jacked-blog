@@ -132,6 +132,18 @@ export default async function ToolPage({ params }) {
       </section>
 
       {tool.exerciseSpecific && tool.type === 'strength-level' && <StrengthStandards tool={tool} />}
+      {tool.type === 'strength-level' && <section className="tools-wrap tool-section">
+        <h2>Where the numbers come from</h2>
+        <p>We use your best set to estimate a maximum. For 100 kg × 5 with one rep left, we use 6 potential reps. Epley gives 100 × (1 + 6/30) = 120 kg. Brzycki gives 100 × 36/(37 − 6) ≈ 116.1 kg. Their average is 118.1 kg, displayed as 117.5 kg at 2.5 kg increments. We use the unrounded estimate for the level. A maximal single uses the weight you lifted.</p>
+        <p>The five levels are editorial targets chosen by Surpass. Age changes the guidance only. The formulas and adjustment for reps left are estimates. <a href="https://pubmed.ncbi.nlm.nih.gov/16937972/">Reynolds and colleagues</a> studied multiple-rep prediction for bench and leg press. Their study did not validate our levels or this averaging method.</p>
+        <h3>What competitive lifters actually lifted</h3>
+        <p>In <a href="https://pubmed.ncbi.nlm.nih.gov/39060209/">809,986 competition entries analysed by van den Hoek and colleagues</a>, the 90th percentile for lifters aged 18–35 was as follows. These are competition results relative to bodyweight. They apply to those competitors and lifts only.</p>
+        <table style={{ width: '100%', maxWidth: '36rem', textAlign: 'left', lineHeight: 2 }}>
+          <thead><tr><th scope="col">Competition lift</th><th scope="col">Men</th><th scope="col">Women</th></tr></thead>
+          <tbody>{[['Squat', '2.83', '2.26'], ['Bench press', '1.95', '1.35'], ['Deadlift', '3.25', '2.66']].map(([lift, m, f]) => <tr key={lift}><th scope="row">{lift}</th><td>{m}×</td><td>{f}×</td></tr>)}</tbody>
+        </table>
+        <p>For machines, compare your own sets on the same station. Record the seat position, pulley setting, range of motion and whether the sled is included. Two stacks marked 80 kg can produce different resistance at the handle.</p>
+      </section>}
 
       <section className="tools-wrap tool-section">
         <div className="copy-blocks">

@@ -78,11 +78,11 @@ Write down the actual exercise, volume, effort, progression, and recovery rules 
 
 Most resistance-training research tests components of programs rather than influencer-branded systems. Participants, exercise selection, supervision, duration, and adherence differ from real-world use. A framework can be plausible without being validated as the best choice for every lifter.
 
-### Sources
+## Sources
 
 - [Resistance training prescription for muscle strength and hypertrophy in healthy adults](https://pubmed.ncbi.nlm.nih.gov/37414459/). Network meta-analysis showing multiple effective prescription combinations.
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Review of hypertrophy mechanisms and practical programming considerations.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Evidence that a range of loads can work when effort and programming are considered.
-- [Resistance training to failure or not to failure](https://pubmed.ncbi.nlm.nih.gov/38654909/). Recent review context for interpreting failure claims.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Review of hypertrophy mechanisms and practical programming considerations.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Evidence that a range of loads can work when effort and programming are considered.
+- [Resistance training to failure or not to failure](https://pubmed.ncbi.nlm.nih.gov/33497853/). Recent review context for interpreting failure claims.
 
 {{surpass-inline-cta}}

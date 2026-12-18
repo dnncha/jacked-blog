@@ -1,5 +1,5 @@
 ---
-updatedAt: "2026-08-15"
+updatedAt: "2026-12-18"
 title: "The Science of Forearm Hypertrophy: What Actually Works"
 excerpt: "Build a forearm plan around grip demands, wrist and elbow positions, direct work, and recoverable progression rather than assuming every row trains the same tissues equally."
 ---
@@ -56,19 +56,11 @@ Squeezing something between your fingers and palm. Hand grippers, squeeze balls,
 
 Each type contributes to overall forearm development, but if you're training for barbell performance, **support grip should be your priority**.
 
-## What the Research Says About Forearm Training
+## Which result are you measuring?
 
-A few evidence-based takeaways:
+A stronger grip and a larger forearm are separate outcomes. Measure a hold with the same handle diameter, load and grip. For size, use the same point on the forearm and the same time relative to training. A tape measurement just after curls can be affected by the temporary pump.
 
-1. **Thicker bars increase forearm activation.** Research shows gripping a thicker implement (or wrapping a towel around a bar) increases forearm muscle activity because your fingers can't wrap as far around, forcing the muscles to work harder to maintain grip.
-
-2. **Wrist curls train more than just flexors.** When performed with full finger flexion (wrapping your fingers around the dumbbell), wrist curls also train the finger flexors, not just the wrist flexors. This makes them more effective than isolation wrist movements.
-
-3. **Grippers train crush grip specifically.** While they have limited carryover to barbell work, grippers are excellent for crush grip development. Just don't expect them to meaningfully improve your deadlift.
-
-4. **Forearm size responds to training like any other muscle.** Progressive overload, sufficient volume, and training close to failure all drive forearm hypertrophy. Your forearms aren't special: they follow the same hypertrophy principles as your biceps or triceps.
-
-5. **Grip strength correlates with mortality, but correlation isn't causation.** Large observational studies show grip strength predicts longevity, but this likely reflects overall health and physical function rather than grip training itself causing longer life.
+Even the material between the hand and the handle can affect force in a [laboratory gripping task](https://pubmed.ncbi.nlm.nih.gov/20415156/). Try the [two-session glove comparison](/blog/gym-gloves-vs-bare-hand-forearm-science/) before comparing a padded grip with bare hands.
 
 ## Practical Recommendations
 
@@ -105,15 +97,10 @@ Train them directly. Progressively overload. Don't neglect the extensors. Your p
 - [Compound vs Isolation Exercises for Hypertrophy: What the Science Actually Says](/blog/compound-vs-isolation-hypertrophy-science)
 - [Most Attractive Male Muscles: 19-Study Meta-Analysis of What Women Prefer](/most-attractive-male-muscles/)
 
-## Limits of the evidence
+## Sources
 
-Training studies differ in exercises, loads, effort, duration, and participant experience. The recommendations here are starting points; individual response, pain, recovery, and the quality of the comparison still matter.
-
-
-### Sources
-
-- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/30335577/). Mechanisms and practical interpretation of resistance-training adaptations.
+- [Mechanisms of skeletal-muscle hypertrophy and their application to resistance training](https://pubmed.ncbi.nlm.nih.gov/20847704/). Mechanisms and practical interpretation of resistance-training adaptations.
 - [Dose-response relationship between weekly resistance-training volume and muscle growth](https://pubmed.ncbi.nlm.nih.gov/27433992/). Volume evidence; not a universal set prescription.
-- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/31191347/). Load and effort evidence; population and protocol limits apply.
+- [Low-load versus high-load resistance training for muscle hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/28834797/). Load and effort evidence; population and protocol limits apply.
 
 {{surpass-inline-cta}}

@@ -9,7 +9,7 @@ The useful answer is not “light works” or “heavy wins.” Load interacts w
 
 ## Muscle size and maximal strength are different outcomes
 
-A 2021 systematic review and meta-analysis found similar hypertrophy across higher- and lower-load resistance training, while higher loads produced greater improvements in 1RM and isometric strength ([Schoenfeld et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)). A 2020 muscle-fibre meta-analysis reached a similar cautious conclusion for fibre hypertrophy, while noting wide prediction intervals and the need for more research ([Grgic](https://pubmed.ncbi.nlm.nih.gov/33312275/)).
+A 2021 systematic review and meta-analysis found similar hypertrophy across higher- and lower-load resistance training, while higher loads produced greater improvements in 1RM and isometric strength ([Refalo et al.](https://pubmed.ncbi.nlm.nih.gov/33874848/)). A 2020 muscle-fibre meta-analysis reached a similar cautious conclusion for fibre hypertrophy, while noting wide prediction intervals and the need for more research ([Grgic](https://pubmed.ncbi.nlm.nih.gov/33312275/)).
 
 The apparent equivalence is conditional. Many low-load studies use sets close to volitional failure, and the work can be uncomfortable. A light set stopped with many repetitions in reserve is not equivalent to the tested intervention. Heavy loads also create more practice with the specific high-force task used to test maximal strength.
 
@@ -60,7 +60,7 @@ Light and heavy loads can both support muscle growth when the sets and programme
 
 Load studies differ in failure definitions, exercise selection, training status, duration, and how hypertrophy is measured. Results for muscle size do not imply equal results for skill, maximal strength, comfort, or fatigue.
 
-### Sources
+## Sources
 
 - [Resistance-training load effects on hypertrophy and strength](https://pubmed.ncbi.nlm.nih.gov/33874848/). Systematic review and meta-analysis.
 - [Low-load versus high-load muscle-fibre hypertrophy](https://pubmed.ncbi.nlm.nih.gov/33312275/). Meta-analysis with wide prediction intervals.
