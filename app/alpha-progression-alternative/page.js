@@ -1,6 +1,6 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_alpha_progression_alternative&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
+const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_alpha_progression_alt&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
 
 export const metadata = {
   title: { absolute: 'Alpha Progression Alternative for iPhone | Surpass' },
@@ -53,7 +53,7 @@ export default function AlphaProgressionAlternativePage() {
     title="Choose the training workflow that fits you."
     intro="Alpha Progression is a capable option for plan generation, per-set progression recommendations, and exercise videos. Surpass takes a more focused route: choose one visible priority, train through a bounded block, and keep the next decision explainable."
     campaignUrl={APP_STORE_URL}
-    campaignKey="seo_alpha_progression_alternative"
+    campaignKey="seo_alpha_progression_alt"
     canonicalPath="/alpha-progression-alternative"
     heroImage="/marketing/screens/surpass-web-03-480.webp"
     heroImageAlt="Surpass screenshot of ready-made programs including Full Body, Upper/Lower, and Push/Pull/Legs"

@@ -1,5 +1,6 @@
 'use client'
 
+import { campaignToken, productPage } from '../campaign.mjs'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
@@ -12,20 +13,23 @@ function countLabel(count, singular, plural = `${singular}s`) {
   return `${count} ${count === 1 ? singular : plural}`
 }
 
-function ActionLinks({ deepLink = '' }) {
+function ActionLinks({ deepLink = '', campaign = 'plan_share_web' }) {
+  const store = new URL(APP_STORE_URL)
+  store.searchParams.set('ct', campaign)
+  store.searchParams.set('ppid', productPage(campaign))
   return (
     <div className="shared-plan-actions">
       {deepLink ? (
         <>
-          <a className="shared-plan-button shared-plan-button-primary" href={deepLink}>
+          <a className="shared-plan-button shared-plan-button-primary" href={deepLink} onClick={() => window.mixpanel?.track?.('workout_open_requested', { campaign })}>
             Open in Surpass
           </a>
           <a
             className="shared-plan-button shared-plan-button-secondary"
-            href={APP_STORE_URL}
+            href={store.href}
             data-global-cta="plan_share_store"
             data-app-store-placement="plan_share_web"
-            data-app-store-campaign="plan_share_web"
+            data-app-store-campaign={campaign}
           >
             Start free on iPhone
           </a>
@@ -33,10 +37,10 @@ function ActionLinks({ deepLink = '' }) {
       ) : (
         <a
           className="shared-plan-button shared-plan-button-primary"
-          href={APP_STORE_URL}
+          href={store.href}
           data-global-cta="plan_share_invalid_store"
           data-app-store-placement="plan_share_invalid"
-          data-app-store-campaign="plan_share_web"
+          data-app-store-campaign={campaign}
         >
           Start free on iPhone
         </a>
@@ -62,12 +66,15 @@ function InvalidPlan() {
 }
 
 function SharedPlan({ plan, query }) {
-  const deepLink = query ? `jacked://plan?${query}` : ''
+  const params = new URLSearchParams(query)
+  const source = params.get('ct')
+  const campaign = source && /^[a-zA-Z0-9_]{1,30}$/.test(source) ? campaignToken(source) : 'plan_share_web'
+  const deepLink = 'jacked://plan?' + new URLSearchParams({ p: params.get('p'), c: params.get('c'), utm_campaign: 'plan_share' })
   return (
     <section className="shared-plan-shell" aria-live="polite">
       <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
       <h1>{plan.t}</h1>
-      <p className="shared-plan-lede">A clear plan for the work ahead, shared from Surpass.</p>
+      <p className="shared-plan-lede">New here? Install Surpass free, then return to this page and tap Open in Surpass. Confirming the import makes this your active plan.</p>
 
       <div className="shared-plan-days">
         {plan.d.map((day, index) => (
@@ -91,7 +98,7 @@ function SharedPlan({ plan, query }) {
         ))}
       </div>
 
-      <ActionLinks deepLink={deepLink} />
+      <ActionLinks deepLink={deepLink} campaign={campaign} />
       <p className="shared-plan-notice">
         This preview includes plan prescriptions only. It does not include private notes, logged history,
         account details, or independent training verification.
@@ -102,10 +109,18 @@ function SharedPlan({ plan, query }) {
 
 export default function PlanClient() {
   const searchParams = useSearchParams()
-  const query = searchParams.toString()
+  const [fragment, setFragment] = useState(null)
+  useEffect(() => {
+    const read = () => setFragment(window.location.hash.slice(1))
+    read()
+    window.addEventListener('hashchange', read)
+    return () => window.removeEventListener('hashchange', read)
+  }, [])
+  const query = searchParams.toString() || fragment
   const [state, setState] = useState({ status: 'loading', plan: null })
 
   useEffect(() => {
+    if (query === null) return
     let cancelled = false
 
     async function load() {
@@ -116,7 +131,7 @@ export default function PlanClient() {
         })
         if (!cancelled) {
           window.mixpanel?.track?.('plan_share_web_opened', {
-            campaign: 'plan_share',
+            campaign: /^[a-zA-Z0-9_]{1,30}$/.test(new URLSearchParams(query).get('ct') || '') ? new URLSearchParams(query).get('ct') : 'plan_share',
             source: 'web_link',
           })
           setState({ status: 'ready', plan })
@@ -284,7 +299,7 @@ export default function PlanClient() {
           : <section className="shared-plan-shell" aria-live="polite">
             <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
             <h1>Loading shared plan…</h1>
-            <p className="shared-plan-lede">A clear plan for the work ahead, shared from Surpass.</p>
+            <p className="shared-plan-lede">New here? Install Surpass free, then return to this page and tap Open in Surpass. Confirming the import makes this your active plan.</p>
           </section>}
     </>
   )

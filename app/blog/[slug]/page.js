@@ -1,3 +1,4 @@
+import CompareWorkout from '../../components/CompareWorkout'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { remark } from 'remark'
@@ -676,6 +677,7 @@ export default async function BlogPost({ params }) {
           {acquisition.label}
         </a>
       </header>
+      <CompareWorkout source={post.slug} />
 
       <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.75rem', paddingBottom: '1.25rem', borderBottom: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
         <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.45rem 0.9rem', background: 'var(--ink, #0f1116)', color: 'var(--fog, #9da6b5)', borderRadius: '999px', textDecoration: 'none', fontSize: '0.82rem', fontWeight: 500, border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))' }}>Share on X</a>

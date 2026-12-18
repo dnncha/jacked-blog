@@ -136,11 +136,6 @@ function completeMetricTotal(rows, field, emptyValue = 0) {
   return values.reduce((total, value) => total + value, 0)
 }
 
-/**
- * Select one Search Console reporting window and calculate non-brand totals
- * from query-level rows only. Page-level rows cannot distinguish branded from
- * non-branded demand, and overlapping export windows must never be summed.
- */
 export function summarizeSearchConsoleMetrics(queryRows = [], pageRows = []) {
   const querySelection = selectedSearchRows(queryRows)
   const selectedRows = querySelection.rows
@@ -254,10 +249,6 @@ function appStoreMetricSummary(rows, aliases) {
   }
 }
 
-/**
- * Summarize aggregate App Store Connect rows without treating incomplete
- * exports as zero activity. Campaign values are bounded source tokens only.
- */
 export function summarizeAppStoreConnectMetrics(rows) {
   const productPageViews = appStoreMetricSummary(rows, APP_STORE_METRIC_ALIASES.productPageViews)
   const downloads = appStoreMetricSummary(rows, APP_STORE_METRIC_ALIASES.downloads)
@@ -332,12 +323,6 @@ export function summarizeAppStoreConnectMetrics(rows) {
   }
 }
 
-/**
- * Reconcile the campaign token carried by the web handoff with the campaign
- * rows supplied by App Store Connect. These are separate evidence layers: a
- * matching token is a continuity check, not a claim that every outbound
- * browser session became a product-page view.
- */
 export function summarizeAppStoreCampaignContinuity(webRows, appStoreSummary) {
   const webSourcePresent = Array.isArray(webRows)
   const webCampaigns = new Map()
@@ -470,12 +455,6 @@ function firstDateValue(row, fields) {
   return null
 }
 
-/**
- * Establish the observed date window before any source is used for a rate.
- * Event exports need a valid event timestamp; aggregate exports need explicit
- * period boundaries. Missing or contradictory coverage remains invalid rather
- * than being silently treated as a current or complete window.
- */
 export function summarizeSourceCoverage(rows = [], {
   eventTime = false,
   startFields = [],
@@ -610,9 +589,6 @@ function roundedRate(numerator, denominator) {
   return Math.round((numerator / denominator) * 10000) / 10000
 }
 
-// This is a decision aid, not a claim generator. A CTA experiment remains
-// below the decision floor until each arm has a reasonable exposure count and
-// the uncertainty interval excludes no change.
 export const MIN_EXPERIMENT_CTA_VIEW_SESSIONS = 100
 const CONFIDENCE_Z_95 = 1.96
 
@@ -635,9 +611,6 @@ function wilsonInterval(successes, trials) {
 }
 
 function experimentGroupKey(segment) {
-  // Do not include the App Store campaign token: control and treatment need
-  // different tokens so the handoff remains attributable, but they are still
-  // the same experiment surface for comparison purposes.
   return JSON.stringify({
     source_page: segment.source_page,
     cta_placement: segment.cta_placement,
@@ -658,11 +631,6 @@ function comparisonQuality(control, treatment) {
   return 'usable'
 }
 
-/**
- * Compare privacy-safe unique-session CTA rates by experiment arm. This emits
- * a bounded readout only; it never declares a product winner or reaches into
- * user-level rows.
- */
 export function summarizeExperimentComparisons(segments) {
   const groups = new Map()
   for (const segment of segments) {
@@ -855,12 +823,6 @@ function nextSessionPreviewSource(row) {
   return source === 'after_workout' || source === 'manual' ? source : '(not_set)'
 }
 
-/**
- * Relate the post-workout preview, an explicit start intent, and the later
- * scheduled workout start without treating event rows as people. This is a
- * diagnostic inside the valid activation cohort; it is not a retention or
- * causal measure.
- */
 export function summarizeNextSessionPreview({ rows, activationFirst }) {
   const mountedRows = matchingRows(rows, ['next_session_preview_mounted'])
   const activatedRows = matchingRows(rows, ['next_session_preview_activated'])
@@ -986,11 +948,6 @@ function weeklyReviewDataState(row) {
   return value === 'empty' || value === 'populated' ? value : '(not_set)'
 }
 
-/**
- * Relate the loaded Weekly Review surface, explicit OPEN TODAY intent, and a
- * later workout start inside the valid activation cohort. This is a recovery
- * path diagnostic, not an activation, retention, or causal outcome.
- */
 export function summarizeWeeklyReviewRecovery({ rows, activationFirst }) {
   const surfaceRows = matchingRows(rows, ['weekly_review_surface_mounted'])
   const intentRows = matchingRows(rows, ['weekly_review_open_today'])
@@ -1153,11 +1110,6 @@ function ctaSegmentFields(row) {
   }
 }
 
-/**
- * Produce experiment-ready CTA rows without treating event rows as people.
- * Every segment keeps its own identity-quality flag so one malformed export
- * cannot silently turn a rate into a plausible-looking number.
- */
 export function summarizeCtaSegments(rows) {
   const segments = new Map()
   const sessionFields = ['session_id', 'browser_session_id']
@@ -1298,6 +1250,40 @@ export function summarizeWebEvents(rows) {
   }
 }
 
+export function sharedPlanFunnel(rows) {
+  const stages = ['opened', 'imported', 'firstWorkout', 'trial', 'pro']
+  const events = new Map([
+    ['plan_share_link_opened', 'opened'], ['plan_share_imported', 'imported'],
+    ['first_workout_completed', 'firstWorkout'], ['trial_started', 'trial'], ['purchase_completed', 'pro'],
+  ])
+  const installs = new Map()
+  let incomplete = 0
+  for (const row of rows) {
+    const stage = events.get(eventName(row))
+    if (!stage) continue
+    if (stage === 'opened' && (rowValue(row, 'source') !== 'app_link' || rowValue(row, 'campaign') !== 'plan_share')) continue
+    if (stage === 'imported' && rowValue(row, 'result') !== 'success') continue
+    const id = identityValue(row, ['installation_id'])
+    const time = timestampValue(row)
+    if (!id || time === null) {
+      incomplete++
+      continue
+    }
+    const group = installs.get(id) || []
+    group.push({ stage, time })
+    installs.set(id, group)
+  }
+  const counts = Object.fromEntries(stages.map(stage => [stage, 0]))
+  for (const group of installs.values()) {
+    const reached = new Set()
+    for (const { stage } of group.sort((a, b) => a.time - b.time || stages.indexOf(a.stage) - stages.indexOf(b.stage))) {
+      if (stage === 'opened' || reached.has(stage === 'imported' ? 'opened' : stage === 'firstWorkout' ? 'imported' : 'firstWorkout')) reached.add(stage)
+    }
+    for (const stage of reached) counts[stage]++
+  }
+  return { ...counts, incomplete }
+}
+
 export function summarizeAppEvents(rows) {
   const installationFields = ['installation_id']
   const coverage = summarizeSourceCoverage(rows, { eventTime: true })
@@ -1330,9 +1316,6 @@ export function summarizeAppEvents(rows) {
     if (setTimes.some(time => time >= enteredAt && time <= enteredAt + sevenDays)) activated += 1
   }
 
-  // app_opened includes returning users. activation_entry is emitted only
-  // when onboarding is still required and is therefore the new-user
-  // denominator for first-set activation.
   const activationDataComplete = activationEntry.matchingRows > 0
     && !activationEntry.missingIdentity
     && !activationEntry.missingTime
@@ -1420,6 +1403,7 @@ export function summarizeAppEvents(rows) {
   return {
     eventRows: rows.length,
     coverage,
+    sharedPlans: sharedPlanFunnel(rows),
     appOpenedInstallations: openedInstallations.value,
     activationEntryInstallations: activationInstallations.value,
     activationDenominatorAvailable: activationDataComplete,
@@ -1561,6 +1545,7 @@ async function main() {
       appStoreProductPageViews,
       appStoreProductPageToDownloadRate,
       downloads,
+      sharedPlans: reportableApp?.sharedPlans ?? null,
       firstWorkouts,
       completedWorkouts,
       activationEntryInstallations: reportableApp?.activationEntryInstallations ?? null,
@@ -1694,7 +1679,13 @@ ${sourceLine('App analytics', appAnalytics)}
 | App Store product-page views | ${display(snapshot.funnel.appStoreProductPageViews)} |
 | App Store product-page-to-download rate | ${snapshot.funnel.appStoreProductPageToDownloadRate === null ? 'unknown' : `${(snapshot.funnel.appStoreProductPageToDownloadRate * 100).toFixed(2)}%`} |
 | Downloads | ${display(snapshot.funnel.downloads)} |
-| First workouts | ${display(snapshot.funnel.firstWorkouts)} |
+| Workout starts (unique installations) | ${display(snapshot.funnel.firstWorkouts)} |
+| Shared plan opened from an app link | ${display(snapshot.funnel.sharedPlans?.opened)} |
+| Successful import after opening | ${display(snapshot.funnel.sharedPlans?.imported)} |
+| First workout completed after import | ${display(snapshot.funnel.sharedPlans?.firstWorkout)} |
+| Trial after that workout | ${display(snapshot.funnel.sharedPlans?.trial)} |
+| Pro entitlement after that workout (includes trials and lifetime) | ${display(snapshot.funnel.sharedPlans?.pro)} |
+| Rows missing installation or time | ${display(snapshot.funnel.sharedPlans?.incomplete)} |
 | Activation-entry installations | ${display(snapshot.funnel.activationEntryInstallations)} |
 | First-set activated installations | ${display(snapshot.funnel.firstSetActivatedInstallations)} |
 | First-set activation rate | ${snapshot.funnel.firstSetActivationRate === null ? 'unknown' : `${(snapshot.funnel.firstSetActivationRate * 100).toFixed(2)}%`} |

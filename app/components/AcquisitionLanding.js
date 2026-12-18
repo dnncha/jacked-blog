@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Download } from 'lucide-react'
+import CompareWorkout from './CompareWorkout'
 import AppScreenshot from './AppScreenshot'
 
 function campaignFromHref(href) {
@@ -431,6 +432,8 @@ export default function AcquisitionLanding({
           </div>
         </div>
       </section>
+
+      <div className="acquisition-wrap"><CompareWorkout source={campaignKey} /></div>
 
       <section className="acquisition-section">
         <div className="acquisition-wrap">

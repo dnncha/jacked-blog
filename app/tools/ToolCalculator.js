@@ -1,5 +1,7 @@
 'use client'
 
+import WorkoutHandoff from '../plan/WorkoutHandoff'
+import { calculatorWorkout } from '../plan/workout.mjs'
 import { useEffect, useMemo, useState } from 'react'
 import {
   calculateDeload,
@@ -170,8 +172,6 @@ function useToolState(tool) {
     for (const key of Object.keys(next)) {
       if (params.has(key)) next[key] = params.get(key)
     }
-    // Keep old shared calculator URLs working while presenting the Surpass
-    // label to visitors after the rebrand.
     if (next.formula === 'jacked') next.formula = 'surpass'
     if (params.has('range')) {
       const [minReps, maxReps] = params.get('range').split('-')
@@ -576,7 +576,12 @@ export default function ToolCalculator({ tool }) {
               tool_completion_state: completed ? 'completed' : 'preview',
             })}
           >
-            Start free on iPhone
+            {({
+              warmup: 'Log working sets on iPhone',
+              'rest-time': 'Time rests free on iPhone',
+              'strength-level': 'Track strength on iPhone',
+              'overload-plan': 'Log weekly progress free',
+            })[tool.type] || 'Start free on iPhone'}
           </a>
         </div>
         <p className="tool-result-handoff">{resultHandoffCopy(tool)}</p>
@@ -878,6 +883,12 @@ export default function ToolCalculator({ tool }) {
           </>
         )}
 
+        <WorkoutHandoff calculated plan={calculatorWorkout(tool.type, values, result)} campaign={tool.campaign} label={({
+          warmup: 'Take this warm-up to the gym',
+          'rest-time': 'Use this rest timer in a workout',
+          'strength-level': 'Track this benchmark',
+          'overload-plan': 'Save weekly targets',
+        })[tool.type] || 'Save this set on iPhone'} />
         <div className="tool-result-actions">
           <button className="tool-secondary" type="button" onClick={share}>Share tool</button>
         </div>

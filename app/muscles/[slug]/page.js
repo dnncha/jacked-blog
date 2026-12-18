@@ -1,3 +1,5 @@
+import WorkoutHandoff from '../../plan/WorkoutHandoff'
+import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import LibraryStyles from '../../library/LibraryStyles'
@@ -152,6 +154,7 @@ export default async function MusclePage({ params }) {
       </section>
 
       <section className="lib-wrap lib-section">
+        <WorkoutHandoff plan={starter(page.key)} campaign={`muscle_${page.key}`} label="Get this workout free" />
         <h2>Direct {page.name.toLowerCase()} exercises</h2>
         <div className="lib-ranked-list">
           {primary.map((exercise, index) => (

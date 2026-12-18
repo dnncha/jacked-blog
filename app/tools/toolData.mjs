@@ -1,3 +1,4 @@
+import { campaignToken, productPage } from '../campaign.mjs'
 export const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605'
 export const APP_STORE_PROVIDER_TOKEN = '128406689'
 
@@ -1049,15 +1050,16 @@ export function isIndexableTool(tool) {
   return !tool.exerciseSpecific || tool.type === 'strength-level'
 }
 
-export const tools = [...coreTools, ...exerciseSpecificTools]
+export const tools = [...coreTools, ...exerciseSpecificTools].map(tool => ({ ...tool, campaign: campaignToken(tool.campaign) }))
 
 export const toolMap = Object.fromEntries(tools.map((tool) => [tool.slug, tool]))
 
 export function appStoreUrl(campaign, _content = 'tool_cta') {
   const params = new URLSearchParams({
     pt: APP_STORE_PROVIDER_TOKEN,
-    ct: campaign,
+    ct: campaignToken(campaign),
     mt: '8',
+    ppid: productPage(campaign),
   })
 
   return `${APP_STORE_BASE}?${params.toString()}`

@@ -42,7 +42,7 @@ for (const route of ['/workout-tracker', '/progressive-overload', '/hypertrophy-
   assert.ok(sources['./layout.js'].includes(route), `${route} must be linked sitewide`)
 }
 
-for (const campaign of ['seo_workout_tracker', 'seo_gym_workout_planner', 'seo_progressive_overload', 'seo_hypertrophy_app', 'seo_alpha_progression_alternative', 'seo_hevy_alternative', 'seo_strong_alternative', 'seo_fitnotes_alternative', 'seo_import_workout_history']) {
+for (const campaign of ['seo_workout_tracker', 'seo_gym_workout_planner', 'seo_progressive_overload', 'seo_hypertrophy_app', 'seo_alpha_progression_alt', 'seo_hevy_alternative', 'seo_strong_alternative', 'seo_fitnotes_alternative', 'seo_import_workout_history']) {
   assert.ok(all.includes(`ct=${campaign}&mt=8`), `${campaign} must use an attributed App Store URL`)
 }
 

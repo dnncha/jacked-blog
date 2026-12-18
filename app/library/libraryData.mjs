@@ -1,3 +1,4 @@
+import { campaignToken, productPage } from '../campaign.mjs'
 import { createHash } from 'node:crypto'
 import catalog from '../../data/library/exercise-catalog.json' with { type: 'json' }
 import programSource from '../../data/library/programs-source.json' with { type: 'json' }
@@ -11,11 +12,10 @@ export const SITE = 'https://jacked.coach'
 const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605'
 
 export function libraryAppStoreUrl(campaign) {
-  const params = new URLSearchParams({ pt: '128406689', ct: campaign, mt: '8' })
+  const params = new URLSearchParams({ pt: '128406689', ct: campaignToken(campaign), mt: '8', ppid: productPage(campaign) })
   return `${APP_STORE_BASE}?${params.toString()}`
 }
 
-// Duplicate catalog rows that would produce near-identical pages.
 const HIDDEN_EXERCISE_IDS = new Set(['barbell_shrug', 'wrist_curl_db'])
 
 const DISPLAY_NAME_OVERRIDES = {
@@ -126,8 +126,6 @@ export const musclePages = Object.entries(muscleGroups)
 
 export const musclePageBySlug = Object.fromEntries(musclePages.map((page) => [page.slug, page]))
 
-// Swaps should train the same thing: same primary muscle first, then the same
-// movement pattern, preferring different equipment so a busy gym still has an option.
 export function alternativesFor(exercise, limit = 6) {
   return exercises
     .filter((candidate) => candidate.id !== exercise.id)
@@ -191,8 +189,6 @@ function rangeSummary(values, suffix) {
   return min === max ? `${min} ${suffix}` : `${min}–${max} ${suffix}`
 }
 
-// Mirrors ShareablePlan (Jacked/Models/Proof/ShareableProof.swift) and
-// app/plan/planContract.mjs so the app can copy the plan into an editable template.
 export function sharePayloadFor(program) {
   return {
     v: 1,

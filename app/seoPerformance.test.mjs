@@ -89,7 +89,7 @@ assert.ok(seoAudit.includes('non-html content-type='), 'SEO audit should keep im
 assert.ok(seoAudit.includes('hasRedirect'), 'SEO audit should classify redirect chains as redirects rather than merge findings')
 
 assert.ok(rpAlternatives.includes('title: "Alternatives to RP Hypertrophy App (2026): Best Options for Serious Lifters"'), 'target article should keep exact-match RP alternatives title')
-assert.ok(rpAlternatives.includes('rankingItems: "Surpass|Best overall alternative'), 'target article should keep ranked alternatives input data')
+assert.ok(rpAlternatives.includes('rankingItems: "Surpass|iPhone logbook'), 'target article should keep ranked alternatives input data')
 assert.ok(rpAlternatives.includes('RepLog|Best for lifters who want a lightweight RP alternative'), 'target article should cover RepLog as a direct SERP competitor')
 assert.ok(rpAlternatives.includes('[Best hypertrophy app for iOS](/blog/best-hypertrophy-app-ios-review)'), 'target article should link into the hypertrophy app cluster')
 assert.ok(rankingIosArticle.includes('[alternatives to RP Hypertrophy App](/blog/alternatives-to-rp-hypertrophy-app)'), 'already-ranking iOS article should pass exact-query relevance to the RP alternatives page')

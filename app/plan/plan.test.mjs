@@ -23,7 +23,7 @@ assert.equal(associationResponse.headers.get('cache-control'), 'public, max-age=
 const association = await associationResponse.json()
 assert.deepEqual(association.applinks.apps, [])
 assert.deepEqual(association.applinks.details[0].appIDs, ['952M2MVR9R.com.jacked.app'])
-assert.equal(association.applinks.details[0].components[0]['/'], '/plan/*')
+assert.ok(association.applinks.details[0].components.some(route => route['/'] === '/plan/*'))
 
 const plan = {
   v: 1,

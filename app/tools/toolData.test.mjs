@@ -14,7 +14,7 @@ assert.equal(APP_STORE_BASE, 'https://apps.apple.com/app/apple-store/id675713260
 assert.equal(APP_STORE_PROVIDER_TOKEN, '128406689')
 assert.equal(
   appStoreUrl('next_set_calculator', 'result_cta'),
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=next_set_calculator&mt=8',
+  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=next_set_calculator&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db',
 )
 
 const newCoreTools = [

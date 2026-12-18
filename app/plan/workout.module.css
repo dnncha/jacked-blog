@@ -1,0 +1,9 @@
+.card { display:flex; flex-wrap:wrap; align-items:center; gap:1.5rem; border:1px solid var(--hairline,#383a40); border-radius:18px; padding:clamp(16px,3vw,32px); margin:24px auto; max-width:1100px; background:#14161a; color:#fafafa; line-height:1.55; overflow-wrap:anywhere }
+.card > div { flex:1 1 270px; min-width:0 }
+.card strong { font-size:.75rem; letter-spacing:.1em; color:#ffd60a }
+.card h2 { font-size:clamp(1.25rem,3vw,1.85rem); line-height:1.2; margin:.6em 0; color:white }
+.card p,.card ol { font-size:1rem; line-height:1.6; margin:.8em 0; color:#d5d8df }
+.card ol { list-style:decimal; padding-left:1.3em }
+.card .button { display:inline-block; padding:13px 20px; font:inherit; font-weight:700; color:#101114; background:#ffd60a; border:0; border-radius:28px; cursor:pointer; text-decoration:none }
+.qr { max-width:100%; height:auto; margin:auto }
+@media(max-width:600px){.qr{display:none}}

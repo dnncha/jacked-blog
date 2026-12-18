@@ -1,3 +1,4 @@
+import { campaignToken, productPage } from '../campaign.mjs'
 const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605'
 const APP_STORE_PROVIDER_TOKEN = '128406689'
 
@@ -67,7 +68,7 @@ export function blogAcquisitionForPost(post) {
 
   return {
     ...intent,
-    campaign: `blog_${intent.key}`,
+    campaign: post?.slug ? campaignToken(`blog_${post.slug}`) : `blog_${intent.key}`,
   }
 }
 
@@ -77,6 +78,7 @@ export function blogAppStoreUrl(post) {
     pt: APP_STORE_PROVIDER_TOKEN,
     ct: blogAcquisitionForPost(post).campaign,
     mt: '8',
+    ppid: productPage(post?.slug || blogAcquisitionForPost(post).campaign),
   }).toString()
   return url.toString()
 }

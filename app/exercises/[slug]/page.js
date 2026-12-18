@@ -1,3 +1,5 @@
+import WorkoutHandoff from '../../plan/WorkoutHandoff'
+import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import LibraryStyles from '../../library/LibraryStyles'
@@ -273,7 +275,7 @@ export default async function ExercisePage({ params }) {
               <span aria-hidden="true">·</span>
               <span>{incrementText}</span>
             </div>
-            <p>Surpass shows what you lifted last time beside a target for this set, and adjusts it from your reps and RIR. Free on iPhone, no account needed.</p>
+            <p>See your last lift and log sets free on iPhone without an account. Surpass Pro adjusts your next target from reps and RIR.</p>
             <div className="lib-actions">
               <a
                 className="lib-button lib-button-primary"
@@ -289,6 +291,10 @@ export default async function ExercisePage({ params }) {
           </div>
         </div>
       </section>
+
+      <div className="lib-wrap">
+        <WorkoutHandoff plan={starter(exercise.primary[0], exercise)} campaign={campaign} label="Get this workout free" />
+      </div>
 
       {alternatives.length > 0 && (
         <section className="lib-wrap lib-section">
