@@ -56,11 +56,14 @@ test('extra sets count lighter back-offs and exclude prior units and warmups', (
   const lift = report.results[0]
   assert.deepEqual([lift.daySets,lift.previous.daySets,lift.moreWork,lift.delta],[3,1,true,-1])
   assert.deepEqual(coverage(report.results,new Map([['barbell bench press',['chest']]])),{matched:5,groups:[['chest',5]]})
-  assert.match(nextChecks(report)[0].action,/extra sets/)
+  assert.match(nextChecks(report)[0].action,/3 sets instead of 1/)
   assert.match(checklist(report),/80 kg × 8/)
 })
 test('notes stay recent, cap at three and never claim a first result improved', () => {
-  assert.equal(nextChecks(audit(demoLog())).length,3)
+  const demo = nextChecks(audit(demoLog()))
+  assert.ok(demo.length >= 2 && demo.length <= 3)
+  assert.equal(new Set(demo.map(item => item.action)).size,demo.length)
+  assert.equal(demo.filter(item => item.action.includes('extra work')).length,1)
   const report = audit(example + '\n2026-02-02,New,10,kg,5')
   assert.equal(nextChecks(report).length,1)
   assert.match(checklist(report),/baseline/)

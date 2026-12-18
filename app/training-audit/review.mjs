@@ -28,11 +28,16 @@ export function coverage(results, catalog) {
 export function nextChecks(report) {
   const recent = report.results.filter(l => report.latest - l.time < 14 * 86400000)
   const priority = l => l.moreWork ? 0 : l.repeated ? 1 : l.delta < 0 ? 2 : l.delta === null ? 4 : 3
-  return recent.sort((a,b) => priority(a)-priority(b)).slice(0,3).map(l => {
+  const distinct = new Map()
+  for (const lift of recent) {
+    const key = priority(lift)
+    if (!distinct.has(key)) distinct.set(key, lift)
+  }
+  return [...distinct.values()].sort((a,b) => priority(a)-priority(b)).slice(0,3).map(l => {
     const last = l.load + ' ' + l.label + ' × ' + l.count
-    const action = l.moreWork ? 'Check whether those extra sets came before your top set. Compare again with the same exercise order.'
-      : l.repeated ? 'Record rest time and reps left in reserve. Compare those alongside reps before changing the load.'
-      : l.delta < 0 ? 'Check rest, equipment and exercise order against your previous session.'
+    const action = l.moreWork ? 'You logged ' + l.daySets + ' sets instead of ' + l.previous.daySets + ', with ' + (l.delta === 0 ? 'the same reps' : 'fewer reps') + ' on your top set. Check whether the extra work came first.'
+      : l.repeated ? 'Three matching top sets. Record rest time and reps left in reserve to see if the same set feels easier.'
+      : l.delta < 0 ? 'Last time at this weight you got ' + l.previous.count + ' reps. Check rest, equipment and exercise order.'
       : l.delta === null ? 'Keep this as a baseline. Log the same variation and unit next time.'
       : 'If your rep range allows, see whether you can get ' + (l.count + 1) + ' reps at the same effort.'
     return { name:l.name, last, action }
