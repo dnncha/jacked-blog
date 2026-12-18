@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"creatine-monohydrate-science-2026","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":64,"c":"$Q2"}]]
-0:{"b":"OtCnb9jZrqHZMJVChQ-oj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"qZ5tDSgdiTfJ1YDUSMOSP","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
