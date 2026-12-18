@@ -59,8 +59,10 @@ export function audit(text, defaultUnit = '') {
     const key = JSON.stringify([set.name, set.label])
     if (!lifts.has(key)) lifts.set(key, new Map())
     const byDay = lifts.get(key)
+    set.daySets = (byDay.get(set.time)?.daySets ?? 0) + 1
     const previous = byDay.get(set.time)
     if (!previous || previous.load < set.load || (previous.load === set.load && previous.count < set.count)) byDay.set(set.time, set)
+    else previous.daySets = set.daySets
   }
   const results = Array.from(lifts.values(), history => {
     const ordered = [...history.values()].sort((a,b) => b.time - a.time)
@@ -68,7 +70,9 @@ export function audit(text, defaultUnit = '') {
     const matches = ordered.filter(set => set.load === current.load)
     const delta = matches.length > 1 ? current.count - matches[1].count : null
     const repeated = matches.length >= 3 && matches.slice(0,3).every(set => set.count === current.count)
-    return { ...current, delta, repeated, previous: matches[1], days: ordered.length }
+    const sets = ordered.reduce((sum, day) => sum + day.daySets, 0)
+    const moreWork = delta !== null && delta <= 0 && current.daySets > matches[1].daySets
+    return { ...current, sets, moreWork, delta, repeated, previous: matches[1], days: ordered.length }
   }).sort((a,b) => b.time - a.time || b.days - a.days || a.name.localeCompare(b.name))
   return { days: days.size, total, latest, weeks, results, excluded: rows.length - total }
 }

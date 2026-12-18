@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { audit, demoLog } from './audit.mjs'
+import { coverage, nextChecks, checklist } from './review.mjs'
 import ShareCard from './ShareCard'
 import s from './audit.module.css'
 
@@ -21,7 +22,7 @@ function insight(lift) {
   return 'Matched your last result. If your plan allows, aim for one more rep at the same effort.'
 }
 
-export default function Report() {
+export default function Report({ muscles }) {
   const [report, setReport] = useState(null)
   const [pending, setPending] = useState(null)
   const [error, setError] = useState('')
@@ -55,8 +56,18 @@ export default function Report() {
   }
   const gains = report?.results.filter(r => r.delta > 0).length
   const repeats = report?.results.filter(r => r.repeated).length
-  const visible = report?.results.filter(lift => filter === 'All' || (filter === 'Gains' ? lift.delta > 0 : lift.repeated))
+  const visible = report?.results.filter(lift => filter === 'All' || (filter === 'Gains' ? lift.delta > 0 : filter === 'More sets, no rep gain' ? lift.moreWork : lift.repeated))
+  const extra = report?.results.filter(l => l.moreWork).length
+  const breakdown = report && coverage(report.results, new Map(muscles))
   const campaign = report?.sample ? 'audit_demo' : 'audit_report'
+  function saveChecklist() {
+    const link = document.createElement('a')
+    link.href = URL.createObjectURL(new Blob([checklist(report)], { type:'text/plain;charset=utf-8' }))
+    link.download = 'surpass-checklist.txt'
+    link.click()
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000)
+    event('checklist_requested', report.sample)
+  }
   async function copy() {
     const text = `My training audit · ${report.days} lifting ${report.days === 1 ? 'day' : 'days'} · ${report.total} weighted ${report.total === 1 ? 'set' : 'sets'} · ${gains} ${gains === 1 ? 'lift' : 'lifts'} with rep gains at the same weight. https://jacked.coach/training-audit/`
     try {
@@ -89,9 +100,31 @@ export default function Report() {
         <h2>{report.days} lifting {report.days === 1 ? 'day' : 'days'} · {report.total} weighted {report.total === 1 ? 'set' : 'sets'}</h2>
         <p>{gains} {gains === 1 ? 'lift' : 'lifts'} gained reps · {repeats} repeated three times · {report.excluded} {report.excluded === 1 ? 'row' : 'rows'} excluded</p>
       </div>
+      <section className={s.next}>
+        <h2>Next time you train</h2>
+        <p>Checks for lifts from the last 14 days of this log. Use them when each lift comes up in your plan.</p>
+        {nextChecks(report).map(lift => <article key={lift.name + lift.last}>
+          <strong>{lift.name}</strong>
+          <div className={s.line}>Last top set <span>{lift.last}</span></div>
+          <p>{lift.action}</p>
+        </article>)}
+        <button onClick={saveChecklist}>Save checklist with lift names</button>
+      </section>
+      <div className={s.next}>
+        <h2>Take your log to the gym</h2>
+        <p>{report.sample ? 'Try your own file above or start with a routine in Surpass.' : 'Open Surpass on iPhone, choose Import and select your original file.'} Logging is free. Surpass Pro suggests weights and reps. Your file won’t transfer automatically.</p>
+        <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8&ppid=17c620c3-741d-4a4e-9cbb-67c365eec41c`}>Get Surpass for iPhone ↗</a>
+      </div>
+      <h2>Which muscles did you log?</h2>
+      <p>Matched {breakdown.matched} of {report.total} sets by exercise name. Each set counts for every primary muscle listed for that lift. Unmatched names and unweighted work can leave gaps.</p>
+      {breakdown.groups.map(([name,count]) => <div key={name} className={s.muscle}>
+        <span>{name}</span><meter aria-label={name + ' sets'} min="0" max={breakdown.groups[0][1]} value={count} /><b>{count}</b>
+      </div>)}
       <ShareCard report={report} track={event} />
+      <h2>Compare your top sets</h2>
+      {extra > 0 && <p>On {extra} {extra === 1 ? 'lift you logged' : 'lifts you logged'} more sets in a day without beating your previous top set at the same weight. Extra sets can still be useful.</p>}
       <div className={s.filters} role="group" aria-label="Filter lifts">
-        {Object.entries({All:report.results.length,Gains:gains,'Repeated 3×':repeats}).map(([name,count]) =>
+        {Object.entries({All:report.results.length,Gains:gains,'Repeated 3×':repeats,'More sets, no rep gain':extra}).map(([name,count]) =>
           count > 0 && <button key={name} aria-pressed={filter === name} onClick={() => {
             setFilter(name)
             setLimit(6)
@@ -103,14 +136,10 @@ export default function Report() {
         <div className={s.line}><b>{lift.load} {lift.label} × {lift.count}</b>
           {lift.previous && <span>{lift.delta > 0 ? '+' : ''}{lift.delta} {Math.abs(lift.delta) === 1 ? 'rep' : 'reps'}</span>}</div>
         <small>{day(lift.time)}{lift.previous && ` · Previously ${lift.previous.count} reps on ${day(lift.previous.time)}`}</small>
+        {lift.previous && <div className={s.line}>Sets that day · all loads <span>{lift.previous.daySets} → {lift.daySets}</span></div>}
         <p>{insight(lift)}</p>
       </article>)}
       {limit < visible.length && <button onClick={() => setLimit(limit + 10)}>Show more lifts</button>}
-      <div className={s.next}>
-        <h2>Know what to lift next.</h2>
-        <p>{report.sample ? 'Try your own file above or start with a routine in Surpass.' : 'Open Surpass on iPhone, choose Import and select your original file.'} Review your starting target and try a guided workout free.</p>
-        <a className={s.primary} data-app-store-placement="audit_result" data-app-store-campaign={campaign} href={`https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=${campaign}&mt=8&ppid=17c620c3-741d-4a4e-9cbb-67c365eec41c`}>Get Surpass for iPhone ↗</a>
-      </div>
       <div className={s.actions}>
         {!report.sample && <button onClick={copy}>Copy summary without lift names</button>}
         <button onClick={reset}>Clear report</button>

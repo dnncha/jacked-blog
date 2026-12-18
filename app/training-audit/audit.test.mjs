@@ -41,3 +41,28 @@ test('creator example demonstrates both filters over twelve weeks', () => {
   assert.ok(report.results.some(lift => lift.delta > 0))
   assert.ok(report.results.some(lift => lift.name === 'Bench press' && lift.repeated && lift.load === 80 && lift.count === 8))
 })
+
+import { coverage, nextChecks, checklist } from './review.mjs'
+
+test('extra sets count lighter back-offs and exclude prior units and warmups', () => {
+  const report = audit(['Date,Exercise Name,Weight,Weight Unit,Reps,Set Type',
+    '2026-01-03,Bench Press (Barbell),65,kg,10,normal',
+    '2026-01-03,Bench Press (Barbell),80,kg,8,normal',
+    '2026-01-03,Bench Press (Barbell),70,kg,8,normal',
+    '2026-01-02,Bench Press (Barbell),80,kg,9,normal',
+    '2026-01-02,Bench Press (Barbell),60,kg,9,warmup',
+    '2026-01-02,Bench Press (Barbell),80,lb,10,normal',
+    '2026-01-02,Private,60,kg,10,normal'].join('\n'))
+  const lift = report.results[0]
+  assert.deepEqual([lift.daySets,lift.previous.daySets,lift.moreWork,lift.delta],[3,1,true,-1])
+  assert.deepEqual(coverage(report.results,new Map([['barbell bench press',['chest']]])),{matched:5,groups:[['chest',5]]})
+  assert.match(nextChecks(report)[0].action,/extra sets/)
+  assert.match(checklist(report),/80 kg × 8/)
+})
+test('notes stay recent, cap at three and never claim a first result improved', () => {
+  assert.equal(nextChecks(audit(demoLog())).length,3)
+  const report = audit(example + '\n2026-02-02,New,10,kg,5')
+  assert.equal(nextChecks(report).length,1)
+  assert.match(checklist(report),/baseline/)
+  assert.doesNotMatch(checklist(report),/Bench press/)
+})

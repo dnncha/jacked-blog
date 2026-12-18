@@ -564,14 +564,14 @@ export default function HomeClient() {
           <div className="hero-copy">
             <p className="hero-telemetry-line">
               <span className="status-dot-ion" aria-hidden="true" />
-              <span>iPhone · 10 progression models · Offline first</span>
+              <span>iPhone · Free workout log · Offline first</span>
             </p>
             <h1 className="hero-title">
               <span>Get stronger.</span>
               <span className="hero-title-signal">Every session.</span>
             </h1>
             <p className="hero-lead">
-              The fast gym log that tells you the exact weight to beat, and why. Every set adapts from your last workout so you never guess what to load next.
+              The fast gym log that tells you the exact weight to beat, and why. Already using Hevy or Strong? Check 12 weeks of training for extra reps and repeated results before you switch.
             </p>
             <div ref={heroActionsRef} className="hero-cta-row">
               <AppStoreButton
@@ -587,7 +587,7 @@ export default function HomeClient() {
                 {heroVariant.label}
               </AppStoreButton>
               <a href="/training-audit/" className="secondary-button" data-nav-section="training_audit">
-                Analyse my training free
+                Check my workout history free
               </a>
             </div>
             <p className="hero-proof-line">
