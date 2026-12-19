@@ -27,6 +27,9 @@ jacked.coach {
 		-Server
 	}
 
+	@disclosures path /privacy /privacy/* /terms /terms/*
+	header @disclosures X-Robots-Tag "noindex, follow"
+
 	@immutable path /_next/static/* /marketing/screens/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
 	@static_assets path /home.css /marketing/* /og-image.png /icon-*.png /favicon* /apple-touch-icon.png
