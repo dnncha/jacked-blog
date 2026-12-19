@@ -52,11 +52,6 @@ const organizationSchema = {
   name: 'Surpass',
   url: 'https://jacked.coach/',
   logo: 'https://jacked.coach/icon-512.png',
-  founder: {
-    '@type': 'Person',
-    name: "Donncha O'Toole",
-    url: 'https://jacked.coach/about/',
-  },
   sameAs: ['https://apps.apple.com/app/id6757132605'],
   contactPoint: {
     '@type': 'ContactPoint',

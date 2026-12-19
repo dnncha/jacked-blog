@@ -4,7 +4,7 @@ import { useState } from 'react'
 import s from './study.module.css'
 
 const APA_CITATION =
-  "O'Toole, D. (2026). What Muscles Do Women Find Most Attractive on Men? A Cross-Paradigm Meta-Analysis of 19 Peer-Reviewed Studies. Surpass Research Lab. https://jacked.coach/most-attractive-male-muscles/"
+  "Surpass (2026). What Muscles Do Women Find Most Attractive on Men? A Cross-Paradigm Meta-Analysis of 19 Peer-Reviewed Studies. Surpass Research Lab. https://jacked.coach/most-attractive-male-muscles/"
 
 export default function CitationBox() {
   const [copied, setCopied] = useState(false)

@@ -3,6 +3,7 @@ import LegalPage from '../components/LegalPage'
 const description = 'How Surpass handles your data: no account, workouts stay on your iPhone, analytics is opt-in, and zero ads or tracking. Every third-party service is named.'
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: 'Privacy Policy',
   description,
   alternates: {

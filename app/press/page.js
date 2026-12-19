@@ -93,7 +93,7 @@ export default function PressPage() {
           Get stronger. Every session.
         </h1>
         <p style={{ maxWidth: '720px', margin: '0 0 28px', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 2vw, 1.24rem)', lineHeight: 1.65 }}>
-          Surpass is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built by Donncha O&apos;Toole with local-first iCloud sync and zero mandatory accounts.
+          Surpass is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built with local-first iCloud sync and zero mandatory accounts.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '56px' }}>
           <a

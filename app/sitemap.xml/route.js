@@ -4,7 +4,7 @@ import { exercises, musclePages, programs } from '../library/libraryData.mjs'
 
 export const dynamic = 'force-static'
 
-const SITE_LASTMOD = '2026-12-03'
+const SITE_LASTMOD = '2026-12-19'
 
 function isValidDate(value) {
   return Boolean(value && !Number.isNaN(new Date(value).getTime()))
@@ -76,8 +76,6 @@ export async function GET() {
     staticUrl('/import-strong'),
     staticUrl('/support'),
     staticUrl('/accessibility'),
-    staticUrl('/privacy'),
-    staticUrl('/terms'),
     ...programs.map(program => staticUrl(`/programs/${program.slug}`)),
     ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`)),
     ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`)),

@@ -3,16 +3,16 @@ import Link from 'next/link'
 const pageUrl = 'https://jacked.coach/about/'
 
 export const metadata = {
-  title: 'About Surpass & Donncha O’Toole',
+  title: 'About Surpass',
   description:
-    'Surpass is an adaptive strength and hypertrophy tracker for iPhone built by Donncha O’Toole. Fast logging, next-set targets, and local-first privacy.',
+    'Surpass is an adaptive strength and hypertrophy tracker for iPhone. Fast logging, next-set targets, and local-first privacy.',
   alternates: {
     canonical: pageUrl,
   },
   openGraph: {
     title: 'About Surpass',
     description:
-      'Built by Donncha O’Toole for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
+      'Built for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
     url: pageUrl,
     images: [
       {
@@ -27,7 +27,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'About Surpass',
     description:
-      'Built by Donncha O’Toole for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
+      'Built for lifters who want measurable muscle growth on iPhone with fast set logging and zero mandatory accounts.',
     images: ['/og-image.png'],
   },
 }
@@ -49,21 +49,12 @@ const aboutSchema = {
       name: 'Surpass',
       url: 'https://jacked.coach/',
       logo: 'https://jacked.coach/icon-512.png',
-      founder: { '@id': `${pageUrl}#founder` },
       sameAs: ['https://apps.apple.com/app/id6757132605'],
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'customer support',
         url: 'https://jacked.coach/support/',
       },
-    },
-    {
-      '@type': 'Person',
-      '@id': `${pageUrl}#founder`,
-      name: "Donncha O'Toole",
-      jobTitle: 'Creator of Surpass',
-      url: pageUrl,
-      worksFor: { '@id': `${pageUrl}#org` },
     },
   ],
 }
@@ -100,10 +91,10 @@ export default function About() {
         </div>
 
         <section style={{ padding: '28px', borderRadius: '16px', border: '1px solid #2A2E38', background: '#12141A', marginBottom: '28px' }}>
-          <p style={{ margin: '0 0 8px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>Creator</p>
-          <h2 style={{ margin: '0 0 12px', fontSize: '1.65rem', lineHeight: 1.15, color: '#F2F4F8' }}>Donncha O&apos;Toole</h2>
+          <p style={{ margin: '0 0 8px', color: '#FFD60A', fontSize: '0.84rem', fontWeight: 700 }}>Our approach</p>
+          <h2 style={{ margin: '0 0 12px', fontSize: '1.65rem', lineHeight: 1.15, color: '#F2F4F8' }}>Independent development</h2>
           <p style={{ margin: '0 0 12px', color: '#A8B3C2', lineHeight: 1.7 }}>
-            Donncha O&apos;Toole designs, builds, and maintains Surpass independently. Every calculator and guide in the{' '}
+            Surpass is independently developed. Every calculator and guide in the{' '}
             <Link href="/blog" style={{ color: '#FFD60A' }}>Training Library</Link> follows the same rule as the app: make your next set obvious while you are standing at the bar.
           </p>
           <p style={{ margin: 0, color: '#A8B3C2', lineHeight: 1.7 }}>

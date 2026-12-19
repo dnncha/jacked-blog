@@ -1,6 +1,7 @@
 import LegalPage from '../components/LegalPage'
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: 'Terms of Service',
   description: 'Terms of Service for Surpass, the iPhone hypertrophy workout logger and training coach.',
   alternates: {

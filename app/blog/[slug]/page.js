@@ -380,8 +380,8 @@ export default async function BlogPost({ params }) {
         articleSection: post.category,
         about: ['hypertrophy training', 'progressive overload', 'workout tracking', post.category].filter(Boolean),
         author: {
-          '@type': 'Person',
-          name: "Donncha O'Toole",
+          '@type': 'Organization',
+          name: 'Surpass',
           url: 'https://jacked.coach/about/',
         },
         publisher: {
@@ -664,7 +664,7 @@ export default async function BlogPost({ params }) {
           {displayDate && <span>Published {displayDate}</span>}
           {displayUpdatedDate && <span>Updated {displayUpdatedDate}</span>}
           <span>{minutesToRead} min read</span>
-          <span>By <Link href="/about" style={{ color: '#FFD60A', textDecoration: 'none' }}>Donncha O&apos;Toole</Link></span>
+          <span>By <Link href="/about" style={{ color: '#FFD60A', textDecoration: 'none' }}>Surpass</Link></span>
         </div>
         <a
           href={appStoreUrl}

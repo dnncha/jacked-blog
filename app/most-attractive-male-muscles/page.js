@@ -111,8 +111,8 @@ export default function MostAttractiveMaleMusclesPage() {
         ],
         citation: REFERENCES.map((ref) => ref.citation),
         author: {
-          '@type': 'Person',
-          name: "Donncha O'Toole",
+          '@type': 'Organization',
+          name: 'Surpass',
           url: 'https://jacked.coach/about/',
         },
         publisher: {
@@ -155,8 +155,8 @@ export default function MostAttractiveMaleMusclesPage() {
           'eye tracking',
         ],
         creator: {
-          '@type': 'Person',
-          name: "Donncha O'Toole",
+          '@type': 'Organization',
+          name: 'Surpass',
           url: 'https://jacked.coach/about/',
         },
         license: 'https://creativecommons.org/licenses/by/4.0/',
@@ -236,7 +236,7 @@ export default function MostAttractiveMaleMusclesPage() {
                 <span>14 muscle groups ranked</span>
                 <span>6 interactive figures</span>
                 <span>
-                  By <Link href="/about/">Donncha O&apos;Toole</Link>
+                  By <Link href="/about/">Surpass</Link>
                 </span>
               </div>
 

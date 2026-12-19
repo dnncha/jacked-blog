@@ -101,6 +101,14 @@ for (const absolutePath of [...htmlFiles, ...textFiles]) {
   const filePath = relativePath(absolutePath)
   const content = await readFile(absolutePath, 'utf8')
 
+  const disclosure = /^(privacy|terms)\//.test(filePath)
+  if (disclosure && filePath.endsWith('.html') && !/<meta name="robots" content="[^"]*noindex/i.test(content)) {
+    failures.push(`${filePath}: publisher disclosure must stay out of search`)
+  }
+  if (!disclosure && /donncha|toole/i.test(content)) {
+    failures.push(`${filePath}: unexpected personal attribution`)
+  }
+
   for (const rawReference of nextAssetReferences(content)) {
     const reference = rawReference.replace(/\\+$/, '')
     assetReferences.add(reference)

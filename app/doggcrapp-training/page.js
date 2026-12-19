@@ -283,8 +283,8 @@ export default function DoggcrappTrainingGuide() {
           { '@type': 'Thing', name: 'Extreme stretching' },
         ],
         author: {
-          '@type': 'Person',
-          name: "Donncha O'Toole",
+          '@type': 'Organization',
+          name: 'Surpass',
           url: 'https://jacked.coach/about/',
         },
         publisher: {
@@ -346,7 +346,7 @@ export default function DoggcrappTrainingGuide() {
             <span>4 interactive tools</span>
             <span>9 PubMed citations</span>
             <span>
-              By <Link href="/about/">Donncha O&apos;Toole</Link>
+              By <Link href="/about/">Surpass</Link>
             </span>
           </div>
 

@@ -33,8 +33,8 @@ export const metadata = {
   },
   description:
     'Get stronger. Every session. Every set adapts to beat your last with 10 deterministic progression models, live plate math, muscle coverage, and 5-app CSV import.',
-  authors: [{ name: "Donncha O'Toole", url: 'https://jacked.coach/about/' }],
-  creator: "Donncha O'Toole",
+  authors: [{ name: 'Surpass', url: 'https://jacked.coach/about/' }],
+  creator: 'Surpass',
   publisher: 'Surpass',
   openGraph: {
     type: 'website',
