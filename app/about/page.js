@@ -3,7 +3,7 @@ import Link from 'next/link'
 const pageUrl = 'https://jacked.coach/about/'
 
 export const metadata = {
-  title: 'About Surpass',
+  title: { absolute: 'About Surpass' },
   description:
     'Surpass is an adaptive strength and hypertrophy tracker for iPhone. Fast logging, next-set targets, and local-first privacy.',
   alternates: {
