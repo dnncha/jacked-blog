@@ -1,3 +1,4 @@
+import { workouts } from '../hammer-strength-high-row-vs-low-row/rows.mjs'
 import assert from 'node:assert/strict'
 import { exercises, musclePages, exerciseById } from '../library/libraryData.mjs'
 import { starter } from '../library/starter.mjs'
@@ -17,6 +18,18 @@ async function verify(plan, campaign) {
   assert.equal(day.s, day.p.reduce((sum, p) => sum + p.s, 0))
   assert.equal(new Set(day.p.map(p => p.i)).size, day.p.length)
   for (const p of day.p) assert.ok(exerciseById[p.i], p.i)
+}
+assert.equal(workouts.length, 5)
+assert.equal(new Set(workouts.map(row => row.campaign)).size, workouts.length)
+for (const { id, plan, campaign, store } of workouts) {
+  await verify(plan, campaign)
+  const day = plan.d[0]
+  assert.equal(day.p[0].i, id)
+  assert.equal(day.s, 6)
+  assert.equal(new URL(store).searchParams.get('ct'), campaign)
+  const equipment = day.p.flatMap(p => exerciseById[p.i].equipment)
+  if (id === 'cable_row') assert.ok(equipment.every(item => item === 'cable'))
+  if (id === 'dumbbell_row') assert.ok(equipment.every(item => ['dumbbell', 'bench'].includes(item)))
 }
 for (const e of exercises) {
   const plan = starter(e.primary[0], e)

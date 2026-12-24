@@ -25,7 +25,6 @@ export const metadata = {
 }
 
 const hubKeys = new Set(musclePages.map((page) => page.key))
-// Muscles with too few exercises for their own hub page still need a route in.
 const unlisted = exercises.filter((exercise) => !hubKeys.has(exercise.primary[0]))
 
 const equipmentOptions = Array.from(
@@ -89,6 +88,9 @@ export default function ExercisesIndex() {
       {musclePages.map((page) => (
         <section className="lib-wrap lib-section" key={page.slug} id={page.slug} data-muscle-section={page.slug}>
           <h2><Link href={`/muscles/${page.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>{page.name}</Link></h2>
+          {page.key === 'back' && (
+            <p><Link href="/hammer-strength-high-row-vs-low-row/">Hammer Strength high row vs low row · compare handle paths and build a pull workout</Link></p>
+          )}
           <div className="lib-grid">
             {page.primary.filter((exercise) => exercise.primary[0] === page.key).map((exercise) => (
               <Link

@@ -1,3 +1,4 @@
+import { comparisonPath, machines } from '../../hammer-strength-high-row-vs-low-row/rows.mjs'
 import WorkoutHandoff from '../../plan/WorkoutHandoff'
 import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
@@ -169,6 +170,11 @@ export default async function ExercisePage({ params }) {
           </div>
           <h1>{exercise.name}</h1>
           <p className="lib-lead">{guide ? guide.summary : exercise.instructions}</p>
+          {machines.some(machine => machine.id === exercise.id) && (
+            <div className="lib-actions">
+              <Link className="lib-button lib-button-secondary" href={comparisonPath}>Compare high, low and Iso-Lateral rows →</Link>
+            </div>
+          )}
           <dl className="lib-spec-grid">
             <div className="lib-spec-cell">
               <dt>Primary muscle</dt>
