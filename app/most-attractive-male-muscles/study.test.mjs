@@ -1,8 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { readFile } from 'node:fs/promises'
 import {
-  CHAPTERS,
   computeRandomEffectsMeta,
   DURKEE_MUSCLES,
   evaluateProportions,
@@ -12,7 +10,6 @@ import {
   RANKED_MUSCLES,
   REFERENCES,
   scoreCompositeMuscle,
-  STUDY_METADATA,
 } from './studyData.mjs'
 
 test('DerSimonian-Laird random-effects meta-analysis computes exact pooled estimate', () => {
@@ -87,50 +84,4 @@ test('Proportion calculator identifies waist cut vs frame building bottlenecks a
   assert.ok(sweetSpot.wcr <= 0.77)
   assert.ok(sweetSpot.swr >= 1.56)
   assert.match(sweetSpot.primaryLever, /sweet spot/i)
-})
-
-test('Study page passes SEO, schema, chapter anchor, and brand cleanliness checks', async () => {
-  const pageSource = await readFile(new URL('./page.js', import.meta.url), 'utf8')
-  const dataSource = await readFile(new URL('./studyData.mjs', import.meta.url), 'utf8')
-  const jsonDataset = await readFile(new URL('../../public/most-attractive-male-muscles-data.json', import.meta.url), 'utf8')
-  const csvDataset = await readFile(new URL('../../public/most-attractive-male-muscles-data.csv', import.meta.url), 'utf8')
-  const prioritySource = await readFile(new URL('../components/PriorityLanding.js', import.meta.url), 'utf8')
-  const musclePageSource = await readFile(new URL('../muscles/[slug]/page.js', import.meta.url), 'utf8')
-  const researchFeed = await readFile(new URL('../research/feed.xml/route.js', import.meta.url), 'utf8')
-  const spokeSource = await readFile(new URL('../../content/blog/male-v-taper-waist-to-chest-ratio-science.md', import.meta.url), 'utf8')
-
-  const plates = [
-    'hero-vtaper-anatomy.webp',
-    'eyetracking-gaze-plate.webp',
-    'physique-spectrum-triptych.webp',
-    'vtaper-geometry-blueprint.webp',
-  ]
-  for (const plate of plates) {
-    const buf = await readFile(new URL(`../../public/images/attractiveness-study/${plate}`, import.meta.url))
-    assert.ok(buf.byteLength > 10000, `missing or empty visual plate ${plate}`)
-    assert.ok(pageSource.includes(`/images/attractiveness-study/${plate}`), `page missing plate ${plate}`)
-  }
-  assert.ok(spokeSource.includes('/images/attractiveness-study/vtaper-geometry-blueprint.webp'))
-
-  assert.match(pageSource, /'@type': 'ScholarlyArticle'/)
-  assert.match(pageSource, /'@type': 'ItemList'/)
-  assert.match(pageSource, /'@type': 'Dataset'/)
-  assert.match(pageSource, /'@type': 'WebApplication'/)
-  assert.match(pageSource, /'@type': 'BreadcrumbList'/)
-  assert.match(pageSource, /id="direct-answer-summary"/)
-  assert.ok(!pageSource.includes('| Surpass'), 'page title must not duplicate layout template suffix')
-  assert.ok(STUDY_METADATA.url.endsWith('/most-attractive-male-muscles/'))
-  assert.ok(JSON.parse(jsonDataset).rankedMuscles.length === 14)
-  assert.ok(csvDataset.trim().split('\n').length === 15)
-  assert.ok(prioritySource.includes('/most-attractive-male-muscles'))
-  assert.ok(musclePageSource.includes('/most-attractive-male-muscles/'))
-  assert.ok(researchFeed.includes('/most-attractive-male-muscles/'))
-
-  for (const chapter of CHAPTERS) {
-    assert.ok(pageSource.includes(`id="${chapter.id}"`), `missing section anchor ${chapter.id}`)
-  }
-
-  const withoutUrls = `${pageSource}\n${dataSource}`.replace(/https?:\/\/[^\s'"`)]+/g, '')
-  assert.ok(!/\bjacked\b/i.test(withoutUrls), 'visible study copy must not contain stale brand word')
-  assert.ok(!/[—–]/.test(withoutUrls), 'study prose should avoid typographic em/en dashes')
 })

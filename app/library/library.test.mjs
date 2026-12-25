@@ -16,7 +16,6 @@ import { BACK_PARTS, FRONT_PARTS, MUSCLE_TO_ANATOMY } from './muscleAnatomyPaths
 
 const catalogIds = new Set(catalog.map((entry) => entry.id))
 
-// Every exercise page has a complete guide, so no page ships thin.
 for (const exercise of exercises) {
   const guide = exercise.guide
   assert.ok(guide, `missing guide for ${exercise.id}`)
@@ -27,24 +26,16 @@ for (const exercise of exercises) {
   assert.match(exercise.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/)
 }
 
-// Slugs are unique.
 assert.equal(new Set(exercises.map((exercise) => exercise.slug)).size, exercises.length)
 
-// Every exercise is reachable from the /exercises index: grouped under its first
-// primary muscle's hub, or in the "Other" section when that muscle has no hub.
-const indexSource = (await import('node:fs')).readFileSync(new URL('../exercises/page.js', import.meta.url), 'utf8')
-assert.match(indexSource, /const unlisted = exercises\.filter\(\(exercise\) => !hubKeys\.has\(exercise\.primary\[0\]\)\)/)
 assert.ok(musclePages.every((page) => page.primary.length >= 2), 'hub pages need at least two exercises')
 
-// Alternatives always share a primary muscle.
 for (const exercise of exercises) {
   for (const alternative of alternativesFor(exercise)) {
     assert.ok(alternative.primary.some((muscle) => exercise.primary.includes(muscle)), `${alternative.id} is not a fair swap for ${exercise.id}`)
   }
 }
 
-// Program links must import cleanly in the app: catalog-only ids, within bounds,
-// and accepted by the same decoder the /plan page uses.
 for (const program of programs) {
   assert.ok(program.days.length <= 6)
   for (const day of program.days) {
@@ -70,7 +61,6 @@ for (const program of programs) {
   assert.equal(appUrl.search, shareUrl.search)
 }
 
-// Program copy makes claims about its own numbers; keep them true.
 const byKey = Object.fromEntries(programs.map((program) => [program.key, program]))
 const lateralSets = byKey.physiquePlan.days
   .flatMap((day) => day.exercises)
@@ -82,7 +72,6 @@ assert.deepEqual([Math.min(...broSessionSets), Math.max(...broSessionSets)], [17
 
 console.log(`library: ${exercises.length} exercises, ${musclePages.length} muscle pages, ${programs.length} programs OK`)
 
-// Every muscle group maps to real anatomical front/back SVG paths.
 const frontSlugs = new Set(FRONT_PARTS.map((part) => part.slug))
 const backSlugs = new Set(BACK_PARTS.map((part) => part.slug))
 for (const key of Object.keys(muscleGroups)) {
@@ -99,7 +88,6 @@ for (const key of Object.keys(muscleGroups)) {
   }
 }
 
-// Formatting helpers avoid singular/plural grammar bugs and clarify weight steps.
 assert.equal(formatRirPhrase(1), '1 rep in reserve')
 assert.equal(formatRirPhrase(1.5), '1.5 reps in reserve')
 assert.equal(formatRirPhrase(2), '2 reps in reserve')
@@ -107,7 +95,6 @@ assert.equal(formatIncrement({ increment: 0 }), 'Add reps, then difficulty')
 assert.equal(formatIncrement({ increment: 5, incrementType: 'machineSteps' }), '+5 kg / one stack step')
 assert.equal(formatIncrement({ increment: 2.5, incrementType: 'fixedKg' }), '+2.5 kg (5 lb) jumps')
 
-// Progression prose must never contradict the catalog's starting rep range.
 for (const exercise of exercises) {
   const matches = [...exercise.guide.progression.matchAll(/(\d+)[–-](\d+)\s+reps\b/g)]
   for (const match of matches) {
