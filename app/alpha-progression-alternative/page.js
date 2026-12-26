@@ -34,8 +34,8 @@ const steps = [
 
 const comparison = [
   ['Planning', 'A broad custom plan generator built around goals, equipment, schedule, and exercise selection.', 'A focused priority block with a user-selected 4–12 week horizon and a visible reason for the next session.'],
-  ['Progression', 'Precise per-set weight, rep, and intensity recommendations are the center of the workflow.', 'Next-set targets combine rep range, effort, and recent performance across 9 progression systems.'],
-  ['Exercise reference', 'A large exercise catalog with video demonstrations is a strong fit when video coverage is your priority.', 'Surpass includes 250+ exercises with form cues, muscle maps, and progression presets; dedicated video clips are not bundled inside sessions.'],
+  ['Progression', 'Precise per-set weight, rep, and intensity recommendations are the center of the workflow.', 'Next-set targets combine rep range, effort, and recent performance across 10 progression systems.'],
+  ['Exercise reference', 'A large exercise catalog with video demonstrations is a strong fit when video coverage is your priority.', 'Surpass includes 295+ exercises with form cues, muscle maps, and progression presets; dedicated video clips are not bundled inside sessions.'],
   ['Plan changes', 'Plans can be customized and shared as part of the Alpha workflow.', 'Choose your 4–12 week split or block, track weekly muscle coverage, and apply deload or volume adjustments deliberately.'],
 ]
 

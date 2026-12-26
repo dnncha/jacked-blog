@@ -1,8 +1,55 @@
 'use client'
 
 import { useMemo, useState } from 'react'
+import WorkoutHandoff from '../plan/WorkoutHandoff'
+import { isValidPlan } from '../plan/planContract.mjs'
 import { evaluateProportions } from './studyData.mjs'
 import s from './study.module.css'
+
+function buildProportionPlan({ bodyFatPct, wcr, swr }) {
+  let campaign = 'prop_sweet_spot'
+  let title = 'Aesthetic Balance: Glutes, Arms & Upper Chest'
+  let dayName = 'Sweet-spot proportion session · WCR ' + wcr.toFixed(2)
+  let exercises = [
+    { id: 'romanian_deadlift', name: 'Romanian Deadlift', s: 3, a: 8, b: 10, r: 2, t: 150 },
+    { id: 'incline_dumbbell_press', name: 'Incline Dumbbell Press', s: 3, a: 8, b: 12, r: 2, t: 120 },
+    { id: 'incline_dumbbell_curl', name: 'Incline Dumbbell Curl', s: 3, a: 10, b: 14, r: 1, t: 90 },
+    { id: 'cable_overhead_extension', name: 'Cable Overhead Tricep Extension', s: 3, a: 10, b: 14, r: 1, t: 90 },
+  ]
+  if (bodyFatPct > 17.5) {
+    campaign = 'prop_waist_cut'
+    title = 'V-Taper Cut & Frame Retention'
+    dayName = 'Upper-frame + core session · target 13–15% body fat'
+    exercises = [
+      { id: 'incline_dumbbell_press', name: 'Incline Dumbbell Press', s: 3, a: 6, b: 10, r: 2, t: 150 },
+      { id: 'pull_ups', name: 'Pull-ups', s: 3, a: 6, b: 10, r: 2, t: 150 },
+      { id: 'cable_lateral_raise', name: 'Cable Lateral Raise', s: 3, a: 12, b: 16, r: 1, t: 75 },
+      { id: 'hanging_leg_raise', name: 'Hanging Leg Raise', s: 3, a: 10, b: 15, r: 1, t: 75 },
+    ]
+  } else if (wcr > 0.79 || swr < 1.5) {
+    campaign = 'prop_upper_frame'
+    title = 'Upper-Frame Width & V-Taper Priority'
+    dayName = 'Side delts, lats & upper chest · SWR ' + swr.toFixed(2)
+    exercises = [
+      { id: 'cable_lateral_raise', name: 'Cable Lateral Raise', s: 4, a: 12, b: 16, r: 1, t: 75 },
+      { id: 'lat_pulldown', name: 'Lat Pulldown', s: 3, a: 8, b: 12, r: 2, t: 120 },
+      { id: 'incline_dumbbell_press', name: 'Incline Dumbbell Press', s: 3, a: 8, b: 10, r: 2, t: 120 },
+      { id: 'rear_delt_fly', name: 'Rear Delt Fly', s: 3, a: 12, b: 16, r: 1, t: 75 },
+    ]
+  }
+  const plan = {
+    v: 1,
+    t: title,
+    d: [{
+      n: dayName,
+      c: exercises.length,
+      s: exercises.reduce((sum, e) => sum + e.s, 0),
+      x: exercises.map((e) => `${e.name} · ${e.s} × ${e.a}–${e.b} · ${e.r} RIR · ${e.t}s rest`),
+      p: exercises.map((e) => ({ i: e.id, s: e.s, a: e.a, b: e.b, r: e.r, t: e.t })),
+    }],
+  }
+  return { campaign, plan: isValidPlan(plan) ? plan : null }
+}
 
 export default function ProportionCalculator() {
   const [unit, setUnit] = useState('in')
@@ -24,6 +71,11 @@ export default function ProportionCalculator() {
     [shouldersCm, chestCm, waistCm, hipsCm, bodyFatPct],
   )
 
+  const handoff = useMemo(
+    () => buildProportionPlan({ bodyFatPct, wcr: result.wcr, swr: result.swr }),
+    [bodyFatPct, result.wcr, result.swr],
+  )
+
   function fmtLength(cm) {
     if (unit === 'cm') return `${cm.toFixed(0)} cm`
     return `${(cm / 2.54).toFixed(1)} in`
@@ -41,11 +93,10 @@ export default function ProportionCalculator() {
             highest-leverage aesthetic bottleneck.
           </p>
         </div>
-        <div className={s.segGroup} role="tablist" aria-label="Measurement units">
+        <div className={s.segGroup} role="group" aria-label="Measurement units">
           <button
             type="button"
-            role="tab"
-            aria-selected={unit === 'in'}
+            aria-pressed={unit === 'in'}
             className={unit === 'in' ? s.segBtnActive : s.segBtn}
             onClick={() => setUnit('in')}
           >
@@ -53,8 +104,7 @@ export default function ProportionCalculator() {
           </button>
           <button
             type="button"
-            role="tab"
-            aria-selected={unit === 'cm'}
+            aria-pressed={unit === 'cm'}
             className={unit === 'cm' ? s.segBtnActive : s.segBtn}
             onClick={() => setUnit('cm')}
           >
@@ -185,6 +235,13 @@ export default function ProportionCalculator() {
           </div>
         </div>
       </div>
+
+      <WorkoutHandoff
+        calculated
+        plan={handoff.plan}
+        campaign={handoff.campaign}
+        label="Send your priority workout to Surpass"
+      />
     </div>
   )
 }

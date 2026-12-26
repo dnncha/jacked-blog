@@ -29,7 +29,7 @@ function Workout({ plan, campaign, label, calculated }) {
     <div>
       <strong>FREE IPHONE WORKOUT</strong>
       <h2>{plan.t}</h2>
-      <p>{day.n}</p>
+      <p>{plan.d.length > 1 ? `${day.n} · ${plan.d.length} workouts included` : day.n}</p>
       <ol>{day.x.map(line => <li key={line}>{line}</li>)}</ol>
       {calculated && <p>Reps and rest copy into your template. Any weights and warm-ups stay in the headings for reference. Enter the load when you train.</p>}
       {url && url !== 'error'

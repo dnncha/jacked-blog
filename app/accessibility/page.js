@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import LegalPage from '../components/LegalPage'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
 export const metadata = {
   title: 'Accessibility',
@@ -87,7 +88,7 @@ export default function AccessibilityPage() {
           Email <a href="mailto:support@jacked.coach">support@jacked.coach</a> with the task you were trying to complete, your device model, iOS or iPadOS version, Surpass version, and the accessibility setting or assistive technology in use.
         </p>
         <p style={{ marginBottom: 0 }}>
-          You can also visit <Link href="/support">Surpass Support</Link> or view the current <a href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=accessibility_page&mt=8" target="_blank" rel="noopener noreferrer">App Store listing</a>.
+          You can also visit <Link href="/support">Surpass Support</Link> or view the current <a href={buildAppStoreUrl('accessibility_page')} target="_blank" rel="noopener noreferrer">App Store listing</a>.
         </p>
       </section>
     </LegalPage>

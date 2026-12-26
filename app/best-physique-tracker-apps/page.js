@@ -1,6 +1,7 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_best_physique_tracker_apps&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('seo_best_physique_tracker_apps')
 
 export const metadata = {
   title: { absolute: 'Best Physique Tracker Apps (2026) | Surpass' },

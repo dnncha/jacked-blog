@@ -31,8 +31,44 @@ function HandlePath({ start }) {
 }
 
 export default function RowComparison() {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        headline: title,
+        description,
+        url,
+        mainEntityOfPage: url,
+        image: 'https://jacked.coach/og-image.png',
+        author: {
+          '@type': 'Organization',
+          name: 'Surpass',
+          url: 'https://jacked.coach/about/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Surpass',
+          logo: {
+            '@type': 'ImageObject',
+            url: 'https://jacked.coach/icon-512.png',
+          },
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://jacked.coach/' },
+          { '@type': 'ListItem', position: 2, name: 'Exercises', item: 'https://jacked.coach/exercises/' },
+          { '@type': 'ListItem', position: 3, name: title, item: url },
+        ],
+      },
+    ],
+  }
+
   return (
     <article className={styles.page}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <nav aria-label="Breadcrumb"><Link href="/exercises/">Exercise library</Link> / Back</nav>
       <h1>Hammer Strength high row vs low row</h1>
       <p className={styles.lead}>Look at where your hands start. On the high row you pull down and back from above shoulder height. On the low row you pull back from below your ribs. Both work your lats and upper back.</p>

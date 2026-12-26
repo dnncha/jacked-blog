@@ -2,6 +2,8 @@ import { execFileSync } from 'node:child_process'
 
 const utilityProbe = `
   import assert from 'node:assert/strict'
+  import { readFileSync } from 'node:fs'
+  import { buildAppStoreUrl, campaignToken, productPage } from './app/campaign.mjs'
   import {
     appStoreAttribution,
     buildPageViewProperties,
@@ -10,6 +12,7 @@ const utilityProbe = `
     createPageViewTracker,
     experimentProperties,
     experimentReady,
+    MIXPANEL_READY_EVENT,
     outboundClickKey,
     prepareSession,
     registerWebAnalyticsContext,
@@ -19,8 +22,8 @@ const utilityProbe = `
     SESSION_TIMEOUT_MS,
     SESSION_STARTED_STORAGE_KEY,
     trackSafely,
-  toolCompletionProperties,
-  webVitalProperties,
+    toolCompletionProperties,
+    webVitalProperties,
   } from './app/components/WebAnalytics.js'
 
   const calls = []
@@ -172,6 +175,24 @@ const utilityProbe = `
   assert.equal(registrations[0][1].platform, 'web')
   assert.equal(registrations[0][1].landing_page, '/workout-tracker')
   assert.equal(registrations[1][1].first_touch_utm_source, 'google')
+
+  assert.equal(MIXPANEL_READY_EVENT, 'surpass:mixpanel-ready')
+  const analyticsScript = readFileSync('./public/surpass-analytics.js', 'utf8')
+  assert.ok(analyticsScript.includes('surpass:mixpanel-ready'), 'analytics loader must dispatch surpass:mixpanel-ready')
+  assert.ok(analyticsScript.includes("api_transport:'sendBeacon'"), 'analytics loader must use sendBeacon transport')
+  assert.ok(!analyticsScript.includes('3500'), 'analytics loader must not delay Mixpanel initialization by 3500ms')
+  const layoutSource = readFileSync('./app/layout.js', 'utf8')
+  assert.ok(layoutSource.includes('strategy="afterInteractive"'), 'layout must load surpass-analytics.js with afterInteractive')
+  const homeClientSource = readFileSync('./app/page.client.js', 'utf8')
+  assert.ok(!homeClientSource.includes('homepage_hero_cta'), 'homepage hero A/B split must stay retired')
+
+  const longCampaignUrl = new URL(buildAppStoreUrl('seo_best_physique_tracker_apps_very_long_campaign_name'))
+  assert.equal(longCampaignUrl.searchParams.get('pt'), '128406689')
+  assert.equal(longCampaignUrl.searchParams.get('mt'), '8')
+  assert.ok(longCampaignUrl.searchParams.get('ct').length <= 30)
+  assert.equal(longCampaignUrl.searchParams.get('ppid'), productPage('seo_best_physique_tracker_apps_very_long_campaign_name'))
+  assert.equal(new URL(buildAppStoreUrl('seo_import_hevy')).searchParams.get('ppid'), '17c620c3-741d-4a4e-9cbb-67c365eec41c')
+  assert.equal(campaignToken('surpass_coach_home_hero').length <= 30, true)
 `
 
 execFileSync(process.execPath, [

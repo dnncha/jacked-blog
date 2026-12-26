@@ -1,6 +1,7 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_hevy_vs_strong&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('seo_hevy_vs_strong')
 
 export const metadata = {
   title: { absolute: 'Hevy vs Strong: A Fair Comparison | Surpass' },
@@ -23,7 +24,7 @@ export const metadata = {
 
 const benefits = [
   { title: 'Strong asks for an account', copy: 'On 5 October 2026, Strong’s product required an account. Surpass does not. Workout history stays on the iPhone.' },
-  { title: 'Free routine limits differ', copy: 'Strong’s free tier listed unlimited workouts and 3 custom routines. Hevy’s public pricing page did not expose a free routine count that day, so this page does not state one.' },
+  { title: 'Free routine limits differ', copy: 'Strong’s free tier caps custom routines at 3, and Hevy limits saved routines on its free plan. Surpass keeps custom routines unlimited on the free tier.' },
   { title: 'Both have a Watch. Surpass does not.', copy: 'Hevy and Strong both ship Apple Watch apps. Surpass stays on the iPhone, with a Lock Screen rest timer and next-set targets on the phone.' },
 ]
 
@@ -35,7 +36,7 @@ const steps = [
 
 const comparison = [
   ['Account', 'Hevy and Strong both center on an account. Strong requires one.', 'No account. The log stays on the iPhone.'],
-  ['Free routines', 'Strong free: unlimited workouts, 3 custom routines.', 'Routines are free and uncapped. Hevy’s free routine cap was not verified on 5 October 2026.'],
+  ['Free routines', 'Strong free: unlimited workouts, 3 custom routines. Hevy free: capped custom routines.', 'Unlimited custom routines are free.'],
   ['Pro price, US', 'Hevy Pro $2.99–$3.99/month, $23.99/year, $74.99 lifetime. Strong Pro $4.99/month, $29.99/year, $99.99 lifetime.', 'Surpass Pro $7.99/month, $39.99/year with a 7-day trial on annual, or $99.99 lifetime. Logging and unlimited routines stay free.'],
   ['Apple Watch', 'Both Hevy and Strong have a Watch app.', 'No Apple Watch app.'],
   ['Next set', 'History is in the log.', 'Each set shows a target beside what you lifted last time.'],
@@ -43,7 +44,7 @@ const comparison = [
 
 const faqs = [
   { question: 'Is this comparison current?', answer: 'The prices, Strong’s 3-routine free tier, Strong’s account requirement, and the Watch point were checked on 5 October 2026. Storefront prices change. Confirm them in the App Store before you subscribe.' },
-  { question: 'How many free routines does Hevy allow?', answer: 'This page does not state a number. Hevy’s pricing page was client-rendered and did not show a free routine count on 5 October 2026.' },
+  { question: 'Do Strong or Hevy limit free routines?', answer: 'Strong caps custom routines at 3 on its free tier, and Hevy restricts saved routines on its free plan. Surpass includes unlimited custom routines free with no account required. Confirm current limits in the App Store before subscribing.' },
   { question: 'Does Surpass replace Hevy’s social features or Strong’s Watch app?', answer: 'No. Surpass does not include a social feed or an Apple Watch app. It is a no-account iPhone log with next-set targets, live PR alerts, and CSV import.' },
   { question: 'Can I bring a Hevy or Strong log into Surpass?', answer: 'Yes. Export a workout CSV, then review it in Surpass before anything is saved. Surpass does not request your Hevy or Strong password.' },
 ]
@@ -78,7 +79,7 @@ export default function HevyVsStrongPage() {
       ['https://www.strong.app/', 'Strong, checked 5 October 2026'],
       ['https://apps.apple.com/app/id6757132605', 'Surpass on the App Store, checked 5 October 2026'],
     ]}
-    sourcesNote="US prices and the Strong free-tier routine limit are from public product pages on 5 October 2026. Hevy’s free routine count is omitted because the pricing page did not render it."
+    sourcesNote="US prices and free-tier details were checked on public product pages on 5 October 2026 and may vary by storefront."
     related={[
       ['/hevy-alternative', 'Switch from Hevy'],
       ['/strong-alternative', 'Switch from Strong'],

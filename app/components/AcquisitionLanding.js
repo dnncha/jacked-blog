@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { Download } from 'lucide-react'
 import CompareWorkout from './CompareWorkout'
 import AppScreenshot from './AppScreenshot'
+import DesktopQrHandoff from './DesktopQrHandoff'
 
 function campaignFromHref(href) {
   try {
@@ -100,12 +101,13 @@ export default function AcquisitionLanding({
     return () => observer.disconnect()
   }, [])
 
+  const canonicalUrl = `https://jacked.coach${canonicalPath === '/' ? '/' : `${canonicalPath.replace(/\/$/, '')}/`}`
   const pageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: title,
     description: intro,
-    url: `https://jacked.coach${canonicalPath === '/' ? '/' : `${canonicalPath.replace(/\/$/, '')}/`}`,
+    url: canonicalUrl,
     isPartOf: { '@type': 'WebSite', name: 'Surpass', url: 'https://jacked.coach' },
     about: {
       '@type': 'SoftwareApplication',
@@ -119,7 +121,7 @@ export default function AcquisitionLanding({
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Surpass', item: 'https://jacked.coach/' },
-      { '@type': 'ListItem', position: 2, name: title, item: `https://jacked.coach${canonicalPath}` },
+      { '@type': 'ListItem', position: 2, name: title, item: canonicalUrl },
     ],
   }
 
@@ -195,7 +197,13 @@ export default function AcquisitionLanding({
           line-height: 1.62;
         }
 
-        .acquisition-actions { margin-top: 28px; }
+        .acquisition-actions {
+          margin-top: 28px;
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+        }
 
         .acquisition-store-link {
           display: inline-flex;
@@ -426,6 +434,11 @@ export default function AcquisitionLanding({
                 experimentVariant="outcome_v1"
                 heroPresentation={heroPresentation}
                 copyVersion={copyVersion}
+              />
+              <DesktopQrHandoff
+                url={campaignUrl}
+                title="Scan on iPhone"
+                caption="Open Surpass directly in the App Store"
               />
             </div>
             <p className="acquisition-store-note">Free to download. No account required. Workout history stays on your iPhone.</p>

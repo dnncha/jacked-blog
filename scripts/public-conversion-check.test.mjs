@@ -10,7 +10,7 @@ const fixture = `
       </style>
     </head>
     <body>
-      <a data-global-cta="homepage_hero" data-experiment="homepage_hero_cta" data-experiment-variant="control" data-experiment-ready="false">Start free on iPhone</a>
+      <a data-global-cta="homepage_hero" data-hero-presentation="screen" data-copy-version="home_promise_v5_surpass">Start free on iPhone</a>
       <div class="conversion-dock" aria-hidden="true" aria-label="Download Surpass">
         <a data-global-cta="homepage_mobile_dock" data-experiment="homepage_lower_cta" data-experiment-variant="outcome_v1">Start free</a>
       </div>
@@ -20,8 +20,14 @@ const fixture = `
 
 const ready = auditHomepageConversionHtml(fixture)
 assert.equal(ready.status, 'pass')
-assert.equal(ready.hero_experiment_ready_present, true)
+assert.equal(ready.hero_cta_ungated, true)
 assert.equal(ready.mobile_dock_hidden_before_hydration, true)
+
+const gatedHero = auditHomepageConversionHtml(
+  fixture.replace('data-global-cta="homepage_hero"', 'data-global-cta="homepage_hero" data-experiment-ready="false"'),
+)
+assert.equal(gatedHero.status, 'fail')
+assert.ok(gatedHero.failures.includes('homepage hero CTA must not gate clicks behind pre-hydration experiment readiness'))
 
 const stale = auditHomepageConversionHtml(fixture
   .replace('class="conversion-dock" aria-hidden="true"', 'class="conversion-dock"')

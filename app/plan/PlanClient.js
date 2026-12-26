@@ -1,54 +1,60 @@
 'use client'
 
-import { campaignToken, productPage } from '../campaign.mjs'
+import { buildAppStoreUrl, campaignToken } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 
 import { decodePlanPayload } from './planContract.mjs'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=plan_share_web&mt=8'
-
 function countLabel(count, singular, plural = `${singular}s`) {
   return `${count} ${count === 1 ? singular : plural}`
 }
 
-function ActionLinks({ deepLink = '', campaign = 'plan_share_web' }) {
-  const store = new URL(APP_STORE_URL)
-  store.searchParams.set('ct', campaign)
-  store.searchParams.set('ppid', productPage(campaign))
+function ActionLinks({ deepLink = '', handoffUrl = '', campaign = 'plan_share_web' }) {
+  const storeUrl = buildAppStoreUrl(campaign)
   return (
-    <div className="shared-plan-actions">
-      {deepLink ? (
-        <>
-          <a className="shared-plan-button shared-plan-button-primary" href={deepLink} onClick={() => window.mixpanel?.track?.('workout_open_requested', { campaign })}>
-            Open in Surpass
-          </a>
+    <>
+      <div className="shared-plan-actions">
+        {deepLink ? (
+          <>
+            <a className="shared-plan-button shared-plan-button-primary" href={deepLink} onClick={() => window.mixpanel?.track?.('workout_open_requested', { campaign })}>
+              Open in Surpass
+            </a>
+            <a
+              className="shared-plan-button shared-plan-button-secondary"
+              href={storeUrl}
+              data-global-cta="plan_share_store"
+              data-app-store-placement="plan_share_web"
+              data-app-store-campaign={campaign}
+            >
+              Start free on iPhone
+            </a>
+          </>
+        ) : (
           <a
-            className="shared-plan-button shared-plan-button-secondary"
-            href={store.href}
-            data-global-cta="plan_share_store"
-            data-app-store-placement="plan_share_web"
+            className="shared-plan-button shared-plan-button-primary"
+            href={storeUrl}
+            data-global-cta="plan_share_invalid_store"
+            data-app-store-placement="plan_share_invalid"
             data-app-store-campaign={campaign}
           >
             Start free on iPhone
           </a>
-        </>
-      ) : (
-        <a
-          className="shared-plan-button shared-plan-button-primary"
-          href={store.href}
-          data-global-cta="plan_share_invalid_store"
-          data-app-store-placement="plan_share_invalid"
-          data-app-store-campaign={campaign}
-        >
-          Start free on iPhone
-        </a>
-      )}
-      <Link className="shared-plan-button shared-plan-button-ghost" href="/">
-        See how Surpass works
-      </Link>
-    </div>
+        )}
+        <Link className="shared-plan-button shared-plan-button-ghost" href="/">
+          See how Surpass works
+        </Link>
+      </div>
+      <div className="shared-plan-qr">
+        <DesktopQrHandoff
+          url={handoffUrl || storeUrl}
+          title={deepLink ? 'Scan to open on iPhone' : 'Scan on iPhone'}
+          caption={deepLink ? 'Open this shared plan directly on your iPhone' : 'Download Surpass free on the App Store'}
+        />
+      </div>
+    </>
   )
 }
 
@@ -69,7 +75,8 @@ function SharedPlan({ plan, query }) {
   const params = new URLSearchParams(query)
   const source = params.get('ct')
   const campaign = source && /^[a-zA-Z0-9_]{1,30}$/.test(source) ? campaignToken(source) : 'plan_share_web'
-  const deepLink = 'jacked://plan?' + new URLSearchParams({ p: params.get('p'), c: params.get('c'), utm_campaign: 'plan_share' })
+  const deepLink = 'jacked://plan?' + new URLSearchParams({ p: params.get('p'), c: params.get('c'), utm_campaign: campaign })
+  const handoffUrl = 'https://jacked.coach/plan/?' + new URLSearchParams({ p: params.get('p'), c: params.get('c'), ct: campaign })
   return (
     <section className="shared-plan-shell" aria-live="polite">
       <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
@@ -98,7 +105,7 @@ function SharedPlan({ plan, query }) {
         ))}
       </div>
 
-      <ActionLinks deepLink={deepLink} campaign={campaign} />
+      <ActionLinks deepLink={deepLink} handoffUrl={handoffUrl} campaign={campaign} />
       <p className="shared-plan-notice">
         This preview includes plan prescriptions only. It does not include private notes, logged history,
         account details, or independent training verification.
@@ -243,6 +250,9 @@ export default function PlanClient() {
           flex-wrap: wrap;
           gap: 12px;
           margin-top: 28px;
+        }
+        .shared-plan-qr {
+          margin-top: 16px;
         }
         .shared-plan-button {
           display: inline-flex;

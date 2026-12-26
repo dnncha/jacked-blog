@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { buildAppStoreUrl } from '../campaign.mjs'
 import ChapterRail from './ChapterRail'
 import MuscleHeatmapLab from './MuscleHeatmapLab'
 import MetaForestPlot from './MetaForestPlot'
@@ -24,10 +25,8 @@ const PAGE_TITLE = STUDY_METADATA.title
 const PAGE_DESCRIPTION = STUDY_METADATA.description
 const OG_IMAGE = '/og-most-attractive-male-muscles.png'
 
-const APP_STORE_HERO =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=attractiveness_study_hero&mt=8'
-const APP_STORE_FINAL =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=attractiveness_study_final&mt=8'
+const APP_STORE_HERO = buildAppStoreUrl('attractiveness_study_hero')
+const APP_STORE_FINAL = buildAppStoreUrl('attractiveness_study_final')
 
 export const metadata = {
   title: PAGE_TITLE,

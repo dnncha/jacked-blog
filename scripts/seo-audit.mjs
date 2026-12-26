@@ -50,27 +50,25 @@ export function summarizeAuditStatuses(records) {
 
 const knownPaths = [
   '/',
-  '/blog',
-  '/tools',
-  '/workout-tracker',
-  '/gym-workout-planner',
-  '/progressive-overload',
-  '/hevy-alternative',
-  '/strong-alternative',
-  '/fitnotes-alternative',
-  '/about',
-  '/support',
-  '/accessibility',
-  '/privacy',
-  '/terms',
+  '/blog/',
+  '/tools/',
+  '/workout-tracker/',
+  '/gym-workout-planner/',
+  '/progressive-overload/',
+  '/hevy-alternative/',
+  '/strong-alternative/',
+  '/fitnotes-alternative/',
+  '/about/',
+  '/support/',
+  '/accessibility/',
+  '/privacy/',
+  '/terms/',
 ]
 
 function absoluteUrl(value) {
   try {
     const url = new URL(value, baseUrl)
     if (!['http:', 'https:'].includes(url.protocol) || url.hostname !== baseUrl.hostname) return null
-    // Cloudflare rewrites mailto links to this edge path in production. It is
-    // not an application URL and should not become a false broken-link finding.
     if (url.pathname.startsWith('/cdn-cgi/')) return null
     url.hash = ''
     return url
@@ -83,6 +81,12 @@ function keyFor(url) {
   const copy = new URL(url)
   copy.hash = ''
   if (copy.pathname.length > 1) copy.pathname = copy.pathname.replace(/\/+$/, '')
+  return copy.toString()
+}
+
+function requestUrlFor(url) {
+  const copy = new URL(url, baseUrl)
+  copy.hash = ''
   return copy.toString()
 }
 
@@ -142,7 +146,7 @@ function extractSitemapLocations(xml) {
   return [...String(xml).matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)]
     .map(match => absoluteUrl(decodeHtml(match[1])))
     .filter(Boolean)
-    .map(keyFor)
+    .map(url => url.toString())
 }
 
 function extractLinks(html, sourceUrl) {
@@ -151,7 +155,7 @@ function extractLinks(html, sourceUrl) {
     const href = item.attributes.href || ''
     if (!href || /^(?:#|mailto:|tel:|javascript:|data:)/i.test(href)) continue
     const target = absoluteUrl(new URL(href, sourceUrl))
-    if (target) result.push({ url: keyFor(target), raw: href })
+    if (target) result.push({ url: target.toString(), key: keyFor(target), raw: href })
   }
   return result
 }
@@ -171,8 +175,10 @@ function sha(value) {
   return crypto.createHash('sha256').update(value).digest('hex').slice(0, 12)
 }
 
-async function fetchWithRedirects(target) {
-  let current = keyFor(target)
+export async function fetchWithRedirects(target, fetchImpl = fetch) {
+  let current = requestUrlFor(target)
+  const requested = current
+  const visited = new Set([current])
   const chain = []
   const started = Date.now()
 
@@ -180,7 +186,7 @@ async function fetchWithRedirects(target) {
     const controller = new AbortController()
     const timer = setTimeout(() => controller.abort(), timeoutMs)
     try {
-      const response = await fetch(current, {
+      const response = await fetchImpl(current, {
         redirect: 'manual',
         signal: controller.signal,
         headers: { accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.1', 'user-agent': userAgent },
@@ -188,26 +194,29 @@ async function fetchWithRedirects(target) {
       const location = response.headers.get('location')
       if (response.status >= 300 && response.status < 400 && location) {
         const next = absoluteUrl(new URL(location, current))
-        chain.push({ url: current, status: response.status, location: next ? keyFor(next) : location })
-        if (!next) return { requested: keyFor(target), finalUrl: current, status: response.status, chain, html: '', headers: response.headers, durationMs: Date.now() - started, error: 'redirect leaves the audited host' }
-        current = keyFor(next)
+        const nextHref = next ? next.toString() : location
+        chain.push({ url: current, status: response.status, location: nextHref })
+        if (!next) return { requested, finalUrl: current, status: response.status, chain, html: '', headers: response.headers, durationMs: Date.now() - started, error: 'redirect leaves the audited host' }
+        if (visited.has(nextHref)) return { requested, finalUrl: nextHref, status: 0, chain, html: '', headers: response.headers, durationMs: Date.now() - started, error: 'redirect loop detected' }
+        visited.add(nextHref)
+        current = nextHref
         continue
       }
       const contentType = response.headers.get('content-type') || ''
       const html = (contentType.includes('html') || contentType.includes('xml') || current.endsWith('.xml'))
         ? await response.text()
         : ''
-      return { requested: keyFor(target), finalUrl: current, status: response.status, chain, html, headers: response.headers, durationMs: Date.now() - started, error: null }
+      return { requested, finalUrl: current, status: response.status, chain, html, headers: response.headers, durationMs: Date.now() - started, error: null }
     } catch (error) {
-      return { requested: keyFor(target), finalUrl: current, status: 0, chain, html: '', headers: new Headers(), durationMs: Date.now() - started, error: error?.name === 'AbortError' ? `timeout after ${timeoutMs}ms` : String(error?.message || error) }
+      return { requested, finalUrl: current, status: 0, chain, html: '', headers: new Headers(), durationMs: Date.now() - started, error: error?.name === 'AbortError' ? `timeout after ${timeoutMs}ms` : String(error?.message || error) }
     } finally {
       clearTimeout(timer)
     }
   }
-  return { requested: keyFor(target), finalUrl: current, status: 0, chain, html: '', headers: new Headers(), durationMs: Date.now() - started, error: 'redirect limit exceeded' }
+  return { requested, finalUrl: current, status: 0, chain, html: '', headers: new Headers(), durationMs: Date.now() - started, error: 'redirect limit exceeded' }
 }
 
-function analysePage(result, sitemapSet) {
+export function analysePage(result, sitemapSet) {
   const html = result.html
   const parsedUrl = new URL(result.requested)
   const finalUrl = new URL(result.finalUrl)
@@ -224,7 +233,7 @@ function analysePage(result, sitemapSet) {
       canonical: '',
       robots_meta: '',
       x_robots_tag: result.headers.get('x-robots-tag') || '',
-      sitemap_inclusion: sitemapSet.has(result.requested) ? 'yes' : 'no',
+      sitemap_inclusion: sitemapSet.has(keyFor(parsedUrl)) ? 'yes' : 'no',
       title: '',
       meta_description: '',
       h1_count: '',
@@ -258,7 +267,7 @@ function analysePage(result, sitemapSet) {
   const links = extractLinks(html, result.finalUrl)
   const internalLinks = links.filter(link => new URL(link.url).hostname === baseUrl.hostname)
   const imageTags = tags(html, 'img')
-  const missingAlt = imageTags.filter(item => !Object.hasOwn(item.attributes, 'alt') || !item.attributes.alt.trim()).length
+  const missingAlt = imageTags.filter(item => !Object.hasOwn(item.attributes, 'alt')).length
   const text = cleanText(html)
   const soft404 = result.status === 200 && /(?:page not found|404|does not exist|couldn.t find)/i.test(`${title} ${h1.join(' ')} ${text.slice(0, 1200)}`)
   const jsonLdTypes = []
@@ -306,7 +315,7 @@ function analysePage(result, sitemapSet) {
     canonical: canonicalUrl ? keyFor(canonicalUrl) : '',
     robots_meta: robots,
     x_robots_tag: xRobots,
-    sitemap_inclusion: sitemapSet.has(result.requested) ? 'yes' : 'no',
+    sitemap_inclusion: sitemapSet.has(keyFor(parsedUrl)) ? 'yes' : 'no',
     title,
     meta_description: description,
     h1_count: h1.length,
@@ -355,7 +364,8 @@ async function main() {
 
   const sitemapUrl = new URL('/sitemap.xml', baseUrl)
   const sitemapResult = await fetchWithRedirects(sitemapUrl)
-  const sitemapSet = new Set(extractSitemapLocations(sitemapResult.html))
+  const sitemapLocations = extractSitemapLocations(sitemapResult.html)
+  const sitemapSet = new Set(sitemapLocations.map(keyFor))
   const sources = new Map()
   const queue = []
   const queued = new Set()
@@ -367,11 +377,11 @@ async function main() {
     sources.get(key).add(source)
     if (!queued.has(key)) {
       queued.add(key)
-      queue.push(key)
+      queue.push({ key, url: url.toString() })
     }
   }
 
-  for (const url of sitemapSet) add(url, 'sitemap')
+  for (const url of sitemapLocations) add(url, 'sitemap')
   for (const pathname of knownPaths) add(new URL(pathname, baseUrl), 'known')
   if (sitemapResult.html) {
     for (const link of extractLinks(sitemapResult.html, sitemapResult.finalUrl)) add(link.url, 'sitemap-link')
@@ -383,29 +393,30 @@ async function main() {
     while (true) {
       const index = next++
       if (index >= queue.length || index >= maxPages) return
-      const requested = queue[index]
-      if (records.has(requested)) continue
-      const result = await fetchWithRedirects(requested)
+      const item = queue[index]
+      if (records.has(item.key)) continue
+      const result = await fetchWithRedirects(item.url)
       const record = analysePage(result, sitemapSet)
-      record.source = [...(sources.get(requested) || [])].join('|')
-      records.set(requested, record)
-      for (const link of record.links) add(link, `internal:${requested}`)
+      record.source = [...(sources.get(item.key) || [])].join('|')
+      records.set(item.key, record)
+      for (const link of record.links) add(link, `internal:${item.url}`)
     }
   }
   await Promise.all(Array.from({ length: concurrency }, worker))
 
-  for (const url of queue) {
-    if (records.has(url)) continue
-    records.set(url, {
+  for (const item of queue) {
+    if (records.has(item.key)) continue
+    const url = item.url
+    records.set(item.key, {
       url,
-      source: [...(sources.get(url) || [])].join('|'),
+      source: [...(sources.get(item.key) || [])].join('|'),
       http_status: '',
       redirect_destination: '',
       redirect_chain: '',
       canonical: '',
       robots_meta: '',
       x_robots_tag: '',
-      sitemap_inclusion: sitemapSet.has(url) ? 'yes' : 'no',
+      sitemap_inclusion: sitemapSet.has(item.key) ? 'yes' : 'no',
       title: '',
       meta_description: '',
       h1_count: '',
@@ -430,10 +441,10 @@ async function main() {
   }
 
   const allRecords = [...records.values()]
-  const byUrl = new Map(allRecords.map(record => [record.url, record]))
+  const byUrl = new Map(allRecords.map(record => [keyFor(record.url), record]))
   for (const record of allRecords) {
     for (const link of record.links || []) {
-      const target = byUrl.get(link)
+      const target = byUrl.get(keyFor(link))
       if (target) target.inbound_internal_links += 1
     }
   }
@@ -448,7 +459,7 @@ async function main() {
   for (const group of hashGroups.values()) {
     if (group.length < 2) continue
     for (const url of group) {
-      const record = byUrl.get(url)
+      const record = byUrl.get(keyFor(url))
       record.notes = `${record.notes ? `${record.notes}; ` : ''}exact-content-duplicate-group=${sha(group.join('|'))}`
     }
   }
@@ -467,7 +478,7 @@ async function main() {
   }
   const duplicateTitles = [...titles.values()].filter(group => group.length > 1)
   const duplicateDescriptions = [...descriptions.values()].filter(group => group.length > 1)
-  const brokenInternal = allRecords.flatMap(record => (record.links || []).filter(link => byUrl.has(link) && Number(byUrl.get(link).http_status) >= 400).map(link => `${record.url} -> ${link}`))
+  const brokenInternal = allRecords.flatMap(record => (record.links || []).filter(link => byUrl.has(keyFor(link)) && Number(byUrl.get(keyFor(link)).http_status) >= 400).map(link => `${record.url} -> ${link}`))
   const noindexInSitemap = allRecords.filter(record => record.sitemap_inclusion === 'yes' && record.indexability_verdict === 'noindex').map(record => record.url)
   const queryUrls = allRecords.filter(record => record.query_parameters).map(record => record.url)
   const stagingUrls = allRecords.filter(record => /(?:^|\/)(?:staging|preview)(?:[./?]|$)|(?:localhost|vercel\.app|pages\.dev)/i.test(record.url)).map(record => record.url)

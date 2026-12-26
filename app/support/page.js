@@ -1,4 +1,5 @@
 import LegalPage from '../components/LegalPage'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
 const faqs = [
   {
@@ -105,7 +106,7 @@ export default function SupportPage() {
       <section className="static-note">
         <h2 style={{ marginTop: 0 }}>App Store and policy links</h2>
         <p style={{ marginBottom: 0 }}>
-          Read the <a href="/privacy/">Privacy Policy</a>, <a href="/terms/">Terms of Service</a> and <a href="/accessibility">accessibility information</a>, or open <a href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=support_page&mt=8" rel="noopener noreferrer">Surpass on the App Store</a>.
+          Read the <a href="/privacy/">Privacy Policy</a>, <a href="/terms/">Terms of Service</a> and <a href="/accessibility">accessibility information</a>, or open <a href={buildAppStoreUrl('support_page')} rel="noopener noreferrer">Surpass on the App Store</a>.
         </p>
       </section>
     </LegalPage>

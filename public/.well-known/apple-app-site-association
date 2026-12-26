@@ -1,0 +1,41 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "952M2MVR9R.com.jacked.app"
+        ],
+        "components": [
+          {
+            "/": "/plan"
+          },
+          {
+            "/": "/plan/"
+          },
+          {
+            "/": "/plan/*"
+          },
+          {
+            "/": "/workout"
+          },
+          {
+            "/": "/workout/"
+          },
+          {
+            "/": "/workout/*"
+          },
+          {
+            "/": "/proof"
+          },
+          {
+            "/": "/proof/"
+          },
+          {
+            "/": "/proof/*"
+          }
+        ]
+      }
+    ]
+  }
+}

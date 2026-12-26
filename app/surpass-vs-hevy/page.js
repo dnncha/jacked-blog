@@ -1,6 +1,7 @@
 import AcquisitionLanding from '../components/AcquisitionLanding'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_hevy&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('seo_surpass_vs_hevy')
 
 export const metadata = {
   title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log | Surpass' },

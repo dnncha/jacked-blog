@@ -2,16 +2,15 @@ import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import Link from 'next/link'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
 const RESEARCH_CSS_VERSION = createHash('sha256')
   .update(readFileSync(path.join(process.cwd(), 'public', 'research.css')))
   .digest('hex')
   .slice(0, 10)
 
-const APP_STORE_RESEARCH_HERO =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_research_hero&mt=8'
-const APP_STORE_RESEARCH_FINAL =
-  'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_research_final&mt=8'
+const APP_STORE_RESEARCH_HERO = buildAppStoreUrl('surpass_coach_research_hero')
+const APP_STORE_RESEARCH_FINAL = buildAppStoreUrl('surpass_coach_research_final')
 
 const pageUrl = 'https://jacked.coach/research/'
 const pageTitle = 'Surpass Research Lab - Real-World Lifting Experiments'

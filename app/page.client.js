@@ -2,79 +2,30 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
+import { buildAppStoreUrl } from './campaign.mjs'
 import AppScreenshot from './components/AppScreenshot'
+import DesktopQrHandoff from './components/DesktopQrHandoff'
+import WorkoutHandoff from './plan/WorkoutHandoff'
 import { calculatePlateLoad, estimateE1RM } from './tools/calculators.mjs'
 
-const APP_STORE_URL_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
-
 const appStoreCampaigns = {
-  hero: 'surpass_coach_home_hero_control',
+  hero: 'surpass_coach_home_hero',
   download: 'surpass_coach_home_download',
   final_cta: 'surpass_coach_home_final',
 }
 
-const HOMEPAGE_HERO_EXPERIMENT = Object.freeze({
-  name: 'homepage_hero_cta',
-  storageKey: 'surpass:experiment:homepage-hero-cta:v1',
-})
-
 const HOMEPAGE_COPY_VERSION = 'home_promise_v5_surpass'
-
-const homepageHeroVariants = Object.freeze({
-  control: Object.freeze({
-    variant: 'control',
-    campaign: appStoreCampaigns.hero,
-    label: 'Start free on iPhone',
-  }),
-  outcome_v1: Object.freeze({
-    variant: 'outcome_v1',
-    campaign: 'surpass_coach_home_hero_outcome_v1',
-    label: 'See your next set on iPhone',
-  }),
-})
-
-let fallbackHomepageHeroVariant = ''
-
-function validHomepageHeroVariant(value) {
-  return value === 'control' || value === 'outcome_v1'
-}
-
-function randomHomepageHeroVariant() {
-  try {
-    const randomValues = new Uint32Array(1)
-    const getRandomValues = globalThis.crypto?.getRandomValues
-    if (typeof getRandomValues === 'function') {
-      getRandomValues.call(globalThis.crypto, randomValues)
-      return randomValues[0] % 2 === 0 ? 'control' : 'outcome_v1'
-    }
-  } catch {
-    return Math.random() < 0.5 ? 'control' : 'outcome_v1'
-  }
-
-  return Math.random() < 0.5 ? 'control' : 'outcome_v1'
-}
-
-function readHomepageHeroVariant() {
-  if (typeof window === 'undefined') return 'control'
-
-  try {
-    const stored = window.localStorage?.getItem(HOMEPAGE_HERO_EXPERIMENT.storageKey)
-    if (validHomepageHeroVariant(stored)) return stored
-
-    const assigned = randomHomepageHeroVariant()
-    window.localStorage?.setItem(HOMEPAGE_HERO_EXPERIMENT.storageKey, assigned)
-    return assigned
-  } catch {
-    if (!validHomepageHeroVariant(fallbackHomepageHeroVariant)) {
-      fallbackHomepageHeroVariant = randomHomepageHeroVariant()
-    }
-    return fallbackHomepageHeroVariant
-  }
-}
 
 const appStoreUrl = (placement, campaignOverride = '') => {
   const campaign = campaignOverride || appStoreCampaigns[placement] || 'surpass_coach'
-  return `${APP_STORE_URL_BASE}&ct=${campaign}&mt=8`
+  return buildAppStoreUrl(campaign)
+}
+
+const ENGINE_EXERCISE_IDS = {
+  bench: 'barbell_bench_press',
+  squat: 'barbell_squat',
+  row: 'barbell_row',
+  ohp: 'overhead_press',
 }
 
 const LOOP_PILLARS = [
@@ -326,24 +277,24 @@ const FREE_CAPABILITIES = [
   'Unlimited workout logging & full history on device',
   'Unlimited custom routines (no 3-4 routine cap)',
   'Built-in Macros tab with barcode scanning & 3 daily AI meal scans included',
+  'Strength Telemetry Lab (ACWR corridor, strength score & 1RM–12RM load matrix)',
   'Inline bar plate calculator & Lock Screen rest timers',
-  '295+ exercises & private 5-app CSV import with preview',
-  'Private iCloud sync with zero account required',
+  '295+ exercises, private 5-app CSV import with preview & private iCloud sync',
 ]
 
 const PRO_CAPABILITIES = [
-  'Adaptive & 9 auto-progression models (Strength Peak, Doggcrapp, 5/3/1, GZCLP, RP Meso & more) with 1-line rationale',
+  'All 10 progression models (Adaptive, Strength Peak, Doggcrapp, 5/3/1, GZCLP, RP Meso & more) with 1-line rationale',
   'Unlimited AI meal photo, nutrition label, text logging & Fix with AI',
   'HRV Command Center: iPhone Camera Finger PPG, Polar H10 BLE, Poincaré lab & resonance breathing (no $30/mo strap)',
   'On-device GPS gym auto-detect, per-gym cable/stack calibration, guest travel quarantine & camera machine scanner',
-  'Weekly muscle coverage map across 14 muscles, Strength Telemetry Lab, 1RM–12RM matrix & one-tap deloads',
+  'Weekly muscle coverage map across 14 muscles & one-tap deloads',
 ]
 
 const FAQS = [
   {
     question: 'What is free vs Surpass Pro?',
     answer:
-      'Free includes unlimited logging, unlimited custom routines, barcode macro scanning, 3 daily AI meal scans, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unifies all 10 progression models, 12-week Strength Peak, unlimited AI meal scanning, HRV readiness (Camera PPG & Polar H10), GPS gym calibration, and full Telemetry Lab in one instrument.',
+      'Free includes unlimited logging, unlimited custom routines, Strength Telemetry Lab (ACWR corridor and 1RM–12RM load matrix), barcode macro scanning, 3 daily AI meal scans, inline plate math, Lock Screen timers, iCloud sync, and 5-app CSV import. Surpass Pro ($7.99/month, $39.99/year, or $99.99 lifetime) unifies all 10 progression models, 12-week Strength Peak, unlimited AI meal scanning, HRV readiness (Camera PPG & Polar H10), weekly muscle coverage targets, and GPS gym calibration in one instrument.',
   },
   {
     question: 'Does Surpass really replace separate macro and HRV apps?',
@@ -399,7 +350,6 @@ function AppStoreButton({
   variant = '',
   heroPresentation = '',
   copyVersion = '',
-  experimentReady = true,
   ariaLabel = '',
 }) {
   return (
@@ -409,11 +359,11 @@ function AppStoreButton({
       rel="noopener noreferrer"
       aria-label={ariaLabel || undefined}
       data-global-cta={content}
+      data-app-store-placement={content}
       data-experiment={experiment || undefined}
       data-experiment-variant={variant || undefined}
       data-hero-presentation={heroPresentation || undefined}
       data-copy-version={copyVersion || undefined}
-      data-experiment-ready={experiment ? String(experimentReady) : undefined}
       className={`app-store-button ${className}`.trim()}
     >
       <span>{children}</span>
@@ -436,8 +386,6 @@ function plateClass(plate, unit = 'lb') {
 export default function HomeClient() {
   const heroActionsRef = useRef(null)
   const [showConversionDock, setShowConversionDock] = useState(false)
-  const [homepageHeroVariant, setHomepageHeroVariant] = useState('control')
-  const [homepageHeroExperimentReady, setHomepageHeroExperimentReady] = useState(false)
 
   const [selectedLiftId, setSelectedLiftId] = useState('bench')
   const [selectedModel, setSelectedModel] = useState('adaptive')
@@ -448,7 +396,6 @@ export default function HomeClient() {
   const [lastRir, setLastRir] = useState(2)
   const [activeStepIndex, setActiveStepIndex] = useState(0)
 
-  const heroVariant = homepageHeroVariants[homepageHeroVariant] ?? homepageHeroVariants.control
   const selectedLift = ENGINE_LIFTS.find((l) => l.id === selectedLiftId) ?? ENGINE_LIFTS[0]
   const unitConfig = PLATES_BY_UNIT[engineUnit] || PLATES_BY_UNIT.lb
 
@@ -464,6 +411,27 @@ export default function HomeClient() {
       }),
     [selectedLift, selectedModel, lastWeight, lastReps, lastRir, engineUnit],
   )
+
+  const enginePlan = useMemo(() => {
+    const exerciseId = ENGINE_EXERCISE_IDS[selectedLift.id]
+    if (!exerciseId) return null
+    const modelLabel = ENGINE_MODELS.find((m) => m.id === selectedModel)?.label || 'Adaptive'
+    const reps = Math.max(1, Math.min(100, Math.round(engineOutput.nextReps)))
+    const rir = Math.max(0, Math.min(5, Number(lastRir)))
+    return {
+      v: 1,
+      t: `${selectedLift.name} · ${engineOutput.nextWeight} ${engineUnit} × ${reps}`,
+      d: [
+        {
+          n: `${modelLabel} target · ${engineOutput.badge}`,
+          c: 1,
+          s: 3,
+          x: [`${selectedLift.name} · 3 × ${reps} · ${rir} RIR · 150s rest`],
+          p: [{ i: exerciseId, s: 3, a: reps, b: reps, r: rir, t: 150 }],
+        },
+      ],
+    }
+  }, [selectedLift, selectedModel, engineOutput, lastRir, engineUnit])
 
   const activeStep = WALKTHROUGH_STEPS[activeStepIndex] ?? WALKTHROUGH_STEPS[0]
 
@@ -505,11 +473,6 @@ export default function HomeClient() {
       stepWalkthrough(-1)
     }
   }
-
-  useEffect(() => {
-    setHomepageHeroVariant(readHomepageHeroVariant())
-    setHomepageHeroExperimentReady(true)
-  }, [])
 
   useEffect(() => {
     const heroActions = heroActionsRef.current
@@ -575,21 +538,23 @@ export default function HomeClient() {
             </p>
             <div ref={heroActionsRef} className="hero-cta-row">
               <AppStoreButton
-                href={appStoreUrl('hero', heroVariant.campaign)}
+                href={appStoreUrl('hero')}
                 content="homepage_hero"
                 eyebrow=""
-                experiment={HOMEPAGE_HERO_EXPERIMENT.name}
-                variant={heroVariant.variant}
                 heroPresentation="screen"
                 copyVersion={HOMEPAGE_COPY_VERSION}
-                experimentReady={homepageHeroExperimentReady}
               >
-                {heroVariant.label}
+                Start free on iPhone
               </AppStoreButton>
               <a href="/training-audit/" className="secondary-button" data-nav-section="training_audit">
                 Check my workout history free
               </a>
             </div>
+            <DesktopQrHandoff
+              url={appStoreUrl('hero')}
+              title="Scan to open on iPhone"
+              caption="Jump straight to Surpass in the App Store"
+            />
             <p className="hero-proof-line">
               Free unlimited logging · No account required · Import CSV from Hevy, Strong, FitNotes, JEFIT, or Boostcamp
             </p>
@@ -953,6 +918,13 @@ export default function HomeClient() {
               <p className="engine-rationale">{engineOutput.rationale}</p>
             </div>
           </div>
+
+          <WorkoutHandoff
+            calculated
+            plan={enginePlan}
+            campaign={`home_engine_${selectedLift.id}`}
+            label={`Open ${selectedLift.name} target in Surpass`}
+          />
         </div>
       </section>
 

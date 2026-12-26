@@ -2,8 +2,9 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=proof_public&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('proof_public')
 const PROOF_KINDS = new Set(['workout', 'build', 'strength'])
 const VERIFICATION_LABELS = {
   app_recorded: 'Recorded in Surpass',

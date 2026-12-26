@@ -1,4 +1,3 @@
-/** @type {import('next').NextConfig} */
 const isStaticExport = process.env.JACKED_STATIC_EXPORT === '1'
 const legacyBlogRedirects = require('./data/legacy-blog-redirects.json')
 
@@ -93,6 +92,19 @@ const nextConfig = {
       {
         source: '/(.*)',
         headers: securityHeaders,
+      },
+      {
+        source: '/.well-known/apple-app-site-association',
+        headers: [
+          {
+            key: 'Content-Type',
+            value: 'application/json',
+          },
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=300',
+          },
+        ],
       },
       {
         source: '/api/feed',

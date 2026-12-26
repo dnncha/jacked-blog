@@ -12,6 +12,7 @@ export const SESSION_LAST_ACTIVITY_STORAGE_KEY = 'surpass:analytics:session-last
 export const VISITOR_SEEN_STORAGE_KEY = 'surpass:analytics:visitor-seen'
 export const WEB_ERROR_VISIBLE_EVENT = 'surpass:web-error-visible'
 export const LEGACY_WEB_ERROR_VISIBLE_EVENT = 'jacked:web-error-visible'
+export const MIXPANEL_READY_EVENT = 'surpass:mixpanel-ready'
 export const WEB_ANALYTICS_SCHEMA_VERSION = '2'
 export const SESSION_TIMEOUT_MS = 30 * 60 * 1000
 
@@ -128,9 +129,6 @@ function storageValue(storage, key) {
     const legacyValue = storage?.getItem?.(legacyKey)
     if (!legacyValue) return canonicalValue || ''
 
-    // Preserve existing anonymous attribution/session state across the
-    // public rebrand, then blank the legacy key so an expired canonical
-    // session cannot be resurrected from the old namespace.
     storage?.setItem?.(key, legacyValue)
     storage?.setItem?.(legacyKey, '')
     return legacyValue
@@ -143,7 +141,6 @@ function setStorageValue(storage, key, value) {
   try {
     storage?.setItem?.(key, value)
   } catch {
-    // Storage can be disabled or unavailable in a privacy mode. Analytics stays optional.
   }
 }
 
@@ -169,7 +166,6 @@ function newSessionId() {
       return globalThis.crypto.randomUUID()
     }
   } catch {
-    // Fall through to a local-only fallback when crypto APIs are unavailable.
   }
 
   return `s_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 14)}`
@@ -204,8 +200,6 @@ export function prepareSession(storage, now = Date.now()) {
     || now - lastActivity >= SESSION_TIMEOUT_MS
 
   if (sessionExpired) {
-    // Attribution remains first/last-touch state in localStorage. Only the
-    // ephemeral session identity and its started marker rotate here.
     setStorageValue(storage, SESSION_ID_STORAGE_KEY, '')
     setStorageValue(storage, SESSION_STARTED_STORAGE_KEY, '')
   }
@@ -605,8 +599,6 @@ export default function WebAnalytics() {
 
     const currentPageWithSession = () => {
       const current = currentPageSnapshot()
-      // This also covers a visitor who leaves a tab open past the inactivity
-      // boundary and then returns directly to a CTA or another interaction.
       trackSessionStarted(current)
       return current
     }
@@ -642,19 +634,15 @@ export default function WebAnalytics() {
       if (delivered) seenCtaKeysRef.current.add(key)
     }
 
-      const observeCtas = () => {
-        const anchors = [...document.querySelectorAll('a[href]')]
-          .filter((anchor) => isAppStoreLink(anchor.href))
+    const observeCtas = () => {
+      if (!window.mixpanel || typeof window.mixpanel.track !== 'function') return
+      const anchors = [...document.querySelectorAll('a[href]')]
+        .filter((anchor) => isAppStoreLink(anchor.href))
 
-        for (const anchor of anchors) {
-          // A server-rendered experiment control is intentionally navigable,
-          // but it is not a valid exposure until the client has assigned the
-          // arm. Do not mark it observed while it is still waiting; hydration
-          // will flip the attribute and the mutation observer below will give
-          // it a fresh viewport check.
-          if (!experimentReady(anchor)) continue
-          if (observedCtaElements.has(anchor)) continue
-          observedCtaElements.add(anchor)
+      for (const anchor of anchors) {
+        if (!experimentReady(anchor)) continue
+        if (observedCtaElements.has(anchor)) continue
+        observedCtaElements.add(anchor)
 
         if (ctaObserver) {
           ctaObserver.observe(anchor)
@@ -680,6 +668,7 @@ export default function WebAnalytics() {
     }
 
     const observeMedia = () => {
+      if (!window.mixpanel || typeof window.mixpanel.track !== 'function') return
       const mediaElements = [...document.querySelectorAll('[data-analytics-media]')]
 
       for (const media of mediaElements) {
@@ -907,9 +896,6 @@ export default function WebAnalytics() {
       }
 
       if (!anchor || !isAppStoreLink(anchor.href)) return
-      // Do not attribute a pre-hydration click to the server-rendered control
-      // arm. The link remains navigable, but the outbound event waits for a
-      // real assignment so experiment denominators stay trustworthy.
       if (!experimentReady(anchor)) return
 
       trackCtaViewed(anchor)
@@ -965,9 +951,15 @@ export default function WebAnalytics() {
       })
     }
 
+    const handleMixpanelReady = () => {
+      trackCurrentPage()
+      observeCtas()
+    }
+
     document.addEventListener('click', handleClick, true)
     document.addEventListener('play', handleVideoPlay, true)
     document.addEventListener('ended', handleVideoEnded, true)
+    window.addEventListener(MIXPANEL_READY_EVENT, handleMixpanelReady)
     window.addEventListener(WEB_ERROR_VISIBLE_EVENT, handleErrorVisible)
     window.addEventListener(LEGACY_WEB_ERROR_VISIBLE_EVENT, handleErrorVisible)
 
@@ -981,6 +973,7 @@ export default function WebAnalytics() {
       webVitalsCleanup()
       window.removeEventListener('popstate', schedulePageView)
       window.removeEventListener('scroll', scheduleScrollDepth)
+      window.removeEventListener(MIXPANEL_READY_EVENT, handleMixpanelReady)
       window.removeEventListener(WEB_ERROR_VISIBLE_EVENT, handleErrorVisible)
       window.removeEventListener(LEGACY_WEB_ERROR_VISIBLE_EVENT, handleErrorVisible)
       document.removeEventListener('click', handleClick, true)

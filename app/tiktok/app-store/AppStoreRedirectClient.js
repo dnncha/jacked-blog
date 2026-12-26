@@ -8,9 +8,10 @@ import {
   currentSessionIdentifier,
   sanitizeAnalyticsValue,
 } from '../../components/WebAnalytics'
+import { buildAppStoreUrl } from '../../campaign.mjs'
 import styles from '../TikTokLanding.module.css'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_tiktok_direct&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('surpass_coach_tiktok_direct')
 const HANDOFF_SETTLE_MS = 300
 const LANDING_VARIANT = 'tiktok_direct_v1'
 const COPY_VERSION = 'tiktok_direct_promise_v1'

@@ -35,14 +35,8 @@ export function auditHomepageConversionHtml(html, {
 
   if (httpStatus !== 200) failures.push(`HTTP ${httpStatus}`)
   if (!heroCta) failures.push('missing homepage hero CTA')
-  if (!/\bdata-experiment-ready=["'][^"']+["']/i.test(heroCta)) {
-    failures.push('homepage hero CTA is missing experiment readiness state')
-  }
-  if (!/\bdata-experiment=["']homepage_hero_cta["']/i.test(heroCta)) {
-    failures.push('homepage hero CTA is missing its experiment name')
-  }
-  if (!/\bdata-experiment-variant=["'][^"']+["']/i.test(heroCta)) {
-    failures.push('homepage hero CTA is missing its experiment variant')
+  if (/\bdata-experiment-ready=["']false["']/i.test(heroCta)) {
+    failures.push('homepage hero CTA must not gate clicks behind pre-hydration experiment readiness')
   }
   if (!mobileDock) failures.push('missing homepage mobile conversion dock')
   if (!/\baria-hidden=["']true["']/i.test(mobileDock)) {
@@ -63,7 +57,7 @@ export function auditHomepageConversionHtml(html, {
     checked_url: url,
     http_status: httpStatus,
     hero_cta_present: Boolean(heroCta),
-    hero_experiment_ready_present: /\bdata-experiment-ready=["'][^"']+["']/i.test(heroCta),
+    hero_cta_ungated: Boolean(heroCta) && !/\bdata-experiment-ready=["']false["']/i.test(heroCta),
     mobile_dock_present: Boolean(mobileDock),
     mobile_dock_hidden_before_hydration: /\baria-hidden=["']true["']/i.test(mobileDock),
     mobile_dock_experiment_present: /\bdata-experiment=["']homepage_lower_cta["']/i.test(mobileDockCta),

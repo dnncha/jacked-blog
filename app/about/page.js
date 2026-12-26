@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
 const pageUrl = 'https://jacked.coach/about/'
 
@@ -32,7 +33,7 @@ export const metadata = {
   },
 }
 
-const appStoreUrl = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_about&mt=8'
+const appStoreUrl = buildAppStoreUrl('surpass_coach_about')
 
 const aboutSchema = {
   '@context': 'https://schema.org',

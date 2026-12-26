@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import ToolStyles from './ToolStyles'
-import { appStoreUrl, exerciseSpecificTools, plannedTools, toolGroups, toolMap, tools } from './toolData.mjs'
+import { appStoreUrl, exerciseSpecificTools, isIndexableTool, plannedTools, toolGroups, toolMap, tools } from './toolData.mjs'
 
 export const metadata = {
   title: 'Free Strength and Hypertrophy Training Tools',
@@ -69,7 +69,7 @@ export default function ToolsHub() {
       {
         '@type': 'ItemList',
         name: 'Surpass training tools',
-        itemListElement: tools.map((tool, index) => ({
+        itemListElement: tools.filter(isIndexableTool).map((tool, index) => ({
           '@type': 'ListItem',
           position: index + 1,
           name: tool.name,

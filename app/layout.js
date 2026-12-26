@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Script from 'next/script'
 import { IBM_Plex_Mono, Plus_Jakarta_Sans, Space_Grotesk } from 'next/font/google'
 import WebAnalytics from './components/WebAnalytics'
+import { buildAppStoreUrl } from './campaign.mjs'
 import './globals.css'
 
 const spaceGrotesk = Space_Grotesk({
@@ -91,7 +92,7 @@ export default function RootLayout({ children }) {
           Skip to main content
         </a>
         <WebAnalytics />
-        <Script src="/surpass-analytics.js" strategy="lazyOnload" />
+        <Script src="/surpass-analytics.js" strategy="afterInteractive" />
         <header className="site-header">
           <nav className="site-header-nav" aria-label="Primary navigation">
             <Link href="/" className="site-header-logo" aria-label="Surpass home">
@@ -122,7 +123,7 @@ export default function RootLayout({ children }) {
                 Library
               </Link>
               <a
-                href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach&mt=8"
+                href={buildAppStoreUrl('surpass_coach')}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Download Surpass on iPhone"
@@ -136,7 +137,7 @@ export default function RootLayout({ children }) {
             </div>
             <div className="site-header-mobile-actions">
               <a
-                href="https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_mobile&mt=8"
+                href={buildAppStoreUrl('surpass_coach_mobile')}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Download Surpass on iPhone"

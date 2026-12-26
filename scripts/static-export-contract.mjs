@@ -77,6 +77,18 @@ const absoluteFiles = await walk(exportDirectory).catch((error) => {
 })
 const files = new Set(absoluteFiles.map(relativePath))
 const failures = []
+if (!files.has('.well-known/apple-app-site-association')) {
+  failures.push('missing .well-known/apple-app-site-association in static export')
+} else {
+  try {
+    const aasa = JSON.parse(await readFile(path.join(exportDirectory, '.well-known', 'apple-app-site-association'), 'utf8'))
+    if (!aasa?.applinks?.details?.[0]?.appIDs?.includes('952M2MVR9R.com.jacked.app')) {
+      failures.push('.well-known/apple-app-site-association missing expected Surpass appID')
+    }
+  } catch (error) {
+    failures.push(`.well-known/apple-app-site-association invalid JSON: ${error.message}`)
+  }
+}
 const sitemap = await readFile(path.join(exportDirectory, 'sitemap.xml'), 'utf8')
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
 if (!urls.length || new Set(urls).size !== urls.length) failures.push('Expected a nonempty sitemap with unique URLs')

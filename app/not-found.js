@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { buildAppStoreUrl } from './campaign.mjs'
 
 export const metadata = {
   title: { absolute: 'Page not found | Surpass' },
@@ -9,7 +10,7 @@ export const metadata = {
   },
 }
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_404&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('surpass_404')
 
 export default function NotFound() {
   return (

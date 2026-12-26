@@ -1,4 +1,6 @@
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=press_kit&mt=8'
+import { buildAppStoreUrl } from '../campaign.mjs'
+
+const APP_STORE_URL = buildAppStoreUrl('press_kit')
 
 export const metadata = {
   title: 'Press and Creator Kit',
@@ -155,7 +157,9 @@ export default function PressPage() {
           <img
             src="/marketing/screens/surpass-web-01-640.webp"
             alt="Surpass iPhone workout log showing adaptive target and previous set"
-            style={{ display: 'block', width: 'min(100%, 350px)', margin: '0 auto', borderRadius: '26px', border: '1px solid #2A2E38', background: '#0A0C10' }}
+            width={640}
+            height={1391}
+            style={{ display: 'block', width: 'min(100%, 350px)', height: 'auto', margin: '0 auto', borderRadius: '26px', border: '1px solid #2A2E38', background: '#0A0C10' }}
           />
         </section>
 
@@ -184,9 +188,11 @@ export default function PressPage() {
                 <img
                   src={screen.image}
                   alt={screen.imageAlt}
+                  width={960}
+                  height={2086}
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '100%', display: 'block', borderRadius: '12px', background: '#0A0C10' }}
+                  style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '12px', background: '#0A0C10' }}
                 />
                 <div style={{ padding: '16px 4px 4px' }}>
                   <h3 style={{ margin: '0 0 6px', fontSize: '1.12rem', lineHeight: 1.25 }}>{screen.title}</h3>

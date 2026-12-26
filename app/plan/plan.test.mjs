@@ -1,15 +1,16 @@
 import assert from 'node:assert/strict'
 import { webcrypto } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
 
 const contract = await import('./planContract.mjs')
-const associationRoute = await import('../.well-known/apple-app-site-association/route.js')
-
-const associationResponse = associationRoute.GET()
-assert.equal(associationResponse.headers.get('cache-control'), 'public, max-age=300')
-const association = await associationResponse.json()
+const association = JSON.parse(
+  await readFile(new URL('../../public/.well-known/apple-app-site-association', import.meta.url), 'utf8'),
+)
 assert.deepEqual(association.applinks.apps, [])
 assert.deepEqual(association.applinks.details[0].appIDs, ['952M2MVR9R.com.jacked.app'])
 assert.ok(association.applinks.details[0].components.some(route => route['/'] === '/plan/*'))
+assert.ok(association.applinks.details[0].components.some(route => route['/'] === '/workout/*'))
+assert.ok(association.applinks.details[0].components.some(route => route['/'] === '/proof/*'))
 
 const plan = {
   v: 1,

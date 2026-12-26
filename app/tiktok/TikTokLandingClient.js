@@ -9,9 +9,10 @@ import {
   sanitizeAnalyticsValue,
   trackSafely,
 } from '../components/WebAnalytics'
+import { buildAppStoreUrl } from '../campaign.mjs'
 import styles from './TikTokLanding.module.css'
 
-const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=surpass_coach_tiktok_landing&mt=8'
+const APP_STORE_URL = buildAppStoreUrl('surpass_coach_tiktok_landing')
 const LANDING_VARIANT = 'tiktok_v1'
 const COPY_VERSION = 'tiktok_promise_v2'
 

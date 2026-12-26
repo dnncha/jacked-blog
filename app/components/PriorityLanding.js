@@ -1,6 +1,5 @@
 import AcquisitionLanding from './AcquisitionLanding'
-
-const APP_STORE_BASE = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689'
+import { buildAppStoreUrl } from '../campaign.mjs'
 
 const PRICE_ANSWER = 'Logging, history, and CSV import are free. Surpass Pro is $7.99 a month, $39.99 a year in the US (with a 7-day free trial on the annual plan), or $99.99 lifetime. Apple shows your local price before you buy.'
 const NO_SCORE_ANSWER = 'No. Progress photos stay on your phone, with your last photo shown faintly as a guide so each one lines up. There is no score and no comparison with anyone else, only with your own past photos.'
@@ -193,7 +192,7 @@ export function PriorityLandingPage({ slug }) {
     eyebrow={page.choice}
     title={page.title}
     intro={page.intro}
-    campaignUrl={`${APP_STORE_BASE}&ct=${page.campaign}&mt=8`}
+    campaignUrl={buildAppStoreUrl(page.campaign)}
     campaignKey={page.campaign}
     canonicalPath={`/${slug}`}
     heroImage={page.image}
