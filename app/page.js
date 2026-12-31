@@ -18,6 +18,9 @@ export const metadata = {
     canonical: 'https://jacked.coach/',
   },
   openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    siteName: 'Surpass',
     title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. Precision lifting instrument with 10 progression systems, training-synced AI & barcode macros, camera/Polar HRV readiness, and 5-app CSV import.',
@@ -29,7 +32,7 @@ export const metadata = {
     title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. 10 progression systems, training-synced AI & barcode macros, camera/Polar HRV readiness, and 5-app CSV import.',
-    images: ['/og-image.png'],
+    images: [{ url: '/og-image.png', alt: 'Surpass adaptive strength and hypertrophy instrument for iPhone' }],
   },
 }
 
