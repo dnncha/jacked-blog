@@ -59,7 +59,12 @@ export const metadata = {
     title: 'Surpass — Get stronger. Every session.',
     description:
       'Every set adapts to beat your last. Free unlimited iPhone strength logging with zero account wall, live bar plate math, muscle map, and 5-app CSV import.',
-    images: ['/og-image.png'],
+    images: [
+      {
+        url: '/og-image.png',
+        alt: 'Surpass adaptive strength and hypertrophy instrument for iPhone',
+      },
+    ],
   },
   robots: {
     index: true,

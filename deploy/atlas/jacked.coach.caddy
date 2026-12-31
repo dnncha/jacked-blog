@@ -38,8 +38,10 @@ jacked.coach {
 
 	@immutable path /_next/static/* /marketing/screens/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
-	@static_assets path /home.css /marketing/* /og-image.png /icon-*.png /favicon* /apple-touch-icon.png
+	@static_assets path /home.css /research.css /surpass-analytics.js /surpass-icon.png /surpass-app-icon.svg /surpass-mark.svg /marketing/* /images/* /og-image.png /og-most-attractive-male-muscles.png /icon-*.png /favicon* /apple-touch-icon.png
 	header @static_assets Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+	@meta_assets path /robots.txt /sitemap.xml /llms.txt /feed.xml /manifest.json /most-attractive-male-muscles-data.csv /most-attractive-male-muscles-data.json
+	header @meta_assets Cache-Control "public, max-age=3600, must-revalidate"
 	@html path / *.html */
 	header @html Cache-Control "public, max-age=300, must-revalidate"
 
@@ -273,6 +275,7 @@ jacked.coach {
 		not path /_next/*
 		not path /healthz
 		not path *.*
+		file {path}/index.html
 	}
 	redir @noslash {path}/ 301
 
@@ -284,6 +287,7 @@ jacked.coach {
 		@notfound expression {err.status_code} == 404
 		handle @notfound {
 			rewrite * /404.html
+			header Cache-Control "no-cache"
 			file_server
 		}
 		respond "{err.status_code} {err.status_text}"
