@@ -10,4 +10,4 @@
 :HL["/images/attractiveness-study/hero-vtaper-anatomy.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"most-attractive-male-muscles","h":64,"c":"$Q2"}]]
-0:{"b":"uVvk0xpyle2eUhCkDn0pb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"uMOJuRMf7jjbAn8ntwqol","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
