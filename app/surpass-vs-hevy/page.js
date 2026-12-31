@@ -4,7 +4,7 @@ import { buildAppStoreUrl } from '../campaign.mjs'
 const APP_STORE_URL = buildAppStoreUrl('seo_surpass_vs_hevy')
 
 export const metadata = {
-  title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log | Surpass' },
+  title: { absolute: 'Surpass vs Hevy (2026): Targets vs Log' },
   description: 'Hevy is a social workout log. Surpass gives you exact next-set load and rep targets, weekly muscle coverage, and 5-app CSV import without an account.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-hevy/' },
   openGraph: {

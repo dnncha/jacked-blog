@@ -3,7 +3,7 @@ import AcquisitionLanding from '../components/AcquisitionLanding'
 const APP_STORE_URL = 'https://apps.apple.com/app/apple-store/id6757132605?pt=128406689&ct=seo_surpass_vs_fitbod&mt=8&ppid=4ce8ed5d-6cee-49a1-aae4-23bd5f8951db'
 
 export const metadata = {
-  title: { absolute: 'Surpass vs Fitbod (2026): Structured Blocks | Surpass' },
+  title: { absolute: 'Surpass vs Fitbod (2026): Structured Blocks' },
   description: 'Fitbod rotates workouts by recovery estimates. Surpass runs structured hypertrophy blocks with adaptive next-set targets and weekly muscle coverage.',
   alternates: { canonical: 'https://jacked.coach/surpass-vs-fitbod/' },
   openGraph: {

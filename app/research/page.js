@@ -18,7 +18,7 @@ const pageDescription =
   'Stop guessing what builds muscle. Surpass Research Lab pairs fast offline progression models on iPhone with upcoming free, opt-in 2-week self-tests.'
 
 export const metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: pageUrl },
   openGraph: {

@@ -2,7 +2,7 @@
 
 import { fileURLToPath } from 'node:url'
 
-export const DEFAULT_APP_STORE_URL = 'https://apps.apple.com/us/app/surpass-strength-training/id6757132605'
+export const DEFAULT_APP_STORE_URL = 'https://apps.apple.com/us/app/surpass-gym-workout-tracker/id6757132605'
 
 function decodeEntities(value = '') {
   return String(value)
@@ -42,8 +42,6 @@ function softwareApplication(html = '') {
       const result = items.find((item) => String(item?.['@type'] || '').split(/\s+/).includes('SoftwareApplication'))
       if (result) return result
     } catch {
-      // Ignore unrelated or malformed JSON-LD blocks; the remaining checks
-      // still report the missing storefront fields.
     }
   }
   return null
