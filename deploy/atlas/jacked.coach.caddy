@@ -27,6 +27,12 @@ jacked.coach {
 		-Server
 	}
 
+	@aasa path /.well-known/apple-app-site-association
+	header @aasa {
+		Content-Type "application/json"
+		Cache-Control "public, max-age=300"
+	}
+
 	@disclosures path /privacy /privacy/* /terms /terms/*
 	header @disclosures X-Robots-Tag "noindex, follow"
 

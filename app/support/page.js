@@ -61,7 +61,7 @@ const faqs = [
 ]
 
 export const metadata = {
-  title: 'Surpass Support & FAQ',
+  title: 'Support & FAQ',
   description: 'Help with Surpass on iPhone: next-set targets, Lock Screen logging, gym profiles, PRs, 5-app CSV imports, subscriptions, privacy, and data export.',
   alternates: {
     canonical: 'https://jacked.coach/support/',
@@ -106,7 +106,7 @@ export default function SupportPage() {
       <section className="static-note">
         <h2 style={{ marginTop: 0 }}>App Store and policy links</h2>
         <p style={{ marginBottom: 0 }}>
-          Read the <a href="/privacy/">Privacy Policy</a>, <a href="/terms/">Terms of Service</a> and <a href="/accessibility">accessibility information</a>, or open <a href={buildAppStoreUrl('support_page')} rel="noopener noreferrer">Surpass on the App Store</a>.
+          Read the <a href="/privacy/">Privacy Policy</a>, <a href="/terms/">Terms of Service</a> and <a href="/accessibility/">accessibility information</a>, or open <a href={buildAppStoreUrl('support_page')} rel="noopener noreferrer">Surpass on the App Store</a>.
         </p>
       </section>
     </LegalPage>

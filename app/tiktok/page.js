@@ -1,7 +1,7 @@
 import TikTokLandingClient from './TikTokLandingClient'
 
 export const metadata = {
-  title: 'Surpass for iPhone | Get Bigger On Purpose',
+  title: { absolute: 'Surpass for iPhone | Get Bigger On Purpose' },
   description: 'Build the body people notice with a focused iPhone training system for clear sessions, honest progress evidence, and no account required.',
   alternates: {
     canonical: 'https://jacked.coach/tiktok/',

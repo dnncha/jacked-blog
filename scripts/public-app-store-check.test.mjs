@@ -5,7 +5,7 @@ const fixture = `
   <html>
     <head>
       <title>Surpass: Strength Training App - App Store</title>
-      <link rel="canonical" href="https://apps.apple.com/us/app/surpass-strength-training/id6757132605">
+      <link rel="canonical" href="https://apps.apple.com/us/app/surpass-gym-workout-tracker/id6757132605">
       <script type="application/ld+json">{"@type":"SoftwareApplication","name":"Surpass: Strength Training","description":"Make every working set count.\\n\\nSurpass is a strength-training tracker."}</script>
     </head>
     <body>
