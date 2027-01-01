@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3r2sds1g2kn-h.css","style"]
+:HL["/_next/static/chunks/43o_wlznl84la.css","style"]
 :HL["/_next/static/media/0c89a48fa5027cee-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/23b7a97ae3b5c134-s.p.17c61zbdzi3u-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/99e609270109b47d-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -9,4 +9,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"machine-shoulder-press","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"exercises","h":64,"c":"$Q2"}]]
-0:{"b":"fpQXpa_e19TWMt4gCBcIw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"34C6dgwPV78SkixEYaEHn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
