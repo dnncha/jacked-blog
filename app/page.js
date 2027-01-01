@@ -131,6 +131,7 @@ export default function Home() {
   return (
     <>
       <link rel="stylesheet" href={`/home.css?v=${HOME_CSS_VERSION}`} precedence="default" />
+      <style dangerouslySetInnerHTML={{ __html: '.conversion-dock[aria-hidden="true"] { display: none; } .conversion-dock .app-store-button > span { display: block; color: #11100c; }' }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
