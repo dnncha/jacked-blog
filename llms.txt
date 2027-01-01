@@ -11,6 +11,11 @@
 
 ## Core Pages
 - Homepage: https://jacked.coach/
+- Workout Tracker for iPhone: https://jacked.coach/workout-tracker/
+- Gym Workout Planner: https://jacked.coach/gym-workout-planner/
+- Progressive Overload App: https://jacked.coach/progressive-overload/
+- Hypertrophy App: https://jacked.coach/hypertrophy-app/
+- Free 12-Week Hevy & Strong Training Audit: https://jacked.coach/training-audit/
 - Research Lab: https://jacked.coach/research/
 - Methodology: https://jacked.coach/methodology/
 - About & Creator: https://jacked.coach/about/
@@ -31,6 +36,7 @@
 
 ## Training Libraries
 - Most Attractive Male Muscles (Meta-Analysis of 19 Studies): https://jacked.coach/most-attractive-male-muscles/
+- Hammer Strength High Row vs Low Row vs Iso-Lateral Row: https://jacked.coach/hammer-strength-high-row-vs-low-row/
 - Doggcrapp (DC) Training Complete Guide: https://jacked.coach/doggcrapp-training/
 - Doggcrapp Logbook & Rest-Pause Calculator: https://jacked.coach/doggcrapp-logbook/
 - Muscle Groups Hub (13 muscles): https://jacked.coach/muscles/
