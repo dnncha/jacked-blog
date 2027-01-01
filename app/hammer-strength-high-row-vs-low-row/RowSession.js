@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import WorkoutHandoff from '../plan/WorkoutHandoff'
 import styles from './rows.module.css'
 
@@ -23,7 +24,26 @@ export default function RowSession({ workouts }) {
       <div aria-live="polite">
         <WorkoutHandoff plan={plan} campaign={campaign} label="Preview this workout on iPhone" />
       </div>
-      <p>Keep this session in your log and compare your next set with the last one. <a href={store} data-global-cta={campaign} data-app-store-placement="row_comparison">Get Surpass for iPhone</a></p>
+      <div className={styles.handoffRow}>
+        <div>
+          <p>Keep this session in your log and compare your next set with the last one.</p>
+          <a
+            className={styles.storeButton}
+            href={store}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-global-cta={campaign}
+            data-app-store-placement="row_comparison"
+          >
+            Get Surpass free on iPhone
+          </a>
+        </div>
+        <DesktopQrHandoff
+          url={store}
+          title="Scan to log on iPhone"
+          caption="Open Surpass free on the App Store"
+        />
+      </div>
     </section>
   )
 }

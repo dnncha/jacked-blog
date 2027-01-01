@@ -1,4 +1,4 @@
-import { comparisonPath, machines } from '../hammer-strength-high-row-vs-low-row/rows.mjs'
+import { comparisonPath } from '../hammer-strength-high-row-vs-low-row/rows.mjs'
 import { isIndexableTool, tools } from '../tools/toolData.mjs'
 import { canonicalBlogPosts } from '../blog/posts'
 import { exercises, musclePages, programs } from '../library/libraryData.mjs'
@@ -44,8 +44,8 @@ export async function GET() {
     staticUrl('/', '2026-12-17'),
     staticUrl('/blog'),
     staticUrl('/tools'),
-    staticUrl('/exercises', '2026-12-24'),
-    staticUrl(comparisonPath, '2026-12-24'),
+    staticUrl('/exercises', '2027-01-01'),
+    staticUrl(comparisonPath, '2027-01-01'),
     staticUrl('/muscles'),
     staticUrl('/programs'),
     staticUrl('/research', '2026-12-07'),
@@ -79,8 +79,8 @@ export async function GET() {
     staticUrl('/support'),
     staticUrl('/accessibility'),
     ...programs.map(program => staticUrl(`/programs/${program.slug}`)),
-    ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`)),
-    ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`, machines.some(machine => machine.id === exercise.id) ? '2026-12-24' : SITE_LASTMOD)),
+    ...musclePages.map(page => staticUrl(`/muscles/${page.slug}`, page.key === 'back' ? '2027-01-01' : SITE_LASTMOD)),
+    ...exercises.map(exercise => staticUrl(`/exercises/${exercise.slug}`, '2027-01-01')),
     ...indexableTools.map(tool => staticUrl(`/tools/${tool.slug}`, tool.exerciseSpecific ? '2026-12-17' : SITE_LASTMOD)),
     ...posts.map(post => ({
       loc: `https://jacked.coach/blog/${post.slug}/`,

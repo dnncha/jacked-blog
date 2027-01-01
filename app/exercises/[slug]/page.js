@@ -1,4 +1,5 @@
 import { comparisonPath, machines } from '../../hammer-strength-high-row-vs-low-row/rows.mjs'
+import DesktopQrHandoff from '../../components/DesktopQrHandoff'
 import WorkoutHandoff from '../../plan/WorkoutHandoff'
 import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
@@ -51,11 +52,27 @@ function pageTitle(exercise) {
   return guide.length <= 49 ? guide : exercise.name
 }
 
+const ROW_COMPARISON_LINK_IDS = new Set([
+  ...machines.map(machine => machine.id),
+  'lat_pulldown',
+  'cable_row',
+  'dumbbell_row',
+])
+
 function pageDescription(exercise) {
+  const summary = exercise.guide?.summary?.trim()
+  if (summary) {
+    const firstSentence = summary.match(/^[^.!?]+[.!?]/)?.[0]?.trim() || summary
+    const suffix = ` Setup, form cues, ${exercise.repMin}-${exercise.repMax} rep targets, and swaps.`
+    const combined = `${firstSentence}${suffix}`
+    if (combined.length <= 158) return combined
+    if (firstSentence.length <= 158) return firstSentence
+    return `${firstSentence.slice(0, 155).replace(/\s+\S*$/, '')}.`
+  }
   const primary = exercise.primary.map(muscleName).join(' and ').toLowerCase()
-  const full = `How to do the ${exercise.name.toLowerCase()}: setup, form cues, common mistakes, muscles worked (${primary}), sets and reps, and best alternatives.`
+  const full = `${exercise.name}: setup, form cues, common mistakes, muscles worked (${primary}), ${exercise.repMin}-${exercise.repMax} rep targets, and swaps.`
   if (full.length <= 158) return full
-  return `How to do the ${exercise.name.toLowerCase()}: setup, form cues, mistakes to avoid, muscles worked (${primary}), and best swaps.`
+  return `${exercise.name}: setup, form cues, mistakes to avoid, muscles worked (${primary}), and best swaps.`
 }
 
 export async function generateMetadata({ params }) {
@@ -139,6 +156,31 @@ export default async function ExercisePage({ params }) {
       ],
     },
   ]
+  if (guide) {
+    graph.push({
+      '@type': 'HowTo',
+      name: `How to do ${exercise.name}`,
+      description: pageDescription(exercise),
+      step: [...guide.setup, ...guide.execution].map((text, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        text,
+      })),
+    })
+    if (guide.faq?.length) {
+      graph.push({
+        '@type': 'FAQPage',
+        mainEntity: guide.faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a,
+          },
+        })),
+      })
+    }
+  }
 
   const hasBothProgramsAndTools = usedIn.length > 0 && relatedTools.length > 0
 
@@ -170,9 +212,9 @@ export default async function ExercisePage({ params }) {
           </div>
           <h1>{exercise.name}</h1>
           <p className="lib-lead">{guide ? guide.summary : exercise.instructions}</p>
-          {machines.some(machine => machine.id === exercise.id) && (
+          {ROW_COMPARISON_LINK_IDS.has(exercise.id) && (
             <div className="lib-actions">
-              <Link className="lib-button lib-button-secondary" href={comparisonPath}>Compare high, low and Iso-Lateral rows →</Link>
+              <Link className="lib-button lib-button-secondary" href={comparisonPath}>Compare Hammer Strength high, low and Iso-Lateral rows →</Link>
             </div>
           )}
           <dl className="lib-spec-grid">
@@ -293,6 +335,13 @@ export default async function ExercisePage({ params }) {
               >
                 Track it free in Surpass
               </a>
+            </div>
+            <div style={{ marginTop: 14 }}>
+              <DesktopQrHandoff
+                url={libraryAppStoreUrl(campaign)}
+                title="Scan to track on iPhone"
+                caption={`Log ${exercise.name} free in Surpass`}
+              />
             </div>
           </div>
         </div>

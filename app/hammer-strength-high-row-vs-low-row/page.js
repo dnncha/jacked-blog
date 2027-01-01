@@ -4,8 +4,8 @@ import { comparisonPath, machines, workouts } from './rows.mjs'
 import RowSession from './RowSession'
 import styles from './rows.module.css'
 
-const title = 'Hammer Strength High Row vs Low Row'
-const description = 'See the handle paths for the high row, low row and Iso-Lateral Row. Pick one for your back workout or build a cable or dumbbell alternative.'
+const title = 'Hammer Strength High Row vs Low Row: Path & Form'
+const description = 'Compare Hammer Strength high row, low row, and Iso-Lateral Row handle paths, muscles worked, setup, and cable or dumbbell swaps, plus a free pull workout.'
 const url = SITE + comparisonPath
 
 export const metadata = {
@@ -61,6 +61,35 @@ export default function RowComparison() {
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://jacked.coach/' },
           { '@type': 'ListItem', position: 2, name: 'Exercises', item: 'https://jacked.coach/exercises/' },
           { '@type': 'ListItem', position: 3, name: title, item: url },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is the difference between the Hammer Strength high row and low row?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'On the high row you pull down and back from above shoulder height toward your upper ribs. On the low row you pull back from below your ribs with elbows close to your sides. Both train your lats and upper back.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What if the Hammer Strength row machine is taken?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'For a high row, set a cable above shoulder height and pull diagonally toward your ribs, or use a lat pulldown. For a low row, use a seated cable row with a low pulley or a bench-supported one-arm dumbbell row.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can I use the same weight on the high row and low row?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Start a separate log for each machine because lever arms and starting resistance differ even when plates match. Record your seat setting and keep one plate-counting convention every session.',
+            },
+          },
         ],
       },
     ],

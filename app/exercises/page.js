@@ -1,6 +1,7 @@
 import Link from 'next/link'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import LibraryStyles from '../library/LibraryStyles'
-import { SITE, equipmentLabel, exercises, musclePages, muscleName, programs } from '../library/libraryData.mjs'
+import { SITE, equipmentLabel, exercises, libraryAppStoreUrl, musclePages, muscleName, programs } from '../library/libraryData.mjs'
 import ExerciseFilterBar from './ExerciseFilterBar'
 
 const title = 'Exercise Library: How to Do 110+ Gym Exercises'
@@ -67,10 +68,27 @@ export default function ExercisesIndex() {
           </p>
         </div>
         <div className="lib-cta-featured">
-          <strong>Looking for a full plan?</strong>
-          <p>{programs.length} free programs with sets, reps, and rest for every day.</p>
+          <strong>Log every lift with next-set targets</strong>
+          <p>Free unlimited iPhone workout logging plus {programs.length} structured programs with sets, reps, and rest.</p>
           <div className="lib-actions">
+            <a
+              className="lib-button lib-button-primary"
+              href={libraryAppStoreUrl('exercises_index')}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-global-cta="exercises_index"
+              data-app-store-placement="exercises_hero"
+            >
+              Start free on iPhone
+            </a>
             <Link className="lib-button lib-button-secondary" href="/programs">Browse programs</Link>
+          </div>
+          <div style={{ marginTop: 14 }}>
+            <DesktopQrHandoff
+              url={libraryAppStoreUrl('exercises_index')}
+              title="Scan to open on iPhone"
+              caption="Download Surpass free on the App Store"
+            />
           </div>
         </div>
       </section>

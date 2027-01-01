@@ -17,4 +17,7 @@
 .options input { width:17px; height:17px; accent-color:#ffd60a }
 .options label:has(:checked) { color:#ffd60a; border-color:#ffd60a; background:#292615 }
 .options label:focus-within { outline:2px solid #fff; outline-offset:3px }
+.handoffRow { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-top:20px; padding:18px 20px; background:#12151a; border:1px solid #343943; border-radius:16px }
+.handoffRow p { margin:0 0 12px }
+.storeButton { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 20px; border-radius:999px; background:#ffd60a; color:#11100c; font-weight:700; text-decoration:none }
 .page footer { display:flex; flex-wrap:wrap; gap:6px 16px; padding-top:22px }

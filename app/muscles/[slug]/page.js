@@ -1,3 +1,4 @@
+import { comparisonPath } from '../../hammer-strength-high-row-vs-low-row/rows.mjs'
 import WorkoutHandoff from '../../plan/WorkoutHandoff'
 import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
@@ -156,6 +157,13 @@ export default async function MusclePage({ params }) {
       <section className="lib-wrap lib-section">
         <WorkoutHandoff plan={starter(page.key)} campaign={`muscle_${page.key}`} label="Get this workout free" />
         <h2>Direct {page.name.toLowerCase()} exercises</h2>
+        {page.key === 'back' && (
+          <p>
+            <Link href={comparisonPath}>
+              Hammer Strength high row vs low row vs Iso-Lateral Row: compare handle paths and build a pull workout →
+            </Link>
+          </p>
+        )}
         <div className="lib-ranked-list">
           {primary.map((exercise, index) => (
             <Link key={exercise.id} className="lib-ranked-card" href={`/exercises/${exercise.slug}`}>
