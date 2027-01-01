@@ -91,6 +91,12 @@ export default function RootLayout({ children }) {
         <link rel="manifest" href="/manifest.json" />
         <link rel="alternate" type="application/rss+xml" title="Surpass training library RSS feed" href="/feed.xml" />
         <meta name="apple-itunes-app" content="app-id=6757132605, affiliate-data=pt=128406689&ct=smart_banner&mt=8" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(a){var c=/bot|crawler|spider|Google-InspectionTool/i.test(a);var t=/Macintosh/.test(a)&&navigator.maxTouchPoints>1;var s=c?null:/iPhone|iPad|iPod/.test(a)||t?'ios':/Macintosh/.test(a)?'mac':null;if(s){document.documentElement.dataset.store=s;}})(navigator.userAgent);",
+          }}
+        />
       </head>
       <body>
         <a href="#main-content" className="skip-link">
