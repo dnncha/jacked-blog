@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 
 const PAGE_SIZE = 24
 const APP_STORE_URL = buildAppStoreUrl('blog_hub')
@@ -564,7 +565,7 @@ export default function BlogIndexClient({ allPosts, categories }) {
             <span>{categories.length} topics</span>
             <span>Built for Surpass lifters</span>
           </div>
-          <div className="blog-hero-actions">
+          <div className="blog-hero-actions" style={{ alignItems: 'center' }}>
             <a
               href={APP_STORE_URL}
               target="_blank"
@@ -579,6 +580,11 @@ export default function BlogIndexClient({ allPosts, categories }) {
               Start free on iPhone
             </a>
             <Link href="#library">Browse articles</Link>
+            <DesktopQrHandoff
+              url={APP_STORE_URL}
+              title="Scan on iPhone"
+              caption="Open Surpass directly in the App Store"
+            />
           </div>
         </div>
       </section>

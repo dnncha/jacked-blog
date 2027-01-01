@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import DesktopQrHandoff from '../../components/DesktopQrHandoff'
 import LibraryStyles from '../../library/LibraryStyles'
 import CopyPlanLink from '../CopyPlanLink'
 import {
@@ -142,6 +143,13 @@ export default async function ProgramPage({ params }) {
             into an editable plan. Each set then shows what you lifted last time and a target to beat.
           </p>
           <AddToSurpass program={program} placement="top" />
+          <div style={{ marginTop: 14 }}>
+            <DesktopQrHandoff
+              url={libraryAppStoreUrl(`program_${program.id}`)}
+              title="Scan to start on iPhone"
+              caption="Download Surpass free on the App Store"
+            />
+          </div>
           <a className="lib-button lib-button-secondary" href={programCsv(program)} download={program.slug + '.csv'}>Download free workout sheet (CSV)</a>
         </div>
       </section>

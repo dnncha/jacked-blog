@@ -1,4 +1,5 @@
 import CompareWorkout from '../../components/CompareWorkout'
+import DesktopQrHandoff from '../../components/DesktopQrHandoff'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { remark } from 'remark'
@@ -126,31 +127,6 @@ function extractHeadings(markdown) {
     })
     .filter(Boolean)
     .slice(0, 14)
-}
-
-function plainText(markdown) {
-  return String(markdown || '')
-    .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/[*_`>#-]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-}
-
-function extractFaqs(markdown) {
-  const content = normalizeMarkdown(markdown)
-  const faqStart = content.search(/^## FAQ\s*$/im)
-  if (faqStart === -1) return []
-
-  const faqContent = content.slice(faqStart).replace(/^## FAQ\s*$/im, '')
-  const sections = faqContent.split(/^###\s+/m).slice(1)
-
-  return sections.map(section => {
-    const [questionLine = '', ...answerLines] = section.split('\n')
-    const question = plainText(questionLine)
-    const answer = plainText(answerLines.join('\n').replace(/^##\s+[\s\S]*$/m, ''))
-    return question && answer ? { question, answer } : null
-  }).filter(Boolean).slice(0, 8)
 }
 
 function addHeadingIds(html) {
@@ -343,7 +319,6 @@ export default async function BlogPost({ params }) {
 </div>
 `
   const content = await parseContent(post.content, inlineCta)
-  const faqs = extractFaqs(post.content)
   const rankedAlternatives = post.rankingItems.map((item, index) => ({
     '@type': 'ListItem',
     position: index + 1,
@@ -593,6 +568,29 @@ export default async function BlogPost({ params }) {
           border-color: var(--signal, #ffd60a);
           color: var(--signal, #ffd60a);
         }
+        .article-toc {
+          margin: 0 0 1.75rem;
+          padding: 0.95rem 1.2rem;
+          border: 1px solid var(--hairline-strong, rgba(255, 255, 255, 0.14));
+          border-radius: 14px;
+          background: var(--ink, #0f1116);
+        }
+        .article-toc summary {
+          cursor: pointer;
+          color: var(--bone, #f4f6f9);
+          font-family: var(--font-mono), ui-monospace, monospace;
+          font-size: 0.78rem;
+          font-weight: 600;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+        }
+        .article-toc ul {
+          margin: 0.8rem 0 0;
+          padding: 0;
+          list-style: none;
+          display: grid;
+          gap: 0.38rem;
+        }
         .article-toc-link {
           color: var(--fog, #9da6b5);
           text-decoration: none;
@@ -666,25 +664,54 @@ export default async function BlogPost({ params }) {
           <span>{minutesToRead} min read</span>
           <span>By <Link href="/about" style={{ color: '#FFD60A', textDecoration: 'none' }}>Surpass</Link></span>
         </div>
-        <a
-          href={appStoreUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-global-cta={`${acquisition.campaign}_header`}
-          data-copy-version={ARTICLE_COPY_VERSION}
-          style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', marginTop: '1.15rem', padding: '0 1.25rem', borderRadius: '999px', textDecoration: 'none', fontWeight: 600, fontSize: '0.9rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e' }}
-        >
-          {acquisition.label}
-        </a>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '1rem', marginTop: '1.15rem' }}>
+          <a
+            href={appStoreUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-global-cta={`${acquisition.campaign}_header`}
+            data-app-store-placement={`${acquisition.campaign}_header`}
+            data-copy-version={ARTICLE_COPY_VERSION}
+            style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 1.25rem', borderRadius: '999px', textDecoration: 'none', fontWeight: 600, fontSize: '0.9rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e' }}
+          >
+            {acquisition.label}
+          </a>
+          <DesktopQrHandoff
+            url={appStoreUrl}
+            title="Scan on iPhone"
+            caption="Open Surpass directly in the App Store"
+          />
+        </div>
       </header>
       <CompareWorkout source={post.slug} />
 
-      <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.75rem', paddingBottom: '1.25rem', borderBottom: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
-        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.45rem 0.9rem', background: 'var(--ink, #0f1116)', color: 'var(--fog, #9da6b5)', borderRadius: '999px', textDecoration: 'none', fontSize: '0.82rem', fontWeight: 500, border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))' }}>Share on X</a>
-      </div>
+      {headings.length > 2 && (
+        <details className="article-toc">
+          <summary>Jump to section ({headings.length})</summary>
+          <nav aria-label="Table of contents">
+            <ul>
+              {headings.map(heading => (
+                <li key={heading.id} style={{ paddingLeft: heading.depth === 3 ? '0.9rem' : 0 }}>
+                  <a
+                    href={`#${heading.id}`}
+                    className="article-toc-link"
+                    style={{ color: heading.depth === 3 ? 'var(--muted, #6e7787)' : 'var(--bone, #f4f6f9)', fontSize: heading.depth === 3 ? '0.86rem' : '0.92rem', fontWeight: heading.depth === 3 ? 400 : 500 }}
+                  >
+                    {heading.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </details>
+      )}
+
+      <article style={{ lineHeight: '1.82', fontSize: '1.06rem', color: '#A8B3C2' }}>
+        <div dangerouslySetInnerHTML={{ __html: content }} />
+      </article>
 
       {articleTools.length > 0 && (
-        <section className="article-tools">
+        <section className="article-tools" style={{ marginTop: '2.25rem' }}>
           <h2>Use the matching Surpass tool</h2>
           <p>Run the numbers from this topic, then use the result in your next session.</p>
           <div className="article-tool-links">
@@ -695,28 +722,9 @@ export default async function BlogPost({ params }) {
         </section>
       )}
 
-      {headings.length > 2 && (
-        <nav aria-label="Table of contents" style={{ margin: '0 0 2rem', padding: '1.15rem 1.25rem', border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))', borderRadius: '14px', background: 'var(--ink, #0f1116)' }}>
-          <h2 style={{ margin: '0 0 0.75rem', color: 'var(--muted, #6e7787)', fontFamily: 'var(--font-mono), ui-monospace, monospace', fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.07em', textTransform: 'uppercase' }}>Contents</h2>
-          <ul style={{ margin: 0, padding: 0, listStyle: 'none', display: 'grid', gap: '0.38rem' }}>
-            {headings.map(heading => (
-              <li key={heading.id} style={{ paddingLeft: heading.depth === 3 ? '0.9rem' : 0 }}>
-                <a
-                  href={`#${heading.id}`}
-                  className="article-toc-link"
-                  style={{ color: heading.depth === 3 ? 'var(--muted, #6e7787)' : 'var(--bone, #f4f6f9)', fontSize: heading.depth === 3 ? '0.86rem' : '0.92rem', fontWeight: heading.depth === 3 ? 400 : 500 }}
-                >
-                  {heading.text}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      )}
-
-      <article style={{ lineHeight: '1.82', fontSize: '1.06rem', color: '#A8B3C2' }}>
-        <div dangerouslySetInnerHTML={{ __html: content }} />
-      </article>
+      <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1.5rem', paddingTop: '1.25rem', borderTop: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
+        <a href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`} target="_blank" rel="noopener noreferrer" style={{ padding: '0.45rem 0.9rem', background: 'var(--ink, #0f1116)', color: 'var(--fog, #9da6b5)', borderRadius: '999px', textDecoration: 'none', fontSize: '0.82rem', fontWeight: 500, border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))' }}>Share on X</a>
+      </div>
 
       {allPosts.length > 0 && (
         <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid var(--hairline, rgba(255,255,255,0.08))' }}>
@@ -735,9 +743,16 @@ export default async function BlogPost({ params }) {
       <section style={{ marginTop: '3rem', padding: '1.85rem', background: 'var(--ink, #0f1116)', border: '1px solid var(--hairline-strong, rgba(255,255,255,0.14))', borderRadius: '18px', color: 'var(--bone, #f4f6f9)', textAlign: 'center' }}>
         <h2 style={{ marginTop: 0, fontSize: '1.35rem', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--bone, #f4f6f9)' }}>{acquisition.headline}</h2>
         <p style={{ marginBottom: '1.35rem', fontSize: '0.98rem', color: 'var(--fog, #9da6b5)' }}>{acquisition.copy}</p>
-        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 1.45rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e', borderRadius: '999px', textDecoration: 'none', fontWeight: 600 }}>
-          Start free on iPhone
-        </a>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '1rem' }}>
+          <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" data-global-cta={`${acquisition.campaign}_final`} data-app-store-placement={`${acquisition.campaign}_final`} data-copy-version={ARTICLE_COPY_VERSION} style={{ display: 'inline-flex', alignItems: 'center', minHeight: '46px', padding: '0 1.45rem', background: 'var(--signal, #ffd60a)', color: '#0b0c0e', borderRadius: '999px', textDecoration: 'none', fontWeight: 600 }}>
+            Start free on iPhone
+          </a>
+          <DesktopQrHandoff
+            url={appStoreUrl}
+            title="Scan on iPhone"
+            caption="Open Surpass directly in the App Store"
+          />
+        </div>
       </section>
     </div>
   )

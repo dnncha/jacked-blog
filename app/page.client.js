@@ -1127,7 +1127,7 @@ export default function HomeClient() {
               <h2>Train with a number to beat today</h2>
               <p>Download Surpass free on iPhone. Import your CSV in 60 seconds. No account required.</p>
             </div>
-            <div className="final-cta-actions">
+            <div className="final-cta-actions" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 16 }}>
               <AppStoreButton
                 href={appStoreUrl('final_cta')}
                 content="homepage_final"
@@ -1139,6 +1139,11 @@ export default function HomeClient() {
               >
                 Start free on iPhone
               </AppStoreButton>
+              <DesktopQrHandoff
+                url={appStoreUrl('final_cta')}
+                title="Scan on iPhone"
+                caption="Jump straight to Surpass in the App Store"
+              />
             </div>
           </div>
         </div>

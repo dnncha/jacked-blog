@@ -131,16 +131,6 @@ export default function Home() {
   return (
     <>
       <link rel="stylesheet" href={`/home.css?v=${HOME_CSS_VERSION}`} precedence="default" />
-      <link
-        rel="preload"
-        as="image"
-        type="image/avif"
-        href="/marketing/screens/surpass-web-01-480.avif"
-        imageSrcSet="/marketing/screens/surpass-web-01-320.avif 320w, /marketing/screens/surpass-web-01-480.avif 480w, /marketing/screens/surpass-web-01-640.avif 640w, /marketing/screens/surpass-web-01-960.avif 960w"
-        imageSizes="(max-width: 760px) 78vw, 340px"
-        fetchPriority="high"
-        precedence="default"
-      />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />

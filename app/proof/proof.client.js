@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 
 const APP_STORE_URL = buildAppStoreUrl('proof_public')
 const PROOF_KINDS = new Set(['workout', 'build', 'strength'])
@@ -122,9 +123,12 @@ export default function ProofClient() {
           <p className="proof-kicker">SURPASS PROOF</p>
           <h1>This receipt cannot be verified.</h1>
           <p>The link may be incomplete, damaged, or from an unsupported version of Surpass.</p>
-          <a className="proof-button proof-button-primary" href={APP_STORE_URL} data-global-cta="invalid_proof_store" data-app-store-placement="invalid_proof" data-app-store-campaign="proof_public" data-copy-version="proof_promise_v1" aria-label="Start free with Surpass on iPhone">
+          <a className="proof-button proof-button-primary" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-global-cta="invalid_proof_store" data-app-store-placement="invalid_proof" data-app-store-campaign="proof_public" data-copy-version="proof_promise_v1" aria-label="Start free with Surpass on iPhone">
             Start free on iPhone
           </a>
+          <div className="proof-qr">
+            <DesktopQrHandoff url={APP_STORE_URL} title="Scan on iPhone" caption="Download Surpass free on the App Store" />
+          </div>
         </section>
         <ProofStyles />
       </div>
@@ -166,16 +170,23 @@ export default function ProofClient() {
         </div>
 
         <div className="proof-actions">
+          <a className="proof-button proof-button-primary" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" data-global-cta="proof_store" data-app-store-placement="proof_public" data-app-store-campaign="proof_public" data-copy-version="proof_promise_v1" aria-label="Start free with Surpass on iPhone">
+            Start free on iPhone
+          </a>
           <a
-            className="proof-button proof-button-primary"
+            className="proof-button proof-button-secondary"
             href={appURL}
             onClick={() => track('proof_deep_link_opened', { proof_type: proof.kind, source: 'public_web' })}
           >
-            Open in Surpass
+            Already installed? Open in Surpass
           </a>
-          <a className="proof-button proof-button-secondary" href={APP_STORE_URL} data-global-cta="proof_store" data-app-store-placement="proof_public" data-app-store-campaign="proof_public" data-copy-version="proof_promise_v1" aria-label="Start free with Surpass on iPhone">
-            Start free on iPhone
-          </a>
+        </div>
+        <div className="proof-qr">
+          <DesktopQrHandoff
+            url={APP_STORE_URL}
+            title="Scan to train on iPhone"
+            caption="Download Surpass free on the App Store"
+          />
         </div>
 
         <footer className="proof-footer">
@@ -305,6 +316,7 @@ function ProofStyles() {
     }
     .proof-button-primary { flex: 1; background: #ead878; color: #090907; }
     .proof-button-secondary { border: 1px solid rgba(255, 255, 255, 0.16); color: #f3efe5; }
+    .proof-qr { margin-top: 16px; }
     .proof-footer {
       margin-top: 34px;
       padding-top: 20px;

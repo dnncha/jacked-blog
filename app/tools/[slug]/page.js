@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import DesktopQrHandoff from '../../components/DesktopQrHandoff'
 import ToolCalculator from '../ToolCalculator'
 import ToolStyles from '../ToolStyles'
 import { calculateStrengthLevel } from '../calculators.mjs'
@@ -123,7 +124,16 @@ export default async function ToolPage({ params }) {
           <p><strong>{tool.promise}</strong> {tool.intro}</p>
         </div>
         <div className="tools-signal">
-          Log the set in Surpass and the next target stays with the workout.
+          Log the set in Surpass and the next target stays with the workout.{' '}
+          <a
+            href={appStoreUrl(tool.campaign, 'hero_signal')}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-global-cta={`tools_${tool.campaign}_hero`}
+            data-app-store-placement={`tools_${tool.campaign}_hero`}
+          >
+            Start free on iPhone →
+          </a>
         </div>
       </section>
 
@@ -229,16 +239,23 @@ export default async function ToolPage({ params }) {
           <p>
             Surpass does it for your whole workout: next-set targets, RIR, rest timing, warm-ups, PRs, and progress feedback.
           </p>
-          <a
-            className="tool-primary"
-            href={appStoreUrl(tool.campaign, 'final_cta')}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-global-cta={`tools_${tool.campaign}_final`}
-            data-app-store-placement={`tools_${tool.campaign}_final`}
-          >
-            Start free on iPhone
-          </a>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 16 }}>
+            <a
+              className="tool-primary"
+              href={appStoreUrl(tool.campaign, 'final_cta')}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-global-cta={`tools_${tool.campaign}_final`}
+              data-app-store-placement={`tools_${tool.campaign}_final`}
+            >
+              Start free on iPhone
+            </a>
+            <DesktopQrHandoff
+              url={appStoreUrl(tool.campaign, 'final_cta')}
+              title="Scan on iPhone"
+              caption="Open Surpass directly in the App Store"
+            />
+          </div>
         </div>
       </section>
     </div>

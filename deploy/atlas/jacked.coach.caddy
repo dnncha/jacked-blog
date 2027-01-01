@@ -263,12 +263,18 @@ jacked.coach {
 	redir @pruned103 /workout-tracker/ 301
 	@pruned104 path /blog/zinc-muscle-building-testosterone-science /blog/zinc-muscle-building-testosterone-science/
 	redir @pruned104 /blog/best-supplements-strength-athletes/ 301
-	@missingSupplements path /blog/beta-ecdysterone-strength-athletes /blog/beta-ecdysterone-strength-athletes/ /blog/vitamin-d-strength-athletes /blog/vitamin-d-strength-athletes/ /blog/vitamin-e-strength-athletes /blog/vitamin-e-strength-athletes/
+	@missingSupplements path /blog/beta-ecdysterone-strength-athletes /blog/beta-ecdysterone-strength-athletes/ /blog/vitamin-d-strength-athletes /blog/vitamin-d-strength-athletes/ /blog/vitamin-e-strength-athletes /blog/vitamin-e-strength-athletes/ /blog/vitamin-d-vs-magnesium-performance /blog/vitamin-d-vs-magnesium-performance/ /blog/vitamin-d-testosterone-evidence /blog/vitamin-d-testosterone-evidence/ /blog/zinc-strength-athletes /blog/zinc-strength-athletes/ /blog/vitamin-k2-strength-athletes /blog/vitamin-k2-strength-athletes/
 	redir @missingSupplements /blog/best-supplements-strength-athletes/ 301
 	@missingCreatine path /blog/creatine-for-strength-athletes /blog/creatine-for-strength-athletes/
 	redir @missingCreatine /blog/creatine-monohydrate-science-2026/ 301
-	@legacy_feed path /api/feed /api/feed/
+	@legacy_feed path /api/feed /api/feed/ /feed /feed/
 	redir @legacy_feed /feed.xml 301
+	@legacy_contact path /contact /contact/ /contact-us /contact-us/
+	redir @legacy_contact /support/ 301
+	@legacy_about path /about-us /about-us/
+	redir @legacy_about /about/ 301
+	@legacy_privacy path /privacy-policy /privacy-policy/
+	redir @legacy_privacy /privacy/ 301
 
 	@noslash {
 		not path */

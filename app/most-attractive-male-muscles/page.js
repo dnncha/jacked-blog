@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import ChapterRail from './ChapterRail'
 import MuscleHeatmapLab from './MuscleHeatmapLab'
 import MetaForestPlot from './MetaForestPlot'
@@ -256,6 +257,13 @@ export default function MostAttractiveMaleMusclesPage() {
                 >
                   Track aesthetic volume in Surpass
                 </a>
+              </div>
+              <div style={{ marginTop: 16 }}>
+                <DesktopQrHandoff
+                  url={APP_STORE_HERO}
+                  title="Scan to track on iPhone"
+                  caption="Run aesthetic volume targets free in Surpass"
+                />
               </div>
             </div>
 
@@ -1099,6 +1107,13 @@ export default function MostAttractiveMaleMusclesPage() {
               <Link href="/tools/weekly-volume-checker/" className={s.finalBtnLight}>
                 Audit your weekly sets
               </Link>
+            </div>
+            <div style={{ marginTop: 16 }}>
+              <DesktopQrHandoff
+                url={APP_STORE_FINAL}
+                title="Scan on iPhone"
+                caption="Track weekly hard sets across 14 muscles in Surpass"
+              />
             </div>
           </div>
 

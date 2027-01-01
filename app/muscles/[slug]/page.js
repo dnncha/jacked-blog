@@ -1,4 +1,5 @@
 import { comparisonPath } from '../../hammer-strength-high-row-vs-low-row/rows.mjs'
+import DesktopQrHandoff from '../../components/DesktopQrHandoff'
 import WorkoutHandoff from '../../plan/WorkoutHandoff'
 import { starter } from '../../library/starter.mjs'
 import Link from 'next/link'
@@ -149,6 +150,13 @@ export default async function MusclePage({ params }) {
             <Link className="lib-button lib-button-secondary" href="/exercises">
               Full exercise library
             </Link>
+          </div>
+          <div style={{ marginTop: 16 }}>
+            <DesktopQrHandoff
+              url={libraryAppStoreUrl(`muscle_${page.key}`)}
+              title={`Scan to track ${page.name.toLowerCase()} on iPhone`}
+              caption="Log weekly hard sets and next-set targets free in Surpass"
+            />
           </div>
         </div>
         <MuscleDiagram primary={[page.key]} secondary={[]} />

@@ -538,7 +538,14 @@ export default function AcquisitionLanding({
         <div className="acquisition-wrap">
           <h2>{finalTitle}</h2>
           <p>{finalCopy}</p>
-          <AppStoreLink href={campaignUrl} placement={`${campaignKey}_final`} copyVersion={copyVersion} />
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
+            <AppStoreLink href={campaignUrl} placement={`${campaignKey}_final`} copyVersion={copyVersion} />
+            <DesktopQrHandoff
+              url={campaignUrl}
+              title="Scan on iPhone"
+              caption="Open Surpass directly in the App Store"
+            />
+          </div>
         </div>
       </section>
 

@@ -279,7 +279,7 @@ export default function RootLayout({ children }) {
                 Terms
               </Link>
             </div>
-            <p className="site-footer-copy">© 2026 Surpass. Adaptive strength &amp; hypertrophy instrument for iPhone.</p>
+            <p className="site-footer-copy">© 2027 Surpass. Adaptive strength &amp; hypertrophy instrument for iPhone.</p>
           </div>
         </footer>
       </body>

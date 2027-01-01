@@ -2,6 +2,7 @@
 
 import StrengthHistory from './StrengthHistory'
 import { strengthExercises, normalizedExerciseName } from './calculators.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import WorkoutHandoff from '../plan/WorkoutHandoff'
 import { calculatorWorkout } from '../plan/workout.mjs'
 import { useEffect, useMemo, useState } from 'react'
@@ -270,6 +271,7 @@ export default function ToolCalculator({ tool }) {
   const units = values.units || 'kg'
   const appHref = appStoreUrl(tool.campaign, 'result_cta')
   const resultPlacement = `${tool.campaign}_result`
+  const workoutPlan = useMemo(() => calculatorWorkout(tool.type, values, result), [tool.type, values, result])
 
   const complete = () => {
     if (result.error) return
@@ -325,7 +327,7 @@ export default function ToolCalculator({ tool }) {
       <form className="tool-card" onSubmit={(event) => { event.preventDefault(); complete() }}>
         <div className="tool-card-head">
           <h2>{['hevy', 'strong-import', 'fitnotes-import', 'csv-validator'].includes(tool.type) ? 'CSV checker' : 'Calculator'}</h2>
-          <span>{tool.primaryKeyword}</span>
+          <span>Free · Runs in your browser</span>
         </div>
 
         {tool.type === 'strength-level' && <SelectField label="Exercise" name="exercise" value={normalizedExerciseName(values.exercise) || ''} onChange={updateValue} options={[{ value: '', label: 'Choose a supported lift' }, ...strengthExercises.map(value => ({ value, label: value[0].toUpperCase() + value.slice(1) }))]} />}
@@ -888,12 +890,22 @@ export default function ToolCalculator({ tool }) {
           </>
         )}
 
-        <WorkoutHandoff calculated plan={calculatorWorkout(tool.type, values, result)} campaign={tool.campaign} label={({
-          warmup: 'Take this warm-up to the gym',
-          'rest-time': 'Use this rest timer in a workout',
-          'strength-level': 'Track this benchmark',
-          'overload-plan': 'Save weekly targets',
-        })[tool.type] || 'Save this set on iPhone'} />
+        {workoutPlan ? (
+          <WorkoutHandoff calculated plan={workoutPlan} campaign={tool.campaign} label={({
+            warmup: 'Take this warm-up to the gym',
+            'rest-time': 'Use this rest timer in a workout',
+            'strength-level': 'Track this benchmark',
+            'overload-plan': 'Save weekly targets',
+          })[tool.type] || 'Save this set on iPhone'} />
+        ) : (
+          <div style={{ marginTop: 16 }}>
+            <DesktopQrHandoff
+              url={appHref}
+              title="Scan to train on iPhone"
+              caption="Log sets and track this automatically in Surpass"
+            />
+          </div>
+        )}
         {['strong-import', 'hevy'].includes(tool.type) && <p><a href="/training-audit/">Compare rep gains over 12 weeks with the free analyser →</a></p>}
         <div className="tool-result-actions">
           <button className="tool-secondary" type="button" onClick={share}>Share tool</button>

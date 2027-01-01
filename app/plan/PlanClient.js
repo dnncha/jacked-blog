@@ -19,23 +19,31 @@ function ActionLinks({ deepLink = '', handoffUrl = '', campaign = 'plan_share_we
       <div className="shared-plan-actions">
         {deepLink ? (
           <>
-            <a className="shared-plan-button shared-plan-button-primary" href={deepLink} onClick={() => window.mixpanel?.track?.('workout_open_requested', { campaign })}>
-              Open in Surpass
-            </a>
             <a
-              className="shared-plan-button shared-plan-button-secondary"
+              className="shared-plan-button shared-plan-button-primary"
               href={storeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               data-global-cta="plan_share_store"
               data-app-store-placement="plan_share_web"
               data-app-store-campaign={campaign}
             >
-              Start free on iPhone
+              1. Install Surpass free on iPhone
+            </a>
+            <a
+              className="shared-plan-button shared-plan-button-secondary"
+              href={deepLink}
+              onClick={() => window.mixpanel?.track?.('workout_open_requested', { campaign })}
+            >
+              2. Already installed? Open in Surpass
             </a>
           </>
         ) : (
           <a
             className="shared-plan-button shared-plan-button-primary"
             href={storeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             data-global-cta="plan_share_invalid_store"
             data-app-store-placement="plan_share_invalid"
             data-app-store-campaign={campaign}
@@ -49,9 +57,9 @@ function ActionLinks({ deepLink = '', handoffUrl = '', campaign = 'plan_share_we
       </div>
       <div className="shared-plan-qr">
         <DesktopQrHandoff
-          url={handoffUrl || storeUrl}
-          title={deepLink ? 'Scan to open on iPhone' : 'Scan on iPhone'}
-          caption={deepLink ? 'Open this shared plan directly on your iPhone' : 'Download Surpass free on the App Store'}
+          url={handoffUrl && handoffUrl.length <= 700 ? handoffUrl : storeUrl}
+          title={deepLink && handoffUrl && handoffUrl.length <= 700 ? 'Scan to open on iPhone' : 'Scan on iPhone'}
+          caption={deepLink && handoffUrl && handoffUrl.length <= 700 ? 'Open this shared plan directly on your iPhone' : 'Download Surpass free on the App Store'}
         />
       </div>
     </>
@@ -81,7 +89,7 @@ function SharedPlan({ plan, query }) {
     <section className="shared-plan-shell" aria-live="polite">
       <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
       <h1>{plan.t}</h1>
-      <p className="shared-plan-lede">New here? Install Surpass free, then return to this page and tap Open in Surpass. Confirming the import makes this your active plan.</p>
+      <p className="shared-plan-lede">New to Surpass? Install Surpass free first, then return here and tap Open in Surpass to load this plan into your workouts.</p>
 
       <div className="shared-plan-days">
         {plan.d.map((day, index) => (
@@ -309,7 +317,7 @@ export default function PlanClient() {
           : <section className="shared-plan-shell" aria-live="polite">
             <p className="shared-plan-eyebrow">READ-ONLY PLAN SHARE</p>
             <h1>Loading shared plan…</h1>
-            <p className="shared-plan-lede">New here? Install Surpass free, then return to this page and tap Open in Surpass. Confirming the import makes this your active plan.</p>
+            <p className="shared-plan-lede">New to Surpass? Install Surpass free first, then return here and tap Open in Surpass to load this plan into your workouts.</p>
           </section>}
     </>
   )

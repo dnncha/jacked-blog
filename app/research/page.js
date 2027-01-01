@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import Link from 'next/link'
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 
 const RESEARCH_CSS_VERSION = createHash('sha256')
   .update(readFileSync(path.join(process.cwd(), 'public', 'research.css')))
@@ -225,6 +226,13 @@ export default function ResearchLabPage() {
               Follow Wave 1 RSS
             </a>
           </div>
+          <div style={{ marginTop: 18 }}>
+            <DesktopQrHandoff
+              url={APP_STORE_RESEARCH_HERO}
+              title="Scan to start on iPhone"
+              caption="Build your 20-session baseline free in Surpass"
+            />
+          </div>
           <p className="research-proof-line">
             Live today: 10 progression models + offline fatigue and load checks. Coming next: free opt-in Wave 1 self-tests.
           </p>
@@ -409,6 +417,11 @@ export default function ResearchLabPage() {
               <a href="/research/feed.xml" className="research-secondary-cta">
                 Research Lab RSS
               </a>
+              <DesktopQrHandoff
+                url={APP_STORE_RESEARCH_FINAL}
+                title="Scan on iPhone"
+                caption="Open Surpass directly in the App Store"
+              />
             </div>
           </div>
         </section>

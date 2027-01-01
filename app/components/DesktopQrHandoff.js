@@ -10,7 +10,7 @@ export default function DesktopQrHandoff({
   caption = 'Open Surpass directly in the App Store',
   className = '',
 }) {
-  if (!url) return null
+  if (!url || url.length > 1200) return null
   return (
     <aside className={`${styles.card}${className ? ` ${className}` : ''}`} aria-label={title}>
       <div className={styles.code}>

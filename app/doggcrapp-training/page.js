@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import ChapterRail from './ChapterRail'
 import RotationBuilder from './RotationBuilder'
 import RestPauseLab from './RestPauseLab'
@@ -1488,6 +1489,11 @@ export default function DoggcrappTrainingGuide() {
             <Link href="/doggcrapp-logbook/" className={s.finalBtnLight}>
               Open DC Logbook
             </Link>
+            <DesktopQrHandoff
+              url={APP_STORE_FINAL}
+              title="Scan on iPhone"
+              caption="Run Doggcrapp progression free in Surpass"
+            />
           </div>
         </div>
       </section>
