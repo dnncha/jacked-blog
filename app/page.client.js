@@ -336,6 +336,7 @@ const CURATED_LINKS = [
   ['/import-workout-history', 'Import 5-app CSV'],
   ['/tools', 'Free lifting calculators'],
   ['/exercises', 'Exercise library'],
+  ['/hammer-strength-high-row-vs-low-row', 'Hammer Strength row comparison'],
   ['/muscles', 'Muscle groups guide'],
   ['/blog', 'Training guides'],
 ]

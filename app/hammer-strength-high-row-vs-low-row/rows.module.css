@@ -10,6 +10,13 @@
 .grid h2 { margin:0 }
 .grid svg { display:block; width:min(100%,220px); margin:18px auto }
 .grid a { margin-top:auto }
+.tableWrap { overflow-x:auto; margin:22px 0 8px; border:1px solid #343943; border-radius:16px; background:#12151a }
+.compareTable { width:100%; border-collapse:collapse; font-size:.94rem; text-align:left }
+.compareTable th, .compareTable td { padding:14px 16px; border-bottom:1px solid #262b35; vertical-align:top }
+.compareTable thead th { color:#ffd60a; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; background:#181c23 }
+.compareTable tbody th { color:#f4f6f9; font-weight:700; white-space:nowrap }
+.compareTable tbody td { color:#c3ccd9 }
+.compareTable tbody tr:last-child th, .compareTable tbody tr:last-child td { border-bottom:0 }
 .session, .page footer { border-top:1px solid #343943; margin-top:32px; padding-top:8px }
 .options { border:0; padding:0; margin:20px 0 0; display:flex; flex-wrap:wrap; gap:8px; min-width:0 }
 .options legend { margin-bottom:12px; font-weight:700 }

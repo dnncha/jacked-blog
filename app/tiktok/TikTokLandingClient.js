@@ -10,6 +10,7 @@ import {
   trackSafely,
 } from '../components/WebAnalytics'
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 import styles from './TikTokLanding.module.css'
 
 const APP_STORE_URL = buildAppStoreUrl('surpass_coach_tiktok_landing')
@@ -164,6 +165,13 @@ export default function TikTokLandingClient() {
                 <a className={styles.motionLink} href="#real-app" onClick={() => track('tiktok_landing_motion_link')}>
                   See the real app work
                 </a>
+              </div>
+              <div style={{ marginTop: 16 }}>
+                <DesktopQrHandoff
+                  url={APP_STORE_URL}
+                  title="Scan on iPhone"
+                  caption="Open Surpass directly in the App Store"
+                />
               </div>
 
               <p className={styles.storeNote}>Free to download · No account required · Requires iOS 17 or later</p>

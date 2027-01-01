@@ -113,6 +113,42 @@ export default function RowComparison() {
         ))}
       </div>
       <p>“Iso-Lateral” means the arms move independently. All three machines here have that feature. Check the full name on the frame or follow the handle path above to tell them apart.</p>
+      <div className={styles.tableWrap}>
+        <table className={styles.compareTable}>
+          <thead>
+            <tr>
+              <th scope="col">Machine</th>
+              <th scope="col">Handle start</th>
+              <th scope="col">Pull path</th>
+              <th scope="col">Starting target</th>
+              <th scope="col">Best swap if busy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">High row</th>
+              <td>Above shoulder height</td>
+              <td>Down and back to upper ribs</td>
+              <td>8–12 reps · 2 RIR</td>
+              <td>High-pulley single-arm cable row or lat pulldown</td>
+            </tr>
+            <tr>
+              <th scope="row">Low row</th>
+              <td>Below rib height</td>
+              <td>Low and back with elbows tucked</td>
+              <td>8–12 reps · 2 RIR</td>
+              <td>Low-pulley seated cable row or one-arm dumbbell row</td>
+            </tr>
+            <tr>
+              <th scope="row">Iso-Lateral Row</th>
+              <td>Straight ahead at chest height</td>
+              <td>Level pull toward lower chest</td>
+              <td>8–12 reps · 2 RIR</td>
+              <td>Chest-supported row or mid-height cable row</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <RowSession workouts={workouts} />
       <section>
         <h2>What if the machine is taken?</h2>

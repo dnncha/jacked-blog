@@ -1,4 +1,5 @@
 import { buildAppStoreUrl } from '../campaign.mjs'
+import DesktopQrHandoff from '../components/DesktopQrHandoff'
 
 const APP_STORE_URL = buildAppStoreUrl('press_kit')
 
@@ -97,7 +98,7 @@ export default function PressPage() {
         <p style={{ maxWidth: '720px', margin: '0 0 28px', color: '#A8B3C2', fontSize: 'clamp(1.04rem, 2vw, 1.24rem)', lineHeight: 1.65 }}>
           Surpass is the fast gym log for iPhone that tells you the exact weight to beat — and why. Built with local-first iCloud sync and zero mandatory accounts.
         </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginBottom: '56px' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '12px', marginBottom: '56px' }}>
           <a
             href={APP_STORE_URL}
             target="_blank"
@@ -113,6 +114,11 @@ export default function PressPage() {
           <a href="#clips" style={{ ...buttonStyle, color: '#F2F4F8', background: '#12141A', border: '1px solid #2A2E38' }}>
             See product screens
           </a>
+          <DesktopQrHandoff
+            url={APP_STORE_URL}
+            title="Scan on iPhone"
+            caption="Open Surpass directly in the App Store"
+          />
         </div>
 
         <section aria-labelledby="training-demo" style={{ maxWidth: '740px', marginBottom: '56px', lineHeight: 1.65 }}>
@@ -127,7 +133,7 @@ export default function PressPage() {
               <a href="/marketing/surpass-training-report.mp4" download="surpass-training-report.mp4" style={{ ...buttonStyle, color: '#050507', background: '#FFD60A' }}>Download the demo</a>
             </div>
           </div>
-          <a style={{ color: '#FFD60A', fontWeight: 750 }} href="/training-audit/?utm_source=press&utm_medium=creator&utm_campaign=training_card">Open the training report →</a>
+          <a style={{ color: '#FFD60A', fontWeight: 750 }} href="/training-audit/" data-nav-section="training_audit">Open the training report →</a>
         </section>
 
         <section aria-labelledby="product-footage" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: 'clamp(28px, 5vw, 64px)', alignItems: 'center', marginBottom: '72px' }}>
